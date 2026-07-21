@@ -114,6 +114,7 @@ def fetch_all_edges(
     page_size: int = _DEFAULT_PAGE_SIZE,
     max_retries: int = _DEFAULT_MAX_RETRIES,
     retry_delay: float = _DEFAULT_RETRY_DELAY,
+    max_items: int = _MAX_EDGES,
 ) -> list[Any]:
     """Fetch all graph edges with pagination and return a complete list.
     Each page request has built-in retries.
