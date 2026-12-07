@@ -467,6 +467,29 @@ class ReportAgent:
                 ]
             )
     
+    @staticmethod
+    def _strip_fake_tool_results(response: str) -> str:
+        """Remove <tool_result> blocks the LLM wrote itself (nested, unclosed or malformed included).
+
+        Real tool results are injected only by the agent loop; a model that invents them would otherwise
+        feed hallucinated observations back into its own history and the report.
+        """
+        if not response:
+            return response or ""
+        tag_pattern = re.compile(r'</?tool_result\b[^>]*>', flags=re.IGNORECASE)
+        parts, cursor, depth = [], 0, 0
+        for match in tag_pattern.finditer(response):
+            if depth == 0:
+                parts.append(response[cursor:match.start()])
+            depth = max(0, depth - 1) if match.group(0).startswith('</') else depth + 1
+            cursor = match.end()
+        if depth == 0:
+            parts.append(response[cursor:])
+        cleaned = ''.join(parts)
+        cleaned = re.sub(r'<tool_result\b.*$', '', cleaned, flags=re.IGNORECASE | re.DOTALL)
+        cleaned = re.sub(r'\n{3,}', '\n\n', cleaned)
+        return cleaned.strip()
+
     def _generate_section_react(
         self, section: ReportSection, outline: ReportOutline,
         previous_sections: List[str], progress_callback: Optional[Callable] = None,
@@ -514,7 +537,7 @@ class ReportAgent:
                     f"Deep retrieval and writing in progress ({tool_calls_count}/{self.MAX_TOOL_CALLS_PER_SECTION})"
                 )
             
-            response = self.llm.chat(messages=messages, temperature=0.5, max_tokens=4096)
+            response = self._strip_fake_tool_results(self.llm.chat(messages=messages, temperature=0.5, max_tokens=4096))
 
             # LLMClient.chat coerces None content to '' and strips <think>…</think>.
             # Treat empty/whitespace-only output as a transient failure and retry.
@@ -621,7 +644,7 @@ class ReportAgent:
         # Force final generation
         logger.warning(f"Section {section.title} reached max iterations, forcing final generation")
         messages.append({"role": "user", "content": REACT_FORCE_FINAL_MSG})
-        response = self.llm.chat(messages=messages, temperature=0.5, max_tokens=4096)
+        response = self._strip_fake_tool_results(self.llm.chat(messages=messages, temperature=0.5, max_tokens=4096))
 
         if not response or not response.strip():
             final_answer = "(Section generation failed: LLM returned an empty response.)"
@@ -782,7 +805,7 @@ class ReportAgent:
         tool_calls_made = []
         
         for iteration in range(2):
-            response = self.llm.chat(messages=messages, temperature=0.5)
+            response = self._strip_fake_tool_results(self.llm.chat(messages=messages, temperature=0.5))
             tool_calls = self._parse_tool_calls(response)
             
             if not tool_calls:
@@ -806,7 +829,7 @@ class ReportAgent:
             observation = "\n".join([f"[{r['tool']} result]\n{r['result']}" for r in tool_results])
             messages.append({"role": "user", "content": observation + CHAT_OBSERVATION_SUFFIX})
         
-        final_response = self.llm.chat(messages=messages, temperature=0.5)
+        final_response = self._strip_fake_tool_results(self.llm.chat(messages=messages, temperature=0.5))
         clean = re.sub(r'<tool_call>.*?</tool_call>', '', final_response, flags=re.DOTALL)
         clean = re.sub(r'\[TOOL_CALL\].*?\)', '', clean)
         return {
