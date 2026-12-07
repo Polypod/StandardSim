@@ -863,6 +863,15 @@ const stopPolling = () => {
   }
 }
 
+// Preparation failed: stop every poller (else config polling spins forever) and mark the step as failed
+const handlePrepareFailure = (message) => {
+  stopPolling()
+  stopProfilesPolling()
+  stopConfigPolling()
+  addLog(`✗ Preparation failed: ${message || 'Unknown error'}`)
+  emit('update-status', 'error')
+}
+
 const startProfilesPolling = () => {
   profilesTimer = setInterval(fetchProfilesRealtime, 3000)
 }
@@ -926,9 +935,7 @@ const pollPrepareStatus = async () => {
         stopProfilesPolling()
         await loadPreparedData()
       } else if (data.status === 'failed') {
-        addLog(`✗ Preparation failed: ${data.error || 'Unknown error'}`)
-        stopPolling()
-        stopProfilesPolling()
+        handlePrepareFailure(data.error)
       }
     }
   } catch (err) {
@@ -1000,6 +1007,11 @@ const fetchConfigRealtime = async () => {
     
     if (res.success && res.data) {
       const data = res.data
+
+      if (data.status === 'failed' || data.error) {
+        handlePrepareFailure(data.error)
+        return
+      }
       
       // Output config generation stage logs (avoid duplicates)
       if (data.generation_stage && data.generation_stage !== lastLoggedConfigStage) {
@@ -1060,6 +1072,10 @@ const loadPreparedData = async () => {
   try {
     const res = await getSimulationConfigRealtime(props.simulationId)
     if (res.success && res.data) {
+      if (res.data.status === 'failed' || res.data.error) {
+        handlePrepareFailure(res.data.error)
+        return
+      }
       if (res.data.config_generated && res.data.config) {
         simulationConfig.value = res.data.config
         addLog('✓ Simulation config loaded successfully')
@@ -1074,15 +1090,16 @@ const loadPreparedData = async () => {
         addLog('✓ Environment setup completed, ready to start simulation')
         phase.value = 4
         emit('update-status', 'completed')
-      } else {
+      } else if (res.data.is_generating) {
         // Config not generated yet, start polling
         addLog('Config is being generated, start polling and wait...')
         startConfigPolling()
+      } else {
+        handlePrepareFailure('Config was not generated and preparation is not running')
       }
     }
   } catch (err) {
-    addLog(`Failed to load config: ${err.message}`)
-    emit('update-status', 'error')
+    handlePrepareFailure(`Failed to load config: ${err.message}`)
   }
 }
 

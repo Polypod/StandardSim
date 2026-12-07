@@ -60,6 +60,7 @@ class SimulationState:
     entity_types: List[str] = field(default_factory=list)
     
     # Configuration generation information
+    profiles_generated: bool = False
     config_generated: bool = False
     config_reasoning: str = ""
     
@@ -87,6 +88,7 @@ class SimulationState:
             "entities_count": self.entities_count,
             "profiles_count": self.profiles_count,
             "entity_types": self.entity_types,
+            "profiles_generated": self.profiles_generated,
             "config_generated": self.config_generated,
             "config_reasoning": self.config_reasoning,
             "current_round": self.current_round,
@@ -116,6 +118,7 @@ class SimulationState:
             "entities_count": self.entities_count,
             "profiles_count": self.profiles_count,
             "entity_types": self.entity_types,
+            "profiles_generated": self.profiles_generated,
             "config_generated": self.config_generated,
             "error": self.error,
         }
@@ -187,6 +190,7 @@ class SimulationManager:
             entities_count=data.get("entities_count", 0),
             profiles_count=data.get("profiles_count", 0),
             entity_types=data.get("entity_types", []),
+            profiles_generated=data.get("profiles_generated", False),
             config_generated=data.get("config_generated", False),
             config_reasoning=data.get("config_reasoning", ""),
             current_round=data.get("current_round", 0),
@@ -277,6 +281,11 @@ class SimulationManager:
         
         try:
             state.status = SimulationStatus.PREPARING
+            # A retry starts clean: stale flags/errors from a failed run would mislead the polling UI
+            state.error = None
+            state.profiles_generated = False
+            state.config_generated = False
+            state.config_reasoning = ""
             self._save_simulation_state(state)
             
             sim_dir = self._get_simulation_dir(simulation_id)
@@ -315,7 +324,7 @@ class SimulationManager:
                 state.status = SimulationStatus.FAILED
                 state.error = "No matching entities found. Please check whether the graph was built correctly"
                 self._save_simulation_state(state)
-                return state
+                raise ValueError(state.error)
 
             # ========== Stage 1.5: Synthetic delegate generation ==========
             if enable_synthetic_delegates:
@@ -427,6 +436,8 @@ class SimulationManager:
                 sp.user_id = real_entity_count + i
             profiles = profiles + synthetic_profiles
             state.profiles_count = len(profiles)
+            state.profiles_generated = len(profiles) > 0
+            self._save_simulation_state(state)
 
             # Save profile files (note: Twitter uses CSV format, Reddit uses JSON format)
             # Reddit has already been saved in real-time during generation; save again here to ensure completeness
