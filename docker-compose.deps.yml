@@ -1,0 +1,49 @@
+# Local dependencies for StandardSim on the DGX Spark (Graphiti memory backend):
+#   neo4j  - graph store (bolt 127.0.0.1:7687, browser 127.0.0.1:7474)
+#   embed  - Qwen3-Embedding-0.6B (Q8_0 GGUF) on CPU via llama.cpp, OpenAI /v1/embeddings at 127.0.0.1:8095
+# CPU only on purpose: it runs beside the Alzeo chat lane without claiming GPU memory. Both are capped (~3 GB total);
+# check `free -g` first (watchdog floor 14 GB while an Alzeo lane is active).
+#   docker compose -f docker-compose.deps.yml up -d     # NEO4J_PASSWORD comes from .env
+# Weights: hf download Qwen/Qwen3-Embedding-0.6B-GGUF Qwen3-Embedding-0.6B-Q8_0.gguf --local-dir ~/models/embed/qwen3-embedding-0.6b
+name: standardsim-deps
+services:
+  neo4j:
+    image: neo4j:5-community@sha256:0bf0ec1c55ca60ea3841fe33615921909b3dd355cd77c1f37ef121fb7192cc88
+    container_name: standardsim-neo4j
+    restart: unless-stopped
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?set NEO4J_PASSWORD in .env}
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 1g
+      NEO4J_server_memory_pagecache_size: 512m
+    mem_limit: 2g
+    ports:
+      - "127.0.0.1:7687:7687"
+      - "127.0.0.1:7474:7474"
+    volumes:
+      - neo4j-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:7474 >/dev/null || exit 1"]
+      interval: 10s
+      retries: 12
+
+  embed:
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:fd349ea1bebb5b2eb1e31987260d955261d6c9f2d72bf7768d7922e76f0dcb1a
+    container_name: standardsim-embed
+    restart: unless-stopped
+    command: >
+      -m /models/Qwen3-Embedding-0.6B-Q8_0.gguf --alias qwen3-embedding-0.6b
+      --embeddings --pooling last -c 8192 -b 8192 -ub 8192 -t 6
+      --host 0.0.0.0 --port 8080
+    mem_limit: 1536m
+    ports:
+      - "127.0.0.1:8095:8080"
+    volumes:
+      - ${HOME}/models/embed/qwen3-embedding-0.6b:/models:ro
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://localhost:8080/health || exit 1"]
+      interval: 10s
+      retries: 12
+
+volumes:
+  neo4j-data:
