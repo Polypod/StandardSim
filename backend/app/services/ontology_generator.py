@@ -6,6 +6,7 @@ API 1: Analyze text content and generate entity/relationship type definitions fo
 import json
 from typing import Dict, Any, List, Optional
 from ..utils.llm_client import LLMClient
+from ..utils.ontology import normalize_ontology_attribute
 
 
 # System prompt for ontology generation
@@ -264,10 +265,20 @@ Based on the content above, design entity and relationship types suitable for so
         if "analysis_summary" not in result:
             result["analysis_summary"] = ""
         
+        # Drop type definitions the LLM produced without a usable name (they cannot become graph types)
+        result["entity_types"] = [e for e in result["entity_types"] if isinstance(e, dict) and isinstance(e.get("name"), str) and e["name"].strip()]
+        result["edge_types"] = [e for e in result["edge_types"] if isinstance(e, dict) and isinstance(e.get("name"), str) and e["name"].strip()]
+
         # Validate entity types
         for entity in result["entity_types"]:
-            if "attributes" not in entity:
+            # LLMs return attributes as strings, nulls or nameless dicts: normalize, drop unusable ones
+            if not isinstance(entity.get("attributes"), list):
                 entity["attributes"] = []
+            entity["attributes"] = [
+                normalized
+                for attr in entity["attributes"]
+                if (normalized := normalize_ontology_attribute(attr)) is not None
+            ]
             if "examples" not in entity:
                 entity["examples"] = []
             # Ensure description does not exceed 100 chars
@@ -278,8 +289,14 @@ Based on the content above, design entity and relationship types suitable for so
         for edge in result["edge_types"]:
             if "source_targets" not in edge:
                 edge["source_targets"] = []
-            if "attributes" not in edge:
+            # LLMs return attributes as strings, nulls or nameless dicts: normalize, drop unusable ones
+            if not isinstance(edge.get("attributes"), list):
                 edge["attributes"] = []
+            edge["attributes"] = [
+                normalized
+                for attr in edge["attributes"]
+                if (normalized := normalize_ontology_attribute(attr)) is not None
+            ]
             if len(edge.get("description", "")) > 100:
                 edge["description"] = edge["description"][:97] + "..."
         

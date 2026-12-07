@@ -14,6 +14,7 @@ from zep_cloud.client import Zep
 from zep_cloud import EpisodeData, EntityEdgeSourceTarget
 
 from ....config import Config
+from ....utils.ontology import normalize_ontology_attribute
 from ....models.task import TaskManager, TaskStatus
 from .zep_paging import fetch_all_nodes, fetch_all_edges
 from ...text_processor import TextProcessor
@@ -227,8 +228,11 @@ class GraphBuilderService:
             annotations = {}
             
             for attr_def in entity_def.get("attributes", []):
-                attr_name = safe_attr_name(attr_def["name"])  # Use safe name
-                attr_desc = attr_def.get("description", attr_name)
+                normalized = normalize_ontology_attribute(attr_def)
+                if normalized is None:
+                    continue
+                attr_name = safe_attr_name(normalized["name"])  # Use safe name
+                attr_desc = normalized["description"]
                 # Zep API requires Field description
                 attrs[attr_name] = Field(description=attr_desc, default=None)
                 annotations[attr_name] = Optional[EntityText]  # Type annotation
@@ -251,8 +255,11 @@ class GraphBuilderService:
             annotations = {}
             
             for attr_def in edge_def.get("attributes", []):
-                attr_name = safe_attr_name(attr_def["name"])  # Use safe name
-                attr_desc = attr_def.get("description", attr_name)
+                normalized = normalize_ontology_attribute(attr_def)
+                if normalized is None:
+                    continue
+                attr_name = safe_attr_name(normalized["name"])  # Use safe name
+                attr_desc = normalized["description"]
                 # Zep API requires Field description
                 attrs[attr_name] = Field(description=attr_desc, default=None)
                 annotations[attr_name] = Optional[str]  # Edge attributes use str type

@@ -19,6 +19,7 @@ from openai import OpenAI
 from zep_cloud.client import Zep
 
 from ....config import Config
+from ....utils.profile_fields import coerce_to_str, coerce_to_str_list
 from ....utils.logger import get_logger, log_llm_interaction
 from .entity_reader import EntityNode, ZepEntityReader
 
@@ -56,6 +57,16 @@ class OasisAgentProfile:
     source_entity_type: Optional[str] = None
     
     created_at: str = field(default_factory=lambda: datetime.now().strftime("%Y-%m-%d"))
+
+    def __post_init__(self):
+        """Normalize structured LLM fields once, at the profile boundary (dict/list/None -> text)."""
+        self.bio = coerce_to_str(self.bio) or self.name
+        self.persona = coerce_to_str(self.persona) or f"{self.name} is a participant in social discussions."
+        self.gender = coerce_to_str(self.gender) or None
+        self.mbti = coerce_to_str(self.mbti) or None
+        self.country = coerce_to_str(self.country) or None
+        self.profession = coerce_to_str(self.profession) or None
+        self.interested_topics = coerce_to_str_list(self.interested_topics)
     
     def to_reddit_format(self) -> Dict[str, Any]:
         """Convert to Reddit platform format"""
