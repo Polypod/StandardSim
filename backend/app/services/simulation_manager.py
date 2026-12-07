@@ -17,6 +17,7 @@ from ..utils.logger import get_logger, log_llm_interaction
 from .zep_entity_reader import ZepEntityReader, FilteredEntities
 from .oasis_profile_generator import OasisProfileGenerator, OasisAgentProfile
 from .simulation_config_generator import SimulationConfigGenerator, SimulationParameters
+from .synthetic_delegate_generator import SyntheticDelegateGenerator
 
 logger = get_logger('mirofish.simulation')
 
@@ -234,7 +235,10 @@ class SimulationManager:
         defined_entity_types: Optional[List[str]] = None,
         use_llm_for_profiles: bool = True,
         progress_callback: Optional[callable] = None,
-        parallel_profile_count: int = 3
+        parallel_profile_count: int = 3,
+        enable_synthetic_delegates: bool = True,
+        synthetic_delegate_count: int = 30,
+        synthetic_delegate_config: Optional[Dict[str, Any]] = None,
     ) -> SimulationState:
         """
         Prepare simulation environment (fully automated).
@@ -267,7 +271,11 @@ class SimulationManager:
             self._save_simulation_state(state)
             
             sim_dir = self._get_simulation_dir(simulation_id)
-            
+
+            # ========== Stage 1.5 init — always run regardless of entity count ==========
+            synthetic_nodes = []
+            synthetic_profiles = []
+
             # ========== Stage 1: Read and filter entities ==========
             if progress_callback:
                 progress_callback("reading", 0, "Connecting to Zep graph...")
@@ -294,11 +302,52 @@ class SimulationManager:
                     total=filtered.filtered_count
                 )
             
-            if filtered.filtered_count == 0:
+            if filtered.filtered_count == 0 and not enable_synthetic_delegates:
                 state.status = SimulationStatus.FAILED
                 state.error = "No matching entities found. Please check whether the graph was built correctly"
                 self._save_simulation_state(state)
                 return state
+
+            # ========== Stage 1.5: Synthetic delegate generation ==========
+            if enable_synthetic_delegates:
+                if progress_callback:
+                    progress_callback(
+                        "generating_delegates", 0,
+                        "Inferring 3GPP delegate distribution...",
+                        current=0, total=synthetic_delegate_count
+                    )
+                delegate_gen = SyntheticDelegateGenerator()
+                distribution = delegate_gen.infer_distribution(
+                    document_text=document_text,
+                    simulation_requirement=simulation_requirement,
+                    total_delegates=synthetic_delegate_count,
+                    manual_config=synthetic_delegate_config,
+                )
+
+                def delegate_progress(current, total, msg):
+                    if progress_callback:
+                        progress_callback(
+                            "generating_delegates",
+                            int(current / max(total, 1) * 100),
+                            msg,
+                            current=current, total=total
+                        )
+
+                synthetic_nodes, synthetic_profiles = delegate_gen.generate(
+                    distribution=distribution,
+                    document_text=document_text,
+                    simulation_requirement=simulation_requirement,
+                    progress_callback=delegate_progress,
+                )
+                logger.info(
+                    f"Synthetic delegate generation complete: {len(synthetic_nodes)} delegates"
+                )
+                if progress_callback:
+                    progress_callback(
+                        "generating_delegates", 100,
+                        f"Generated {len(synthetic_nodes)} synthetic delegates",
+                        current=len(synthetic_nodes), total=len(synthetic_nodes)
+                    )
             
             # ========== Stage 2: Generate agent profiles ==========
             total_entities = len(filtered.entities)
@@ -359,8 +408,17 @@ class SimulationManager:
                     response_text=f"generated_profiles_count={len(profiles)}",
                 )
             
+            # Merge synthetic profiles — must happen before save_profiles calls.
+            # Anchor synthetic user_ids to len(filtered.entities) (the index space
+            # SimulationConfigGenerator uses when it builds agent_ids from
+            # `filtered.entities + synthetic_nodes`). Using len(profiles) would
+            # desync if the generator drops/skips any real entity.
+            real_entity_count = len(filtered.entities)
+            for i, sp in enumerate(synthetic_profiles):
+                sp.user_id = real_entity_count + i
+            profiles = profiles + synthetic_profiles
             state.profiles_count = len(profiles)
-            
+
             # Save profile files (note: Twitter uses CSV format, Reddit uses JSON format)
             # Reddit has already been saved in real-time during generation; save again here to ensure completeness
             if progress_callback:
@@ -419,7 +477,7 @@ class SimulationManager:
                 graph_id=state.graph_id,
                 simulation_requirement=simulation_requirement,
                 document_text=document_text,
-                entities=filtered.entities,
+                entities=filtered.entities + synthetic_nodes,
                 enable_twitter=state.enable_twitter,
                 enable_reddit=state.enable_reddit
             )
@@ -482,6 +540,194 @@ class SimulationManager:
             self._save_simulation_state(state)
             raise
     
+    def check_prepared(self, simulation_id: str) -> tuple:
+        """
+        Check if simulation preparation is complete.
+        
+        Returns:
+            (is_prepared: bool, info: dict)
+        """
+        sim_dir = self._get_simulation_dir(simulation_id)
+
+        if not os.path.exists(sim_dir):
+            return False, {"reason": "Simulation directory does not exist"}
+
+        state_file = os.path.join(sim_dir, "state.json")
+        enable_twitter = True
+        enable_reddit = True
+        if os.path.exists(state_file):
+            try:
+                with open(state_file, 'r', encoding='utf-8') as f:
+                    _state_peek = json.load(f)
+                enable_twitter = _state_peek.get("enable_twitter", True)
+                enable_reddit = _state_peek.get("enable_reddit", True)
+            except Exception:
+                pass
+
+        required_files = ["state.json", "simulation_config.json"]
+        if enable_reddit:
+            required_files.append("reddit_profiles.json")
+        if enable_twitter:
+            required_files.append("twitter_profiles.csv")
+        existing_files = []
+        missing_files = []
+        for f in required_files:
+            if os.path.exists(os.path.join(sim_dir, f)):
+                existing_files.append(f)
+            else:
+                missing_files.append(f)
+        
+        if missing_files:
+            return False, {"reason": "Missing necessary files", "missing_files": missing_files, "existing_files": existing_files}
+        
+        state_file = os.path.join(sim_dir, "state.json")
+        try:
+            with open(state_file, 'r', encoding='utf-8') as f:
+                state_data = json.load(f)
+            
+            status = state_data.get("status", "")
+            config_generated = state_data.get("config_generated", False)
+            
+            prepared_statuses = ["ready", "preparing", "running", "completed", "stopped", "failed"]
+            if status in prepared_statuses and config_generated:
+                profiles_count = 0
+                profiles_file = (
+                    os.path.join(sim_dir, "reddit_profiles.json") if enable_reddit
+                    else os.path.join(sim_dir, "twitter_profiles.csv")
+                )
+                if os.path.exists(profiles_file):
+                    if profiles_file.endswith(".json"):
+                        with open(profiles_file, 'r', encoding='utf-8') as f:
+                            profiles_data = json.load(f)
+                            profiles_count = len(profiles_data) if isinstance(profiles_data, list) else 0
+                    else:
+                        with open(profiles_file, 'r', encoding='utf-8') as f:
+                            # CSV: count non-header lines
+                            profiles_count = max(0, sum(1 for _ in f) - 1)
+
+                # Auto-fix preparing -> ready
+                if status == "preparing":
+                    try:
+                        state_data["status"] = "ready"
+                        state_data["updated_at"] = datetime.now().isoformat()
+                        with open(state_file, 'w', encoding='utf-8') as f:
+                            json.dump(state_data, f, ensure_ascii=False, indent=2)
+                        status = "ready"
+                    except Exception as fix_err:
+                        logger.warning(
+                            f"check_prepared: failed to auto-update status preparing->ready for "
+                            f"{simulation_id}: {fix_err}"
+                        )
+                
+                return True, {
+                    "status": status,
+                    "entities_count": state_data.get("entities_count", 0),
+                    "profiles_count": profiles_count,
+                    "entity_types": state_data.get("entity_types", []),
+                    "config_generated": config_generated,
+                    "created_at": state_data.get("created_at"),
+                    "updated_at": state_data.get("updated_at"),
+                    "existing_files": existing_files
+                }
+            else:
+                return False, {
+                    "reason": f"status={status}, config_generated={config_generated}",
+                    "status": status,
+                    "config_generated": config_generated
+                }
+        except Exception as e:
+            return False, {"reason": f"Failed to read state file: {str(e)}"}
+
+    def run_prepare_task(
+        self,
+        task_id: str,
+        task_manager,
+        simulation_id: str,
+        simulation_requirement: str,
+        document_text: str,
+        entity_types_list: Optional[List[str]] = None,
+        use_llm_for_profiles: bool = True,
+        parallel_profile_count: int = 5,
+        enable_synthetic_delegates: bool = True,
+        synthetic_delegate_count: int = 30,
+        synthetic_delegate_config: Optional[Dict[str, Any]] = None,
+    ):
+        """
+        Run the prepare task with progress reporting via TaskManager.
+        Designed to be called from a background thread.
+        """
+        from ..models.task import TaskStatus
+        
+        try:
+            task_manager.update_task(task_id, status=TaskStatus.PROCESSING, progress=0, message="Starting to prepare simulation environment...")
+            
+            stage_weights = {
+                "reading": (0, 15),
+                "generating_delegates": (15, 40),
+                "generating_profiles": (40, 70),
+                "generating_config": (70, 90),
+                "copying_scripts": (90, 100)
+            }
+            stage_names = {
+                "reading": "Reading graph entities",
+                "generating_delegates": "Generating synthetic delegates",
+                "generating_profiles": "Generating Agent personas",
+                "generating_config": "Generating simulation config",
+                "copying_scripts": "Preparing simulation scripts"
+            }
+            
+            def progress_callback(stage, progress, message, **kwargs):
+                start, end = stage_weights.get(stage, (0, 100))
+                current_progress = int(start + (end - start) * progress / 100)
+                stage_index = list(stage_weights.keys()).index(stage) + 1 if stage in stage_weights else 1
+                total_stages = len(stage_weights)
+                
+                current = kwargs.get("current", 0)
+                total = kwargs.get("total", 0)
+                
+                progress_detail = {
+                    "current_stage": stage,
+                    "current_stage_name": stage_names.get(stage, stage),
+                    "stage_index": stage_index,
+                    "total_stages": total_stages,
+                    "stage_progress": progress,
+                    "current_item": current,
+                    "total_items": total,
+                    "item_description": message
+                }
+                
+                if total > 0:
+                    detailed_message = f"[{stage_index}/{total_stages}] {stage_names.get(stage, stage)}: {current}/{total} - {message}"
+                else:
+                    detailed_message = f"[{stage_index}/{total_stages}] {stage_names.get(stage, stage)}: {message}"
+                
+                task_manager.update_task(task_id, progress=current_progress, message=detailed_message, progress_detail=progress_detail)
+            
+            result_state = self.prepare_simulation(
+                simulation_id=simulation_id,
+                simulation_requirement=simulation_requirement,
+                document_text=document_text,
+                defined_entity_types=entity_types_list,
+                use_llm_for_profiles=use_llm_for_profiles,
+                progress_callback=progress_callback,
+                parallel_profile_count=parallel_profile_count,
+                enable_synthetic_delegates=enable_synthetic_delegates,
+                synthetic_delegate_count=synthetic_delegate_count,
+                synthetic_delegate_config=synthetic_delegate_config,
+            )
+            
+            task_manager.complete_task(task_id, result=result_state.to_simple_dict())
+            
+        except Exception as e:
+            logger.error(f"Failed to prepare simulation: {str(e)}")
+            task_manager.fail_task(task_id, str(e))
+            
+            state = self.get_simulation(simulation_id)
+            if state:
+                state.status = SimulationStatus.FAILED
+                state.error = str(e)
+                self._save_simulation_state(state)
+
     def get_simulation(self, simulation_id: str) -> Optional[SimulationState]:
         """Get simulation state."""
         return self._load_simulation_state(simulation_id)

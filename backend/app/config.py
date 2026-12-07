@@ -37,17 +37,26 @@ class Config:
     # Set to 'false' for local models (e.g. LM Studio) that don't support response_format
     LLM_JSON_MODE = os.environ.get('LLM_JSON_MODE', 'true').lower() == 'true'
     
-    # Zep config
+    # Graphiti / Neo4j config
+    NEO4J_URI = os.environ.get('NEO4J_URI', 'bolt://localhost:7687')
+    NEO4J_USER = os.environ.get('NEO4J_USER', 'neo4j')
+    NEO4J_PASSWORD = os.environ.get('NEO4J_PASSWORD')
+    GRAPHITI_EMBED_BASE_URL = os.environ.get('GRAPHITI_EMBED_BASE_URL', 'http://localhost:1234/v1')
+    GRAPHITI_EMBED_MODEL = os.environ.get('GRAPHITI_EMBED_MODEL', 'mlx-community/Qwen3-Embedding-4B-mxfp8')
+    GRAPHITI_EMBED_API_KEY = os.environ.get('GRAPHITI_EMBED_API_KEY', 'lm-studio')
+
+    # Memory backend selection
+    MEMORY_BACKEND = os.environ.get('MEMORY_BACKEND', 'graphiti')  # 'graphiti' or 'zep'
     ZEP_API_KEY = os.environ.get('ZEP_API_KEY')
-    
+
     # File upload config
     MAX_CONTENT_LENGTH = 50 * 1024 * 1024  # 50MB
     UPLOAD_FOLDER = os.path.join(os.path.dirname(__file__), '../uploads')
     ALLOWED_EXTENSIONS = {'pdf', 'md', 'txt', 'markdown'}
     
     # Text processing config
-    DEFAULT_CHUNK_SIZE = 500  # Default chunk size
-    DEFAULT_CHUNK_OVERLAP = 50  # Default overlap size
+    DEFAULT_CHUNK_SIZE = 4000  # Default chunk size
+    DEFAULT_CHUNK_OVERLAP = 200  # Default overlap size
     
     # OASIS simulation config
     OASIS_DEFAULT_MAX_ROUNDS = int(os.environ.get('OASIS_DEFAULT_MAX_ROUNDS', '10'))
@@ -74,7 +83,14 @@ class Config:
         errors = []
         if not cls.LLM_API_KEY:
             errors.append("LLM_API_KEY is not configured")
-        if not cls.ZEP_API_KEY:
-            errors.append("ZEP_API_KEY is not configured")
+        if cls.MEMORY_BACKEND not in ('graphiti', 'zep'):
+            errors.append(f"MEMORY_BACKEND must be 'graphiti' or 'zep', got: {cls.MEMORY_BACKEND!r}")
+            return errors
+        if cls.MEMORY_BACKEND == 'zep':
+            if not cls.ZEP_API_KEY:
+                errors.append("ZEP_API_KEY is not configured (required when MEMORY_BACKEND=zep)")
+        else:
+            if not cls.NEO4J_PASSWORD:
+                errors.append("NEO4J_PASSWORD is not configured")
         return errors
 

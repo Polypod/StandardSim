@@ -1,207 +1,134 @@
 <div align="center">
-<b>This repository is a fork of https://github.com/666ghj/MiroFish.
-The original project contains content in Chinese.  
-This fork provides the same project with content translated into English.
-</b>
 
-<img src="./static/image/MiroFish_logo_compressed.jpeg" alt="MiroFish Logo" width="75%"/>
+# StandardsSim — 3GPP Standardization Simulation Fork
 
-<a href="https://trendshift.io/repositories/16144" target="_blank"><img src="https://trendshift.io/api/badge/repositories/16144" alt="666ghj%2FMiroFish | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-
-A concise and universal swarm intelligence engine for predicting anything
-</br>
-<em>A Simple and Universal Swarm Intelligence Engine, Predicting Anything</em>
-
-<a href="https://www.shanda.com/" target="_blank"><img src="./static/image/shanda_logo.png" alt="666ghj%2MiroFish | Shanda" height="40"/></a>
-
-[![GitHub Stars](https://img.shields.io/github/stars/666ghj/MiroFish?style=flat-square&color=DAA520)](https://github.com/666ghj/MiroFish/stargazers)
-[![GitHub Watchers](https://img.shields.io/github/watchers/666ghj/MiroFish?style=flat-square)](https://github.com/666ghj/MiroFish/watchers)
-[![GitHub Forks](https://img.shields.io/github/forks/666ghj/MiroFish?style=flat-square)](https://github.com/666ghj/MiroFish/network)
-[![Docker](https://img.shields.io/badge/Docker-Build-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/666ghj/MiroFish)
-
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1469200078932545606/1469201282077163739)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/mirofish_ai)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mirofish_ai/)
-
-[English](./README-EN.md) | [Chinese Documentation](./README.md)
+This repository is based on [666ghj/MiroFish](https://github.com/666ghj/MiroFish) and additionally extended with  OASIS (Open Agent Social Interaction Simulations giving a framework for 3GPP telecom standardization simulation capabilities.
 
 </div>
 
-## ⚡ Overview
+## ⚡ What is it?
 
-**MiroFish** is a next-generation AI prediction engine powered by multi-agent technology. By extracting seed information from the real world (such as breaking news, policy drafts, or financial signals), it automatically constructs a high-fidelity parallel digital world. Within this space, thousands of intelligent agents with independent personalities, long-term memory, and behavioral logic freely interact and undergo social evolution. You can inject variables dynamically from a "God's-eye view" to precisely deduce future trajectories — **rehearse the future in a digital sandbox, and win decisions after countless simulations**.
+**A** multi-agent social simulation engine. Upload seed documents, describe a prediction requirement in natural language, and builds a population of AI agents with independent personalities, long-term memory, and behavioral logic — then runs them in a simulated social environment.
 
-> You only need to: Upload seed materials (data analysis reports or interesting novel stories) and describe your prediction requirements in natural language</br>
-> MiroFish will return: A detailed prediction report and a deeply interactive high-fidelity digital world
+For a full description and background see the upstream project: [666ghj/MiroFish-EN](https://github.com/666ghj/MiroFish-EN).
 
-### Our Vision
-
-MiroFish is dedicated to creating a swarm intelligence mirror that maps reality. By capturing the collective emergence triggered by individual interactions, we break through the limitations of traditional prediction:
-
-- **At the Macro Level**: We are a rehearsal laboratory for decision-makers, allowing policies and public relations to be tested at zero risk
-- **At the Micro Level**: We are a creative sandbox for individual users — whether deducing novel endings or exploring imaginative scenarios, everything can be fun, playful, and accessible
-
-From serious predictions to playful simulations, we let every "what if" see its outcome, making it possible to predict anything.
-
-## 🌐 Live Demo
-
-Welcome to visit our online demo environment and experience a prediction simulation on trending public opinion events we've prepared for you: [mirofish-live-demo](https://666ghj.github.io/mirofish-demo/)
-
-## 📸 Screenshots
-
-<div align="center">
-<table>
-<tr>
-<td><img src="./static/image/Screenshot/运行截图1.png" alt="Screenshot 1" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图2.png" alt="Screenshot 2" width="100%"/></td>
-</tr>
-<tr>
-<td><img src="./static/image/Screenshot/运行截图3.png" alt="Screenshot 3" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图4.png" alt="Screenshot 4" width="100%"/></td>
-</tr>
-<tr>
-<td><img src="./static/image/Screenshot/运行截图5.png" alt="Screenshot 5" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图6.png" alt="Screenshot 6" width="100%"/></td>
-</tr>
-</table>
-</div>
-
-## 🎬 Demo Videos
-
-### 1. Wuhan University Public Opinion Simulation + MiroFish Project Introduction
-
-<div align="center">
-<a href="https://www.bilibili.com/video/BV1VYBsBHEMY/" target="_blank"><img src="./static/image/武大模拟演示封面.png" alt="MiroFish Demo Video" width="75%"/></a>
-
-Click the image to watch the complete demo video for prediction using BettaFish-generated "Wuhan University Public Opinion Report"
-</div>
-
-### 2. Dream of the Red Chamber Lost Ending Simulation
-
-<div align="center">
-<a href="https://www.bilibili.com/video/BV1cPk3BBExq" target="_blank"><img src="./static/image/红楼梦模拟推演封面.jpg" alt="MiroFish Demo Video" width="75%"/></a>
-
-Click the image to watch MiroFish's deep prediction of the lost ending based on hundreds of thousands of words from the first 80 chapters of "Dream of the Red Chamber"
-</div>
-
-> **Financial Prediction**, **Political News Prediction** and more examples coming soon...
+The simulation engine is powered by **[OASIS (Open Agent Social Interaction Simulations)](https://github.com/camel-ai/oasis)** by the CAMEL-AI team.
 
 ## 🔄 Workflow
 
-1. **Graph Building**: Seed extraction & Individual/collective memory injection & GraphRAG construction
-2. **Environment Setup**: Entity relationship extraction & Persona generation & Agent configuration injection
-3. **Simulation**: Dual-platform parallel simulation & Auto-parse prediction requirements & Dynamic temporal memory updates
-4. **Report Generation**: ReportAgent with rich toolset for deep interaction with post-simulation environment
-5. **Deep Interaction**: Chat with any agent in the simulated world & Interact with ReportAgent
+1. **Graph Building** — Upload documents, extract entities, build a Graphiti knowledge graph (backed by Neo4j)
+2. **Simulation Prep** — Generate agent personas, add synthetic delegates, produce agent config
+3. **Simulation** — Run dual-platform (Reddit/Twitter mode) multi-agent simulation via OASIS
+4. **Report** — Interact with a ReportAgent and individual simulation agents post-run
+
+## 🔬 Polypod Extensions — 3GPP Standardization Simulation
+
+This fork adds support for simulating **3GPP telecom standardization meetings**, where fictive but realistic conference delegates from different companies debate and negotiate technical proposals.
+
+### Synthetic 3GPP Delegate Generation
+
+The standard MiroFish pipeline creates agents from entities extracted from uploaded documents. This fork adds a parallel path that generates **synthetic delegates** — fictive persons with realistic company affiliation, working group membership, technical expertise, seniority, role, and stance — to supplement or replace graph-extracted entities.
+
+**How it works:**
+
+1. During simulation preparation, an LLM analyzes uploaded documents and infers which 3GPP companies are most relevant to the debate, allocating a configurable number of delegates across them.
+2. A second LLM call batch-generates full delegate personas grounded in the topic context. Each delegate gets a name, bio, detailed persona, MBTI, country, expertise areas, and stance.
+3. Synthetic delegates are merged with any real graph entities and passed into OASIS.
+
+**Preset company library** (`backend/app/data/3gpp_companies.json`) — 25 major 3GPP participants:
+
+| Region | Companies |
+| ------ | --------- |
+| EU | Ericsson, Nokia, Deutsche Telekom, Orange, Vodafone |
+| US | Qualcomm, Intel, Apple, Google, AT&T, T-Mobile, InterDigital |
+| CN | Huawei, ZTE, OPPO, vivo, China Mobile, CATT |
+| APAC | Samsung, MediaTek, KDDI, NTT DOCOMO, Sharp, Panasonic, LG Electronics |
+
+Working groups: RAN1, RAN2, RAN3, SA1, SA2, SA3, CT1, CT4
+
+**API** — new optional fields in `POST /api/simulation/prepare`:
+
+```json
+{
+  "enable_synthetic_delegates": true,
+  "synthetic_delegate_count": 30,
+  "synthetic_delegate_config": null
+}
+```
+
+`synthetic_delegate_config` accepts a manual company list to bypass LLM distribution inference. A toggle and count input are available in the simulation prep UI.
+
+### Other Changes
+
+- **Any OpenAI-compatible LLM provider** — works with OpenRouter, LM Studio, Mistral, or any provider. Set `LLM_JSON_MODE=false` for local models that don't support JSON response format.
+- **`.env.local` support** — loaded before `.env` for local credential overrides.
+- **CORS preflight fix** — `OPTIONS` requests are exempt from API key auth, fixing frontend 401 errors.
+- **Delegate conference hours** — synthetic delegates use 08:00–17:00 working hours instead of the default evening-peak schedule.
 
 ## 🚀 Quick Start
 
-### Option 1: Source Code Deployment (Recommended)
+### Prerequisites
 
-#### Prerequisites
+| Tool | Version | Check |
+| ---- | ------- | ----- |
+| Node.js | 18+ | `node -v` |
+| Python | 3.11–3.12 | `python --version` |
+| uv | latest | `uv --version` |
 
-| Tool | Version | Description | Check Installation |
-|------|---------|-------------|-------------------|
-| **Node.js** | 18+ | Frontend runtime, includes npm | `node -v` |
-| **Python** | ≥3.11, ≤3.12 | Backend runtime | `python --version` |
-| **uv** | Latest | Python package manager | `uv --version` |
-
-#### 1. Configure Environment Variables
+### 1. Configure environment variables
 
 ```bash
-# Copy the example configuration file
 cp .env.example .env
-
-# Edit the .env file and fill in the required API keys
+# Edit .env — or create .env.local for local overrides
 ```
 
-**Required Environment Variables:**
+Minimum required:
 
 ```env
-# LLM API Configuration (supports any LLM API with OpenAI SDK format)
-# Recommended: Alibaba Qwen-plus model via Bailian Platform: https://bailian.console.aliyun.com/
-# High consumption, try simulations with fewer than 40 rounds first
-LLM_API_KEY=your_api_key
-LLM_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
-LLM_MODEL_NAME=qwen-plus
+LLM_API_KEY=your_key
+LLM_BASE_URL=https://openrouter.ai/api/v1   # or any OpenAI-compatible endpoint
+LLM_MODEL_NAME=openai/gpt-4o-mini
+LLM_JSON_MODE=true                           # set false for local models
 
-# Zep Cloud Configuration
-# Free monthly quota is sufficient for simple usage: https://app.getzep.com/
-ZEP_API_KEY=your_zep_api_key
+NEO4J_URI=bolt://localhost:7687
+NEO4J_USER=neo4j
+NEO4J_PASSWORD=your-neo4j-password
+
+GRAPHITI_EMBED_BASE_URL=http://localhost:1234/v1   # LM Studio or compatible
+GRAPHITI_EMBED_MODEL=mlx-community/Qwen3-Embedding-4B-mxfp8
+GRAPHITI_EMBED_API_KEY=lm-studio
+
+# Optional: switch to Zep Cloud instead of Graphiti
+# MEMORY_BACKEND=zep
+# ZEP_API_KEY=your_zep_api_key
+
+API_KEY=your_api_key
+VITE_API_KEY=your_api_key
+SECRET_KEY=your_secret_key
 ```
 
-#### 2. Install Dependencies
+### 2. Install dependencies
 
 ```bash
-# One-click installation of all dependencies (root + frontend + backend)
 npm run setup:all
 ```
 
-Or install step by step:
+### 3. Start
 
 ```bash
-# Install Node dependencies (root + frontend)
-npm run setup
-
-# Install Python dependencies (backend, auto-creates virtual environment)
-npm run setup:backend
-```
-
-#### 3. Start Services
-
-```bash
-# Start both frontend and backend (run from project root)
 npm run dev
 ```
 
-**Service URLs:**
 - Frontend: `http://localhost:3000`
 - Backend API: `http://localhost:5001`
 
-**Start Individually:**
+### Docker
 
 ```bash
-npm run backend   # Start backend only
-npm run frontend  # Start frontend only
-```
-
-### Option 2: Docker Deployment
-
-```bash
-# 1. Configure environment variables (same as source deployment)
-cp .env.example .env
-
-# 2. Pull image and start
+cp .env.example .env  # fill in values
 docker compose up -d
 ```
 
-Reads `.env` from root directory by default, maps ports `3000 (frontend) / 5001 (backend)`
-
-> Mirror address for faster pulling is provided as comments in `docker-compose.yml`, replace if needed.
-
-## 📬 Join the Conversation
-
-<div align="center">
-<img src="./static/image/QQ群.png" alt="QQ Group" width="60%"/>
-</div>
-
-&nbsp;
-
-The MiroFish team is recruiting full-time/internship positions. If you're interested in multi-agent simulation and LLM applications, feel free to send your resume to: **mirofish@shanda.com**
-
 ## 📄 Acknowledgments
 
-**MiroFish has received strategic support and incubation from Shanda Group!**
-
-MiroFish's simulation engine is powered by **[OASIS (Open Agent Social Interaction Simulations)](https://github.com/camel-ai/oasis)**, We sincerely thank the CAMEL-AI team for their open-source contributions!
-
-## 📈 Project Statistics
-
-<a href="https://www.star-history.com/#666ghj/MiroFish&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=666ghj/MiroFish&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=666ghj/MiroFish&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=666ghj/MiroFish&type=date&legend=top-left" />
- </picture>
-</a>
+Built on [MiroFish](https://github.com/666ghj/MiroFish) by 666ghj / Shanda Group, and [OASIS](https://github.com/camel-ai/oasis) by the CAMEL-AI team.

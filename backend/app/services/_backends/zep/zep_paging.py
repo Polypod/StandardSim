@@ -14,7 +14,7 @@ from typing import Any
 from zep_cloud import InternalServerError
 from zep_cloud.client import Zep
 
-from .logger import get_logger
+from ....utils.logger import get_logger
 
 logger = get_logger('mirofish.zep_paging')
 

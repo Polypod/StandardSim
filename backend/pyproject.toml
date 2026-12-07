@@ -16,7 +16,8 @@ dependencies = [
     # LLM related
     "openai>=1.0.0",
     
-    # Zep Cloud
+    # Graphiti / Neo4j memory graph
+    "graphiti-core>=0.3",
     "zep-cloud==3.13.0",
     
     # OASIS social media simulation
