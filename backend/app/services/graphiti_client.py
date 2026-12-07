@@ -89,6 +89,9 @@ class GraphitiClientFactory:
             config=LLMConfig(
                 api_key=Config.LLM_API_KEY,
                 model=Config.LLM_MODEL_NAME,
+                # Graphiti's small model (dedupe, summaries) defaults to OpenAI's gpt-4.1-nano: never valid on a
+                # gateway or local server, so it is always set explicitly.
+                small_model=Config.LLM_SMALL_MODEL_NAME,
                 base_url=Config.LLM_BASE_URL,
             )
         )
@@ -118,6 +121,7 @@ class GraphitiClientFactory:
         cross_encoder = OpenAIRerankerClient(
             config=LLMConfig(
                 api_key=Config.LLM_API_KEY,
+                model=Config.LLM_SMALL_MODEL_NAME,  # same reason: its default is gpt-4.1-nano
                 base_url=Config.LLM_BASE_URL,
             )
         )

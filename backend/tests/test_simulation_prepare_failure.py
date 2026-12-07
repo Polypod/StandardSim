@@ -34,10 +34,12 @@ def _write_failed_state(root, simulation_id="sim_failed"):
 def test_realtime_endpoints_expose_terminal_failure(tmp_path, monkeypatch):
     simulation_id = _write_failed_state(tmp_path)
     monkeypatch.setattr(Config, "OASIS_SIMULATION_DATA_DIR", str(tmp_path))
+    monkeypatch.setattr(Config, "API_KEY", "test-key")  # independent of a local .env
 
     app = create_app()
     app.config.update(TESTING=True)
     client = app.test_client()
+    client.environ_base["HTTP_X_API_KEY"] = "test-key"
 
     config_response = client.get(f"/api/simulation/{simulation_id}/config/realtime")
     profile_response = client.get(f"/api/simulation/{simulation_id}/profiles/realtime")

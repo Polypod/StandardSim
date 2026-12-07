@@ -35,6 +35,8 @@ class Config:
     LLM_BASE_URL = os.environ.get('LLM_BASE_URL', 'https://api.openai.com/v1')
     LLM_MODEL_NAME = os.environ.get('LLM_MODEL_NAME', 'gpt-4o-mini')
     # Set to 'false' for local models (e.g. LM Studio) that don't support response_format
+    # Graphiti's small model and reranker (defaults to the main model)
+    LLM_SMALL_MODEL_NAME = os.environ.get('LLM_SMALL_MODEL_NAME') or os.environ.get('LLM_MODEL_NAME', 'gpt-4o-mini')
     LLM_JSON_MODE = os.environ.get('LLM_JSON_MODE', 'true').lower() == 'true'
     
     # Graphiti / Neo4j config

@@ -339,10 +339,14 @@ class GraphBuilderService:
 
             # Run the batch concurrently on the shared event loop.
             # _add_episode_async never raises — it returns an Exception on failure.
-            results = run_async(asyncio.gather(*[
-                self._add_episode_async(graph_id, chunks[i], i, total_chunks, progress_callback)
-                for i in batch_indices
-            ]))
+            # gather() must be created inside the loop: called in this worker thread it needs a current event loop
+            # (RuntimeError "no current event loop" on Python 3.12 for batches of more than one chunk).
+            async def _run_batch():
+                return await asyncio.gather(*[
+                    self._add_episode_async(graph_id, chunks[i], i, total_chunks, progress_callback)
+                    for i in batch_indices
+                ])
+            results = run_async(_run_batch())
 
             # Mark successes and checkpoint before potentially raising.
             for j, result in enumerate(results):

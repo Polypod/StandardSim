@@ -23,6 +23,8 @@ dependencies = [
     # OASIS social media simulation
     "camel-oasis==0.2.5",
     "camel-ai==0.2.78",
+    # camel-ai 0.2.78 imports mcp.server.FastMCP, removed in mcp 2.x
+    "mcp>=1.24,<2",
     
     # File processing
     "PyMuPDF>=1.24.0",

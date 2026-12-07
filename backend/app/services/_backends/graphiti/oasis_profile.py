@@ -322,7 +322,7 @@ class OasisProfileGenerator:
         def search_edges():
             """Search edges (facts/relationships) with retries"""
             async def _search():
-                return await self._graphiti.search_(
+                return await self._graphiti.search(
                     query=comprehensive_query,
                     group_ids=[self.graph_id],
                     num_results=30,

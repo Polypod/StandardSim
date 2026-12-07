@@ -17,6 +17,7 @@ from dataclasses import dataclass, field
 from ....utils.logger import get_logger
 from ....utils.llm_client import LLMClient
 from ...graphiti_client import GraphitiClientFactory, run_async
+from graphiti_core.search.search_config_recipes import NODE_HYBRID_SEARCH_RRF
 from ....utils.graphiti_cypher import fetch_all_nodes, fetch_all_edges, get_node_by_uuid, get_edges_for_node
 
 logger = get_logger('mirofish.zep_tools')
@@ -480,7 +481,8 @@ class ZepToolsService:
         async def _search():
             facts, edges, nodes = [], [], []
             if scope in ("edges", "both"):
-                edge_results = await self._graphiti.search_(
+                # search() = hybrid edge search returning EntityEdges (search_() takes a SearchConfig instead)
+                edge_results = await self._graphiti.search(
                     query=query, group_ids=[graph_id], num_results=limit
                 )
                 for edge in (edge_results or []):
@@ -495,9 +497,12 @@ class ZepToolsService:
                         "target_node_uuid": getattr(edge, 'target_node_uuid', ''),
                     })
             if scope in ("nodes", "both"):
-                node_results = await self._graphiti.get_nodes_by_query(
-                    query=query, group_ids=[graph_id], num_results=limit
-                )
+                # Graphiti has no get_nodes_by_query(): node search goes through search_() with a node recipe
+                node_config = NODE_HYBRID_SEARCH_RRF.model_copy(deep=True)
+                node_config.limit = limit
+                node_results = (await self._graphiti.search_(
+                    query=query, config=node_config, group_ids=[graph_id]
+                )).nodes
                 for node in (node_results or []):
                     summary = getattr(node, 'summary', '') or ''
                     name = getattr(node, 'name', '') or ''
