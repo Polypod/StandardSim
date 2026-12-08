@@ -23,6 +23,7 @@ from ....utils.graphiti_cypher import fetch_all_nodes, fetch_all_edges, delete_g
 from ....models.task import TaskManager, TaskStatus
 from ...graphiti_client import GraphitiClientFactory, run_async
 from ...text_processor import TextProcessor
+from .ontology_types import build_entity_types
 
 logger = get_logger('mirofish.graph_builder')
 
@@ -65,6 +66,8 @@ class GraphBuilderService:
         # api_key kept for interface compatibility; unused.
         self._graphiti = GraphitiClientFactory.get_client()
         self.task_manager = TaskManager()
+        # graph_id -> Graphiti entity types built from the project's ontology
+        self._entity_types: Dict[str, Dict[str, Any]] = {}
         os.makedirs(self.CHECKPOINT_DIR, exist_ok=True)
 
     # ------------------------------------------------------------------
@@ -164,7 +167,7 @@ class GraphBuilderService:
                                               message=f"Graph ID assigned: {graph_id}")
 
             self.set_ontology(graph_id, ontology)
-            self.task_manager.update_task(task_id, progress=15, message="Ontology noted (auto-extraction)")
+            self.task_manager.update_task(task_id, progress=15, message="Ontology entity types set")
 
             chunks = TextProcessor.split_text(text, chunk_size, chunk_overlap)
             total_chunks = len(chunks)
@@ -222,13 +225,17 @@ class GraphBuilderService:
 
     def set_ontology(self, graph_id: str, ontology: Dict[str, Any]):
         """
-        No-op — Graphiti has no ontology API.
-        Entity types are extracted automatically by the LLM from ingested text.
+        Remember the ontology's entity types for this graph.
+        Graphiti has no stored ontology: the types go with every add_episode call,
+        where they label extracted nodes and define their attributes.
         """
-        logger.warning(
-            "set_ontology() called but Graphiti does not support ontology pre-configuration. "
-            "Entity types will be inferred from ingested text."
-        )
+        entity_types = build_entity_types(ontology)
+        if entity_types:
+            self._entity_types[graph_id] = entity_types
+            logger.info(f"Graph {graph_id}: {len(entity_types)} entity types: {', '.join(entity_types)}")
+        else:
+            self._entity_types.pop(graph_id, None)
+            logger.warning(f"Graph {graph_id}: ontology has no usable entity types; nodes stay untyped")
 
     @staticmethod
     def _is_trivial_chunk(chunk: str) -> bool:
@@ -266,6 +273,7 @@ class GraphBuilderService:
                     reference_time=datetime.now(timezone.utc),
                     source=EpisodeType.text,
                     group_id=graph_id,
+                    entity_types=self._entity_types.get(graph_id),
                 )
                 return None  # success
             except Exception as e:
