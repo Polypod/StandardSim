@@ -36,6 +36,13 @@ Therefore, **entities must be real-world actors that can speak and interact on s
 - Abstract concepts (e.g., "public opinion", "emotion", "trend")
 - Topics/issues (e.g., "academic integrity", "education reform")
 - Stances/attitudes (e.g., "support side", "oppose side")
+- Places and venues (cities, countries, regions, buildings, meeting locations)
+- Technologies, products, standards, specifications and protocols
+- Documents, proposals, laws, reports and agenda items
+- Events and meetings (conferences, plenaries, votes, launches)
+
+Such things may appear in the text and in relationships, but no entity type may cover them.
+Each type's description must make clear that it covers only actors (e.g. "A company that ...", "A person who ...").
 
 ## Output Format
 
@@ -307,7 +314,7 @@ Based on the content above, design entity and relationship types suitable for so
         # Fallback type definitions
         person_fallback = {
             "name": "Person",
-            "description": "Any individual person not fitting other specific person types.",
+            "description": "Any individual human not fitting other specific person types. Never a place, product or concept.",
             "attributes": [
                 {"name": "full_name", "type": "text", "description": "Full name of the person"},
                 {"name": "role", "type": "text", "description": "Role or occupation"}
@@ -317,7 +324,7 @@ Based on the content above, design entity and relationship types suitable for so
         
         organization_fallback = {
             "name": "Organization",
-            "description": "Any organization not fitting other specific organization types.",
+            "description": "Any organization of people not fitting other organization types. Never a place, technology or event.",
             "attributes": [
                 {"name": "org_name", "type": "text", "description": "Name of the organization"},
                 {"name": "org_type", "type": "text", "description": "Type of organization"}

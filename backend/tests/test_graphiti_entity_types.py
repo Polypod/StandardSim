@@ -24,7 +24,7 @@ def test_builds_types_graphiti_accepts():
     assert set(types) == {"Company", "Person"}
     assert validate_entity_types(types)
     company = types["Company"]
-    assert company.__doc__ == "A business organisation."
+    assert company.__doc__.startswith("A business organisation. Only for an actor")
     assert set(company.model_fields) == {"entity_name", "entity_summary", "founded_year", "sector"}
     assert company.model_fields["founded_year"].description == "Year founded"
     assert company().founded_year is None

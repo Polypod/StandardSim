@@ -20,6 +20,14 @@ logger = get_logger('mirofish.graphiti.ontology')
 
 # Field names Graphiti refuses on an entity type (validate_entity_types).
 _RESERVED = set(EntityNode.model_fields.keys())
+# Graphiti's extractor sees only the type descriptions, not the ontology prompt's
+# "actors only" rule; without this a place or a technology gets an actor type
+# and becomes a simulated agent.
+ACTOR_ONLY_NOTE = (
+    " Only for an actor that can speak or act on social media (a person or an organization). "
+    "Places, technologies, products, standards, documents, events and concepts are never this type: "
+    "classify them as Entity."
+)
 _LABEL_RE = re.compile(r'^[A-Za-z][A-Za-z0-9_]*$')
 
 
@@ -61,7 +69,7 @@ def build_entity_types(ontology: Optional[Dict[str, Any]]) -> Optional[Dict[str,
             fields[attr_name] = (Optional[str], Field(default=None, description=normalized["description"]))
 
         model = create_model(name, __base__=BaseModel, **fields)
-        model.__doc__ = entity_def.get("description") or f"A {name} entity."
+        model.__doc__ = (entity_def.get("description") or f"A {name} entity.").rstrip() + ACTOR_ONLY_NOTE
         entity_types[name] = model
 
     return entity_types or None
