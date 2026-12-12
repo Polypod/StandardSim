@@ -14,6 +14,30 @@ from ..config import Config
 from .logger import log_llm_interaction
 
 
+def request_options(temperature: Optional[float], max_tokens: Optional[int]) -> Dict[str, Any]:
+    """
+    Sampling, reasoning and output length of one request, from the configuration:
+      * LLM_SAMPLING=provider (default): no temperature is sent; the provider's defaults apply
+        (on the Spark, Alzeo's proxy applies the model card's sampling for the request's thinking
+        mode, but only when the request sets none). LLM_SAMPLING=app: the caller's temperature.
+      * LLM_REASONING_EFFORT: sent as reasoning_effort when set (empty = the model's default).
+        Reasoning tokens count against max_tokens, so a thinking request gets at least
+        LLM_REASONING_MAX_TOKENS.
+    """
+    options: Dict[str, Any] = {}
+    if Config.LLM_SAMPLING == 'app' and temperature is not None:
+        options["temperature"] = temperature
+    if Config.LLM_REASONING_EFFORT:
+        options["reasoning_effort"] = Config.LLM_REASONING_EFFORT
+    if max_tokens is not None:
+        if Config.LLM_THINKING:
+            max_tokens = max(max_tokens, Config.LLM_REASONING_MAX_TOKENS)
+        options["max_tokens"] = max_tokens
+    elif Config.LLM_THINKING:
+        options["max_tokens"] = Config.LLM_REASONING_MAX_TOKENS
+    return options
+
+
 class LLMClient:
     """LLM client."""
     
@@ -59,8 +83,7 @@ class LLMClient:
         kwargs = {
             "model": self.model,
             "messages": messages,
-            "temperature": temperature,
-            "max_tokens": max_tokens,
+            **request_options(temperature, max_tokens),
         }
         
         if response_format and Config.LLM_JSON_MODE:
@@ -154,10 +177,8 @@ class LLMClient:
                 kwargs: Dict[str, Any] = {
                     "model": self.model,
                     "messages": messages,
-                    "temperature": current_temp,
+                    **request_options(current_temp, max_tokens),
                 }
-                if max_tokens is not None:
-                    kwargs["max_tokens"] = max_tokens
                 # LLM_JSON_MODE is the operator-level "my provider supports
                 # response_format=json_object" flag. When false, we still call
                 # this retry helper but rely on _strip_fences / _try_repair_json

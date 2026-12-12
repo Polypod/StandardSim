@@ -23,6 +23,7 @@ from ....utils.profile_fields import coerce_to_str, coerce_to_str_list
 from ....utils.logger import get_logger, log_llm_interaction
 from .entity_reader import EntityNode, ZepEntityReader
 from ...graphiti_client import GraphitiClientFactory, run_async
+from graphiti_core.search.search_config_recipes import NODE_HYBRID_SEARCH_RRF
 
 logger = get_logger('mirofish.oasis_profile')
 
@@ -345,11 +346,15 @@ class OasisProfileGenerator:
         def search_nodes():
             """Search nodes (entity summaries) with retries"""
             async def _search():
-                return await self._graphiti.get_nodes_by_query(
+                # Graphiti has no get_nodes_by_query() (the call always failed and returned no
+                # summaries): node search goes through search_() with a node recipe, as in tools.py.
+                node_config = NODE_HYBRID_SEARCH_RRF.model_copy(deep=True)
+                node_config.limit = 20
+                return (await self._graphiti.search_(
                     query=comprehensive_query,
+                    config=node_config,
                     group_ids=[self.graph_id],
-                    num_results=20,
-                )
+                )).nodes
             max_retries = 3
             delay = 2.0
             for attempt in range(max_retries):

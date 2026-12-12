@@ -19,6 +19,7 @@ class ProjectStatus(str, Enum):
     CREATED = "created"              # Just created; files uploaded
     ONTOLOGY_GENERATED = "ontology_generated"  # Ontology generated
     GRAPH_BUILDING = "graph_building"    # Graph building in progress
+    GRAPH_PAUSED = "graph_paused"        # Graph build paused or interrupted; resumable from its checkpoint
     GRAPH_COMPLETED = "graph_completed"  # Graph build completed
     FAILED = "failed"                # Failed
 

@@ -114,6 +114,7 @@
           </div>
           <div class="step-status">
             <span v-if="currentPhase > 1" class="badge success">Completed</span>
+            <span v-else-if="buildFailed && buildPaused" class="badge pending">Paused</span>
             <span v-else-if="buildFailed" class="badge failed">Failed</span>
             <span v-else-if="currentPhase === 1" class="badge processing">{{ buildProgress?.progress || 0 }}%</span>
             <span v-else class="badge pending">Waiting</span>
@@ -128,8 +129,12 @@
 
           <!-- Resume prompt -->
           <div v-if="buildFailed" class="resume-section">
-            <p class="resume-msg">Build interrupted — progress has been checkpointed. Resume to continue from where it left off.</p>
+            <p class="resume-msg">{{ buildPaused ? 'Build paused' : 'Build interrupted' }} — progress has been checkpointed. Resume to continue from where it left off.</p>
             <button class="resume-btn" @click="$emit('resume-build')">↺ Resume Build</button>
+          </div>
+          <div v-else-if="currentPhase === 1" class="resume-section">
+            <p class="resume-msg">{{ pausing ? 'Pausing: the running chunks finish first, then the build stops.' : 'You can pause the build and resume it later from its checkpoint.' }}</p>
+            <button class="resume-btn" :disabled="pausing" @click="$emit('pause-build')">❚❚ Pause Build</button>
           </div>
 
           <!-- Stats Cards -->
@@ -206,11 +211,13 @@ const props = defineProps({
   ontologyProgress: Object,
   buildProgress: Object,
   buildFailed: { type: Boolean, default: false },
+  buildPaused: { type: Boolean, default: false },
+  pausing: { type: Boolean, default: false },
   graphData: Object,
   systemLogs: { type: Array, default: () => [] }
 })
 
-defineEmits(['next-step', 'resume-build'])
+defineEmits(['next-step', 'resume-build', 'pause-build'])
 
 const selectedOntologyItem = ref(null)
 const logContent = ref(null)
@@ -391,6 +398,11 @@ watch(() => props.systemLogs.length, () => {
 
 .resume-btn:hover {
   opacity: 0.8;
+}
+
+.resume-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
 }
 
 .api-note {

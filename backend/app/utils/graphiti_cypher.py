@@ -180,14 +180,20 @@ def get_edges_for_node(driver, node_uuid: str) -> List[Dict[str, Any]]:
 
 
 def delete_group(driver, group_id: str) -> None:
-    """Delete all nodes and edges for a group_id."""
+    """Delete all nodes and edges for a group_id: entities, episodes, communities, sagas and their relations
+    (deleting only Entity nodes left the group's Episodic nodes behind)."""
     async def _delete():
+        # In batches: one transaction for a large graph would exceed Neo4j's heap.
+        while True:
+            records, _, _ = await driver.execute_query(
+                "MATCH (n) WHERE n.group_id = $group_id AND (n:Entity OR n:Episodic OR n:Community OR n:Saga) "
+                "WITH n LIMIT 1000 DETACH DELETE n RETURN count(*) AS deleted",
+                group_id=group_id,
+            )
+            if not records or records[0]["deleted"] == 0:
+                break
         await driver.execute_query(
-            "MATCH (n:Entity) WHERE n.group_id = $group_id DETACH DELETE n",
-            group_id=group_id,
-        )
-        await driver.execute_query(
-            "MATCH ()-[r:RELATES_TO]->() WHERE r.group_id = $group_id DELETE r",
+            "MATCH ()-[r]->() WHERE r.group_id = $group_id DELETE r",
             group_id=group_id,
         )
     run_async(_delete())

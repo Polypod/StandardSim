@@ -12,12 +12,13 @@ import re
 import uuid
 import time
 import threading
-from typing import Any, Callable, Dict, List, Optional, Set
+from typing import Any, Callable, Dict, List, Optional, Set, Tuple
 from dataclasses import dataclass
 from datetime import datetime, timezone
 
 from graphiti_core.nodes import EpisodeType
 
+from ....config import Config
 from ....utils.logger import get_logger
 from ....utils.graphiti_cypher import fetch_all_nodes, fetch_all_edges, delete_group
 from ....models.task import TaskManager, TaskStatus
@@ -31,6 +32,10 @@ logger = get_logger('mirofish.graph_builder')
 _RETRY_MAX = 5
 _RETRY_BASE_DELAY = 2.0   # seconds
 _RETRY_MAX_DELAY = 60.0   # seconds
+
+
+class BuildPaused(Exception):
+    """The build stopped at a user's request; the checkpoint holds every finished chunk."""
 
 
 @dataclass
@@ -86,8 +91,10 @@ class GraphBuilderService:
             "completed_indices": sorted(completed),
             "updated_at": datetime.now().isoformat(),
         }
-        with open(self._checkpoint_path(graph_id), 'w') as f:
+        path = self._checkpoint_path(graph_id)
+        with open(path + '.part', 'w') as f:
             json.dump(data, f)
+        os.replace(path + '.part', path)  # a crash mid-write never leaves a broken checkpoint
 
     def _load_checkpoint(self, graph_id: str) -> Optional[Dict[str, Any]]:
         """Return checkpoint data or None if no checkpoint exists."""
@@ -190,6 +197,7 @@ class GraphBuilderService:
                 ),
                 skip_indices=skip_indices,
                 graph_name=graph_name,
+                chunk_sources=TextProcessor.chunk_sources(text, chunks),
             )
 
             self.task_manager.update_task(task_id, progress=85,
@@ -256,24 +264,27 @@ class GraphBuilderService:
         index: int,
         total_chunks: int,
         progress_callback: Optional[Callable],
+        sources: Optional[List[str]] = None,
     ) -> Optional[Exception]:
         """
         Ingest one chunk with exponential-backoff retry.
         Returns None on success, the Exception on permanent failure.
-        Uses asyncio.sleep so concurrent batches can retry independently.
+        Uses asyncio.sleep so concurrent chunks can retry independently.
         """
-        ts = int(datetime.now().timestamp())
         last_exc: Optional[Exception] = None
         for attempt in range(_RETRY_MAX + 1):
             try:
                 await self._graphiti.add_episode(
-                    name=f"doc_chunk_{index:04d}_{ts}",
+                    name=f"doc_chunk_{index:04d}_{int(datetime.now().timestamp())}",
                     episode_body=chunk,
                     source_description="uploaded document",
+                    # Submission time: chunks are submitted in document order, so the
+                    # previous-episode context of a chunk is the chunks before it.
                     reference_time=datetime.now(timezone.utc),
                     source=EpisodeType.text,
                     group_id=graph_id,
                     entity_types=self._entity_types.get(graph_id),
+                    custom_extraction_instructions=self._source_instructions(sources),
                 )
                 return None  # success
             except Exception as e:
@@ -284,14 +295,23 @@ class GraphBuilderService:
                         f"Chunk {index+1}/{total_chunks} failed "
                         f"(attempt {attempt+1}/{_RETRY_MAX}), retrying in {delay:.1f}s: {e}"
                     )
-                    if progress_callback:
-                        progress_callback(
-                            f"Chunk {index+1} retry {attempt+1}/{_RETRY_MAX}: {e}",
-                            (index + 1) / total_chunks,
-                        )
                     await asyncio.sleep(delay)
         logger.error(f"Chunk {index+1}/{total_chunks} permanently failed: {last_exc}")
         return last_exc
+
+    @staticmethod
+    def _source_instructions(sources: Optional[List[str]]) -> Optional[str]:
+        """Tell extraction which document a chunk comes from, so per-document items
+        (Proposal 1, Observation 2) are named with their document identifier."""
+        if not sources:
+            return None
+        if len(sources) == 1:
+            return (f"This TEXT is from document {sources[0]}. Name per-document items such as proposals "
+                    f"and observations with it (e.g. \"{sources[0]} Proposal 1\").")
+        listed = ", ".join(sources)
+        return (f"This TEXT spans documents {listed} (in this order; each part starts after its "
+                f"\"=== <document> ===\" line). Name per-document items such as proposals and "
+                f"observations with their document identifier.")
 
     def add_text_batches(
         self,
@@ -302,20 +322,24 @@ class GraphBuilderService:
         skip_indices: Optional[Set[int]] = None,
         graph_name: str = "MiroFish Graph",
         concurrent_episodes: int = 1,
+        should_pause: Optional[Callable[[], bool]] = None,
+        chunk_sources: Optional[List[List[str]]] = None,
     ) -> List[str]:
         """
-        Add text chunks to the graph using Graphiti.
+        Add text chunks to the graph.
 
-        ``concurrent_episodes`` controls how many chunks are ingested in parallel.
-        **Keep at 1 (default) for chunks from the same document.**  Graphiti
-        deduplicates entities by reading existing nodes before writing new ones;
-        concurrent chunks can race and create duplicate entity nodes.  Temporal
-        ordering of edges also depends on sequential ingestion.  Values > 1 are
-        only appropriate when ingesting fully independent documents with no shared
-        entities.
+        Chunks are submitted in document order and up to GRAPHITI_INGEST_WINDOW of them
+        run at the same time (Graphiti concurrent ingestion: parallel extraction and
+        resolution, commits in submission order with a repair of what an earlier chunk
+        changed, so no duplicate entities). With GRAPHITI_INGEST_WINDOW=1 Graphiti runs
+        them one by one. ``batch_size``/``concurrent_episodes`` are kept for interface
+        compatibility; the window comes from the configuration.
 
-        Progress is checkpointed after each batch so an interrupted build can be
-        resumed from where it left off.
+        Each finished chunk is checkpointed, so an interrupted or paused build resumes
+        where it stopped. ``should_pause`` is polled between submissions: when it returns
+        True, no new chunk starts, the running ones finish, and BuildPaused is raised.
+        ``chunk_sources`` (TextProcessor.chunk_sources) names each chunk's source documents
+        for the extraction prompts; the chunks themselves are unchanged.
         """
         total_chunks = len(chunks)
         completed: Set[int] = set(skip_indices or [])
@@ -331,48 +355,72 @@ class GraphBuilderService:
             logger.info(f"Skipping {trivial_count} trivial chunks (whitespace/separators)")
             self._save_checkpoint(graph_id, completed, total_chunks, graph_name)
 
-        # Ordered list of indices still pending.
         pending = [i for i in range(total_chunks) if i not in completed]
+        # Submitted ahead of the running window so a slot never waits for the next submission.
+        in_flight_max = max(1, Config.GRAPHITI_INGEST_WINDOW) * 2
+        started = time.monotonic()
+        done_at_start = len(completed)
 
-        for batch_start in range(0, len(pending), concurrent_episodes):
-            batch_indices = pending[batch_start:batch_start + concurrent_episodes]
+        def report(label: str):
+            if not progress_callback:
+                return
+            done = len(completed) - done_at_start
+            rate = done / max(time.monotonic() - started, 1e-6)
+            eta = ""
+            if done >= 3 and rate > 0:
+                left = (total_chunks - len(completed)) / rate
+                eta = f", ~{left / 3600:.1f} h left" if left >= 3600 else f", ~{left / 60:.0f} min left"
+            progress_callback(f"{label} {len(completed)}/{total_chunks} chunks{eta}", len(completed) / total_chunks)
 
-            if progress_callback:
-                first, last = batch_indices[0], batch_indices[-1]
-                label = f"{first+1}" if first == last else f"{first+1}–{last+1}"
-                progress_callback(
-                    f"Processing chunk {label}/{total_chunks}...",
-                    len(completed) / total_chunks,
-                )
+        async def run() -> Tuple[List[Tuple[int, Exception]], bool]:
+            failures: List[Tuple[int, Exception]] = []
+            paused = False
+            running: Dict[asyncio.Task, int] = {}
+            queue = list(pending)
 
-            # Run the batch concurrently on the shared event loop.
-            # _add_episode_async never raises — it returns an Exception on failure.
-            # gather() must be created inside the loop: called in this worker thread it needs a current event loop
-            # (RuntimeError "no current event loop" on Python 3.12 for batches of more than one chunk).
-            async def _run_batch():
-                return await asyncio.gather(*[
-                    self._add_episode_async(graph_id, chunks[i], i, total_chunks, progress_callback)
-                    for i in batch_indices
-                ])
-            results = run_async(_run_batch())
-
-            # Mark successes and checkpoint before potentially raising.
-            for j, result in enumerate(results):
-                if result is None:
-                    completed.add(batch_indices[j])
-            self._save_checkpoint(graph_id, completed, total_chunks, graph_name)
-
-            # Raise the first failure; log any additional ones.
-            first_failure: Optional[Exception] = None
-            for j, result in enumerate(results):
-                if result is not None:
-                    if first_failure is None:
-                        first_failure = result
+            def collect(finished):
+                for task in finished:
+                    index = running.pop(task)
+                    error = task.result()
+                    if error is None:
+                        completed.add(index)
                     else:
-                        logger.error(f"Chunk {batch_indices[j]+1} also failed: {result}")
-            if first_failure is not None:
-                raise first_failure
+                        failures.append((index, error))
+                self._save_checkpoint(graph_id, completed, total_chunks, graph_name)
+                report("Ingested")
 
+            while queue or running:
+                stop = failures or paused or (should_pause is not None and should_pause())
+                if stop and not paused and not failures:
+                    paused = True
+                    logger.info(f"Graph {graph_id}: pause requested, finishing {len(running)} running chunks")
+                    if progress_callback:
+                        progress_callback(f"Pausing: finishing {len(running)} running chunks...",
+                                          len(completed) / total_chunks)
+                while queue and not stop and len(running) < in_flight_max:
+                    index = queue.pop(0)
+                    task = asyncio.create_task(self._add_episode_async(
+                        graph_id, chunks[index], index, total_chunks, progress_callback,
+                        chunk_sources[index] if chunk_sources else None))
+                    running[task] = index
+                    # Let the task reach Graphiti's window queue before the next one is made:
+                    # the queue is FIFO, so chunks get their sequence numbers in document order.
+                    await asyncio.sleep(0)
+                if stop:
+                    queue = []
+                if not running:
+                    break
+                finished, _ = await asyncio.wait(running.keys(), return_when=asyncio.FIRST_COMPLETED)
+                collect(finished)
+            return failures, paused
+
+        failures, paused = run_async(run())
+        if failures:
+            for index, error in failures[1:]:
+                logger.error(f"Chunk {index+1} also failed: {error}")
+            raise failures[0][1]
+        if paused:
+            raise BuildPaused(f"Paused at {len(completed)}/{total_chunks} chunks")
         return []
 
     def _wait_for_episodes(

@@ -17,13 +17,14 @@ dependencies = [
     "openai>=1.0.0",
     
     # Graphiti / Neo4j memory graph
-    "graphiti-core>=0.3",
+    # 0.32 brings concurrent ingestion (parallel extraction/resolution, in-order commits)
+    "graphiti-core>=0.32.1",
     "zep-cloud==3.13.0",
     
     # OASIS social media simulation
-    "camel-oasis==0.2.5",
-    "camel-ai==0.2.78",
-    # camel-ai 0.2.78 imports mcp.server.FastMCP, removed in mcp 2.x
+    "camel-oasis==0.2.6",
+    "camel-ai==0.2.90",
+    # camel-ai imports mcp.server.FastMCP, removed in mcp 2.x
     "mcp>=1.24,<2",
     
     # File processing
@@ -53,6 +54,11 @@ dev = [
     "pytest>=8.0.0",
     "pytest-asyncio>=0.23.0",
 ]
+
+[tool.uv]
+# camel-oasis pins neo4j==5.23.0 (used only by its optional Neo4j agent graph); graphiti-core >= 0.18 needs >= 5.26.
+# 5.26 is a minor release of the same driver API.
+override-dependencies = ["neo4j>=5.26,<6"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["app"]

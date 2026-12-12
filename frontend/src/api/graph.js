@@ -23,6 +23,24 @@ export function generateOntology(formData) {
  * @param {Object} data - Contains project_id, graph_name, etc.
  * @returns {Promise}
  */
+/**
+ * Pause a running graph build (running chunks finish and are checkpointed)
+ * @param {Object} data - Contains project_id
+ * @returns {Promise}
+ */
+export function pauseGraphBuild(data) {
+  return service({
+    url: '/api/graph/build/pause',
+    method: 'post',
+    data
+  })
+}
+
+/**
+ * Build knowledge graph
+ * @param {Object} data - Contains project_id, graph_name, etc.
+ * @returns {Promise}
+ */
 export function buildGraph(data) {
   return requestWithRetry(() =>
     service({

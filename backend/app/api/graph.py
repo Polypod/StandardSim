@@ -11,7 +11,7 @@ from flask import request, jsonify
 from . import graph_bp
 from ..config import Config
 from ..services.ontology_generator import OntologyGenerator
-from ..services.graph_builder import GraphBuilderService
+from ..services.graph_builder import BuildPaused, GraphBuilderService
 from ..services.text_processor import TextProcessor
 from ..utils.file_parser import FileParser
 from ..utils.logger import get_logger
@@ -20,6 +20,23 @@ from ..models.project import ProjectManager, ProjectStatus
 
 # Get logger
 logger = get_logger('mirofish.api')
+
+
+# project_id -> pause request of its running graph build
+_pause_requests: dict = {}
+_pause_lock = threading.Lock()
+
+
+def _reconcile_build_state(project) -> None:
+    """A build marked running whose task this process does not run (the server restarted) is paused:
+    its checkpoint holds every finished chunk, and a resume continues from there."""
+    if project.status != ProjectStatus.GRAPH_BUILDING:
+        return
+    task = TaskManager().get_task(project.graph_build_task_id) if project.graph_build_task_id else None
+    if task is None or task.status not in (TaskStatus.PENDING, TaskStatus.PROCESSING):
+        project.status = ProjectStatus.GRAPH_PAUSED if project.graph_id else ProjectStatus.ONTOLOGY_GENERATED
+        project.error = "Graph build was interrupted (server restart); resume to continue"
+        ProjectManager.save_project(project)
 
 
 def allowed_file(filename: str) -> bool:
@@ -38,6 +55,8 @@ def get_project(project_id: str):
     Get project details.
     """
     project = ProjectManager.get_project(project_id)
+    if project:
+        _reconcile_build_state(project)
     
     if not project:
         return jsonify({
@@ -314,6 +333,8 @@ def build_graph():
                 "error": f"Project not found: {project_id}"
             }), 404
         
+        _reconcile_build_state(project)
+
         # Check project status
         force = data.get('force', False)  # Force rebuild
         
@@ -338,13 +359,14 @@ def build_graph():
                     "success": False,
                     "error": "No previous graph_id found on this project — cannot resume"
                 }), 400
-            # Reset from FAILED back to building; keep graph_id intact
+            # Reset from FAILED/paused back to building; keep graph_id intact
             project.status = ProjectStatus.ONTOLOGY_GENERATED
             project.graph_build_task_id = None
             project.error = None
 
         # Reset state when force rebuilding
-        if force and project.status in [ProjectStatus.GRAPH_BUILDING, ProjectStatus.FAILED, ProjectStatus.GRAPH_COMPLETED]:
+        if force and project.status in [ProjectStatus.GRAPH_BUILDING, ProjectStatus.GRAPH_PAUSED,
+                                        ProjectStatus.FAILED, ProjectStatus.GRAPH_COMPLETED]:
             project.status = ProjectStatus.ONTOLOGY_GENERATED
             project.graph_id = None
             project.graph_build_task_id = None
@@ -388,6 +410,9 @@ def build_graph():
         
         # Capture resume flag for use inside the thread
         _resume = resume
+        pause_event = threading.Event()
+        with _pause_lock:
+            _pause_requests[project_id] = pause_event
 
         # Start background task
         def build_task():
@@ -473,6 +498,8 @@ def build_graph():
                     skip_indices=skip_indices,
                     graph_name=graph_name,
                     concurrent_episodes=concurrent_episodes,
+                    should_pause=pause_event.is_set,
+                    chunk_sources=TextProcessor.chunk_sources(text, chunks),
                 )
                 
                 # Wait for Zep processing to complete (check each episode's processed status)
@@ -523,6 +550,19 @@ def build_graph():
                     }
                 )
                 
+            except BuildPaused as e:
+                build_logger.info(f"[{task_id}] Graph build paused: {e}")
+                project.status = ProjectStatus.GRAPH_PAUSED
+                project.error = None
+                ProjectManager.save_project(project)
+                task_manager.update_task(
+                    task_id,
+                    status=TaskStatus.FAILED,
+                    message=f"{e}. Resume to continue.",
+                    error=str(e),
+                    result={"graph_id": project.graph_id, "resumable": True, "paused": True},
+                )
+
             except Exception as e:
                 # Mark project as failed
                 build_logger.error(f"[{task_id}] Graph build failed: {str(e)}")
@@ -542,6 +582,10 @@ def build_graph():
                         "resumable": project.graph_id is not None,
                     }
                 )
+            finally:
+                with _pause_lock:
+                    if _pause_requests.get(project_id) is pause_event:
+                        del _pause_requests[project_id]
         
         # Start background thread
         thread = threading.Thread(target=build_task, daemon=True)
@@ -562,6 +606,30 @@ def build_graph():
             "error": str(e),
             "traceback": traceback.format_exc()
         }), 500
+
+
+@graph_bp.route('/build/pause', methods=['POST'])
+def pause_build():
+    """
+    Pause a running graph build: no new chunk starts, the running chunks finish and are
+    checkpointed, then the project is `graph_paused`. Resume with POST /build {"resume": true}.
+
+    Request (JSON): {"project_id": "proj_xxxx"}
+    """
+    data = request.get_json() or {}
+    project_id = data.get('project_id')
+    if not project_id:
+        return jsonify({"success": False, "error": "Please provide project_id"}), 400
+    with _pause_lock:
+        event = _pause_requests.get(project_id)
+    if event is None:
+        return jsonify({"success": False, "error": f"No running graph build for project {project_id}"}), 409
+    event.set()
+    logger.info(f"Pause requested for the graph build of project {project_id}")
+    return jsonify({"success": True, "data": {
+        "project_id": project_id,
+        "message": "Pausing: running chunks finish first; the task then reports paused",
+    }})
 
 
 # ============== Task query endpoints ==============

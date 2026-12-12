@@ -1,41 +1,40 @@
-<div align="center">
+# StandardSim
 
-# StandardsSim — 3GPP Standardization Simulation Fork
+Simulates 3GPP standardization work: it reads a meeting's contributions (Tdocs), builds a knowledge
+graph of the companies, proposals and technical concepts in them, generates delegates with company
+affiliations and positions, lets them debate in a multi-agent simulation, and reports the likely outcome.
 
-This repository is based on [666ghj/MiroFish](https://github.com/666ghj/MiroFish) and additionally extended with  OASIS (Open Agent Social Interaction Simulations giving a framework for 3GPP telecom standardization simulation capabilities.
+StandardSim is a fork of [MiroFish](https://github.com/666ghj/MiroFish) (multi-agent prediction engine)
+and runs its agents on [OASIS](https://github.com/camel-ai/oasis) (CAMEL-AI). Its knowledge graph is
+[Graphiti](https://github.com/getzep/graphiti) on Neo4j. It is built for a local inference box (a DGX Spark
+serving Qwen4 behind a LiteLLM gateway) and works with any OpenAI-compatible provider, cloud included.
 
-</div>
+## Workflow
 
-## ⚡ What is it?
+1. **Ontology** — upload documents (Markdown, PDF, text) and state what to predict; the model proposes the
+   entity and relation types of the domain.
+2. **Knowledge graph** — the documents are split into chunks; Graphiti extracts entities and relations from
+   each, resolves them against the graph (no duplicates) and stores them with embeddings in Neo4j.
+   Builds run in parallel, are checkpointed per chunk, and can be paused and resumed.
+3. **Simulation prep** — agent personas from the graph's actors, plus synthetic 3GPP delegates.
+4. **Simulation** — the agents interact on OASIS (Twitter- or Reddit-style platforms) over several rounds.
+5. **Report** — a report agent queries the graph and the simulation; you can also interview single agents.
 
-**A** multi-agent social simulation engine. Upload seed documents, describe a prediction requirement in natural language, and builds a population of AI agents with independent personalities, long-term memory, and behavioral logic — then runs them in a simulated social environment.
+## 3GPP extensions
 
-For a full description and background see the upstream project: [666ghj/MiroFish-EN](https://github.com/666ghj/MiroFish-EN).
+### Synthetic delegates
 
-The simulation engine is powered by **[OASIS (Open Agent Social Interaction Simulations)](https://github.com/camel-ai/oasis)** by the CAMEL-AI team.
+The upstream pipeline only creates agents from entities found in the documents. StandardSim also generates
+**synthetic delegates**: fictive persons with a realistic company, working group, expertise, seniority, role
+and stance, grounded in the uploaded contributions.
 
-## 🔄 Workflow
+1. A model reads the documents, infers which 3GPP companies matter for the debate and divides a configurable
+   number of delegates among them.
+2. A second call generates each delegate's persona: name, bio, detailed persona, MBTI, country, expertise
+   areas and stance.
+3. Synthetic delegates join the graph's entities as OASIS agents (conference hours 08:00–17:00).
 
-1. **Graph Building** — Upload documents, extract entities, build a Graphiti knowledge graph (backed by Neo4j)
-2. **Simulation Prep** — Generate agent personas, add synthetic delegates, produce agent config
-3. **Simulation** — Run dual-platform (Reddit/Twitter mode) multi-agent simulation via OASIS
-4. **Report** — Interact with a ReportAgent and individual simulation agents post-run
-
-## 🔬 Polypod Extensions — 3GPP Standardization Simulation
-
-This fork adds support for simulating **3GPP telecom standardization meetings**, where fictive but realistic conference delegates from different companies debate and negotiate technical proposals.
-
-### Synthetic 3GPP Delegate Generation
-
-The standard MiroFish pipeline creates agents from entities extracted from uploaded documents. This fork adds a parallel path that generates **synthetic delegates** — fictive persons with realistic company affiliation, working group membership, technical expertise, seniority, role, and stance — to supplement or replace graph-extracted entities.
-
-**How it works:**
-
-1. During simulation preparation, an LLM analyzes uploaded documents and infers which 3GPP companies are most relevant to the debate, allocating a configurable number of delegates across them.
-2. A second LLM call batch-generates full delegate personas grounded in the topic context. Each delegate gets a name, bio, detailed persona, MBTI, country, expertise areas, and stance.
-3. Synthetic delegates are merged with any real graph entities and passed into OASIS.
-
-**Preset company library** (`backend/app/data/3gpp_companies.json`) — 25 major 3GPP participants:
+Company library (`backend/app/data/3gpp_companies.json`), 25 major participants:
 
 | Region | Companies |
 | ------ | --------- |
@@ -44,9 +43,9 @@ The standard MiroFish pipeline creates agents from entities extracted from uploa
 | CN | Huawei, ZTE, OPPO, vivo, China Mobile, CATT |
 | APAC | Samsung, MediaTek, KDDI, NTT DOCOMO, Sharp, Panasonic, LG Electronics |
 
-Working groups: RAN1, RAN2, RAN3, SA1, SA2, SA3, CT1, CT4
+Working groups: RAN1, RAN2, RAN3, SA1, SA2, SA3, CT1, CT4.
 
-**API** — new optional fields in `POST /api/simulation/prepare`:
+`POST /api/simulation/prepare` takes three optional fields (also in the preparation UI):
 
 ```json
 {
@@ -56,79 +55,164 @@ Working groups: RAN1, RAN2, RAN3, SA1, SA2, SA3, CT1, CT4
 }
 ```
 
-`synthetic_delegate_config` accepts a manual company list to bypass LLM distribution inference. A toggle and count input are available in the simulation prep UI.
+`synthetic_delegate_config` takes a manual company list instead of the inferred distribution.
 
-### Other Changes
+### Knowledge graph for standards documents
 
-- **Any OpenAI-compatible LLM provider** — works with OpenRouter, LM Studio, Mistral, or any provider. Set `LLM_JSON_MODE=false` for local models that don't support JSON response format.
-- **`.env.local` support** — loaded before `.env` for local credential overrides.
-- **CORS preflight fix** — `OPTIONS` requests are exempt from API key auth, fixing frontend 401 errors.
-- **Delegate conference hours** — synthetic delegates use 08:00–17:00 working hours instead of the default evening-peak schedule.
+- **Extraction tuned for technical documents.** Graphiti's default entity prompt is written for chat memory
+  ("never extract abstract concepts", "when in doubt, do not extract") and drops the mechanisms, procedures
+  and parameters contributions are about. StandardSim replaces that one prompt
+  (`backend/app/services/_backends/graphiti/prompts.py`): it extracts actors and domain concepts, never
+  guesses what an abbreviation stands for (in RAN2 text "SN" is a sequence number, not a "Secondary Node"),
+  and names numbered items with their Tdoc (`R2-2608128 Proposal 1`), so proposals of different companies
+  stay apart.
+- **Each chunk knows its document.** Uploaded files are joined with a `=== <file> ===` line; every chunk's
+  extraction is told which Tdoc(s) it comes from.
+- **Ontology types** label the extracted entities (company, standards body, person …).
 
-## 🚀 Quick Start
+## Architecture
 
-### Prerequisites
+| Part | What | Where |
+| ---- | ---- | ----- |
+| Frontend | Vue 3 + Vite, port 3000 | `frontend/` |
+| Backend | Flask API, port 5001; graph build, simulation runner, report agent | `backend/app/` |
+| Knowledge graph | Graphiti 0.32 (concurrent ingestion) on Neo4j 5 | `backend/app/services/_backends/graphiti/` |
+| Embeddings | any OpenAI-compatible `/v1/embeddings`; locally Qwen3-Embedding-0.6B on CPU (llama.cpp) | `docker-compose.deps.yml` |
+| Simulation | OASIS 0.2.6 / camel-ai 0.2.90, run as subprocesses | `backend/scripts/` |
+| Models | any OpenAI-compatible chat API (local gateway, OpenAI, OpenRouter, DeepSeek …) | `.env` |
 
-| Tool | Version | Check |
-| ---- | ------- | ----- |
-| Node.js | 18+ | `node -v` |
-| Python | 3.11–3.12 | `python --version` |
-| uv | latest | `uv --version` |
+Project files, extracted text and build checkpoints live in `backend/uploads/` (not in git); the graph lives
+in Neo4j's volume `standardsim-deps_neo4j-data`.
 
-### 1. Configure environment variables
+## Quick start
+
+Prerequisites: Node.js 18+, Python 3.11–3.12, [uv](https://docs.astral.sh/uv/), Docker.
 
 ```bash
+# 1. Configuration: copy, then fill in keys and endpoints (see Configuration below)
 cp .env.example .env
-# Edit .env — or create .env.local for local overrides
-```
 
-Minimum required:
+# 2. Neo4j + local CPU embedder (or point GRAPHITI_EMBED_* at a hosted embedding API)
+hf download Qwen/Qwen3-Embedding-0.6B-GGUF Qwen3-Embedding-0.6B-Q8_0.gguf --local-dir ~/models/embed/qwen3-embedding-0.6b
+docker compose -f docker-compose.deps.yml up -d
 
-```env
-LLM_API_KEY=your_key
-LLM_BASE_URL=https://openrouter.ai/api/v1   # or any OpenAI-compatible endpoint
-LLM_MODEL_NAME=openai/gpt-4o-mini
-LLM_JSON_MODE=true                           # set false for local models
-
-NEO4J_URI=bolt://localhost:7687
-NEO4J_USER=neo4j
-NEO4J_PASSWORD=your-neo4j-password
-
-GRAPHITI_EMBED_BASE_URL=http://localhost:1234/v1   # LM Studio or compatible
-GRAPHITI_EMBED_MODEL=mlx-community/Qwen3-Embedding-4B-mxfp8
-GRAPHITI_EMBED_API_KEY=lm-studio
-
-# Optional: switch to Zep Cloud instead of Graphiti
-# MEMORY_BACKEND=zep
-# ZEP_API_KEY=your_zep_api_key
-
-API_KEY=your_api_key
-VITE_API_KEY=your_api_key
-SECRET_KEY=your_secret_key
-```
-
-### 2. Install dependencies
-
-```bash
+# 3. Dependencies (Node for root + frontend, Python venv for the backend)
 npm run setup:all
-```
 
-### 3. Start
-
-```bash
+# 4. Run frontend and backend
 npm run dev
 ```
 
-- Frontend: `http://localhost:3000`
-- Backend API: `http://localhost:5001`
+Frontend `http://localhost:3000`, API `http://localhost:5001`. Docker alternative for the app itself:
+`docker compose up -d` (image `mirofish-local:latest`, uses `.env`).
 
-### Docker
+`.env.local`, when present, is loaded **instead of** `.env`.
 
-```bash
-cp .env.example .env  # fill in values
-docker compose up -d
+## Configuration
+
+All settings are environment variables (`.env`); `.env.example` lists every one with its default.
+
+### Models
+
+```env
+LLM_API_KEY=...
+LLM_BASE_URL=https://your-gateway.example/v1 # any OpenAI-compatible endpoint
+LLM_MODEL_NAME=spark-general
+LLM_JSON_MODE=true                            # false for servers without response_format
+
+NEO4J_URI=bolt://localhost:7687
+NEO4J_USER=neo4j
+NEO4J_PASSWORD=...
+
+GRAPHITI_EMBED_BASE_URL=http://localhost:8095/v1
+GRAPHITI_EMBED_MODEL=qwen3-embedding-0.6b
+GRAPHITI_EMBED_API_KEY=local
 ```
 
-## 📄 Acknowledgments
+**Cloud providers.** Point `LLM_BASE_URL` / `LLM_MODEL_NAME` at OpenAI, OpenRouter, Together, a LiteLLM
+gateway's cloud models, etc. Graphiti uses the chat-completions API with JSON-schema output; for providers
+without JSON-schema support (e.g. DeepSeek) set `GRAPHITI_STRUCTURED_OUTPUT=json_object`. OpenAI reasoning
+models (gpt-5, o-series) get `max_completion_tokens` and no temperature automatically. Lower
+`GRAPHITI_INGEST_WINDOW` to stay under a provider's rate limit (429s are retried with backoff).
 
-Built on [MiroFish](https://github.com/666ghj/MiroFish) by 666ghj / Shanda Group, and [OASIS](https://github.com/camel-ai/oasis) by the CAMEL-AI team.
+### Sampling and thinking
+
+- **Sampling.** By default (`LLM_SAMPLING=provider`) StandardSim sends **no temperature**, so the provider's
+  defaults apply. On the Spark that is right: Alzeo's proxy applies Qwen4's model-card sampling for the
+  request's mode — thinking: temperature 1.0, top_p 0.95, top_k 20; non-thinking: temperature 0.7,
+  top_p 0.8, top_k 20, presence_penalty 1.5 — but only when a request sets none of them.
+  `LLM_SAMPLING=app` restores the temperatures written in the code (tuned for GPT-4o-mini).
+- **Thinking, app calls** (ontology, personas, simulation config, report): `LLM_MODEL_NAME=spark-reasoning`
+  thinks at high on whatever lane serves the Spark; `LLM_REASONING_EFFORT` sets a level where the model
+  name accepts one. Thinking requests get at least `LLM_REASONING_MAX_TOKENS` (16384) of output room,
+  because the reasoning counts against it.
+- **Thinking, graph build.** Thinking is chosen per Graphiti prompt: the prompts in
+  `GRAPHITI_THINKING_PROMPTS` (default: entity and relation extraction, where reasoning finds more) go to
+  `GRAPHITI_THINKING_MODEL` at `GRAPHITI_THINKING_EFFORT`; the many short calls (dedupe, attributes) stay on
+  `GRAPHITI_LLM_MODEL` without reasoning. Empty `GRAPHITI_THINKING_MODEL` = no thinking.
+
+On the Spark the `spark-*` aliases have a fixed level (`spark-general` off, `spark-reasoning` high) and
+ignore a client's `reasoning_effort`; a chosen level needs the served model name (e.g. `qwen4-35b-a3b`,
+levels `none` `minimal` `low` `medium` `high` `xhigh` `max`). The served name changes when the box switches
+lanes; the aliases follow.
+
+### Graph build
+
+| Variable | Default | Meaning |
+| -------- | ------- | ------- |
+| `GRAPHITI_INGEST_WINDOW` | 10 | chunks extracted and resolved at the same time (1 = one by one) |
+| `GRAPHITI_MAX_COROUTINES` | 10 | model calls at the same time inside one Graphiti step |
+| `GRAPHITI_LLM_MODEL` | `LLM_MODEL_NAME` | model of the non-thinking prompts |
+| `GRAPHITI_THINKING_MODEL` / `_EFFORT` / `_PROMPTS` | off / – / extraction | thinking per prompt, see above |
+| `GRAPHITI_LLM_MAX_TOKENS` | 4096 | output cap per call; an answer that repeats itself stops here and is retried at once |
+| `GRAPHITI_THINKING_MAX_TOKENS` | 16384 | output cap of a thinking call (its reasoning included) |
+| `GRAPHITI_LLM_TEMPERATURE` | not sent | temperature of Graphiti's calls |
+| `GRAPHITI_STRUCTURED_OUTPUT` | `json_schema` | or `json_object` |
+
+Chunk size (500 characters, overlap 50) is a project setting; changing it for a graph that is half built
+would break its checkpoint, so it only applies to new builds.
+
+## The graph build
+
+- **Parallel and in order.** Up to `GRAPHITI_INGEST_WINDOW` chunks are extracted and resolved at once.
+  Graphiti's concurrent ingestion commits them in document order and repairs what a chunk resolved against a
+  graph state that an earlier chunk changed, so no entity is created twice and later facts still invalidate
+  earlier ones. Each chunk keeps the previous chunks as context.
+- **Checkpointed.** Every finished chunk is recorded in `backend/uploads/graph_checkpoints/<graph>.json`.
+- **Pause and resume.** *Pause Build* (or `POST /api/graph/build/pause {"project_id": …}`) lets the running
+  chunks finish, then stops; *Resume Build* (`POST /api/graph/build {"project_id": …, "resume": true}`)
+  continues with the next chunk. A build cut off by a crash or restart shows as paused and resumes the same way.
+- **Progress** shows chunks done and the time left at the current rate; the backend log prints, every 200
+  model calls, a table of calls, seconds, tokens and truncations per Graphiti prompt.
+
+Measured on RAN2#136 (84 Tdocs, 1.78 M characters, 5,310 chunks of 500), Qwen4-35B-A3B on a DGX Spark,
+first 40 chunks:
+
+| | Graphiti 0.11, one chunk at a time | StandardSim, window 10, no thinking | StandardSim, window 10, thinking `low` in extraction |
+| --- | --- | --- | --- |
+| Seconds per chunk | 41 | 9–13 | 21 |
+| Entities / relations | 114 / 212 | 125 / 237 | 162 / 296 |
+| Duplicate entities | yes (e.g. "RLC" twice, four invented meanings of "SN") | none | none |
+
+Thinking costs time almost only in relation extraction (about 2,200 output tokens per call) and finds about
+30 % more entities and 25 % more relations (e.g. "HARQ-failure-triggered ARQ retransmission",
+"outdated RLC SDU", the agenda item). For the whole meeting that is roughly 30 h with thinking against
+roughly 18 h without, at window 10.
+
+## Development
+
+```bash
+cd backend
+uv run pytest            # unit tests (no model, no Neo4j needed)
+```
+
+Upgrading Python packages: `uv lock --upgrade && uv sync`. camel-oasis pins an old neo4j driver; the
+override in `backend/pyproject.toml` (`[tool.uv] override-dependencies`) lets Graphiti use 5.26+.
+
+Architecture decisions: `docs/adr/`.
+
+## Acknowledgments
+
+Built on [MiroFish](https://github.com/666ghj/MiroFish) by 666ghj / Shanda Group,
+[OASIS](https://github.com/camel-ai/oasis) by CAMEL-AI and [Graphiti](https://github.com/getzep/graphiti)
+by Zep. License: AGPL-3.0.

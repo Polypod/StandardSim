@@ -56,10 +56,13 @@
           :ontologyProgress="ontologyProgress"
           :buildProgress="buildProgress"
           :buildFailed="buildFailed"
+          :buildPaused="buildPaused"
+          :pausing="pausing"
           :graphData="graphData"
           :systemLogs="systemLogs"
           @next-step="handleNextStep"
           @resume-build="resumeBuild"
+          @pause-build="pauseBuild"
         />
         <!-- Step 2: Environment Setup -->
         <Step2EnvSetup
@@ -82,7 +85,7 @@ import { useRoute, useRouter } from 'vue-router'
 import GraphPanel from '../components/GraphPanel.vue'
 import Step1GraphBuild from '../components/Step1GraphBuild.vue'
 import Step2EnvSetup from '../components/Step2EnvSetup.vue'
-import { generateOntology, getProject, buildGraph, getTaskStatus, getGraphData } from '../api/graph'
+import { generateOntology, getProject, buildGraph, pauseGraphBuild, getTaskStatus, getGraphData } from '../api/graph'
 import { getPendingUpload, clearPendingUpload } from '../store/pendingUpload'
 
 const route = useRoute()
@@ -106,6 +109,8 @@ const currentPhase = ref(-1) // -1: Upload, 0: Ontology, 1: Build, 2: Complete
 const ontologyProgress = ref(null)
 const buildProgress = ref(null)
 const buildFailed = ref(false)
+const buildPaused = ref(false)
+const pausing = ref(false)
 const systemLogs = ref([])
 
 // Polling timers
@@ -248,6 +253,12 @@ const loadProject = async () => {
       } else if (res.data.status === 'graph_completed' && res.data.graph_id) {
         currentPhase.value = 2
         await loadGraph(res.data.graph_id)
+      } else if (res.data.status === 'graph_paused') {
+        currentPhase.value = 1
+        buildFailed.value = true
+        buildPaused.value = true
+        addLog(res.data.error || 'Graph build paused. Click "Resume Build" to continue.')
+        startGraphPolling()
       }
     } else {
       error.value = res.error
@@ -265,7 +276,8 @@ const updatePhaseByStatus = (status) => {
   switch (status) {
     case 'created':
     case 'ontology_generated': currentPhase.value = 0; break;
-    case 'graph_building': currentPhase.value = 1; break;
+    case 'graph_building':
+    case 'graph_paused': currentPhase.value = 1; break;
     case 'graph_completed': currentPhase.value = 2; break;
     case 'failed': error.value = 'Project failed'; break;
   }
@@ -292,8 +304,22 @@ const startBuildGraph = async () => {
   }
 }
 
+const pauseBuild = async () => {
+  pausing.value = true
+  try {
+    const res = await pauseGraphBuild({ project_id: currentProjectId.value })
+    addLog(res.success ? res.data.message : `Pause failed: ${res.error}`)
+    if (!res.success) pausing.value = false
+  } catch (err) {
+    pausing.value = false
+    addLog(`Exception in pauseBuild: ${err.message}`)
+  }
+}
+
 const resumeBuild = async () => {
   buildFailed.value = false
+  buildPaused.value = false
+  pausing.value = false
   error.value = ''
   try {
     currentPhase.value = 1
@@ -376,6 +402,12 @@ const pollTaskStatus = async (taskId) => {
         stopGraphPolling()
         buildProgress.value = null
         buildFailed.value = true
+        pausing.value = false
+        if (task.result?.paused) {
+          buildPaused.value = true
+          addLog(task.message)
+          return
+        }
         error.value = task.error
         addLog(`Graph build task failed: ${task.error}`)
         if (task.result?.resumable) {
