@@ -86,7 +86,7 @@ in Neo4j's volume `standardsim-deps_neo4j-data`.
 
 ## Quick start
 
-Prerequisites: Node.js 18+, Python 3.11–3.12, [uv](https://docs.astral.sh/uv/), Docker.
+Prerequisites: [bun](https://bun.sh), Node.js 18+ (Vite), Python 3.11–3.12, [uv](https://docs.astral.sh/uv/), Docker.
 
 ```bash
 # 1. Configuration: copy, then fill in keys and endpoints (see Configuration below)
@@ -96,11 +96,11 @@ cp .env.example .env
 hf download Qwen/Qwen3-Embedding-0.6B-GGUF Qwen3-Embedding-0.6B-Q8_0.gguf --local-dir ~/models/embed/qwen3-embedding-0.6b
 docker compose -f docker-compose.deps.yml up -d
 
-# 3. Dependencies (Node for root + frontend, Python venv for the backend)
-npm run setup:all
+# 3. Dependencies (bun for root + frontend, uv venv for the backend)
+bun run setup:all
 
 # 4. Run frontend and backend
-npm run dev
+bun run dev
 ```
 
 Frontend `http://localhost:3000`, API `http://localhost:5001`. Docker alternative for the app itself:
