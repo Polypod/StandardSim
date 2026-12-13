@@ -1,8 +1,6 @@
 services:
   mirofish:
-    image: ghcr.io/666ghj/mirofish:latest
-    # Accelerated image (if pull is slow, you can replace the above address)
-    # image: ghcr.nju.edu.cn/666ghj/mirofish:latest
+    image: mirofish-local:latest
     container_name: mirofish
     env_file:
       - .env
