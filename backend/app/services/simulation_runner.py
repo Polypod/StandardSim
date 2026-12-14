@@ -431,6 +431,11 @@ class SimulationRunner:
             env = os.environ.copy()
             env['PYTHONUTF8'] = '1'  # Supported in Python 3.7+, makes open() default to UTF-8
             env['PYTHONIOENCODING'] = 'utf-8'  # Ensure stdout/stderr use UTF-8
+            # No GPU for the simulation: OASIS's recommender (twhin-bert) moves to CUDA whenever one is
+            # visible and PyTorch's cache keeps every block (35 GB after 22 rounds on the DGX Spark, where the
+            # GPU shares memory with the LLM engine and the host). The model is small; the CPU is enough.
+            # SIMULATION_CUDA_VISIBLE_DEVICES (e.g. "0") gives it a GPU again on a machine with spare GPU memory.
+            env['CUDA_VISIBLE_DEVICES'] = os.environ.get('SIMULATION_CUDA_VISIBLE_DEVICES', '')
             
             # Set working directory to simulation directory (database and related files are generated here)
             # Use start_new_session=True to create a new process group, enabling termination of all child processes via os.killpg
