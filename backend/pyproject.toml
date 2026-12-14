@@ -58,7 +58,21 @@ dev = [
 [tool.uv]
 # camel-oasis pins neo4j==5.23.0 (used only by its optional Neo4j agent graph); graphiti-core >= 0.18 needs >= 5.26.
 # 5.26 is a minor release of the same driver API.
-override-dependencies = ["neo4j>=5.26,<6"]
+# camel-oasis 0.2.6 (latest) also pins mcp, pillow, sentence-transformers and unstructured to exact versions with
+# known vulnerabilities (pip-audit / Dependabot); the overrides lift them to the first fixed releases. OASIS itself
+# uses only SentenceTransformer and transformers' AutoModel/AutoTokenizer (recsys); unstructured is used only by
+# camel loaders we do not call. mcp stays < 2 (camel-ai imports mcp.server.FastMCP).
+override-dependencies = [
+    "neo4j>=5.26,<6",
+    "mcp>=1.30,<2",
+    "pillow>=13",
+    "sentence-transformers>=5.6",
+    "transformers>=5.10",
+    "unstructured>=0.24.1",
+    # unstructured >= 0.24.1 needs psutil >= 7.2.2; camel-ai pins < 6 but calls only APIs psutil 7 keeps
+    # (Process, process_iter, cpu_count/percent, virtual_memory, exceptions).
+    "psutil>=7.2.2",
+]
 
 [tool.hatch.build.targets.wheel]
 packages = ["app"]
