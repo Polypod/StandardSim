@@ -692,9 +692,32 @@ watch(() => props.systemLogs?.length, () => {
   })
 })
 
-onMounted(() => {
+// Opening (or reloading) this page must never restart a simulation that already runs or has finished:
+// the start below uses force mode, which kills the running process and deletes its logs and databases.
+// Attach to it instead; start only when there is nothing to attach to.
+const attachToExistingRun = async () => {
+  try {
+    const res = await getRunStatus(props.simulationId)
+    const status = res.success && res.data ? res.data.runner_status : null
+    if (!['starting', 'running', 'paused', 'stopping', 'completed', 'stopped'].includes(status)) return false
+    addLog(`Simulation already ${status}: showing it (no restart)`)
+    runStatus.value = res.data
+    phase.value = 1
+    emit('update-status', 'processing')
+    startStatusPolling()
+    startDetailPolling()
+    fetchRunStatus()
+    return true
+  } catch (err) {
+    // Unknown state: do not risk killing a run; the user can start explicitly
+    addLog(`Could not read the simulation status (${err.message}); not starting automatically`)
+    return true
+  }
+}
+
+onMounted(async () => {
   addLog('Step3 Simulation Runner initialized')
-  if (props.simulationId) {
+  if (props.simulationId && !(await attachToExistingRun())) {
     doStartSimulation()
   }
 })
