@@ -4,6 +4,7 @@ Step2: Zep entity reading and filtering, OASIS simulation preparation and execut
 """
 
 import os
+import threading
 import traceback
 from flask import request, jsonify, send_file
 
@@ -1273,8 +1274,37 @@ def generate_profiles():
 
 # ============== Simulation run control endpoints ==============
 
+# One start/restart at a time per simulation. A second start while one is in progress (stopping the old
+# process, cleaning its files, launching) ran both: two processes on the same SQLite databases, both failed.
+_start_locks: dict = {}
+_start_locks_guard = threading.Lock()
+
+
+def _start_lock(simulation_id: str) -> threading.Lock:
+    with _start_locks_guard:
+        return _start_locks.setdefault(simulation_id, threading.Lock())
+
+
 @simulation_bp.route('/start', methods=['POST'])
 def start_simulation():
+    """Start a simulation; refuses (409) while another start of the same simulation is in progress."""
+    simulation_id = (request.get_json(silent=True) or {}).get('simulation_id')
+    if not simulation_id:
+        return _start_simulation()
+    lock = _start_lock(simulation_id)
+    if not lock.acquire(blocking=False):
+        logger.warning(f"Start refused: another start of {simulation_id} is in progress")
+        return jsonify({
+            "success": False,
+            "error": "A start of this simulation is already in progress"
+        }), 409
+    try:
+        return _start_simulation()
+    finally:
+        lock.release()
+
+
+def _start_simulation():
     """
     Start running simulation
 
