@@ -202,11 +202,26 @@ class ZepGraphMemoryUpdater:
         self._worker_thread.start()
         logger.info(f"ZepGraphMemoryUpdater started: graph_id={self.graph_id}")
 
-    def stop(self):
+    def stop(self, wait: bool = True):
+        """Stop accepting work; the worker sends what is queued and buffered, then exits.
+
+        wait=False returns at once and lets the worker drain in the background: the remainder goes through
+        the LLM (minutes for a full buffer), and a caller holding a lock or answering an HTTP request (a new
+        start of the same simulation) must not wait for it. wait=True blocks until it is sent (shutdown).
+        """
         self._running = False
-        self._flush_remaining()
         if self._worker_thread and self._worker_thread.is_alive():
-            self._worker_thread.join(timeout=10)
+            if wait:
+                self._worker_thread.join()  # the worker logs the stop
+        else:
+            # never started (or already gone): nothing drains it, send it here
+            self._flush_remaining()
+            self._log_stopped()
+
+    def is_draining(self) -> bool:
+        return not self._running and bool(self._worker_thread and self._worker_thread.is_alive())
+
+    def _log_stopped(self):
         logger.info(
             f"ZepGraphMemoryUpdater stopped: graph_id={self.graph_id}, "
             f"total_activities={self._total_activities}, "
@@ -261,6 +276,13 @@ class ZepGraphMemoryUpdater:
             except Exception as e:
                 logger.error(f"Worker loop exception: {e}")
                 time.sleep(1)
+        # stopped and the queue is empty: send the partial batches still buffered
+        try:
+            self._flush_remaining()
+        except Exception as e:
+            logger.error(f"Final flush failed: {e}")
+        if not self._running:
+            self._log_stopped()
 
     def _send_batch_activities(self, activities: List[AgentActivity], platform: str):
         import time
@@ -318,7 +340,10 @@ class ZepGraphMemoryUpdater:
 
         for platform, batch in batches_to_send.items():
             logger.info(f"Flushing {len(batch)} activities for {self._get_platform_display_name(platform)}")
-            self._send_batch_activities(batch, platform)
+            # in BATCH_SIZE episodes like the worker: one episode of a whole buffer (157 activities seen)
+            # overflowed the extraction prompt's output cap
+            for i in range(0, len(batch), self.BATCH_SIZE):
+                self._send_batch_activities(batch[i:i + self.BATCH_SIZE], platform)
 
     def get_stats(self) -> Dict[str, Any]:
         with self._buffer_lock:
@@ -341,31 +366,42 @@ class ZepGraphMemoryManager:
     """Manages multiple ZepGraphMemoryUpdater instances. Interface unchanged."""
 
     _updaters: Dict[str, ZepGraphMemoryUpdater] = {}
+    _draining: List[ZepGraphMemoryUpdater] = []  # stopped, still sending their remainder
     _lock = threading.Lock()
     _stop_all_done = False
 
     @classmethod
     def create_updater(cls, simulation_id: str, graph_id: str) -> ZepGraphMemoryUpdater:
         with cls._lock:
-            if simulation_id in cls._updaters:
-                cls._updaters[simulation_id].stop()
+            old = cls._updaters.pop(simulation_id, None)
             updater = ZepGraphMemoryUpdater(graph_id)
             updater.start()
             cls._updaters[simulation_id] = updater
-            logger.info(f"Created updater: simulation_id={simulation_id}, graph_id={graph_id}")
-            return updater
+        # the previous run's updater drains in the background: a (force) restart must not wait minutes
+        # for its leftover activities to go through the LLM
+        if old:
+            cls._drain(old)
+        logger.info(f"Created updater: simulation_id={simulation_id}, graph_id={graph_id}")
+        return updater
 
     @classmethod
     def get_updater(cls, simulation_id: str) -> Optional[ZepGraphMemoryUpdater]:
         return cls._updaters.get(simulation_id)
 
     @classmethod
+    def _drain(cls, updater: ZepGraphMemoryUpdater):
+        """Stop without waiting (outside the lock); stop_all still waits for it at shutdown."""
+        with cls._lock:
+            cls._draining = [u for u in cls._draining if u.is_draining()] + [updater]
+        updater.stop(wait=False)
+
+    @classmethod
     def stop_updater(cls, simulation_id: str):
         with cls._lock:
-            if simulation_id in cls._updaters:
-                cls._updaters[simulation_id].stop()
-                del cls._updaters[simulation_id]
-                logger.info(f"Stopped updater: simulation_id={simulation_id}")
+            updater = cls._updaters.pop(simulation_id, None)
+        if updater:
+            cls._drain(updater)
+            logger.info(f"Stopped updater: simulation_id={simulation_id} (remaining activities drain in the background)")
 
     @classmethod
     def stop_all(cls):
@@ -373,13 +409,15 @@ class ZepGraphMemoryManager:
             return
         cls._stop_all_done = True
         with cls._lock:
-            for simulation_id, updater in list(cls._updaters.items()):
-                try:
-                    updater.stop()
-                except Exception as e:
-                    logger.error(f"Failed to stop updater {simulation_id}: {e}")
+            updaters = list(cls._updaters.items()) + [(None, u) for u in cls._draining]
             cls._updaters.clear()
-            logger.info("Stopped all graph memory updaters")
+            cls._draining = []
+        for simulation_id, updater in updaters:
+            try:
+                updater.stop()  # waits until its activities are sent
+            except Exception as e:
+                logger.error(f"Failed to stop updater {simulation_id}: {e}")
+        logger.info("Stopped all graph memory updaters")
 
     @classmethod
     def get_all_stats(cls) -> Dict[str, Dict[str, Any]]:
