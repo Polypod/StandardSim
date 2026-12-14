@@ -16,6 +16,9 @@ from ..services.graphiti_client import run_async
 logger = get_logger('mirofish.graphiti_cypher')
 
 _DEFAULT_PAGE_SIZE = 100
+# Edges: each keyset page re-scans and sorts the group's RELATES_TO edges, so small pages are quadratic
+# (38k edges: 380 pages of 100 = 34 s; 8 pages of 5000 = 4 s).
+_EDGE_PAGE_SIZE = 5000
 _MAX_NODES = 2000
 
 
@@ -147,7 +150,7 @@ def fetch_all_nodes(
 def fetch_all_edges(
     driver,
     group_id: str,
-    page_size: int = _DEFAULT_PAGE_SIZE,
+    page_size: int = _EDGE_PAGE_SIZE,
 ) -> List[Dict[str, Any]]:
     """
     Fetch all RELATES_TO edges for a group_id.

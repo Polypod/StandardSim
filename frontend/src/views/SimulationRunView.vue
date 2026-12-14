@@ -262,9 +262,12 @@ const loadGraph = async (graphId) => {
   }
 }
 
+// One graph load at a time: a refresh while the previous load still runs piled up requests
+let graphLoadInFlight = null
+
 const refreshGraph = () => {
-  if (projectData.value?.graph_id) {
-    loadGraph(projectData.value.graph_id)
+  if (projectData.value?.graph_id && !graphLoadInFlight) {
+    graphLoadInFlight = loadGraph(projectData.value.graph_id).finally(() => { graphLoadInFlight = null })
   }
 }
 

@@ -485,6 +485,9 @@ class GraphBuilderService:
                 "episodes": [],
             }
             for e in edges_raw
+            # only edges the client can draw: both ends among the returned nodes (fetch_all_nodes caps the
+            # nodes at _MAX_NODES; a 9k-entity graph sent 38k edges / 23 MB, of which 2k were drawable)
+            if e.get("source_node_uuid") in node_map and e.get("target_node_uuid") in node_map
         ]
 
         return {
@@ -492,7 +495,7 @@ class GraphBuilderService:
             "nodes": nodes_data,
             "edges": edges_data,
             "node_count": len(nodes_data),
-            "edge_count": len(edges_data),
+            "edge_count": len(edges_raw),  # all edges of the graph; "edges" holds the drawable ones
         }
 
     def delete_graph(self, graph_id: str):
