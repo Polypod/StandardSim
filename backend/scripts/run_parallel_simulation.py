@@ -102,6 +102,24 @@ else:
         load_dotenv(_backend_env)
         print(f"Loaded environment config: {_backend_env}")
 
+# LLM load: both platforms run in this process and share ONE limit on concurrent agent turns
+# (SIMULATION_LLM_CONCURRENCY). OASIS's own per-platform semaphore (30 each = 60 calls) far exceeds what one
+# engine serves at once (the Spark's lane: 16 running requests, KV pool nearly full); the rest queued, ran into
+# camel's 180 s client timeout, and every timeout was retried up to 3 times, adding load. Keep the limit below
+# the engine's running-request count so other users still get through.
+_LLM_CONCURRENCY = max(1, int(os.environ.get('SIMULATION_LLM_CONCURRENCY', '12')))
+# camel's client timeout (MODEL_TIMEOUT, default 180 s) also covers time queued at the engine.
+os.environ.setdefault('MODEL_TIMEOUT', '600')
+_llm_semaphore: Optional[asyncio.Semaphore] = None
+
+
+def _shared_llm_semaphore() -> asyncio.Semaphore:
+    """One semaphore for both platforms (created inside the running event loop)."""
+    global _llm_semaphore
+    if _llm_semaphore is None:
+        _llm_semaphore = asyncio.Semaphore(_LLM_CONCURRENCY)
+    return _llm_semaphore
+
 
 class MaxTokensWarningFilter(logging.Filter):
     """Filter camel-ai max_tokens warnings (intentionally not setting max_tokens)"""
@@ -1156,8 +1174,9 @@ async def run_twitter_simulation(
         agent_graph=result.agent_graph,
         platform=oasis.DefaultPlatformType.TWITTER,
         database_path=db_path,
-        semaphore=30,  # Limit max concurrent LLM calls to avoid API overload
+        semaphore=_LLM_CONCURRENCY,
     )
+    result.env.llm_semaphore = _shared_llm_semaphore()  # shared with the other platform
     
     await result.env.reset()
     log_info("Environment started")
@@ -1347,8 +1366,9 @@ async def run_reddit_simulation(
         agent_graph=result.agent_graph,
         platform=oasis.DefaultPlatformType.REDDIT,
         database_path=db_path,
-        semaphore=30,  # Limit max concurrent LLM calls to avoid API overload
+        semaphore=_LLM_CONCURRENCY,
     )
+    result.env.llm_semaphore = _shared_llm_semaphore()  # shared with the other platform
     
     await result.env.reset()
     log_info("Environment started")
