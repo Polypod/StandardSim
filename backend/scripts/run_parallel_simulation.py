@@ -113,6 +113,41 @@ os.environ.setdefault('MODEL_TIMEOUT', '600')
 _llm_semaphore: Optional[asyncio.Semaphore] = None
 
 
+# OASIS builds its camel ChatAgents without a history bound, and camel's token_limit no longer truncates, so every
+# request carried the agent's whole history: ~380k tokens per prompt by round 60 (2026-12-15), prefill took minutes,
+# requests timed out and retried until the engine wedged. Keep the system message plus the last N messages.
+_AGENT_HISTORY_MESSAGES = max(2, int(os.environ.get('SIMULATION_AGENT_HISTORY_MESSAGES', '20')))
+warnings.filterwarnings('ignore', message=r'Chat history window size limit')
+
+
+def _bound_agent_history(agent_graph) -> None:
+    """Give every agent a windowed chat history (the memory setter re-adds the system message).
+
+    camel's window is a plain slice: it can start with a tool result whose assistant tool call fell out, which
+    OpenAI-compatible servers refuse. The window here starts at the first user message instead (each OASIS step
+    begins with one), so tool calls and their results stay together.
+    """
+    from camel.memories import ChatHistoryMemory
+    from camel.types import OpenAIBackendRole
+
+    class _TurnWindowMemory(ChatHistoryMemory):
+        def retrieve(self):
+            records = super().retrieve()
+            head = [r for r in records[:1] if r.memory_record.role_at_backend == OpenAIBackendRole.SYSTEM]
+            rest = records[len(head):]
+            for i, r in enumerate(rest):
+                if r.memory_record.role_at_backend == OpenAIBackendRole.USER:
+                    return head + rest[i:]
+            return head
+
+    for _, agent in agent_graph.get_agents():
+        agent.memory = _TurnWindowMemory(
+            agent.memory.get_context_creator(),
+            window_size=_AGENT_HISTORY_MESSAGES,
+            agent_id=agent.agent_id,
+        )
+
+
 def _shared_llm_semaphore() -> asyncio.Semaphore:
     """One semaphore for both platforms (created inside the running event loop)."""
     global _llm_semaphore
@@ -1159,6 +1194,8 @@ async def run_twitter_simulation(
         available_actions=TWITTER_ACTIONS,
     )
     
+    _bound_agent_history(result.agent_graph)
+
     # Get real Agent name mapping from config (use entity_name instead of default Agent_X)
     agent_names = get_agent_names_from_config(config)
     # If an agent is missing in config, use OASIS default name
@@ -1351,6 +1388,8 @@ async def run_reddit_simulation(
         available_actions=REDDIT_ACTIONS,
     )
     
+    _bound_agent_history(result.agent_graph)
+
     # Get real Agent name mapping from config (use entity_name instead of default Agent_X)
     agent_names = get_agent_names_from_config(config)
     # If an agent is missing in config, use OASIS default name
