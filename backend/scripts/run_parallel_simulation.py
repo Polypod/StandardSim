@@ -116,12 +116,14 @@ _llm_semaphore: Optional[asyncio.Semaphore] = None
 # OASIS builds its camel ChatAgents without a history bound, and camel's token_limit no longer truncates, so every
 # request carried the agent's whole history: ~380k tokens per prompt by round 60 (2026-12-15), prefill took minutes,
 # requests timed out and retried until the engine wedged. Keep the system message plus the last N messages: each turn
-# repeats the whole feed, so ~2 earlier turns besides the current one (an OASIS turn is 3-4 messages).
-_AGENT_HISTORY_MESSAGES = max(2, int(os.environ.get('SIMULATION_AGENT_HISTORY_MESSAGES', '10')))
+# repeats the whole feed, so the current turn and at most the previous one (an OASIS turn is 3-4 messages; with 10,
+# Reddit requests still reached ~600 KB).
+_AGENT_HISTORY_MESSAGES = max(2, int(os.environ.get('SIMULATION_AGENT_HISTORY_MESSAGES', '4')))
 
 # OASIS shows every post with all its comments: Reddit threads reached 76 comments of ~2 KB, a feed ~400 KB (~100k
 # tokens) and growing every round (2026-12-15). Show the newest N comments per post; agents see the total count.
-_FEED_COMMENTS_PER_POST = max(0, int(os.environ.get('SIMULATION_FEED_COMMENTS_PER_POST', '10')))
+# Comments average ~2.5 KB: 10 per post still made a ~270 KB feed; 3 keeps it near 90 KB (~22k tokens).
+_FEED_COMMENTS_PER_POST = max(0, int(os.environ.get('SIMULATION_FEED_COMMENTS_PER_POST', '3')))
 
 
 def _cap_feed_comments() -> None:
