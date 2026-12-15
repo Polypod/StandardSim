@@ -115,8 +115,33 @@ _llm_semaphore: Optional[asyncio.Semaphore] = None
 
 # OASIS builds its camel ChatAgents without a history bound, and camel's token_limit no longer truncates, so every
 # request carried the agent's whole history: ~380k tokens per prompt by round 60 (2026-12-15), prefill took minutes,
-# requests timed out and retried until the engine wedged. Keep the system message plus the last N messages.
-_AGENT_HISTORY_MESSAGES = max(2, int(os.environ.get('SIMULATION_AGENT_HISTORY_MESSAGES', '20')))
+# requests timed out and retried until the engine wedged. Keep the system message plus the last N messages: each turn
+# repeats the whole feed, so ~2 earlier turns besides the current one (an OASIS turn is 3-4 messages).
+_AGENT_HISTORY_MESSAGES = max(2, int(os.environ.get('SIMULATION_AGENT_HISTORY_MESSAGES', '10')))
+
+# OASIS shows every post with all its comments: Reddit threads reached 76 comments of ~2 KB, a feed ~400 KB (~100k
+# tokens) and growing every round (2026-12-15). Show the newest N comments per post; agents see the total count.
+_FEED_COMMENTS_PER_POST = max(0, int(os.environ.get('SIMULATION_FEED_COMMENTS_PER_POST', '10')))
+
+
+def _cap_feed_comments() -> None:
+    from oasis.social_platform.platform_utils import PlatformUtils
+
+    original = PlatformUtils._add_comments_to_posts
+    if getattr(original, '_comment_cap', False):
+        return
+
+    def capped(self, posts_results):
+        posts = original(self, posts_results)
+        for post in posts:
+            comments = post.get('comments') or []
+            post['num_comments'] = len(comments)
+            if len(comments) > _FEED_COMMENTS_PER_POST:
+                post['comments'] = comments[-_FEED_COMMENTS_PER_POST:] if _FEED_COMMENTS_PER_POST else []
+        return posts
+
+    capped._comment_cap = True
+    PlatformUtils._add_comments_to_posts = capped
 warnings.filterwarnings('ignore', message=r'Chat history window size limit')
 
 
@@ -1195,6 +1220,7 @@ async def run_twitter_simulation(
     )
     
     _bound_agent_history(result.agent_graph)
+    _cap_feed_comments()
 
     # Get real Agent name mapping from config (use entity_name instead of default Agent_X)
     agent_names = get_agent_names_from_config(config)
@@ -1389,6 +1415,7 @@ async def run_reddit_simulation(
     )
     
     _bound_agent_history(result.agent_graph)
+    _cap_feed_comments()
 
     # Get real Agent name mapping from config (use entity_name instead of default Agent_X)
     agent_names = get_agent_names_from_config(config)
