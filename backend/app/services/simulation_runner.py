@@ -31,6 +31,12 @@ _cleanup_registered = False
 # Platform detection
 IS_WINDOWS = sys.platform == 'win32'
 
+# Supervised mode (the backend runs as a systemd user service that restarts it): every simulation runs in its own
+# systemd scope (standardsim-sim-<id>), so stopping or restarting the backend leaves it running (the next backend
+# reattaches) and it is never untracked: `systemctl --user list-units 'standardsim-sim-*'`, stop = stop the scope.
+# Off (default, e.g. `bun run dev` in a terminal): simulations are children of the backend and end with it.
+SIMULATION_SYSTEMD_SCOPE = os.environ.get('SIMULATION_SYSTEMD_SCOPE', 'false').lower() == 'true'
+
 
 def _pid_alive(pid: int) -> bool:
     """True while pid exists and is not a zombie."""
@@ -490,6 +496,11 @@ class SimulationRunner:
             # Add max rounds if specified
             if max_rounds is not None and max_rounds > 0:
                 cmd.extend(["--max-rounds", str(max_rounds)])
+            
+            if SIMULATION_SYSTEMD_SCOPE:
+                # systemd-run --scope execs the command in place: same pid and process group, own cgroup
+                cmd = ["systemd-run", "--user", "--scope", "--quiet", "--collect",
+                       f"--unit=standardsim-sim-{simulation_id}-{int(time.time())}"] + cmd
             
             # Create main log file to avoid process blocking due to full stdout/stderr pipe buffers
             main_log_path = os.path.join(sim_dir, "simulation.log")
@@ -1377,9 +1388,9 @@ class SimulationRunner:
         processes = list(cls._processes.items())
         
         for simulation_id, process in processes:
-            if isinstance(process, _AdoptedProcess):
-                # Outlived a backend once already: leave it running for the next backend to reattach
-                logger.info(f"Leaving adopted simulation running: {simulation_id}, pid={process.pid}")
+            if SIMULATION_SYSTEMD_SCOPE:
+                # Supervised: the simulation has its own scope and the restarted backend reattaches to it
+                logger.info(f"Leaving simulation running in its scope: {simulation_id}, pid={process.pid}")
                 continue
             try:
                 if process.poll() is None:  # Process is still running

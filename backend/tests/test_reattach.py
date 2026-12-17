@@ -101,15 +101,18 @@ def test_process_gone_without_end_is_failed(sim):
     assert json.load(open(os.path.join(R.RUN_STATE_DIR, "sim_x", "run_state.json")))["runner_status"] == "failed"
 
 
-def test_backend_shutdown_leaves_adopted_simulation_running(sim, monkeypatch):
+@pytest.mark.parametrize("supervised", [True, False])
+def test_backend_shutdown_leaves_simulation_running_only_when_supervised(sim, monkeypatch, supervised):
     proc, _, _, _ = sim
+    monkeypatch.setattr(sr, "SIMULATION_SYSTEMD_SCOPE", supervised)
     monkeypatch.setattr(R, "_cleanup_done", False, raising=False)
     monkeypatch.setattr(R, "_stdout_files", {})
     monkeypatch.setattr(R, "_stderr_files", {})
+    monkeypatch.setattr(R, "_save_run_state", classmethod(lambda cls, s: None))
     R.reattach_running_simulations()
     R.cleanup_all_simulations()
     time.sleep(0.5)
-    assert proc.poll() is None
+    assert (proc.poll() is None) == supervised  # unsupervised (a terminal's dev run): no orphan left behind
 
 
 def test_create_app_does_not_adopt(sim):
