@@ -32,6 +32,65 @@ _cleanup_registered = False
 IS_WINDOWS = sys.platform == 'win32'
 
 
+def _pid_alive(pid: int) -> bool:
+    """True while pid exists and is not a zombie."""
+    try:
+        os.kill(pid, 0)
+    except ProcessLookupError:
+        return False
+    except PermissionError:
+        return True
+    try:
+        with open(f"/proc/{pid}/stat", encoding="utf-8") as f:
+            return f.read().rsplit(")", 1)[1].split()[0] != "Z"
+    except OSError:
+        return True  # no /proc (macOS): kill(0) is all we have
+
+
+def _is_simulation_process(pid: int, config_path: str) -> bool:
+    """pid is alive and is the simulation started with config_path (guards against a reused pid)."""
+    if not _pid_alive(pid):
+        return False
+    try:
+        with open(f"/proc/{pid}/cmdline", "rb") as f:
+            args = [a.decode(errors="replace") for a in f.read().split(b"\0") if a]
+    except OSError:
+        out = subprocess.run(["ps", "-ww", "-o", "command=", "-p", str(pid)], capture_output=True, text=True)
+        args = out.stdout.split()
+    target = os.path.realpath(config_path)
+    return any(os.path.realpath(a) == target for a in args)
+
+
+class _AdoptedProcess:
+    """A simulation process this backend did not start: it outlived an earlier backend (simulations run in
+    their own session, so a logout's SIGHUP ends the backend but not them). Enough of Popen's interface for
+    the monitor, stop and cleanup paths. Not our child, so no exit status: returncode -1 once it is gone, and
+    the monitor decides success from the simulation_end events in the action logs."""
+
+    def __init__(self, pid: int):
+        self.pid = pid
+        self.returncode: Optional[int] = None
+
+    def poll(self) -> Optional[int]:
+        if self.returncode is None and not _pid_alive(self.pid):
+            self.returncode = -1
+        return self.returncode
+
+    def wait(self, timeout: Optional[float] = None) -> int:
+        deadline = None if timeout is None else time.monotonic() + timeout
+        while self.poll() is None:
+            if deadline is not None and time.monotonic() >= deadline:
+                raise subprocess.TimeoutExpired(str(self.pid), timeout)
+            time.sleep(0.2)
+        return self.returncode
+
+    def terminate(self):
+        os.kill(self.pid, signal.SIGTERM)
+
+    def kill(self):
+        os.kill(self.pid, signal.SIGKILL)
+
+
 class RunnerStatus(str, Enum):
     """Runner status."""
     IDLE = "idle"
@@ -143,6 +202,10 @@ class SimulationRunState:
     # Process ID (used for stop)
     process_pid: Optional[int] = None
     
+    # Graph memory updates (kept so a restarted backend can resume them for a simulation still running)
+    graph_memory_update: bool = False
+    graph_id: Optional[str] = None
+    
     def add_action(self, action: AgentAction):
         """Add an action to the recent actions list."""
         self.recent_actions.insert(0, action)
@@ -182,6 +245,8 @@ class SimulationRunState:
             "completed_at": self.completed_at,
             "error": self.error,
             "process_pid": self.process_pid,
+            "graph_memory_update": self.graph_memory_update,
+            "graph_id": self.graph_id,
         }
     
     def to_detail_dict(self) -> Dict[str, Any]:
@@ -272,6 +337,8 @@ class SimulationRunner:
                 completed_at=data.get("completed_at"),
                 error=data.get("error"),
                 process_pid=data.get("process_pid"),
+                graph_memory_update=data.get("graph_memory_update", False),
+                graph_id=data.get("graph_id"),
             )
             
             # Load recent actions
@@ -382,6 +449,8 @@ class SimulationRunner:
                 cls._graph_memory_enabled[simulation_id] = False
         else:
             cls._graph_memory_enabled[simulation_id] = False
+        state.graph_memory_update = cls._graph_memory_enabled[simulation_id]
+        state.graph_id = graph_id
         
         # Determine which script to run (scripts are in backend/scripts/)
         if platform == "twitter":
@@ -480,8 +549,8 @@ class SimulationRunner:
         return state
     
     @classmethod
-    def _monitor_simulation(cls, simulation_id: str):
-        """Monitor simulation process and parse action logs."""
+    def _monitor_simulation(cls, simulation_id: str, twitter_position: int = 0, reddit_position: int = 0):
+        """Monitor simulation process and parse action logs (from the given byte positions)."""
         sim_dir = os.path.join(cls.RUN_STATE_DIR, simulation_id)
         
         # New log structure: per-platform action logs
@@ -493,9 +562,6 @@ class SimulationRunner:
         
         if not process or not state:
             return
-        
-        twitter_position = 0
-        reddit_position = 0
         
         try:
             while process.poll() is None:  # Process is still running
@@ -524,7 +590,8 @@ class SimulationRunner:
             # Process ended
             exit_code = process.returncode
             
-            if exit_code == 0:
+            # COMPLETED: every platform logged simulation_end (the only signal for an adopted process)
+            if exit_code == 0 or state.runner_status == RunnerStatus.COMPLETED:
                 state.runner_status = RunnerStatus.COMPLETED
                 state.completed_at = datetime.now().isoformat()
                 logger.info(f"Simulation completed: {simulation_id}")
@@ -689,6 +756,101 @@ class SimulationRunner:
         except Exception as e:
             logger.warning(f"Failed to read action log: {log_path}, error={e}")
             return position
+    
+    @staticmethod
+    def _actions_after(log_path: str, skip: int, end: int) -> List[Dict[str, Any]]:
+        """Agent actions in the first `end` bytes of log_path, after the first `skip` (events don't count)."""
+        with open(log_path, 'rb') as f:
+            data = f.read(end)
+        actions = []
+        for line in data.splitlines():
+            try:
+                d = json.loads(line)
+            except ValueError:
+                continue
+            if "event_type" in d:
+                continue
+            if skip > 0:
+                skip -= 1
+                continue
+            actions.append(d)
+        return actions
+    
+    @classmethod
+    def reattach_running_simulations(cls):
+        """
+        Take over simulations that outlived the previous backend (it died, e.g. a logout's SIGHUP, while the
+        simulation ran on in its own session): rebuild run_state.json from the action logs, resume graph memory
+        updates where the previous backend stopped, and monitor the process again. A simulation whose process is
+        gone is closed as completed (all platforms logged simulation_end) or failed.
+        """
+        if IS_WINDOWS or not os.path.isdir(cls.RUN_STATE_DIR):
+            return
+        for simulation_id in sorted(os.listdir(cls.RUN_STATE_DIR)):
+            old = cls._load_run_state(simulation_id)
+            if (not old or simulation_id in cls._processes or old.runner_status not in
+                    (RunnerStatus.STARTING, RunnerStatus.RUNNING, RunnerStatus.PAUSED)):
+                continue
+            sim_dir = os.path.join(cls.RUN_STATE_DIR, simulation_id)
+            config_path = os.path.join(sim_dir, "simulation_config.json")
+            alive = bool(old.process_pid) and _is_simulation_process(old.process_pid, config_path)
+            
+            # Replay the logs into a fresh state: the saved one stopped when the previous backend did
+            state = SimulationRunState(
+                simulation_id=simulation_id,
+                runner_status=RunnerStatus.PAUSED if old.runner_status == RunnerStatus.PAUSED else RunnerStatus.RUNNING,
+                total_rounds=old.total_rounds,
+                total_simulation_hours=old.total_simulation_hours,
+                twitter_running=old.twitter_running,
+                reddit_running=old.reddit_running,
+                started_at=old.started_at,
+                process_pid=old.process_pid,
+                graph_memory_update=old.graph_memory_update,
+                graph_id=old.graph_id,
+            )
+            cls._graph_memory_enabled.pop(simulation_id, None)  # replay must not send anything to the graph
+            positions = {}
+            for platform in ("twitter", "reddit"):
+                log = os.path.join(sim_dir, platform, "actions.jsonl")
+                positions[platform] = cls._read_action_log(log, 0, state, platform) if os.path.exists(log) else 0
+            
+            if not alive:
+                if state.runner_status != RunnerStatus.COMPLETED:
+                    state.runner_status = RunnerStatus.FAILED
+                    state.error = "Simulation process ended while no backend was running (exit status unknown)"
+                state.twitter_running = False
+                state.reddit_running = False
+                state.completed_at = state.completed_at or datetime.now().isoformat()
+                cls._save_run_state(state)
+                logger.warning(f"Simulation {simulation_id} ended while the backend was down: {state.runner_status.value}")
+                continue
+            
+            # Graph memory: the previous backend queued the first <platform>_actions_count actions; send the rest
+            if old.graph_memory_update and old.graph_id:
+                try:
+                    ZepGraphMemoryManager.create_updater(simulation_id, old.graph_id)
+                    cls._graph_memory_enabled[simulation_id] = True
+                    updater = ZepGraphMemoryManager.get_updater(simulation_id)
+                    for platform, done in (("twitter", old.twitter_actions_count), ("reddit", old.reddit_actions_count)):
+                        log = os.path.join(sim_dir, platform, "actions.jsonl")
+                        if positions[platform]:
+                            for action_data in cls._actions_after(log, done, positions[platform]):
+                                updater.add_activity_from_dict(action_data, platform)
+                except Exception as e:
+                    logger.error(f"Failed to resume graph memory updates: {simulation_id}, error={e}")
+                    cls._graph_memory_enabled[simulation_id] = False
+            
+            cls._processes[simulation_id] = _AdoptedProcess(old.process_pid)
+            cls._save_run_state(state)
+            monitor_thread = threading.Thread(
+                target=cls._monitor_simulation,
+                args=(simulation_id, positions["twitter"], positions["reddit"]),
+                daemon=True,
+            )
+            monitor_thread.start()
+            cls._monitor_threads[simulation_id] = monitor_thread
+            logger.info(f"Reattached to running simulation {simulation_id} (pid={old.process_pid}, "
+                        f"round {state.current_round}/{state.total_rounds})")
     
     @classmethod
     def _check_all_platforms_completed(cls, state: SimulationRunState) -> bool:
@@ -1215,6 +1377,10 @@ class SimulationRunner:
         processes = list(cls._processes.items())
         
         for simulation_id, process in processes:
+            if isinstance(process, _AdoptedProcess):
+                # Outlived a backend once already: leave it running for the next backend to reattach
+                logger.info(f"Leaving adopted simulation running: {simulation_id}, pid={process.pid}")
+                continue
             try:
                 if process.poll() is None:  # Process is still running
                     logger.info(f"Terminating simulation process: {simulation_id}, pid={process.pid}")

@@ -22,6 +22,11 @@ from app import create_app
 from app.config import Config
 
 
+def debug_mode_parent() -> bool:
+    """The debug reloader's watcher process (it only restarts the child that serves requests)."""
+    return Config.DEBUG and os.environ.get('WERKZEUG_RUN_MAIN') != 'true'
+
+
 def main():
     """Main function"""
     # Validate configuration
@@ -35,6 +40,12 @@ def main():
     
     # Create application
     app = create_app()
+    
+    # Take over simulations that outlived the previous backend. Here, not in create_app: only the process that
+    # serves requests may adopt them (create_app also runs in tests and tools); with the debug reloader, its child.
+    if not debug_mode_parent():
+        from app.services.simulation_runner import SimulationRunner
+        SimulationRunner.reattach_running_simulations()
     
     # Get runtime configuration
     host = os.environ.get('FLASK_HOST', '0.0.0.0')
