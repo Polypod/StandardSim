@@ -126,7 +126,7 @@ On the Spark, StandardSim is not started by hand: systemd user units in the `spa
 - **After a code change:** `systemctl --user restart standardsim-backend` (running simulations keep going); the UI
   is rebuilt the next time it starts (`systemctl --user stop standardsim-frontend` to force that).
 - `bun run dev` is for development only: stop the units first (`systemctl --user stop standardsim-ui.socket
-  standardsim-frontend standardsim-backend`); its simulations end with it, and so does the terminal.
+  standardsim-frontend standardsim-backend`); its simulations end with it (closing the terminal too).
 
 ## Configuration
 
