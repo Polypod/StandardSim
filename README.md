@@ -108,6 +108,26 @@ Frontend `http://localhost:3000`, API `http://localhost:5001`. Docker alternativ
 
 `.env.local`, when present, is loaded **instead of** `.env`.
 
+### On the DGX Spark (supervised, on demand)
+
+On the Spark, StandardSim is not started by hand: systemd user units in the `spark-stack` repo
+(`systemd/user/standardsim-*`, installed by `scripts/standardsim-install.sh`) start it when needed.
+
+- **UI:** https://sim.tensho.io (tailnet only, Authentik login). Pages: `/process/<projectId>`,
+  `/simulation/<simulationId>`, `/simulation/<simulationId>/start` (live progress), `/report/<reportId>`.
+- **On demand:** only a socket listens. The first visit starts the UI and the backend (a few seconds); the UI stops
+  after 15 minutes without a visitor, the backend once the UI is gone and no simulation runs.
+- **Simulations** run in their own systemd scope (`standardsim-sim-<id>-<start>`, `SIMULATION_SYSTEMD_SCOPE=true`),
+  which keeps the backend up until the simulation finishes or is stopped. Logging out, closing the browser or
+  restarting the backend does not affect them; a restarted backend reattaches (progress rebuilt from the action logs,
+  graph memory updates resumed). A reboot ends a running simulation (marked failed afterwards).
+- **Stop a simulation:** Stop in the UI, or `systemctl --user stop standardsim-sim-<id>-<start>.scope`.
+- **Status and logs:** `systemctl --user list-units 'standardsim-*'`, `journalctl --user -u standardsim-backend -f`.
+- **After a code change:** `systemctl --user restart standardsim-backend` (running simulations keep going); the UI
+  is rebuilt the next time it starts (`systemctl --user stop standardsim-frontend` to force that).
+- `bun run dev` is for development only: stop the units first (`systemctl --user stop standardsim-ui.socket
+  standardsim-frontend standardsim-backend`); its simulations end with it, and so does the terminal.
+
 ## Configuration
 
 All settings are environment variables (`.env`); `.env.example` lists every one with its default.

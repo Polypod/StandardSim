@@ -38,6 +38,16 @@ IS_WINDOWS = sys.platform == 'win32'
 SIMULATION_SYSTEMD_SCOPE = os.environ.get('SIMULATION_SYSTEMD_SCOPE', 'false').lower() == 'true'
 
 
+def _own_systemd_unit() -> Optional[str]:
+    """The systemd unit this backend runs in (last part of its cgroup), e.g. standardsim-backend.service."""
+    try:
+        with open('/proc/self/cgroup', encoding='utf-8') as f:
+            unit = f.read().strip().rsplit('/', 1)[-1]
+    except OSError:
+        return None
+    return unit if unit.endswith('.service') else None
+
+
 def _pid_alive(pid: int) -> bool:
     """True while pid exists and is not a zombie."""
     try:
@@ -499,8 +509,14 @@ class SimulationRunner:
             
             if SIMULATION_SYSTEMD_SCOPE:
                 # systemd-run --scope execs the command in place: same pid and process group, own cgroup
-                cmd = ["systemd-run", "--user", "--scope", "--quiet", "--collect",
-                       f"--unit=standardsim-sim-{simulation_id}-{int(time.time())}"] + cmd
+                scope = ["systemd-run", "--user", "--scope", "--quiet", "--collect",
+                         f"--unit=standardsim-sim-{simulation_id}-{int(time.time())}"]
+                backend_unit = _own_systemd_unit()
+                if backend_unit:
+                    # The scope wants the backend: an on-demand backend (StopWhenUnneeded) runs as long as any
+                    # simulation does, even when nobody uses the UI
+                    scope += [f"--property=Wants={backend_unit}", f"--property=After={backend_unit}"]
+                cmd = scope + cmd
             
             # Create main log file to avoid process blocking due to full stdout/stderr pipe buffers
             main_log_path = os.path.join(sim_dir, "simulation.log")
