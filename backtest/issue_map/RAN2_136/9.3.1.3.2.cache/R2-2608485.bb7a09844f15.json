@@ -1,0 +1,199 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sharing resources with two-step RA makes collision probability depend on RA load from all RRC states",
+   "quote": "sharing the resources between CB-PUSCH and two-step RA makes the collision probability of CB-PUSCH depend on the RA load of the UEs in all RRC states, which is hard to control with the CB-PUSCH configuration alone"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Integrating into existing frameworks requires supporting two modes in parallel adding specification complexity",
+   "quote": "Integrating CB-PUSCH into either framework means that the framework has to support two modes in parallel, which adds specification complexity and changes the existing procedures."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Two-step RA PUSCH occasion depends on preamble while CB-PUSCH is preamble-free since UE already has valid TA",
+   "quote": "In two-step RA, the PUSCH occasion, the DMRS and the power control depend on the preamble, while CB-PUSCH is preamble-free since the UE already has a valid TA."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CG resource is dedicated so key CB-PUSCH functions are missing",
+   "quote": "A CG resource is dedicated to one UE, so the resource and DMRS selection, the UE identification and the contention resolution are missing."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate framework allows CB-PUSCH procedure designed for its own purpose without changing existing procedures",
+   "quote": "With a separate CB-PUSCH framework, the CB-PUSCH procedure is designed for its own purpose, i.e., shared access by RRC_CONNECTED UEs, without changing the existing CG and two-step RA procedures."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple configurations reduce delay-critical collision probability from 18.1% to 6.4% at same total resources",
+   "quote": "the collision probability of the delay-critical BSR drops from 18.1% to 6.4%, at the cost of a slightly higher collision probability for the other traffic."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Priority-specific backoff only acts at reattempts after the delay-critical BSR has already lost one attempt",
+   "quote": "a priority-specific backoff only acts at the reattempts, i.e., after the delay-critical BSR has already lost one attempt"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate pools set collision probability by mapped LCH load only unlike single pool",
+   "quote": "Set by the load of the mapped LCH(s) only"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restriction wastes grant resources as padding when indicated LCHs have less data than the grant",
+   "quote": "Using the additional field as a restriction leaves the remaining part of the grant as padding whenever the indicated LCH(s) have less data than the grant"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization achieves network intention without wasting remaining grant resources",
+   "quote": "the prioritization achieves the same network intention without the resource waste"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed token bucket splits large bursts over several grants behind other LCHs failing burst latency",
+   "quote": "a PBR/BSD set for the average rate splits a large burst over several grants behind the other LCHs, and the burst latency is not met."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Priority adaptation alone does not solve mismatch because amount served in first LCP round is limited by Bj",
+   "quote": "The priority adaptation (e.g., based on the remaining time) changes the order in which the LCHs are served, but not the amount served in the first round of LCP, which is limited by Bj."
+  }
+ ],
+ "reported": []
+}

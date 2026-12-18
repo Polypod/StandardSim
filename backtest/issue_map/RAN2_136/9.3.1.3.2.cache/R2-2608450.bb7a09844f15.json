@@ -1,0 +1,93 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without LCP enhancement, early-reported UL grants are wasted on already-available data, defeating the latency benefit of early reporting",
+   "quote": "the benefit of early reporting should not be lost merely because other data is already present in the AS buffer when LCP is performed for the UL grant."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritizing expected future data with tighter latency preserves end-to-end latency benefits of advance scheduling",
+   "quote": "giving higher priority to the expected future data when determining the use of the UL resource can help preserve the latency benefit of early reporting"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Prediction-based arrival time may be inaccurate, risking UL resource waste if no fallback exists",
+   "quote": "Since the arrival time of future data may be based on prediction, the expected data may not always become available in time for the corresponding UL transmission opportunity."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-packet remaining PDB is not currently maintained at UE MAC, requiring new mechanisms to derive latency urgency",
+   "quote": "the latency urgency information assumed above is not necessarily available at the UE in current NR, since the UE-side MAC does not maintain a per-packet remaining packet delay budget."
+  }
+ ],
+ "reported": []
+}

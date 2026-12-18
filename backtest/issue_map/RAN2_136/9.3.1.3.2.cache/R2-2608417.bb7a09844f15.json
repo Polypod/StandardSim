@@ -1,0 +1,153 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic activation/deactivation allows the network to manage collision probability under varying traffic loads",
+   "quote": "the network requires a mechanism to dynamically control access"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL grant addressed to C-RNTI matching BSR volume provides implicit positive acknowledgment without extra signaling",
+   "quote": "we think the positive network response should be a DCI (PDCCH) that is addressed to UE's C-RNTI and includes an UL grant matching the volume of the data reported in the BSR"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Relying solely on timer expiry for failure detection introduces unnecessary latency when the network can already detect the collision",
+   "quote": "relying solely on timer expiry introduces unnecessary latency: the timer must be configured conservatively to accommodate normal aNB processing and PDCCH scheduling delays, meaning colliding UEs must wait for the full timer duration before they can reattempt or fall back to SR/RACH"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit failure indication via common RNTI enables UEs to stop the timer early and immediately initiate failure handling, reducing tail latency",
+   "quote": "the involved UEs can detect the collision well before the timer expires. This allows the colliding UEs to stop the timer early and immediately initiate failure handling (e.g., reattempting CB-PUSCH after backoff or falling back to legacy SR/RACH), significantly reducing the tail latency of BSR reporting"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to legacy SR/RACH after max retransmissions ensures service continuity during high-collision events",
+   "quote": "to ensure service continuity during high-collision events (collisions that would lead to unsuccessful contention resolutions), a fallback procedure is essential"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Control-plane latency from IDLE/INACTIVE to CONNECTED is very large (median 60-180ms, 99th percentile up to 2s)",
+   "quote": "The delay to bring-up UE from RRC_IDLE to begin sending user plane traffic can be really large."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A significant fraction of uplink data arrivals occur while UE is not in CONNECTED state",
+   "quote": "It is quite common that new application burst arrives while UE is not in CONNECTED state, an average UE transitions from IDLE/INACTIVE to CONNECTED ~260 times per day."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Under stationary conditions it is feasible to skip msg1/msg2 and use CB-PUSCH directly, reducing user plane latency",
+   "quote": "if UE is stationary (i.e. RSRP didn't fluctuate significantly) and is connecting to the same cell it was last connected to, it should technically be feasible to skip msg1 and msg2"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH should carry both RRC setup/resume and BSR to reduce scheduling delay after transitioning to CONNECTED",
+   "quote": "we should consider CB-PUSCH to carry BSR along with RRC setup or resume request"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Fitting both RRC setup request and BSR may exceed current CB-PUSCH size limits, requiring larger resources",
+   "quote": "It may not be possible to fit both RRC setup request and BSR in legacy msg3 or as per current agreements on CB-PUSCH size."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,213 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "against"
+  },
+  {
+   "item": "O8",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "against"
+  },
+  {
+   "item": "O9",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Tying CB-PUSCH to PRACH occasions bounds its latency by the PRACH configuration period, making it no better than SR.",
+   "quote": "The CB-PUSCH latency is bounded by the PRACH configuration period, i.e., it may be no better than that of SR."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Increasing RO density to meet CB-PUSCH latency targets causes stranded PRACH resources, false alarms, and increased detector/CSS load even though those preambles are unused.",
+   "quote": "Achieving the targeted CB-PUSCH latency requires increasing RO density, with the associated costs (stranded, over-dimensioned PRACH resources, PRACH false alarms, preamble detector load, and RAR/MsgB CSS load) increasing with density, even though the preambles in those ROs are not used by CB-PUSCH."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Without the preamble, MsgA resource mapping must be redefined in both RAN1 and RAN2, creating substantial standardization effort.",
+   "quote": "In practice, the MsgA resource mapping would need to be redefined in RAN1 and RAN2."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sharing PUSCH resources between CB-PUSCH and random access creates ambiguity between CB-PUSCH and undetected-preamble MsgA transmissions.",
+   "quote": "Sharing PUSCH resources between CB-PUSCH and random access may result in ambiguity between a CB-PUSCH transmission and a MsgA transmission for which the associated preamble was not detected."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Muting the preamble removes SSB indication, forcing the gNB to use multiple receive beams or recreate an RO-like structure.",
+   "quote": "Muting the preamble removes the SSB indication. On common MsgA resources, the aNB does not know which receive beam to apply for a preamble-less PUSCH and has to receive with multiple beams, or the CB-PUSCH occasions have to be associated with SSBs."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A common fallback response adds signaling overhead without reducing latency compared to simple re-attempts.",
+   "quote": "A common fallback response for CB-PUSCH may introduce additional signaling overhead without providing any corresponding latency benefit compared to CB-PUSCH re-attempts."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Carrying CB-PUSCH responses in Type1-PDCCH CSS at traffic rate loads the common search space and increases blind-decoding burden on connected UEs.",
+   "quote": "Carrying CB-PUSCH responses under a common RNTI in the Type1-PDCCH CSS, as a shared 2-step response would, would load the CSS at traffic rate and add CSS monitoring for connected UEs."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH can reuse the existing C-RNTI-addressed PDCCH mechanism already defined for connected UEs in 2-step RA.",
+   "quote": "In NR 2-step RA, a connected UE that includes a C-RNTI MAC CE is answered by a C-RNTI-addressed PDCCH, not through the Type1-PDCCH CSS."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Independent CB-PUSCH configuration allows dimensioning according to latency targets and traffic activity without impacting PRACH performance.",
+   "quote": "an independent CB-PUSCH time-domain configuration allows the network to dimension CB-PUSCH occasions according to the targeted latency, the number of configured UEs, and the expected traffic activity, without negatively impacting PRACH receiver performance, over-provisioning PRACH resources or being constrained by the RACH occasion structure."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Differentiated backoff per service type enables latency-sensitive data to avoid delays while opportunistic traffic uses longer backoff.",
+   "quote": "latency-sensitive data may use no or a shorter backoff, while more opportunistic traffic may use a longer backoff."
+  }
+ ],
+ "reported": []
+}

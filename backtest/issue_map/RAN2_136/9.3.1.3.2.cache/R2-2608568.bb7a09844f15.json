@@ -1,0 +1,198 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fundamental differences from both 2-step RA and CG require separate design for resource selection, UE identification, retransmission, failure detection, and collision control.",
+   "quote": "Based on the above differences, it cannot be ensured whether the CB PUSCH can be simply defined by extending RACH or CG framework."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A separate framework provides a clearer specification structure while still allowing reuse of individual mechanisms.",
+   "quote": "it would be simpler to define the CB PUSCH mechanism as a separated framework, which provides a clearer specification structure"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "No PRACH preamble is transmitted in CB-PUSCH so MsgB-RNTI derivation from PRACH occasion does not apply, requiring separate UE identification design.",
+   "quote": "the UE derives the MsgB-RNTI from the selected PRACH occasion. Such derivation is not directly applicable to CB-PUSCH because no PRACH occasion is selected."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without fallback after repeated failures, continued use of CB-PUSCH may fail to provide bounded latency due to persistent channel quality issues or collisions.",
+   "quote": "continued use of CB-PUSCH may no longer provide bounded latency"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Association with LCH/LCG enables per-service CB-PUSCH parameter configuration and controls the number of contending transmissions to reduce collision probability.",
+   "quote": "By allowing the UE to use a CB-PUSCH configuration only when a BSR is triggered for an associated LCH/LCG, the network can restrict CB-PUSCH usage to selected traffic and thereby control the number of transmissions contending for the same CB-PUSCH resources and the resulting collision probability."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different configurations mapped to different LCHs implicitly indicate which LCH/LCG triggered the BSR without needing an explicit priority field.",
+   "quote": "this mapping can also support the priority indication proposed in [2] without requiring an additional explicit priority field"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "LCH restriction avoids additional steps in the LCP procedure and keeps UE processing simple within tight MAC PDU generation timelines.",
+   "quote": "if the finer granularity UL grant is modelled as a LCH restriction, it would not cause any additional UE complexity on LCP procedure"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCH restriction enables flexible HARQ operation tailored to specific LCH traffic characteristics (e.g., AM vs UM).",
+   "quote": "if the UL grant is allocated for LCH(s) with ARQ retransmission (e.g., AM RLC), the network may allocate less number of retransmission uplink grant and trigger fast ARQ retransmission, while the network may rely more on HARQ retransmission for UM traffic"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCH restriction complements LCP priority adaptation rather than overlapping with it, avoiding duplicated functionality.",
+   "quote": "using the additional DCI indication for LCH restriction would provide a complementary function: the indication determines the LCH(s) eligible for the UL grant, while LCP priority adaptation can be used to determine the relative priority among the eligible LCH(s)"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Prioritization requires additional LCP steps including two-round allocation and further discussion on PBR handling, increasing design complexity.",
+   "quote": "when the additional indication for finer granularity UL grant is considered for LCH prioritization, additional step is needed to allocate the remaining for UL resource allocation for other LCH(s) and further discussion is needed whether/how to consider the PBR for each logical channel"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Prioritization overlaps with already-studied LCP priority adaptation, unnecessarily increasing design complexity.",
+   "quote": "Defining multiple mechanisms for the same purpose would unnecessarily increase the design complexity and should be avoided in the 6G design."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Resource waste occurs if the UL grant size exceeds data buffered for indicated LCHs, though this may not be significant since the network generally sizes grants based on BSR reports.",
+   "quote": "the UL resource waste is inevitable if the size of allocated UL grant is larger than the amount of data buffered for indicate LCHs"
+  }
+ ]
+}

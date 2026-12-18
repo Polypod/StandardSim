@@ -1,0 +1,171 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both restriction and prioritization address valid use cases: restriction for static QoS attributes, prioritization for dynamic delay/buffer status",
+   "quote": "Both restriction and prioritization are justified by valid use cases."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The two modes can co-exist rather than being mutually exclusive through a unified signaling mechanism",
+   "quote": "It is also possible to design a signaling mechanism that supports both at the same time, so that they can co-exist rather than being mutually exclusive."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation of PBR/BSD and priority helps maintain QoS when application context changes dynamically",
+   "quote": "When the state or context of an application changes (e.g. switching from background to foreground, source bit rate changes), it may need to apply a different priority or PBR/BSD to ensure the QoS targets are maintained."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation allows backlogged LCHs to secure more scheduling opportunities to clear backlog during congestion",
+   "quote": "When there is temporary congestion and some LCHs are backlogged, it is preferrable to allow those LCHs to dynamically adjust their priorities and/or PBR/BSD so that they can secure more scheduling opportunities to clear the backlog."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH needs denser occasions than RACH for low latency, which conflicts with RACH's sparse configuration for efficiency",
+   "quote": "Mixing CB-PUSCH with two-step RACH hence means that the transmission occasions have to be configured based on CB-PUSCH's need, consequentially harming the scalability and efficiency of PRACH."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sharing with RACH makes collision control difficult because RACH load is bursty, unpredictable, and shared across RRC states",
+   "quote": "It would be difficult to control the collision probability of CB-PUSCH dynamically or in a resource-efficient way if its configuration is shared with two-step RACH."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Coupling CB-PUSCH with RACH restricts UE capability definitions and constrains independent evolution of each feature",
+   "quote": "A coupled design would make one feature a prerequisite for the other and tis restricts how UE capabilities can be defined."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Quantized buffer size has limited value if range is large, as gNB may conservatively schedule based on lower end requiring subsequent full BSR",
+   "quote": "If the indicated range is large, the aNB may conservatively schedule based on the lower end of the range and rely on a subsequent full BSR to determine the actual buffer size."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-bit SR payload indicating priority or trigger avoids hard partitioning of PUCCH resources among different SR types",
+   "quote": "If multi-bit SR can carry a small amount of information identifying the priority or trigger of the request, it can provide a more efficient way for different types of scheduling request without excessive resource partitioning."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to other UL channels is needed after persistent failures to ensure service continuity",
+   "quote": "fallback to other type of UL channels needs to be studied to ensure service continuity after persistent failures over CB-PUSCH."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,199 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "All building blocks for CB-PUSCH already exist in the 2-step RA framework, avoiding new specification work",
+   "quote": "Every building block that CB-PUSCH configuration (i.e. payload carrying SR/B-DSR, data and UE ID, DMRS configuration, beam association, HARQ/retransmission, contention resolution, backoff and failure handling) already exists in the 2-step RA (MsgA/MsgB) framework."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Integrating into RACH ensures CB-PUSCH is not artificially restricted to just BSR and can carry any available data",
+   "quote": "CB-PUSCH is not (artificially) restricted to just BSR (RACH procedure allows transmission of any available data in the payload part of MSG3)"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ support comes automatically without artificial restrictions",
+   "quote": "HARQ support is automatically allowed (no need to have artificial restriction that HARQ is not applicable to the payload part of CB-PUSCH)"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The unified framework can be easily extended to other RRC states including IDLE/INACTIVE",
+   "quote": "The framework can be easily extended to other RRC states"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No need to define complex new backoff and contention resolution procedures from scratch",
+   "quote": "No need to define new backoff, contention resolution procedures which are fairly complex and would need lots of discussion if not reusing RACH framework"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate pools for CB-PUSCH and 2-step RA double the overhead of contention-based UL resources across SSBs/beams",
+   "quote": "This causes significant overhead, which doubles if CB-PUSCH and 2-step RA use separate pools."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate CB-PUSCH resources on all SSBs cause additional reconfiguration overhead when beams change",
+   "quote": "If the CB resources are not available on all SSBs, then there will be reconfiguration each time the beam changes and results in additional overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Defining overlapping features for a given issue should be avoided per 6G design principles",
+   "quote": "For 6G, it has been agreed that the design should not define overlapping features for a given issue."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RA-based contention transmission is already an established direction supported in Rel-19 IoT-NTN for both TN and NTN",
+   "quote": "Contention-based UL within the RA procedure is already supported in Rel-19 IoT-NTN (CB-EDT for Msg3), so RA-based contention transmission is an established direction for both TN and NTN"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Existing triggers for RACH can be reused unchanged for contention-based SR/BSR",
+   "quote": "SR already falls back to RA in NR, so the triggers for contention-based SR/BSR transmission already exist and can be reused unchanged."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The only functional difference between CB-PUSCH and 2-step RA is the preamble which is redundant with valid TA",
+   "quote": "The only functional difference between CB-PUSCH and 2-step RA is the MsgA preamble, which is needed mainly for TA estimation and is redundant when the UE already has a valid TA"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without PDU set integrity handling, partially transmitted sets arrive incomplete or late wasting resources",
+   "quote": "once part of a PDU set or burst has been sent, the rest gets no special handling in LCP. It can be delayed by other LCHs, so the set or burst arrives incomplete or late, and the resources already spent on it may be wasted."
+  }
+ ],
+ "reported": []
+}

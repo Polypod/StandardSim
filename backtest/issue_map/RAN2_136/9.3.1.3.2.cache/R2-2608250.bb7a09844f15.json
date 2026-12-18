@@ -1,0 +1,134 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Transmitting data directly when CB-PUSCH can accommodate all pending data reduces UL latency compared to transmitting only a BSR.",
+   "quote": "For 6G, from the perspective of UL latency reduction, it is also reasonable to transmit the pending data directly if the CB-PUSCH can accommodate it entirely, rather than transmitting a BSR."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CG framework lacks backoff mechanism required for CB-PUSCH and does not support fallback to SR/RA-SR.",
+   "quote": "It has been agreed that the backoff mechanism shall be supported for CB-PUSCH transmission, but there is no backoff mechanism for CG."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CG framework does not support fallback to SR/RA-SR which is suggested for CB-PUSCH.",
+   "quote": "CB-PUSCH fallback to SR/RA-SR is suggested, CG also does not support this fallback mechanism."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "2-step RA resources are configured via SIB providing limited flexibility needed for collision control and service differentiation.",
+   "quote": "The 2-step RA resources are configured via SIB, which results in limited flexibility."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Preamble transmission is unnecessary for CB-PUSCH since UE is already UL-synchronized in connected mode.",
+   "quote": "Preamble transmission for CB-PUSCH is unnecessary."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "When UE is UL out-of-sync it must perform RA first during which BSR can be sent, making CB-PUSCH redundant in that scenario.",
+   "quote": "if the UE has UL data to be transmitted and it is UL out-of-sync, it shall trigger RA to obtain UL synchronization first. During the UL synchronization procedure, BSR can be transmitted and CB-PUSCH transmission is not needed."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "LCH restriction (Option 1) avoids higher specification and UE implementation complexity compared to LCH prioritization.",
+   "quote": "Option 2 introduces higher complexity for the LCP procedure compared with Option 1."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "LCH prioritization requires specifying when non-indicated LCHs can use remaining resources and whether PBR applies, increasing both spec and UE complexity.",
+   "quote": "when the UE executes the LCP procedure, it needs to specify: 1) When the resources can be assigned to the LCHs not indicated in the DCI"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Resource waste is not a major concern with restriction since allocated resources are typically fully utilized by intended LCHs.",
+   "quote": "The allocated resource can typically be fully utilized by the intended LCHs, so resource waste is not a major concern."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy token-bucket based LCP avoids LCH starvation and works well, so it should be inherited for 6G with dynamic adaptation added.",
+   "quote": "The legacy 5G token-bucket based LCP procedure can avoid the LCH starvation and it works well in the legacy system, hence, it can be inherited from 5G to 6G."
+  }
+ ]
+}

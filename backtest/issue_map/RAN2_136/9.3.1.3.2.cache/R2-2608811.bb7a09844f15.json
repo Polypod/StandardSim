@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Priority indication achieves wanted rate splits closely over all UE scheduled rates",
+   "quote": "The solution using priority indication achieves the wanted rate splits closely over all UE scheduled rates."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restriction wastes resources when indicated flow cannot fill the grant, turning leftover into padding bits",
+   "quote": "in the case of a restriction mechanism those resources can't be used by the best effort flow and instead they are turned into padding bits, i.e. wasted resources"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restriction has huge risk of wasting network resources due to mismatch between network buffer estimation and actual UE buffer occupancies",
+   "quote": "Thus, a restriction mechanism comes with a huge risk of wasting network resources."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization allows remaining resources to be used by other flows, only causing deviation from target which can be corrected",
+   "quote": "With a prioritization mechanism this would only lead to an increase in the rate of flows, i.e. a deviation from the wanted target rate splits, which could be resolved by adjusting future grants."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NR LCP lacks flexibility for different target rate splits requiring dynamic adaptation beyond static configuration",
+   "quote": "The NR LCP does not provide the flexibility to achieve different target rate splits."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Collision rate must be kept low and restricting CB-PUSCH to BSR only is needed to ensure gains",
+   "quote": "By design the collision rate of the CB-PUSCH must be kept low and there should be strong evidence of gains if any content other than BSR is allowed to utilize the CB-PUSCH."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Allowing other content increases collision risk without proven gain justification",
+   "quote": "further use cases must first be analysed thoroughly in terms of gains vs cost"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Implicit acknowledgment via UL grant avoids additional signaling overhead",
+   "quote": "the gNB provides an ordinary UL grant to the resolved UE which serves to signal to UE that its CB transmission is successful without any additional signalling overhead"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Random DMRS selection and random occasion selection provide additional dimensions for handling collisions",
+   "quote": "Randomized DMRS and random selection of an occasion among multiple CB allocations provide additional dimensions in handling and alleviating collisions."
+  }
+ ],
+ "reported": []
+}

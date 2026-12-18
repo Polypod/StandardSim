@@ -1,0 +1,95 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing 2-step RACH already provides contention-based PUSCH resources, backoff mechanism, and timer-based failure detection that can be reused for CB-PUSCH.",
+   "quote": "the backoff mechanism and timer based failure detection are already supported by 2-step RACH procedure"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Leveraging the existing 2-step RACH framework avoids designing a separate CB-PUSCH framework from scratch.",
+   "quote": "The 2-step RACH framework in 5G can be used as a baseline to support CB-PUSCH transmissions."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Limiting CB-PUSCH to BSR only wastes resource efficiency; Msg3 transmission should also be included.",
+   "quote": "To further improve the resource efficiency, we think the purpose of the CB-PUSCH should not be limited only to BSR transmission, at least the Msg3 transmission can be included."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamically changing CB-PUSCH usage based on load helps control collision probability and improves success rate.",
+   "quote": "one way to control collision probability for CB-PUSCH can be dynamic change of the usage of the CB-PUSCH resources"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-beam dynamic adaptation is useful when load is uneven across beams.",
+   "quote": "The dynamic change can also be per beam if the load is uneven between beams."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Priority increase alone (as in NR Rel-19) may not significantly reduce latency for delay-critical traffic because such traffic typically already has high priority.",
+   "quote": "the increased priority may not have a significantly help in reducing latency"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment of PBR and BSD parameters is needed alongside priority to genuinely improve delay performance.",
+   "quote": "the other parameter such a PRB and BSD may be need to dynamic adjust to improve the delay"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN2 can proceed with discussing dynamic LCP changes for the no-QoS-profile-change case without waiting for SA2 coordination.",
+   "quote": "for the no QoS profile change, RAN2 can discuss first"
+  }
+ ],
+ "reported": []
+}

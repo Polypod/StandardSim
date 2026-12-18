@@ -1,0 +1,77 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Grant granularity, reporting granularity, and restriction vs prioritization must be considered jointly for coherent design",
+   "quote": "Buffer-status reporting granularity, UL grant granularity, and whether the grant-associated indication is used for restriction or prioritization should be considered jointly."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "LCH-specific grants require finer-granularity buffer-status reporting and substantial standardization effort",
+   "quote": "avoid introducing finer-granularity buffer-status reporting and substantial standardization effort"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-UE grant preserves greater UE-side LCP flexibility compared to per-LCG or per-LCH grants",
+   "quote": "Option 1 is preferred because it retains greater flexibility for UE-side LCP by providing a UL grant per UE rather than per LCG."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Keeping LCG-level reporting with per-UE grant mainly requires limited enhancements to mapping restrictions",
+   "quote": "mainly requires enhancements to the mapping restrictions applicable to the dynamic grant"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current grant granularity discussion is driven only by limitations of existing 5G NR LCP and may become unnecessary if a new LCP design is adopted",
+   "quote": "the current discussion on UL grant granularity is relevant only under the assumption that the 5G NR LCP framework is adopted as the baseline design for 6G. However, this has not yet been agreed."
+  }
+ ],
+ "reported": []
+}

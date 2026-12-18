@@ -1,0 +1,118 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH for data transmission improves resource efficiency and reduces latency when collision is low, as proven in LTE",
+   "quote": "In LTE, the CB-PUSCH for data transmission has been studied and proven to improve the resource efficiency and reduce the data transmission latency when the collision ratio is low."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH for data transmission suffers from high collision probability at higher load",
+   "quote": "The higher collision probability, the higher UL latency."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Using C-RNTI-addressed UL grant as implicit feedback for BSR case is consistent with existing NR 2-step RACH behavior",
+   "quote": "the arrival of UL grant addressed to the C-RNTI of the UE can be considered to close this request-response loop, which is also consistent with the NR behaviour"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For data case, explicit or implicit NW feedback (CRID in payload or ACK in DCI) enables successful reception determination",
+   "quote": "an NW response indicating whether the data has been successfully received is expected and this can be achieved in an explicit or implicit manner"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Differentiated backoff per priority allows latency-critical traffic shorter backoff while spreading delay-tolerant traffic over longer window",
+   "quote": "a shorter backoff value can be assigned to the traffic with more stringent latency requirements while the delay-tolerant traffic is spread over a longer window, so that the collision probability is controlled without penalizing the latency-critical traffic"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ retransmission gain cannot be obtained on shared resources where occasions are randomly selected and soft combining is impossible",
+   "quote": "it should be treated as a HARQ new transmission since the HARQ retransmission gain cannot be obtained for transmission on shared resources where the transmission occasion is randomly selected by the UE and the receiver is unable to perform soft combining"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to RACH/SR after repeated failures ensures UL access efficiency and system performance",
+   "quote": "the UE should stop the CB-PUSCH procedure in a timely manner and fallback to other resources to ensure UL access efficiency and system performance"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single failure does not imply CB-PUSCH resources are unavailable, so re-attempt has high chance of succeeding",
+   "quote": "A single failure does not imply that the CB-PUSCH resources are unavailable, by (re-)selecting a CB-PUSCH resource in a subsequent occasion, the UE still has a high chance of succeeding"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LCH restriction can lead to resource waste when the grant cannot be fully utilized due to insufficient target UL data.",
+   "quote": "if the information is for LCH restriction, there could be possible resource waste in a case where indicated UL grant is restricted to accommodate target UL data and cannot be fully utilized if there's no enough target UL data for all UL grant"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization provides further flexibility and ensures high utilization of each dynamic grant by allowing remaining resources to serve non-target data.",
+   "quote": "To provide further flexibility and to ensure high utilization for each dynamic grant, a prioritization rule would be considered beneficial so that the service-specific dynamic grant can be used to accommodate non-target UL data if there are remaining resources."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adjusting LCH priority alone may not be sufficient to mitigate starvation caused by burst traffic if token-bucket parameters remain static.",
+   "quote": "If token-bucket parameters cannot be dynamically adjusted, adjusting LCH priority alone may not be sufficient to mitigate starvation caused by burst traffic for various data types considered in 6G."
+  }
+ ],
+ "reported": []
+}

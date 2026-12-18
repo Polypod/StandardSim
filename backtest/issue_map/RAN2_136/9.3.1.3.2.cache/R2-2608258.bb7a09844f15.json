@@ -1,0 +1,172 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Periodic UL grants allow triggered BSR to be sent in the earliest available grant so the network learns buffer size and can allocate appropriately-sized grants quickly.",
+   "quote": "Triggered BSR can be quickly transmitted in the earliest available UL grant based on this configuration. The advantage is that network can know the buffer size and provide the UL grant of appropriate size quickly."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic SR/RACH-based BSR delivery introduces too much latency for latency-sensitive applications.",
+   "quote": "Both these procedures are not efficient for latency sensitive applications."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Configured grants for data transmission waste radio resources when data volume or timing is variable.",
+   "quote": "For applications generating variable amount of data and/or generating data at irregular intervals, configured grants are not efficient (e.g. leads to wastage of radio resources)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A new CB-BSR framework requires specification of many aspects (resource configuration, SSB mapping, power control, UE identity, backoff, acknowledgment) that already exist in RACH.",
+   "quote": "Contention-based periodic uplink resources for BSR requires a procedure and discussion on several aspects such as, how to configure PUSCH resources, how to map them to SSBs, power control for initial transmission and retransmission, UE identity to be used, backoff mechanism in case of collision, acknowledgment for transmission etc."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing 2-step RACH avoids defining a new mechanism/framework since contention-based BSR is already supported via RACH.",
+   "quote": "simple enhancements can be considered, e.g., omission of preamble, to 2-step RACH to support contention-based BSR instead of defining a new mechanism/framework"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Bounding reattempts and falling back to SR/RACH ensures eventual resource delivery even after repeated CB-PUSCH failures.",
+   "quote": "If the UE still fails after the maximum number of attempts, the UE falls back to the legacy procedure to request UL resources"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restriction mode prevents URLLC data from suffering degraded latency due to eMBB HARQ timelines when multiplexed into an oversized grant.",
+   "quote": "the URLLC data would be transmitted over longer PUSCH duration and, in case of decoding failure, would be retransmitted following the eMBB HARQ timeline, such that its latency could become worse than waiting for a grant dedicated to URLLC with a short duration and a robust MCS."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization mode converts over-provisioning margin into useful transmission for other LCHs, reducing unnecessary padding and signalling.",
+   "quote": "Prioritization therefore converts the unavoidable over-provisioning margin into useful transmission and reduces the number of grants and the associated signalling for the other traffic"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Supporting both restriction and prioritization modes does not add significant UE complexity because each maps to straightforward LCP logic.",
+   "quote": "Supporting both modes does not add significant UE complexity."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Prioritization alone cannot guarantee that a grant is consumed only by target traffic, which is needed in certain scenarios.",
+   "quote": "Restriction is needed when the network wants to guarantee that a grant is consumed only by the target traffic."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restriction alone wastes resources as padding when target traffic is smaller than the grant, even though other LCHs have data.",
+   "quote": "With restriction only, the remaining resources would be filled with padding even though other LCHs have data."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Group-common response avoids excessive DL control signaling overhead when multiple UEs transmit CB-PUSCH simultaneously",
+   "quote": "providing separate UE-specific network responses may introduce additional downlink control signaling overhead, potentially reducing the resource-efficiency benefits of CB-PUSCH"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UE-specific identification is not always available because payload decoding may fail even when DMRS is detected",
+   "quote": "the network may detect the transmitted DMRS without successfully decoding the payload and identifying the transmitting UE"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Relying solely on UE-specific feedback does not efficiently address all CB-PUSCH transmission outcomes",
+   "quote": "a network feedback mechanism relying solely on UE-specific identification may not efficiently address all CB-PUSCH transmission outcomes"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Efficient group-common feedback enables earlier failure detection reducing unnecessary latency before re-attempt",
+   "quote": "an efficient feedback mechanism may enable earlier determination of an unsuccessful transmission, potentially reducing unnecessary waiting time before a subsequent CB-PUSCH attempt"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without clarified interaction between group-common feedback and timer-based failure detection, unnecessary latency and repeated contention may occur",
+   "quote": "The interaction between group-common network feedback, response timer, and contention-resolution failure handling requires further clarification to avoid unnecessary latency and repeated contention."
+  }
+ ],
+ "reported": []
+}

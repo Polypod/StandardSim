@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, analytical tone, building systematic comparisons of complexity and design effort across alternatives before drawing conclusions; relies heavily on enumerating concrete specification impacts and operational consequences to justify prioritization recommendations. Frames positions as trade-off analyses rather than absolute demands, explicitly acknowledging where reuse or partial integration is worthwhile while still recommending against full convergence. Willing to concede on secondary details—such as specific configuration mechanisms or fallback procedures—when the primary structural argument about framework separation holds, but resists any position that would collapse distinct design spaces without sufficient justification."
+  }
+ ]
+}

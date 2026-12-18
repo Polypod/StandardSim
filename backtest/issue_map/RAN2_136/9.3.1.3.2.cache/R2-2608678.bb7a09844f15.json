@@ -1,0 +1,55 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed PBR/BSD cannot accommodate dynamic bursty traffic demands, leading to increased scheduling latency or inefficient resource utilization",
+   "quote": "When a large amount of data needs to be transmitted within a short time, the configured PBR/BSD may no longer be suitable for the current traffic demand, which may result in increased UL scheduling latency."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Configuring large static PBR/BSD for peak demand wastes resources and harms other LCHs",
+   "quote": "configuring large PBR/BSD values to accommodate peak traffic demand may lead to inefficient resource utilization and affect other LCHs"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Bj maintenance rule must be studied when PBR/BSD change adaptively to ensure consistency between accumulated bucket value and updated configuration",
+   "quote": "If PBR or BSD is reduced while Bj has already accumulated to a relatively large value, keeping the existing Bj may still allow a large amount of data to be served in the first round of LCP."
+  }
+ ],
+ "reported": []
+}

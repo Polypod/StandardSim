@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate pools per LCH allow isolating traffic classes and controlling collision probability for delay-critical services",
+   "quote": "This provides a practical means to isolate traffic classes, control the collision probability for delay-critical services (for which BSR transmission opportunities on CB-PUSCH may be configured more frequently), and avoid unnecessarily reserving the same level of resources for all traffic."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Mapping CB-PUSCH configs to LCHs is consistent with existing SR framework in 5G, making it straightforward",
+   "quote": "Applying the same configuration principle to CB-PUSCH is therefore a straightforward extension to support diverse 6G services while keeping configuration and resource allocation under network control."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Immediate re-attempts without backoff lead to repeated collisions; unlimited re-attempts increase load and latency",
+   "quote": "When contention resolution fails, immediate CB-PUSCH re-attempts may lead to repeated collisions, while unlimited re-attempts may increase the offered load and BSR latency."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff distributes re-attempts over time reducing repeated collisions",
+   "quote": "By distributing re-attempts over time, backoff may reduce the probability of repeated collisions."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A stopping condition prevents endless CB-PUSCH re-attempts",
+   "quote": "For fallback, a stopping condition is needed to prevent endless CB-PUSCH re-attempts."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing data in remaining TBS avoids unnecessary padding",
+   "quote": "In other words, to avoid unnecessary padding, the UE should be allowed to use the remaining bits of the CB-PUSCH TBS to transmit data."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ retransmission is needed for data transmissions to benefit from combining and avoid MAC-layer data loss",
+   "quote": "For data transmissions, however, HARQ retransmission may be required to benefit from HARQ combining and avoid data loss at the MAC layer."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization allows remaining UL grant resources to serve other LCHs instead of wasting them as padding",
+   "quote": "if the DCI field is used for LCH prioritization, the UE should prioritize the DCI indicated LCH(s) during the LCP procedure for that UL grant (e.g., by serving those LCH(s) first), while other LCH(s) can use any remaining resources instead of adding padding bits."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restriction wastes UL grant resources by filling remaining capacity with padding even when other LCHs have data",
+   "quote": "Any resources remaining after accommodating data from the DCI indicated LCH(s) would therefore be filled with padding bits, even if other LCHs still have data to transmit. Such LCH restriction would waste UL grant resources."
+  }
+ ],
+ "reported": []
+}

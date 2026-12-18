@@ -1,0 +1,140 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Leveraging the existing 2-step RACH framework avoids designing a new mechanism from scratch and provides a practical basis for contention-based BSR.",
+   "quote": "the Rel-16 2-step RACH procedure already exists as a framework for faster access and could be leveraged to carry control information, such as buffer/uplink data status, to the aNodeB without requiring the UE to go through the legacy multi-step SR/BSR procedure."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Relatively small enhancements to the existing 2-step RACH are sufficient rather than building a separate CB-PUSCH framework.",
+   "quote": "we consider that relatively small enhancements to the existing 5G NR 2-step RACH procedure could provide a practical basis for a contention-based BSR transmission procedure for 6G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The unified RA approach aligns with the RAN2#133bis agreement on a unified 6G random access procedure.",
+   "quote": "In view of the agreements reached at RAN2#133bis to define a unified 6G random access procedure supporting both 4-step and 2-step random access, it is further proposed that contention-based PUSCH based on the 2-step RACH procedure is further studied and specified as part of this unified Random Access procedure framework."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Continuing CB-PUSCH retransmissions after failure risks repeated collisions and further increases scheduling latency, defeating the purpose of CB-PUSCH.",
+   "quote": "If the UE nevertheless continues to use CB-PUSCH resources to retransmit the BSR, it risks another failure, which would further increase the scheduling latency."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Falling back to legacy SR/BSR after CB-PUSCH failure avoids compounding delays from continued failed attempts.",
+   "quote": "This would run counter to the very motivation for transmitting the BSR via CB-PUSCH."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The prioritization approach requires additional multiplexing/LCP steps that increase UE complexity significantly.",
+   "quote": "Some additional multiplexing /LCP step would be required which increases the UE complexity."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The restriction approach has lower UE complexity because it only extends LCH selection before invoking the legacy LCP procedure.",
+   "quote": "The LCH selection step is basically only extended to also consider the LCH restriction information - signaled within the UL DCI - in addition to the RRC configured LCH restrictions, before invoking the legacy LCP procedure"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCP is time-critical and the restriction approach avoids adding significant processing delay between DCI reception and UL transmission.",
+   "quote": "Since LCP procedure is a very time critical procedure for the UE, e.g. time between receiving/processing UL DCI and corresponding UL transmission can be very short, we prefer an approach which doesn't increase the UE complexity significantly."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation of LCP parameters like PBR improves resource utilization efficiency and user experience under dynamic traffic conditions.",
+   "quote": "adapting LCP-related parameters based on predefined conditions — as also discussed in the RAN2 email discussion on L2 dynamic adaptation — would help to increase resource utilization efficiency and, ultimately, the perceived user experience."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static PBR cannot adapt to variable burst sizes within a QoS flow, leading to inefficient token allocation and unnecessary delay.",
+   "quote": "static PBR and BSD values may lead to inefficient token allocation, excessive queue buildup, or unnecessary transmission delay."
+  }
+ ]
+}

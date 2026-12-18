@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured but firm tone, grounding its position in detailed specification-impact analysis—enumerating the concrete procedural changes and complexity costs that integration would entail—and systematically listing each burden before drawing conclusions. It relies heavily on structural reasoning about existing framework interactions rather than simulation results, and when it proposes down-prioritization of alternatives it does so with explicit rationale tied to specification effort. It yields only when an alternative clearly avoids the complexity burdens it has catalogued, and it is willing to repeat the same evidence across multiple contributions until the working group acknowledges the trade-offs."
+  }
+ ]
+}

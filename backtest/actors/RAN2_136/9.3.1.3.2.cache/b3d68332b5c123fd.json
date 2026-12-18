@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues methodically by building a structured case from protocol-level observations and simulation evidence, then lays out framework design options with explicit trade-off analysis (complexity, reusability, specification burden) before recommending a preferred path; tone is measured and analytical, framing conclusions as logical consequences of the enumerated constraints rather than assertions. Will adjust its preferred option if another approach convincingly reduces overall specification complexity without sacrificing key functionality."
+  }
+ ]
+}

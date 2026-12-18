@@ -1,0 +1,211 @@
+{
+ "links": [
+  {
+   "item": "O1-1",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5-1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5-2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-bit SR with prediction reduces latency by ~3ms further compared to without prediction at 50% CDF",
+   "quote": "comparing with Scheme 2, Scheme 3 with predication can further reduce 3ms latency at 50%."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-bit SR encoding buffer status avoids separate BSR step and reduces scheduling delay by ~2ms",
+   "quote": "approximately 2ms latency reduction can be observed for the Scheme 2 (2-bit SR without prediction) at 50% CDF compared to the 1-bit SR (Scheme 1)"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Focusing CB-PUSCH on BSR only maintains clear scope and simplifies evaluation",
+   "quote": "To maintain a clear scope, enable a meaningful comparison with complementary schemes such as multi-bit SR, and simplify performance modelling and evaluation, the study of contention-based PUSCH should focus on BSR transmission only."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Allowing data in CB-PUSCH complicates the framework and comparison with other schemes",
+   "quote": "contention-based PUSCH resource cannot be used for data transmission if the CB-PUSCH resource does not transmit BSR"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Modelling CB-PUSCH as shared CG provides straightforward framework for evaluation",
+   "quote": "This approach provides a straightforward modelling framework for evaluating contention-based BSR transmission, including the potential for resource contention and collisions when multiple UEs attempt to use the same resources."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate priority pools do not guarantee sufficient capacity during emergencies when many UEs contend simultaneously",
+   "quote": "Configuring separate CB-BSR resource pools for different service priorities does not guarantee sufficient access capacity during exceptional events in which a large number of UEs simultaneously initiate emergency or mission-critical communications."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Resource partitioning introduces additional configuration overhead and reduces flexibility",
+   "quote": "reserving or partitioning CB-BSR resources for different service priorities introduces additional configuration and resource-management considerations."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing emergency mechanisms are sufficient without CB-BSR priority differentiation",
+   "quote": "The existing mechanisms for handling emergency calls, including the use of an appropriate establishment cause value in the RRC Connection Setup procedure, Allocation and Retention Priority (ARP) for the bearer, and dedicated resources for user-plane traffic, are sufficient to provide the necessary means for prioritizing emergency calls."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-bit SR scales well under higher UE loads unlike CB-BSR which suffers from collisions",
+   "quote": "Multi-bit SR demonstrates good scalability as the number of multiplexed UEs increases, maintaining its performance under higher UE loads."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In TDD with same UL overhead, multi-bit SR achieves significantly lower latency than CB-PUSCH",
+   "quote": "In the TDD scenario, with the same aggregated UL resource overhead, multi-bit SR shows significant latency reduction than CB-PUSCH.."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "LCH restriction is sufficient given network already sizes grant based on BSR/DSR information",
+   "quote": "The network is expected to allocate an appropriately sized UL grant based on the BSR/DSR; therefore, an LCH restriction is sufficient to control which LCH(s) can be served by the UL grant during LCP."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation of token-bucket parameters complements priority adaptation for flexible resource allocation",
+   "quote": "Dynamically adapting token-bucket parameters, such as PBR, in addition to priority could provide the network with greater flexibility to control the allocation of uplink resources among logical channels according to changing service requirements and traffic conditions."
+  }
+ ],
+ "reported": []
+}

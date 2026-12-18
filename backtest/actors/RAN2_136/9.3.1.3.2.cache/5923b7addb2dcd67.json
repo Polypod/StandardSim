@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, balanced tone grounded in specification-effort analysis and deployment realism; carefully weighs the cost of integrating new functionality into existing frameworks against the benefit of reuse, and is willing to acknowledge complementary relationships between approaches when evidence supports coexistence. Yields on secondary points (e.g., which use cases to prioritize normatively) when the core complexity argument holds firm."
+  },
+  {
+   "how": "Builds arguments through structured enumeration of design trade-offs and procedural impacts, often listing concrete consequences of each alternative to justify down-prioritization of certain integration paths; relies heavily on assessing specification burden and operational complexity rather than simulation alone. Tends to reinforce the senior delegate's framing with additional detail on framework boundaries and configuration implications, conceding on minor signaling or fallback details when the broader structural argument is accepted."
+  }
+ ]
+}

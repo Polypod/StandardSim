@@ -1,0 +1,130 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restriction wastes resources when indicated LCHs lack data to fill the grant",
+   "quote": "if the indicated LCHs do not have enough data to fill the grant, the remaining resources are not used for any data"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restriction prevents newly arrived delay-critical data from being sent in the current grant",
+   "quote": "new data of another LCH, including delay-critical data, can arrive before the UE receives the grant, and the UE cannot send such data in this grant"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization avoids wasting remaining UL resources by allowing other LCHs to use them",
+   "quote": "if the resources that remain after the indicated LCH(s) are served are allocated by this legacy procedure, no new rule is needed for them, and the resources are not left unused"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Prioritization keeps UE behavior unchanged for non-indicated LCHs, reducing complexity",
+   "quote": "This also keeps the UE behavior for the LCHs that are not indicated the same as in NR, which is in line with the agreement to keep UE complexity in mind"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization serves latency-critical data first so it is not delayed by other data",
+   "quote": "the data that may become the bottleneck for the latency of the service is not delayed by other data"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The benefit of the DCI field over existing additionalPriority mechanism is unclear",
+   "quote": "it is not clear what the additional DCI field adds compared with additionalPriority"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PBR/BSD adaptation gives UE a tool to change sharing among LCHs that priority adaptation alone cannot provide",
+   "quote": "priority adaptation alone cannot increase the share of a lower priority LCH without changing its order relative to the other LCHs, and PBR/BSD adaptation gives the UE a different tool for this purpose"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE knows upcoming application data and can match LCP sharing accordingly",
+   "quote": "the UE can match this sharing to the actual data by adapting PBR and BSD"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR is UE-specific and separate from shared CB-PUSCH resources, so it works even under congestion",
+   "quote": "the SR resource is configured for each UE as a UE specific PUCCH parameter [5], and it is separate from the CB-PUSCH resources shared by many UEs"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR requires lower SNR than PUSCH and can reach the gNB even when CB-PUSCH would fail",
+   "quote": "SR on PUCCH requires a lower SNR than PUSCH, which means that SR can reach the aNB even in a radio condition in which a CB-PUSCH transmission may fail"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Long periodicity for fallback SR keeps PUCCH overhead small",
+   "quote": "the aNB can configure it with a long periodicity, which keeps the PUCCH resources for SR small"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Backoff at low loads (the intended CB-PUSCH operating point) increases the 95th percentile of delay, undermining the latency-reduction goal.",
+   "quote": "Using backoff in CB-PUSCH (BSR) at low loads increases the 95-th percentile of delay."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selecting two resources instead of one significantly reduces collision probability and improves delay at the intended low-load operating point.",
+   "quote": "The probability of collision when few UEs (2, 3, 4,…) access simultaneously a relatively large CB-PUSCH resource pool (e.g. 16 collision domains) can be reduced if each UE selects two resources instead of one."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two-resource selection makes a favourable trade-off by improving delay at the operating point while high loads are not a suitable operating point anyway.",
+   "quote": "Arguably, the selection of two resources makes a favourable trade-off: it improves delay on the CB-PUSCH operating point, even if that theoretically could cost extra delay at higher loads (but that is not an operating point)."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation between one- and two-resource modes allows the network to switch strategies as load changes.",
+   "quote": "Study adaptation of CB-PUSCH operation between two modes: selecting one resource or selecting two resources"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "It is more efficient to ensure initial BSRs succeed on first try rather than relying on failure handling and backoff.",
+   "quote": "it would be even more efficient to make sure the transmission of initial BSRs succeed at first try, instead of relying of failure handling and backoff."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy LCP with only priority adaptation cannot handle diverse 6G traffic characteristics beyond delay-critical data.",
+   "quote": "this enhancement is a solution to fix the limitations of the LCP procedure only for delay-critical data and does not solve the more general problem."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Intra-LCH scheduling based on application-aware metadata enables sub-LCH granularity scheduling decisions.",
+   "quote": "data packets with the same LCH priority level can be scheduled irrespective of their order of arrival in the LCH, based on finer granular information provided by their associated metadata."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Metadata-driven scheduling keeps multi-modal service SDUs grouped and prevents synchronization loss.",
+   "quote": "the intra-LCH scheduler is able to schedule all the SDUs belonging to the multi-modal service directly in the first round of the proposed LCP procedure to ensure that the data packets remain grouped and do not lose synchronization"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The enhanced LCP inherently solves head-of-line blocking in uplink transmissions.",
+   "quote": "an additional benefit of the intra-LCH scheduler is to inherently solve the issue of head-of-line (HOL) blocking in uplink transmissions."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy LCP may send other data instead of the intended TCP/QUIC ACK when given a small UL grant.",
+   "quote": "If the aNB provides an UL DG to the UE with a few UL resources, the UE runs LCP and it may end up sending another data instead of the intended small UL TCP ACK."
+  }
+ ]
+}

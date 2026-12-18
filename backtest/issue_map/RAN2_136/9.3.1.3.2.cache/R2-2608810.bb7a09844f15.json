@@ -1,0 +1,167 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O8",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O9",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O10",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O11",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Integrating into two-step RA requires extensive changes including occasion timing and removing preamble dependency",
+   "quote": "Integrating CB-PUSCH into the two-step RA framework requires extensive changes to the existing procedure (e.g., CB-PUSCH occasion timing configuration, removal of preamble dependency etc.)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Supporting both preamble-free and preamble-based operation in same framework adds specification complexity",
+   "quote": "It adds specification complexity to support both preamble-free operation and preamble-based within the same framework."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sharing resources with 2-step RA jeopardises independent collision control for CB-PUSCH",
+   "quote": "Sharing resources between CB-PUSCH and two-step RA affects the ability to independently control CB-PUSCH collision probability, while separate resource configuration reduces the benefit of reusing the two-step RA framework."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Integrating into CG requires large extensions for contention-based access alongside non-contention-based access",
+   "quote": "Down-prioritize the option of integrating CB-PUSCH function into the CG framework as it requires large extensions to support contention-based access while keeping non contention-based access in the same framework."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sharing CG allocation alone is insufficient for contention-based access",
+   "quote": "It is insufficient to define contention-based access via only sharing the same CG allocation among multiple UEs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CG framework must simultaneously support dedicated and contention-based modes adding design and operational complexity",
+   "quote": "The update CG framework would need to support both existing dedicated CG operation and contention-based CB-PUSCH operation, resulting additional design and operational complexity."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sharing CG resources complicates collision control while separate resources negate reuse benefit",
+   "quote": "Sharing CG and CB-PUSCH resources may complicate collision control, while separate resources limit the benefit of reusing the CG framework."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A separate framework avoids changes to existing CG or two-step RA procedures while still reusing applicable elements",
+   "quote": "A separate CB-PUSCH framework can instead reuse the design principles of some applicable CG and two-step RA functions while avoiding changes to the existing CG or two-step RA procedures."
+  }
+ ],
+ "reported": []
+}

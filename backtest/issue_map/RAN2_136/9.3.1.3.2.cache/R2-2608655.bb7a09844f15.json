@@ -1,0 +1,111 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Integrating CB-PUSCH into existing frameworks leads to considerable complexity in specifications and procedures",
+   "quote": "If CB-PUSCH is integrated into either framework, the framework would need to concurrently support both legacy operations (i.e., dedicated CG or preamble-based RA) and the new contention-based operation. This leads to considerable complexity in specifications and procedures."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CG framework does not support contention resolution and would require substantial enhancements",
+   "quote": "It does not support contention resolution. Its adaptation would require enhancements for contention-based resource/DMRS selection, UE identification, and reattempt/retransmission procedures."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Removing preamble dependencies from 2-step RA introduces additional specification complexity",
+   "quote": "Preamble-free operation implies removal of preamble-related dependencies, which introduces additional specification complexity."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Repeated reattempts without fallback are harmful for latency-sensitive services as they violate strict QoS requirements",
+   "quote": "such behaviour is harmful for latency-sensitive services. For these services, prolonged waiting for subsequent CB-PUSCH transmission opportunities would violate their strict QoS requirements."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to SR/RACH after configured reattempt limit enables timely UL resource acquisition for delay-critical services",
+   "quote": "the network may configure a lower limit to enable fast fallback. Once the UE reaches the configured maximum number of reattempts, the UE shall fall back to the SR procedure or trigger the RACH procedure, to enable timely and reliable acquisition of uplink resources."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Semi-static LCP parameters fail to flexibly adapt to dynamically varying QoS service requirements",
+   "quote": "key LCP parameters including Prioritized Bit Rate (PBR) and Bucket Size Duration (BSD) are semi-statically configured in NR, which fails to flexibly adapt to dynamically varying QoS service requirements."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic LCP parameter adjustment enables real-time resource balancing across multiple logical channels for multimodal hybrid services",
+   "quote": "This enables real-time resource balancing across multiple logical channels and accommodates the concurrent service requirements of 6G multimodal hybrid services."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC-CE preserves precious physical control-channel resources compared to DCI-based solutions",
+   "quote": "MAC‑CE is multiplexed onto data channels and can effectively preserve the precious physical control‑channel resources."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "DCI-based solutions add load to PDCCH, increase payload size and introduce coverage risks",
+   "quote": "DCI‑based solutions would add load to the already heavily‑utilised PDCCH resources, increase payload size and introduce potential coverage risks."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC-CE provides good transparency and standardized fault-tolerance properties",
+   "quote": "as a Layer‑2 signalling mechanism, MAC‑CE provides good transparency and standardized fault‑tolerance properties."
+  }
+ ],
+ "reported": []
+}

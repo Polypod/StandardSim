@@ -1,0 +1,63 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed PBR and other LCP parameters cannot adapt to the varying QoS requirements of data currently in the buffer, limiting scheduling efficiency.",
+   "quote": "other LCP parameters, e.g. PBR, are fixed which is not able to adaptive to the requirements of the data currently in the buffer."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Semi-static SR/LCP configuration is insufficient when a single LCH carries flows with heterogeneous latency requirements (voice, gaming, mobile-AI).",
+   "quote": "a single fixed SR periodicity cannot efficiently serve both latency-tolerant and latency-critical flows on the same LCH"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptation at QoS flow granularity allows better handling of heterogeneous latency requirements multiplexed on the same LCH.",
+   "quote": "how such adaptation can be applied at a granularity such as LCH or QoS flow"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR parameters should adapt based on UE buffer occupancy and QoS of pending data for more efficient resource request signaling.",
+   "quote": "the SR parameters should be made adaptive to the QoS of buffered data, especially when a single LCH carries flows with heterogeneous latency requirements"
+  }
+ ],
+ "reported": []
+}

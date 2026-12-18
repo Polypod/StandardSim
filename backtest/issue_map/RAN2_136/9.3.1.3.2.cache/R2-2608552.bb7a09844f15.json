@@ -1,0 +1,114 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "HARQ for CB-PUSCH introduces significant PHY complexity and RAN1 impact, making 6G specification unnecessarily complicated.",
+   "quote": "applying HARQ to CB-PUSCH can result in a lot of complications. In particular, many of the complexity issues are related to PHY operations and can introduce significant impacts to RAN1."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For BSR/MAC CE use cases, generating fresh MAC CEs with updated information is more beneficial than retransmitting potentially outdated HARQ data.",
+   "quote": "it is more beneficial for the UE to generate new MAC CEs (with more updated information) when it intends to transmit the transport block again, rather than using the potentially outdated information stored in a HARQ process."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Keeping 6G specification simple for implementation favors not applying HARQ to CB-PUSCH.",
+   "quote": "To ensure 6G specification is simple enough for implementation, we believe it is better not to consider HARQ for CB-PUSCH."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting CB-PUSCH by default to certain LCHs reduces collision probability by limiting how many UEs attempt access.",
+   "quote": "the probability of having too many UEs trying to access CB-PUSCH resource can be reduced, as a UE may only use such resource when data associated to specific traffic flows become available."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing conditionally eligible LCHs (based on SR attempts or urgency) provides a backup mechanism and accommodates delay-critical packets.",
+   "quote": "when a packet buffered in a LCH becomes urgent or considered delay-critical, the transmission triggered by a LCH may be allowed to use CB-PUSCH resource, even if this LCH was by default configured as ineligible to use CB-PUSCH resource."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing the existing LCG framework avoids the need for separate RRC configuration for LCH identification in DCI.",
+   "quote": "With this approach, there is no need to have separate configuration related to LCH identification in the DCI, while the network still has the flexibility to group LCHs with similar requirements together."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG-based indication aligns with existing BSR/DSR reporting granularity, enabling the scheduler to allocate appropriately sized grants.",
+   "quote": "this is also more aligned with 5G NR BSR/DSR reporting granularity based on LCG, and hence the scheduler can allocate the grant with appropriate size, based on BSR/DSR from the UE."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When the network explicitly indicates an LCH in the scheduling DCI, negative Bj should be ignored because the network's indication implies serving that LCH takes priority over fairness.",
+   "quote": "if the network knows a LCH has been transmitting a large amount of data while still indicate its intention to serve this particular LCH on a grant, it implies serving this LCH is more important than fairness from the network perspective."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Using remaining resources for non-indicated LCHs does not impact air interface operation, so specification effort is unnecessary.",
+   "quote": "whether the UE uses the remaining resource for other LCH does not really impact network operation and the air interface, as the network needs to decode this UL MAC PDU in any case."
+  }
+ ]
+}

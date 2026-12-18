@@ -1,0 +1,190 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dedicated CG is not spectrally efficient for aperiodic eMBB traffic because resources are periodically reserved per UE.",
+   "quote": "it is not spectrally efficient to use such a mechanism to serve aperiodic eMBB traffic, as resources need to be periodically reserved for specific UEs on the off chance that it may be used."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Operators rarely deploy dedicated CG in NR due to low resource efficiency.",
+   "quote": "\"Dedicated\" CG is seldom deployed in NR due to low resource efficiency."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A shared contention-based pool avoids SR delay while keeping per-UE cost low through sharing.",
+   "quote": "By sharing the resources among different users, the base station can schedule always-available resources to tackle SR availability delays while keeping the cost per user down as shown in Table 2."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Skipping the SR procedure significantly reduces UL latency by enabling immediate BSR on data arrival.",
+   "quote": "Skip SR (Scheduling Request) procedure can significantly reduce the UL latency."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Contention level must be actively managed below a threshold to keep CB-PUSCH latency acceptable as UE count grows.",
+   "quote": "As UE number increases under the same size of contention-based resource pool, the average delay increases due to BSR reattempt."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to RACH after excessive BSR attempts provides robustness for worst-case failure scenarios.",
+   "quote": "Any mechanism design needs to very robust, a mechanism for worst case should be considered as well."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy SR introduces significant latency and is therefore undesirable as a fallback path.",
+   "quote": "we don't expect UE fallback to legacy SR procedure, because SR introduce significant latency"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static LCP configuration cannot simultaneously meet QoE targets and avoid starvation across varying data rates.",
+   "quote": "The static NR LCP configuration cannot simultaneously meet per-flow QoE targets and avoid starvation across different UL data rates that occur in a channel-variant condition."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A flexible framework with dynamic override avoids the need to continuously re-tune static L2 parameters.",
+   "quote": "This flexible framework reaches both QoE targets (from user point of view) and starvation avoidance (from base station point of view) without the need to re-tune static LCP parameters (e.g., dynamic PBR adaptation)."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multi-LCH indication forces the UE to reconcile multiple directives within a single real-time grant constraint, increasing complexity.",
+   "quote": "A multi-LCH indication requires the UE to reconcile several per-LCH directives within a single real-time grant constraint which increase UE complexity."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single-LCH override bounds additional DCI signalling to only one LCH identifier per grant.",
+   "quote": "Restricting the indication to at most one LCH also bounds the additional DCI signalling, i.e., only a single LCH identifier (rather than a list or a bitmap of LCHs) needs to be carried per grant."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RACH-like backoff indication introduces additional signaling overhead because CB-BSR does not necessarily involve a DL response per transmission",
+   "quote": "Unlike RACH, CB-BSR does not necessarily involve a DL response corresponding to each CB-PUSCH transmission. Therefore, a RACH-like backoff indication may introduce additional signaling overhead."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A common backoff parameter cannot adequately reflect different QoS requirements of traffic triggering CB-BSR",
+   "quote": "a common backoff parameter may not adequately reflect the different QoS requirements of the traffic triggering CB-BSR"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RRC-configured per-LCH backoff enables traffic-aware backoff with reduced signaling overhead",
+   "quote": "RRC-configured backoff parameters mapped to logical channels or logical channel priorities may be more suitable for supporting traffic-aware backoff control with reduced signaling overhead"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff can be pre-configured via RRC without requiring an additional DL indication for each failed transmission",
+   "quote": "the backoff parameters can be configured in advance through RRC signaling without requiring an additional DL indication for each failed CB-PUSCH transmission"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-indicated backoff provides flexibility for dynamic adjustment based on current load conditions",
+   "quote": "This approach allows the network to dynamically adjust the backoff parameter according to the current contention or load conditions."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate resource sets reduce contention between high-priority and low-priority traffic",
+   "quote": "separating CB-PUSCH resources for different traffic priorities can reduce contention between high-priority and low-priority traffic"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "More frequent resources for high-priority traffic reduce waiting time and potentially lower collision probability",
+   "quote": "configuring more frequent or additional CB-PUSCH resources for high-priority traffic can reduce the waiting time for a CB-PUSCH transmission opportunity and potentially lower the collision probability"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network can control resource allocation per traffic class to improve utilization while supporting differentiated latency",
+   "quote": "the network can control the amount of CB-PUSCH resources allocated to different traffic classes according to their QoS requirements, thereby improving resource utilization while supporting differentiated latency requirements"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Shared resources cause high-priority traffic to experience collisions from low-priority traffic, increasing BSR reporting delay",
+   "quote": "high-priority traffic may experience collisions caused by low-priority traffic. Such collisions may result in additional CB-PUSCH transmission attempts and increase the delay in reporting buffer status for high-priority traffic."
+  }
+ ],
+ "reported": []
+}

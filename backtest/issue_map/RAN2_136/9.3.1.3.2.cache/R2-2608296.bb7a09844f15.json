@@ -1,0 +1,229 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common pool achieves lower collision probability and higher spectral efficiency than partitioned pools.",
+   "quote": "Common pool leads to lower collision probability / higher resource efficiency."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Partitioned pools waste capacity because unused resources in one pool cannot be reused by another, increasing aggregate collision probability for the same total load.",
+   "quote": "With partitioned pools, unused resources in one pool cannot be reused by traffic associated to a different pool, which leads to wasted capacity."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate pools allow isolating traffic so that a surge in one does not impact another, enabling per-pool collision rate targets and better latency control.",
+   "quote": "The advantage of partitioned pools is to isolate the traffic, such that a surge in one pool does not impact the other pool."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Within a common pool, traffic-characteristics-based parameter variation (e.g., different backoff) enables reattempt prioritization and NW scheduling flexibility.",
+   "quote": "Within the same pool, traffic characteristics-based configuration allows e.g. reattempts prioritization and NW scheduling flexibility."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple complementary methods are needed: dynamic adaptation maintains consistent collision probability with varying load while access scaling provides an additional lever within fixed resources.",
+   "quote": "both methods should be supported. Adjusting the CB-PUSCH resources allows to maintain consistent collision probability/latency with varying traffic load."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prohibiting CB-PUSCH after DL transmission enables pre-scheduling, avoiding unnecessary contention-based transmissions.",
+   "quote": "The NW may prohibit the use of CB-PUSCH to instead use pre-scheduling (e.g. after a DL transmission)."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Enhanced BSR cancellation reduces useless CB-PUSCH load when data is already discarded (e.g., expired packet budget in XR).",
+   "quote": "BSR cancellation can be enhanced to avoid useless CB-PUSCH transmissions."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Random occasion selection avoids high load imbalance among TOs caused by TDD aperiodic configurations where the first UL occasion after a gap bears disproportionate load.",
+   "quote": "Random time domain occasion selection can avoid high load imbalance among the CB-PUSCH TOs due to aperiodic configurations such as in TDD."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Bj step adaptation with burst size significantly improves high priority LCH latency compared to low priority LCH under bursty AI traffic.",
+   "quote": "With Bj step adaptation with burst size, high priority LCH's performance can be significantly improved compared with low priority LCH."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The current NR token bucket algorithm with fixed PBR may take too long to refill the bucket for large bursts, resulting in unacceptable transmission delays.",
+   "quote": "The current token bucket algorithm mandates a fixed token rate (PBR), which means it may take a long time to infill(refill) the bucket when the bucket becomes empty."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Token bucket model is a well-known and proven approach for solving starvation of low priority LCHs.",
+   "quote": "As token bucket model is a well-known and proved model, 6G is suggest to use token bucket model as a starting point"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For UL timing unaligned case there is no difference between CB-PUSCH and 2-step RA, so CB-PUSCH can simply reuse the 2-step RA procedure.",
+   "quote": "there would be no difference between CB-PUSCH and 2-step RA procedure. So, CB-PUSCH can be implemented via 2-step RA in this case."
+  }
+ ],
+ "reported": []
+}

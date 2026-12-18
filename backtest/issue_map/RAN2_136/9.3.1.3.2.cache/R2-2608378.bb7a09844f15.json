@@ -1,0 +1,145 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Msg3 requires a preceding Msg1/Msg2 exchange that adds latency CB-PUSCH aims to remove",
+   "quote": "Msg3 requires a preceding Msg1/Msg2 exchange, which is exactly the latency CB-PUSCH aims to remove."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Tying CB-PUSCH to PRACH occasions wastes PRACH resources and prevents dense network-dimensioned allocation",
+   "quote": "Reusing the MsgA PUSCH resource ties CB-PUSCH occasions to PRACH occasions, and dense CB-PUSCH occasions would then reserve PRACH resources that are not used."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate configuration enables the network to dimension CB-PUSCH per UE group and load",
+   "quote": "the network should be able to dimension the CB-PUSCH resource per UE group and per load."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Implicit acknowledgement via C-RNTI UL grant can wrongly cancel BSRs and flush HARQ buffers when the grant was for another purpose",
+   "quote": "Considering any such UL grant as an implicit acknowledgement may wrongly cancel triggered BSRs and flush the HARQ buffer."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Stopping CB-PUSCH use after repeated failures avoids continued collisions since failures are collision-driven not link-driven",
+   "quote": "It therefore seems reasonable that, when CB-PUSCH transmissions fail repeatedly, the UE stops using the CB-PUSCH configuration, e.g. until the network reconfigures or activates it."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RACH BI mechanism cannot be directly reused because collided UEs receive no response from which to decode a backoff indicator",
+   "quote": "For CB-PUSCH, a UE whose transmission collided receives no response, and there is no common PDSCH through which a BI can be delivered."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "More HARQ retransmissions simultaneously reduce latency and enhance reliability",
+   "quote": "increasing the maximum number of HARQ retransmissions is a viable approach to simultaneously reduce latency and enhance reliability."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Uniform extra HARQ retransmissions on mixed MAC PDUs waste resources by over-serving low-priority data",
+   "quote": "this strategy introduces severe resource inefficiency if applied uniformly to a multiplexed MAC PDU that contains both latency-sensitive/high-reliability data and low-priority/low-reliability data"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating URLLC and non-URLLC data into different MAC PDUs enables target-specific HARQ retransmission settings",
+   "quote": "This isolation allows target-specific HARQ retransmissions to be applied exclusively to the MAC PDU containing URLLC-type data, thereby meeting its stringent reliability and latency requirements."
+  }
+ ],
+ "reported": []
+}

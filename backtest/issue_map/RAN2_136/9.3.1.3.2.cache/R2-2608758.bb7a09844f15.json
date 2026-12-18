@@ -1,0 +1,163 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH in IDLE/INACTIVE reduces latency by skipping RACH and RRC procedures",
+   "quote": "This will allow UE to skip Random Access Procedure and RRC establishment/resume procedure, hence reduce the small data transmission latency."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH can simplify mobility resource reservation in target cell",
+   "quote": "if CB-PUSCH could be used, this issue could be solved easily."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single joint resource pool achieves better overall capacity than splitting into multiple pools",
+   "quote": "as an ALOHA channel, it is better for overall capacity if the NW configure one joint resource pool for all, rather than split it into multiple resource pools for difference use cases or different group of UEs"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Splitting resources into multiple pools adds complexity",
+   "quote": "rather than split it into multiple resource pools for difference use cases or different group of UEs"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Backoff with long delays contradicts short latency targets for sensitive services",
+   "quote": "multiple attempts with long backoff contradict to the short latency target. Backoff mechanism alone is not a good way forward for latency sensitive service."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic resource adaptation and offloading are needed beyond backoff to control collision",
+   "quote": "more CB-PUSCH could be temporarily added when the load is temporarily high, or network could offload the collided attempts to other initial scheduling request channel, e.g. SR or RACH."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network should actively fallback collided CB-BSR attempts to SR or RACH",
+   "quote": "network could actively offload/fallback CB-BSR to e.g., SR, RACH"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Bj handling must be specified when PBR/BSD parameters switch between LCP instances to ensure correct token bucket behavior",
+   "quote": "the elapsed time since the last Bj update may cover both the old and the new parameter sets."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH-group scheduling enables adaptive HARQ by allowing scheduler to estimate TB delay budget",
+   "quote": "scheduler could roughly guess the remaining time of the TB and determine if the delay budget of this TB runs out or not, so that HARQ retransmission could continue or should stop accordingly."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues methodically from simulation results and protocol-level analysis, building a structured case before proposing study items; frames positions as trade-off assessments between competing frameworks rather than absolute claims, and is willing to adjust its proposed prioritisation if another company demonstrates that integration complexity is manageable."
+  },
+  {
+   "how": "Relies heavily on enumerating concrete specification-level consequences of each option to make its case incrementally, using deployment-relevant complexity arguments rather than performance claims alone; tends to yield on secondary design details when the core structural concern is addressed but keeps repeating the complexity evidence until the main framework direction aligns with its assessment."
+  }
+ ]
+}

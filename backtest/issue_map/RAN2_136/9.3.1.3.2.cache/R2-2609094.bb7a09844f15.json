@@ -1,0 +1,215 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1a",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1a",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1a",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1a",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1a",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RACH configuration in SIB1 cannot be updated at the timescale needed to control collision probability",
+   "quote": "The RACH configuration is carried in SIB1 and cannot be updated at the timescale at which the load varies"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RACH resources are shared with initial access, handover, and reestablishment of other UEs, making collision probability uncontrollable for BSR alone",
+   "quote": "the RACH resources are shared with the random access of other UEs, so the collision probability of CB-PUSCH cannot be controlled through the RACH configuration"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A CG or common CB-PUSCH pool can be adjusted independently from RACH to follow load variation",
+   "quote": "whereas a CG or a common CB-PUSCH resource pool can be adjusted independently"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With a CG, collision probability can be controlled by the number of UEs configured, and existing CG activation/deactivation behaviour can be reused",
+   "quote": "the collision probability can additionally be controlled by the number of UEs configured with the CG, and the existing CG configuration and activation, deactivation and validity behaviour can be reused"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without fallback to SR or RACH after CB-PUSCH failure, the UE has no means to request a grant",
+   "quote": "a failed CB-PUSCH transmission would leave the UE without any means to request a grant"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Cancelling pending SR/BSR/DSR at transmission on contention-based CB-PUSCH leaves the UE unable to re-send them if transmission fails",
+   "quote": "cancelling the pending SR/BSR/DSR at the transmission of a MAC PDU on CB-PUSCH leaves the UE without any means to re-send them if the CB-PUSCH transmission eventually fails"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cancellation should follow confirmation so that reports are not lost when the NW does not receive the transmission",
+   "quote": "the pending BSR or DSR and the pending SR are kept while the MAC PDU is assembled and are cancelled when the CB-PUSCH transmission is confirmed"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization avoids wasting grant resources when indicated LCH data does not fill the grant",
+   "quote": "the resources remaining in the grant can still be used by the other LCHs according to their priority, so that the resources are not wasted when the data of the indicated LCH(s) does not fill the grant"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LCH-level granularity with FIFO ordering allows non-delay-critical data to be served before delay-critical data within the same LCH",
+   "quote": "non-delay-critical data, e.g. a PDU or a PDU set with a looser delay requirement, can be transmitted before delay-critical data of the same LCH"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The network cannot guarantee delay budget when data order within an LCH is left to UE implementation",
+   "quote": "the network cannot know whether the delay-critical data has been served first and cannot guarantee its delay budget"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity enables distinguishing delay-critical from non-delay-critical data within the same LCH",
+   "quote": "Providing such a differentiation requires LCP to operate on a unit finer than the LCH, and the data with the tighter delay requirement needs to be identifiable to LCP, e.g. per QoS flow or per sub-LCH indicated by the upper layer or by the CN"
+  }
+ ],
+ "reported": []
+}

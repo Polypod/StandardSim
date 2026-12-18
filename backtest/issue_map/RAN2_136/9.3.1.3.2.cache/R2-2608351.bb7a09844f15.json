@@ -1,0 +1,207 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH should carry scheduling information beyond just BSR, including DSR and potentially other content",
+   "quote": "A CB (Contention Based) transmission may include scheduling information (e.g. BSR)."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL grant implicitly acknowledges BSR reception as contention resolution",
+   "quote": "For a CB transmission comprising a BSR, the response may be an uplink grant that implicitly acknowledges BSR reception."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "HARQ applicability is left open pending decision on whether other contents/use cases are allowed for CB transmissions",
+   "quote": "FFS if HARQ is applied for CB transmission if other contents and use cases are allowed on CB-PUSCH."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "After failure, UE may fallback to SR or RACH rather than only reattempting CB-PUSCH",
+   "quote": "may reattempt the CB transmission or fallback to SR or RACH"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-indicated backoff reduces collision probability at CB-PUSCH reattempt per simulation results",
+   "quote": "In some simulation results, using backoff of CB-PUSCH resources may reduce the collision probability at CB-PUSCH (re)attempt."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Differentiation of CB-PUSCH configuration based on service/traffic characteristics such as priority should be studied",
+   "quote": "It is FFS whether and how CB-PUSCH configuration is differentiated based on the CB transmission content or characteristics, e.g. priority, of the triggering service or traffic."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configuration flexibility and backoff are needed to control collision probability",
+   "quote": "The network can provide proper configuration of CB-PUSCH to control collision probability for CB-PUSCH."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH is described as a distinct scheme separate from SR/BSR procedure with its own framework",
+   "quote": "CB-PUSCH is studied as a CB (Contention Based) uplink transmission scheme to reduce scheduling latency and improve uplink resource efficiency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Whether existing RACH/CG configuration frameworks apply to CB-PUSCH remains unresolved, suggesting separate configuration is likely",
+   "quote": "It is FFS how CB-PUSCH is configured, including whether and how existing RACH and/or CG configuration frameworks are applicable to CB-PUSCH configuration."
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "Ericsson"
+   ],
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional",
+   "quote": "Editor's note: FFS if HARQ is applied for CB transmission if other contents and use cases are allowed on CB-PUSCH."
+  },
+  {
+   "companies": [
+    "vivo"
+   ],
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional",
+   "quote": "This is merely agreed for simulation in RAN2#133bis meeting, therefore it cannot be recorded in the main text."
+  },
+  {
+   "companies": [
+    "Google"
+   ],
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for",
+   "quote": "In one possilble configuration, the UE may immediately fallback to SR after one failure."
+  },
+  {
+   "companies": [
+    "Futurewei"
+   ],
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for",
+   "quote": "Besides \"fallback to SR\", the UE may initiate RACH."
+  },
+  {
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ],
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for",
+   "quote": "Other complementary schemes, such as multi-bit SR, may also be compared with CB-PUSCH, subject to RAN1 agreement."
+  },
+  {
+   "companies": [
+    "InterDigital 2"
+   ],
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for",
+   "quote": "Since we discussed in RAN2 that BSR and DSR are likely be combined, I suggest changing this to scheduling information, e.g. \"A CB (Contention Based) transmission may include scheduling information (e.g. BSR)\""
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "\"Occasion\" is CG/RACH terminology and does not fit CB-PUSCH."
+  },
+  {
+   "companies": [
+    "CMCC"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "\"Occasion\" is CG/RACH terminology and does not fit CB-PUSCH."
+  }
+ ]
+}

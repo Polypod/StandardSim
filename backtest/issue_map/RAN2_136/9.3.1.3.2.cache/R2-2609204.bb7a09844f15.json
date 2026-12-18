@@ -1,0 +1,70 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Dedicating additional DCI bits for LCP restriction/prioritization consumes DL control channel resources, whereas HARQ process ID mapping avoids this overhead.",
+   "quote": "This requires an additional resource in the downlink control channel. A complementary scheme can be envisioned using the HARQ process IDs without dedicating the resources for that purpose."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ-ID-based restriction provides a generic mechanism beyond binary inclusion/exclusion of logical channels from grants.",
+   "quote": "This allows for a generic solution for controlling LCP restrictions instead of a binary decision of inclusion or exclusion of data from specific Logical Channels."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current LCP bit-rate enforcement causes excessive RLC segmentation proportional to the number of radio bearers, wasting wireless resources and increasing reassembly latency.",
+   "quote": "In the worst-case scenario, the number of segmented packets grows linearly with the number of configured radio bearers."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Minimizing RLC segmentation reduces resource wastage and avoids segments being stuck at the receiver waiting for other segments.",
+   "quote": "RLC segmentation leads to wireless resource wastage and additional header processing. On the other hand, the segments will wait for the reception of the other segments of the same packet for reassembly."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting CB-PUSCH BSR reporting to latency-critical logical channels reduces collision probability on contention-based resources.",
+   "quote": "Restricting the latency critical applications to the CB-PUSCH BSR is useful to reduce the collision probability."
+  }
+ ]
+}

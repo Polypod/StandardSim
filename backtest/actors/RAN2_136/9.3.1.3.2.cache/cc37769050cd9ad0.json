@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, senior tone, building systematic chains of consequences from specification mechanics—tracing how each design choice cascades into receiver complexity, cross-layer signaling overhead, and redefinition effort across RAN1/RAN2. Relies heavily on enumeration of concrete downstream costs (e.g., detector load, beam ambiguity, CSS loading) to demonstrate that proposed integrations impose disproportionate specification burden relative to their benefits. Reiterates its position firmly when counter-proposals fail to address the enumerated operational and complexity costs, yielding only when an alternative demonstrably eliminates the specific complications it has catalogued."
+  }
+ ]
+}

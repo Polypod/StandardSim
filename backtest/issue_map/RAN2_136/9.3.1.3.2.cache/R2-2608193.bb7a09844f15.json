@@ -1,0 +1,193 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "2-Step RACH reuses existing framework with less standardization effort than a separate CB-PUSCH framework",
+   "quote": "Reuse the existing 2-Step RA framework with minor modifications."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "2-step RACH has less signaling overhead via system information configuration for many UEs",
+   "quote": "Can be configured via system information with predefined table, which can save the signaling for a large number of connected UEs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "2-step RACH achieves same resource efficiency as CB-PUSCH when preamble is skipped",
+   "quote": "For UE in connected state, PRACH preamble can be skipped and only MsgA-PUSCH is transmitted, i.e., the similar resource efficiency as for CB-PUSCH can be achieved."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate CB-PUSCH demands entirely new framework from scratch requiring large standardization effort",
+   "quote": "Demands the design and implementation of an entirely new framework from scratch."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH signaling overhead is huge when per-UE per-service configuration is introduced",
+   "quote": "Can be configured via dedicated signaling, if per UE per service configuration is introduced. The signaling overhead is large for a large number of connected UEs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH TB size optimized for BSR is inefficient for data transmission",
+   "quote": "TB size of CB-PUSCH is optimized mainly for BSR transmission, which is usually small and thus inefficient for data PDU transmission which is usually of a long upper layer protocol header."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic activation/deactivation maintains optimal balance between resource efficiency and collision probability",
+   "quote": "Through conditional resource adjustment in accordance with the varying traffic load in a cell, aNB can maintain an optimal balance between CB-PUSCH resource efficiency and the proper target CB-PUSCH collision probability."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-determined backoff covers cases where network cannot detect or respond timely",
+   "quote": "For the case that the aNB misses detection of CB-PUSCH transmission or aNB cannot send backoff timely due to the heavy cell load, UE-determined backoff serves as a method to reduce collision."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH/LCG CB-PUSCH configuration provides flexibility and allows easy extension",
+   "quote": "It is considered per LCH/LCG CB-PUSCH resource configuration can easily provide such flexibility and allow easy extension for future configured UEs."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCH prioritization preserves fairness among all LCHs unlike restriction",
+   "quote": "LCH restriction does not ensure the fairness among all the LCHs, while LCH prioritization does."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LCH restriction blocks higher-priority LCHs from using remaining grant resources",
+   "quote": "LCH restriction prohibits the data transmission of other LCHs of really high priorities, while LCH prioritization allows"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Relaxing Bj restriction reduces packet discarding risk for delay-critical data",
+   "quote": "the packet discarding risk of delay-critical data is reduced, which is particularly beneficial for delay-sensitive services with varying burst sizes."
+  }
+ ],
+ "reported": []
+}

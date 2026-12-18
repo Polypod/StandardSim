@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues methodically through structured lists of observations and proposals, building a cumulative case by enumerating specific limitations or complexities before arriving at conclusions; tone is matter-of-fact and persistent, repeating its enumerated points across contributions until the working group acknowledges the gaps identified. Yields only when the group explicitly agrees on alternative text that addresses each concern it has catalogued."
+  },
+  {
+   "how": "Reinforces the company's positions by systematically contrasting the costs of integration approaches against the benefits of alternatives, relying on specification-level reasoning about complexity and procedural changes rather than deployment data; tone is firm and consistent, restating prior arguments with additional detail when challenged. Concedes only when counter-proposals demonstrably eliminate the specific complications it has itemized."
+  }
+ ]
+}

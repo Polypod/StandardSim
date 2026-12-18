@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured but firm manner, anchoring each point to specification-level reasoning about what the standard should explicitly instruct versus leave open; repeats its structured list of considerations until the working group acknowledges the full scope of the issue. Will yield on wording details if the core directive it seeks is preserved."
+  },
+  {
+   "how": "Reinforces the delegation's positions with a steady emphasis on UE implementation complexity and deployment practicality, restating concerns across successive contributions rather than conceding early; maintains a consistent tone of 'the specification must account for this' without escalating into confrontation."
+  }
+ ]
+}

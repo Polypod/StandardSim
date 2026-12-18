@@ -1,0 +1,112 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reusing 2-step RACH with preamble incurs unnecessary preamble overhead and extra latency for already-connected UEs with valid TA.",
+   "quote": "in the typical CB-PUSCH scenario where the UE is already in RRC_CONNECTED and usually has a valid TA, transmitting a preamble incurs additional latency and signaling overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Denser CB-PUSCH resources force denser PRACH/RO configuration, wasting resources when unused.",
+   "quote": "These RO/PRACH resources need to be reserved even when unused, reducing resource efficiency."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Skipping the preamble would break existing mechanisms and require major modifications, negating reuse benefits.",
+   "quote": "skipping the preamble would make the preamble-based mechanisms for UE identification, contention resolution, and response message transmission unavailable. This would require significant modifications to the 2-step RACH procedure and weaken the advantage of reusing 2-step RACH."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "An independent framework avoids PRACH/RO reservation and preamble overhead, enabling flexible resource configuration.",
+   "quote": "CB-PUSCH resources can be configured independently, which can avoid the PRACH/RO resource reservation and the overhead of preamble transmission, making resource configuration more flexible."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing data on remaining CB-PUSCH resources reduces small-data latency and improves resource efficiency versus padding.",
+   "quote": "small data can be sent together with the BSR, reducing small data transmission latency and improving CB-PUSCH resource efficiency."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without restricting which BSRs use CB-PUSCH, low-priority BSR competes with high-priority BSR, degrading latency guarantees.",
+   "quote": "This may cause low-priority, non-urgent BSR to compete equally with high-priority, urgent BSR, thereby increasing the collision probability and making it difficult to guarantee the low-latency requirement of high-priority services."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A prohibit timer after repeated failures prevents futile retries and reduces collision for other UEs during persistent congestion.",
+   "quote": "Continuing to retry on CB-PUSCH resources is unlikely to succeed and may increase the collision probability for other UEs."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic QoS changes bit rate requirements, necessitating PBR/BSD adaptation for proper LCP behavior.",
+   "quote": "RAN2 needs to study how to adjust the PBR under dynamic QoS scenarios."
+  }
+ ]
+}

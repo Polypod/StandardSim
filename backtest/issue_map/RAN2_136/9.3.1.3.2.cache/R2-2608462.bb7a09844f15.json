@@ -1,0 +1,217 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH separate from RA avoids PRACH/MsgA overhead and associated random-access procedure complexity",
+   "quote": "PRACH/MsgA/MsgB procedure and associated random-access overhead"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sharing CB resources across UEs minimizes resource wastage compared to dedicated alternatives",
+   "quote": "Sharing CB resources across UEs can minimize resource wastage, subject to collision probability and retransmission overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH gains depend on collision probability, multi-user interference, near-far effects, and receiver complexity",
+   "quote": "Gains dependent on collision probability, multi-user interference, near-far effects, and receiver complexity"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Small delay-critical data benefits from transmission on CB resources when contention is resolved and no segmentation needed",
+   "quote": "small delay-critical data can benefit from transmission on CB-resources, assuming contention can be resolved and the data packet is not segmented"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to dedicated SR or RA provides a timely alternative path improving robustness under high contention",
+   "quote": "Allowing the UE to fall back to available dedicated resources, such as SR or RA, if no network response is received within a configured time window can provide a timely alternative path for requesting UL resources and improve robustness."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Simulation results motivate fallback when CB-BSR reporting fails",
+   "quote": "The results motivate consideration of contention control and fallback to dedicated SR or RA resources when CB-BSR reporting is unsuccessful."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff helps distribute retransmission attempts over time and reduces persistent collisions",
+   "quote": "This helps distribute retransmission attempts over time and reduces the probability of persistent collisions under high contention."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate pools allow different collision rate targets per service type",
+   "quote": "Separate pools allow different collision rate targets, potentially at the expense of spectral efficiency"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate pools may come at the expense of spectral efficiency",
+   "quote": "potentially at the expense of spectral efficiency"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Traffic-dependent configuration in common pool enables reattempt prioritization and scheduling flexibility",
+   "quote": "traffic-dependent configuration within a common pool enables reattempt prioritization and network scheduling flexibility"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Contention control and traffic-type restriction are needed to keep performance under control",
+   "quote": "This illustrates the need for contention control and potential configuration to restrict certain types of traffic/reporting information types to keep performance under control."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent CG occasions are spectrally inefficient under aperiodic or sparse traffic since UE may not use many grant occasions",
+   "quote": "For aperiodic or sparse traffic, frequent CG occasions can be spectrally inefficient, as the UE may not use many grant occasions when no data is available."
+  }
+ ],
+ "reported": []
+}
