@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AQM at RAN transmitter side balances low queuing delay with effective link utilization to minimize end-to-end latency.",
+   "quote": "6G user plane design should minimize end-to-end latencies and active queue management (AQM) at the RAN transmitter-side is a key mechanism to achieve this by balancing low queueing delay with effective link utilization."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "In 5G, AQM indications are delayed due to pre-processing ciphering preventing IP ECN access and SN gaps triggering reordering timers.",
+   "quote": "After pre-processing, AQM can no longer access the IP packets' ECN fields to set the ECN congestion experienced (ECN-CE) bit, as they are already ciphered. Also, AQM packet dropping after pre-processing with SN assignment would lead to an SN gap noted by the PDCP receiver which starts its reordering timer."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early congestion signals before deep queue build-up are essential for fast congestion control and lower overall latency.",
+   "quote": "Early transport layer congestion signals before deep queue build-up are essential for fast congestion control and lower overall latency."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Tail marking results in much smaller gain over drop-tail because the queue has already built up and the congestion signal reaches the source later.",
+   "quote": "if marking is only performed when the packet would otherwise reach the equivalent of a 50 ms tail queue, the gain over traditional drop-tail behaviour becomes much smaller: the queue has already built up, the congestion signal reaches the source later, and the transport reaction can only reduce further growth rather than prevent the latency increase."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SN gap indication avoids reordering delays caused by AQM packet drops.",
+   "quote": "Support faster queue management in 6G RAN for packet drops, i.e., support SN gap indication (UL/DL) to avoid reordering delays after AQM packet dropping."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN is closest to the bottleneck link and well positioned to generate early ECN congestion signals.",
+   "quote": "For packet marking in DL, the RAN is closest to the bottleneck link and thus the first congestion point of the end-to-end path and is therefore well positioned to generate early ECN congestion signals."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 queue management indication from RAN to UE enables faster rate adaptation at the application server in UL.",
+   "quote": "for the UL, the RAN can directly indicate the congestion level information to the UE to enable faster rate adaption at the application server."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common L2 signaling supports a wider range of applications and transport layers with different support for features like L4S/ECN.",
+   "quote": "This enables a common signaling support for a wider range of applications and transport layers with different support for features like L4S/ECN."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Bit rate recommendations work optimally for eMBB but are not suited for other traffic types in 6G.",
+   "quote": "Although bit rate recommendations work optimally for eMBB traffic, it is not suited to support the various other types of traffic to be supported in 6G."
+  }
+ ],
+ "reported": []
+}

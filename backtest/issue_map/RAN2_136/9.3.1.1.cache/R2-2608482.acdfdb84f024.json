@@ -1,0 +1,198 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate SNs avoid all issues of single SN (SN field placement, PDCP Control PDU handling, SN gaps, RLC re-establishment) as in 5G",
+   "quote": "separate SNs avoid all of these issues as in 5G"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Header gain of single SN is limited to up to 2 bytes for unsegmented SDU or first segment only",
+   "quote": "The gains of single SN with separate layers are limited (up to 2 bytes for an unsegmented SDU or the first segment)"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN requires additional procedures and processing that cannot be avoided",
+   "quote": "additional procedures and processing cannot be avoided"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SN in PDCP header requires additional segmentation processing and header formats for segments without SN",
+   "quote": "the SN in the PDCP header requires additional segmentation processing and header formats"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SN in RLC header requires per-PDU SN over F1-U and adds SN to every RLC UM PDU, offsetting header gain",
+   "quote": "the SN in the RLC header requires a per-PDU SN field over F1-U and adds an SN to every RLC UM PDU, which offsets the header gain"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single L2 retransmission function in PDCP would pay CU-DU interface latency for every Uu loss recovery",
+   "quote": "a single L2 retransmission function in PDCP would pay the CU-DU interface latency for every Uu loss recovery"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Moving retransmission to PDCP in CU requires excessive per-segment information signalling over F1-U",
+   "quote": "require per-segment information over F1-U"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ARQ entity co-located with scheduler and HARQ in DU enables bounded Uu round-trip retransmission decisions",
+   "quote": "the ARQ entity resides in the DU, next to MAC, so a retransmission triggered by a HARQ failure indication or by a status report is decided locally and is bounded by the Uu round trip alone"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reuse of proven 5G design means low specification risk and already characterized behavior",
+   "quote": "the separation is well understood from 5G, so the specification risk is low and the behavior at re-establishment at handover is already characterized"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "With independent SNs there is no benefit in common status reporting considering additional complexity",
+   "quote": "with independent SNs, there is no benefit in common L2 retransmission and common status reporting"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "5G RLC AM with Rel-19 enhancements provides a mature basis for 6G AM-like operation",
+   "quote": "The 5G RLC AM, together with the Rel-19 RLC enhancements, can provide a mature basis for the 6G AM-like operation."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-SDU retransmission control avoids resource waste under congestion by not retransmitting low-importance SDUs until discard timer expires",
+   "quote": "a low-importance SDU is retransmitted until its discard timer expires, consuming radio resources that could serve high-importance or new data exactly when the load is high"
+  }
+ ]
+}

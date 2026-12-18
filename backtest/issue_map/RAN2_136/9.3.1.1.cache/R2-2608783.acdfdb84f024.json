@@ -1,0 +1,166 @@
+{
+ "links": [
+  {
+   "item": "O5",
+   "issue": "I23",
+   "option": "I23.a",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I23",
+   "option": "I23.a",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I23",
+   "option": "I23.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I23",
+   "option": "I23.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Dual RLC/MAC model minimizes impacts to UP architecture and reuses NR-based procedures",
+   "quote": "The main advantage of the above is that this will minimize the impacts to the UP architecture whilst also allowing single SN in UP protocol stack to be retained both with and without aggregation."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ARQ retransmissions remain local and never cross the network interface between nodes",
+   "quote": "Furthermore, the ARQ retransmissions are always local (never cross the network interface between nodes)."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "DL aggregation requires status reports sent to both nodes adding overhead, though mitigated by FARQ",
+   "quote": "The only things to keep in mind is that this will require the status reports to be sent to both nodes for DL aggregation. However, with the existence of FARQ, ARQ will only be triggered very seldom."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL ARQ retransmission can flexibly move between legs since UE terminates both",
+   "quote": "the advantage is that the UL ARQ retransmission can be moved from one leg to the other leg in a flexible fashion (since the UE terminates both legs)"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN works with and without aggregation using same framework",
+   "quote": "allowing single SN in UP protocol stack to be retained both with and without aggregation"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RLC window management largely reuses NR procedure with minor change to use PDCP SN",
+   "quote": "the RLC window management can largely reuse the NR based RLC window management procedure, with the only difference being that the RLC window management uses the SN from the RLC SDU (i.e. the PDCP SN) rather than the PDU as in NR"
+  },
+  {
+   "issue": "I23",
+   "option": "I23.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "18-bit PDCP SN may limit throughput at high data rates when waiting for lower-layer recovery of lost SDU",
+   "quote": "For very high data rates (e.g. for FWA use cases), the PDCP SN length may limit the achievable throughput when in order delivery is needed and PDCP is waiting for recovery of the lost SDU at lower layers"
+  },
+  {
+   "issue": "I23",
+   "option": "I23.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "32-bit COUNT wraps around every few tens of minutes at 6G rates causing UP interruption and HO signalling overhead",
+   "quote": "For very high data rates, the COUNT wrap around may happen frequently (wrap around every few tens of minutes) and this may cause UP interruption and increase the signalling overhead due to HO"
+  },
+  {
+   "issue": "I23",
+   "option": "I23.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SN extension increases over-the-air overhead so must be done cautiously",
+   "quote": "Any increase in the PDCP SN will result in overhead over the air. So, this should of course be considered with caution (and should be made configurable per PDCP entity)."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP duplication provides frequency-domain redundancy and fault-tolerance for high-reliability low-latency transmissions",
+   "quote": "PDU duplication function is necessary to support transmissions that require high reliability with low latency, in particular to provide frequency‑domain redundancy and fault‑tolerance."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-carrier HARQ alone is insufficient because it depends on SCMC architecture and incurs HARQ RTT latency unsuitable for ultra-low latency",
+   "quote": "cross-carrier HARQ also relies on HARQ feedback which means that additional latency (HARQ feedback RTT) is incurred for duplication which may not be suitable for some ultra-low latency communications that also require high reliability"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Co-locating SN allocation with segmentation simplifies retransmission and reordering at the receiver.",
+   "quote": "SN allocation, when performed at the same entity as segmentation, implies simpler re-transmission and easier re-ordering at the receiver."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "With single SN under HLS, PDU reordering at the receiver becomes complex without additional numbering or reusing the same numbering twice.",
+   "quote": "it would be complex to perform PDU re-ordering at the receiver without providing additional numbering or re-using the same numbering twice"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without an RLC SN in the header, the receiver cannot identify segment order after DU segmentation.",
+   "quote": "if a PDCP PDU is segmented by the DU into two or more RLC PDU segments, it is not possible for the receiver to identify the order of the segments due to the absence of an SN in RLC Header"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Header size reduction from single SN is outweighed by protocol stack complexity.",
+   "quote": "The gains in RLC header size reduction because of single SN are overshadowed by the complexity introduced in the protocol stack."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Workarounds to support single SN are over-engineered without delivering real benefits.",
+   "quote": "these workarounds are just over-engineered solutions without the real benefits of a single SN"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dual sequence numbering in NR was an intentional design choice, not redundancy.",
+   "quote": "the dual sequence numbering in 5G (at PDCP and RLC) was an intentional design choice and not a functional redundancy"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A common SN space for control and data PDUs causes HOL blocking that delays data PDUs.",
+   "quote": "Supporting a common SN space for PDCP Control and Data PDUs may result in data PDUs experiencing increased delays due to HOL blocking at the receiver"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate SN spaces for control and data PDUs mitigate HOL blocking issues at the receiver.",
+   "quote": "By using separate SN space for PDCP control PDUs and PDCP data PDUs, the HOL blocking issues at the receiver are mitigated."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Different control PDUs have different urgency levels requiring prioritization to avoid HOL issues.",
+   "quote": "Prioritization of different types of PDCP control PDUs is necessary to ensure HOL issues are avoided"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Distinct SN spaces require dedicated status reports per domain to handle distinct SN gaps.",
+   "quote": "Using distinct SN spaces for control and data PDUs implies that the SN gaps might also be distinct. This can be resolved by using dedicated PDCP status reports for control and data SN space respectively."
+  }
+ ],
+ "reported": []
+}

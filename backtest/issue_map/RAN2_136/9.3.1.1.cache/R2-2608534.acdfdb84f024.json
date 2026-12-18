@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-sequence transmission enables service-aware prioritization and dynamic L2 operation with efficient packet pre-processing",
+   "quote": "Out-of-sequence transmission is advantageous for supporting service-aware prioritization and dynamic L2 operation in 6G RLC, as it enables packet pre-processing for high-speed and processing-efficient packet transmission."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without out-of-sequence transmission, pre-processing is ineffective because SN assignment must be deferred or processing repeated when priority changes",
+   "quote": "sequence number assignment for the other packets needs to be deferred until transmission, or packet processing may need to be repeated if it has already been completed, thereby making packet pre-processing ineffective and increasing processing overhead"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet reliability allows different QoS characteristics within a single DRB/traffic flow",
+   "quote": "With the proposed 6G RLC operation, different reliability support can be provided on a per-packet basis when packets with different reliability requirements are carried over a DRB."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Lower bound indication eliminates the need for explicit window management at both Tx and Rx",
+   "quote": "the window operation is no more needed if the transmitter provides lower bound information of packets considered for retransmission to the receiver"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Receiver can simplify reception status management by discarding tracking of packets below the lower bound",
+   "quote": "the receiver can simplify its reception status management, and the status report used for acknowledgement can also be simplified"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining reception status for packets that will not be retransmitted is unnecessary overhead",
+   "quote": "maintaining the reception status for packets that will not be retransmitted is unnecessary"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Transmitter-controlled lower bound handles SN gaps from PDCP discard without additional gap-specific mechanisms",
+   "quote": "the RLC SN gap caused by discarding the packet with SN 2 can be handled by the transmitter-controlled RLC data transfer mechanism"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN across PDCP and RLC works without issues related to window initialization and SN gaps under the proposed scheme",
+   "quote": "single SN functionality across PDCP and RLC can be supported without issues related to RLC window initialization and RLC SN gaps"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The unified RLC approach efficiently enables single SN functionality",
+   "quote": "The transmitter-controlled RLC data transfer mechanism (i.e., unified RLC) also enables single SN functionality to be efficiently applied across PDCP and RLC."
+  }
+ ],
+ "reported": []
+}

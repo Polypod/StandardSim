@@ -1,0 +1,123 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple simultaneous timers prevent multiplied delays on packets after sequential gaps",
+   "quote": "multiple gaps in the reordering window can lead to multiplied delays on those received packets whose sequence numbers fall sequentially after the gaps. Accordingly, it would also be beneficial to support more than one t-Reordering timer to be started/ running simultaneously at the PDCP receiving entity if more than one gap exists such that any packets received after the last gap do not incur multiplied delays."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN with separate layers adds complexity especially for split-bearer support",
+   "quote": "single SN with separate PDCP and RLC introduces additional complexities particularly if split-bearer needs to be supported in 6G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate SN is simpler and well-proven for all aggregation scenarios",
+   "quote": "we think a separate SN architecture is a simpler, well-proven solution to support all scenarios of single RLC aggregation and dual RLC aggregation."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Header reduction benefit of single SN does not justify its complexity",
+   "quote": "The benefit of single SN with separate PDCP and RLC is header reduction by up to ~2 bytes in the combined L2 header (for the first segment of the PDU), which in our view does not justify the complexity required to support such architecture that covers both scenarios of single RLC aggregation and dual RLC aggregation."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Combined mode avoids multiple DRB setups reducing UE memory constraints",
+   "quote": "a combined mode of data transfer is beneficial in avoiding multiple set up of DRBs for differentiated treatment based on the mode of data transfer thereby reducing the memory constraints on the UE."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combined mode integrates smoothly into split-bearer operation without impact",
+   "quote": "we think a combined mode of data transfer can be smoothly incorporated into the RLC sub-layer without impacting the split-bearer operation."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unification at higher layer degrades FARQ latency benefits due to F1 interface delay",
+   "quote": "if such a unified L2 retransmission function lies in a higher L2 (e.g., PDCP) – it may degrade the latency benefit offered by FARQ due to the added latency of the F1 interface."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Placing retransmissions at lower layer increases handover complexity for inter-DU scenarios",
+   "quote": "Placing the PDCP retransmissions at a lower L2 (e.g., RLC) may bring additional complexity during handover specifically relating to the inter-DU scenario."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Triggers for PDCP and RLC retransmissions serve different purposes making unification unclear",
+   "quote": "it is unclear how the two triggers may be unified since the retransmissions are intended for different purposes."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Segment information only included when needed so unified format is feasible",
+   "quote": "since the segment information is only included when missing segments are identified at the RLC receiving entity, it is not very difficult to design a unified status report format."
+  }
+ ],
+ "reported": []
+}

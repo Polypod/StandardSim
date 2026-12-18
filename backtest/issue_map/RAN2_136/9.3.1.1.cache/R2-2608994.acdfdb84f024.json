@@ -1,0 +1,93 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single SN avoids maintaining two sets of RLC RX variables, reducing implementation complexity compared to separate SN spaces with a single UE RLC entity.",
+   "quote": "the single RLC entity at the UE would be required to maintain two sets of RLC RX variables, which is actually similar to the implementation complexity of two RLC entities"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN meets the requirement for one RLC SN space across two separate network RLC entities when a single UE RLC entity is considered.",
+   "quote": "the Single SN meets the requirement for one RLC SN space across two separate RLC entities"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single SN requires additional control information on the UE TX side to inform the NW about SN gaps, introducing extra overhead.",
+   "quote": "This unavoidably introduces additional control information on the UE side, resulting in extra overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate RLC entities with Single SN require both TX and RX enhancements on the UE side, increasing implementation burden.",
+   "quote": "The separate RLC-single SN scheme requires both TX enhancements (e.g., additional control information) and RX enhancements (e.g., cross-gap reception) on the UE side."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "With separate UE and NW RLC entities, Single SN introduces additional overhead in both TX and RX directions.",
+   "quote": "If both the UE and NW adopt separate RLC entities, RAN2 to note that Single SN introduces additional overhead in both TX and RX."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TCP ACKs and control packets do not need in-order delivery and should be delivered with low latency to avoid throughput degradation from delayed feedback.",
+   "quote": "These packets, such as ACKs, are critical for data transmission and should be delivered to the TCP layer with low latency to advance the TCP transmit window and retransmission, avoiding throughput degradation caused by delayed control information."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Out-of-order delivery of data packets may cause TCP to misinterpret packet loss or misjudge congestion, leading to unnecessary throughput reduction.",
+   "quote": "TCP receiver interprets out-of-order packets as potential packet loss signals, which results in triggering ACKs. The TCP transmitter may perform unnecessary retransmissions upon receiving ACKs or misjudge congestion due to duplicate ACKs, leading to unnecessary throughput reduction."
+  }
+ ],
+ "reported": []
+}

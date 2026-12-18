@@ -1,0 +1,117 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LTE/NR functions and implementations are well understood and tested, reducing specification and implementation effort",
+   "quote": "many LTE/NR functions and implementation which are well understood and tested can be reused. The specification efforts and implementation complexity can be reduced."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate retransmission functions allow each mechanism to be optimized for its specific purpose without constraints from the other",
+   "quote": "Maintaining separate retransmission functions allows each retransmission mechanism to be optimized according to its specific purpose without introducing constraints from the other mechanism."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate RLC ARQ avoids additional F1 latency by keeping time-sensitive retransmissions local to the DU",
+   "quote": "maintaining separate RLC and PDCP retransmission functions avoids introducing additional F1 latency and enables time-sensitive retransmission procedures to remain local to the DU."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Two windows in CU-DU split are naturally associated with different protocol functions and nodes, so dual window management does not add significant complexity",
+   "quote": "maintaining two windows does not necessarily introduce significant additional complexity."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A single window across different protocol entities requires additional state synchronization and coordination between CU and DU",
+   "quote": "enforcing a single window across different protocol entities may require additional state synchronization and coordination between CU and DU, which could reduce the benefits of single-window management."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The procedure of a single L2 retransmission function is unclear and its impact on protocol design is not fully understood",
+   "quote": "the impact on protocol design and implementation complexity is not yet fully understood."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "F1 congestion or increased latency causes additional delay for retransmissions under a unified approach",
+   "quote": "In case of F1 congestion or increased F1 latency, the retransmissions may experience additional delay."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP and RLC status reports carry similar information (ACK/NACK SNs), making separate procedures redundant",
+   "quote": "the PDCP and the RLC status reports may carry similar information, i.e., SNs with ACK and/or SNs with NACK. Therefore, from our perspective, separate PDCP and RLC status report procedures seem redundant"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unifying status reports simplifies signalling",
+   "quote": "It can be further studied whether and how to unify the two status reports in order to simplify the signalling."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified status reporting improves signaling efficiency and avoids redundant reporting procedures",
+   "quote": "Unified L2 status reporting can avoid redundant reporting procedures and improve signaling efficiency."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,43 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I25",
+   "option": "I25.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I25",
+   "option": "I25.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I25",
+   "option": "I25.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Signalling stale data avoids wasted power, latency and network resources from retransmitting expired packets",
+   "quote": "Retransmitting expired packets is bad for UE due to wasted power, increased latency or packet discard for subsequent data."
+  },
+  {
+   "issue": "I25",
+   "option": "I25.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Avoids wasted network resources and uplink interference from scheduling HARQ retransmissions of already-expired data",
+   "quote": "It is bad from network perspective as it results in wasted resources and increased uplink interference."
+  },
+  {
+   "issue": "I25",
+   "option": "I25.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Remaining-time signalling allows receiver to adapt RLC/PDCP timers and prevent out-of-order packets from becoming stale while waiting in reordering buffers",
+   "quote": "allow for the Tx entity to signal the remaining time until packet discard (atleast in certain scenarios such as time sensitive networks) to the receiver to adapt the RLC/PDCP timers accordingly and prevent packets from becoming stale while waiting to be delivered to upper layers."
+  }
+ ],
+ "reported": []
+}

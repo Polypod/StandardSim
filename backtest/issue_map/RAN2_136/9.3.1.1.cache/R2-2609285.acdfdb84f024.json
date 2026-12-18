@@ -1,0 +1,55 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I24",
+   "option": "I24.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I24",
+   "option": "I24.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I24",
+   "option": "I24.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I24",
+   "option": "I24.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I24",
+   "option": "I24.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Field trials show 2-10x uplink rate improvement and enhanced reliability via data split and duplication",
+   "quote": "Prototype and field‑trial results of UE Aggregation based on 3GPP R18 specifications demonstrate that aggregating radio resources from multiple UEs via data split and data duplication can bring significant performance gains, including 2‑10‑fold uplink rate improvement and enhancement in latency and reliability, especially for cell edge UEs."
+  },
+  {
+   "issue": "I24",
+   "option": "I24.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Feature already included in China Mobile procurement spec for 2026, indicating commercial readiness",
+   "quote": "More importantly, the UE aggregation feature has been formally included in China Mobile's procurement specification for commercial equipment in 2026."
+  },
+  {
+   "issue": "I24",
+   "option": "I24.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single UE cannot meet service requirements for emerging scenarios; cooperative relay forwarding is needed",
+   "quote": "Despite different service characteristics, both categories face common challenges: the capability of a single UE alone cannot fully meet the service requirements. Capabilities for cooperative relay forwarding among UEs are needed, together with higher uplink throughput and transmission reliability."
+  }
+ ],
+ "reported": []
+}

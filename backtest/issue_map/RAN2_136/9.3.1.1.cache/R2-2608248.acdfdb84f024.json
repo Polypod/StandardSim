@@ -1,0 +1,127 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "gNB needs awareness of UL SDU discard status to accurately determine congestion level for ECN marking",
+   "quote": "the aNB needs to be aware of the UL SDU discard status so that congestion status can be determined accurately"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "R19 UL rate control per QoS flow is effective and simple, suitable as baseline for 6G",
+   "quote": "the bit rate control mechanism in R19 could still be considered as an effective and simple way, and can be reused as a baseline"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR static per-packet discardTimer with per DRB configuration is not suitable for 6GR due to need for dynamic delay-budget-aware discard",
+   "quote": "the NR static per-packet discardTimer with per DRB configuration is not suitable for 6GR"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic discard timer needed to adapt to real delay budget requirements",
+   "quote": "a dynamic discard timer is needed to consider the delay budget"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "L2 packet discard negatively impacts TCP by causing retransmission delays and congestion",
+   "quote": "packet discarding at Layer 2 or over the Uu interface means that no ACK will be obtained by the TCP layer, TCP will delay the next data transmission to wait for the ACK feedback and may trigger retransmission, which will introduce the end-to-end delay and have a negative impact on congestion management"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Supporting all three service scenarios in a unified manner simplifies 6G design",
+   "quote": "If the three scenarios can be supported in a unified manner, it can simplify 6G design"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UM-like operation under unified model requires no transmitting window or retransmission buffer when retransmission is disabled",
+   "quote": "UM-like operation requires neither transmitting window nor retransmission buffer while retransmission is disabled"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "With single SN, both UM-like and AM-like PDUs can share a simple PDU format without independent RLC SN field",
+   "quote": "both the UM-like PDU and the AM-like PDU don't need an independent RLC SN field. So the simple RLC PDU format can be applied to both the UM-like PDU and the AM-like PDU without segmentation"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without UL discard visibility, gNB misjudges congestion and derives inaccurate ECN marking percentage",
+   "quote": "it may misjudge the actual congestion status and thus derive an inaccurate value of the percentage of congestion level"
+  }
+ ],
+ "reported": []
+}

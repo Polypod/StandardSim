@@ -1,0 +1,125 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RLC-driven single window reduces protocol implementation complexity by replacing two separate window mechanisms with one.",
+   "quote": "This reduces protocol implementation complexity."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single receive-window mechanism at RLC can support both RLC reassembly/ARQ and PDCP reordering and data recovery.",
+   "quote": "A single receive-window mechanism can support both RLC reassembly/ARQ and PDCP reordering and data recovery."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC state variables are more complex than PDCP state variables, while PDCP state variables can be derived from the RLC state variables.",
+   "quote": "RLC state variables are more complex than PDCP state variables, while PDCP state variables can be derived from the RLC state variables."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "If window state variables are maintained only at PDCP, RLC lacks information for multiple critical operations.",
+   "quote": "the RLC layer needs to determine: when to stop waiting for an RLC SDU that has not been fully reassembled; how far to advance the receive window when it stops waiting; which RLC PDUs to discard when t-RxDiscard expires; and when to trigger an RLC status report."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Simple removal of one window may create a functionality gap if not carefully designed.",
+   "quote": "So simple removal of one window may create a functionality gap."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "With 5G-style split below PDCP, a gap in the SN sequence may result from path selection rather than loss, causing unnecessary waiting or status reporting.",
+   "quote": "a gap in the Single SN sequence may result from path selection rather than transmission loss on that RLC path. Therefore, RLC cannot conclude that data has been lost simply because data with a particular SN is absent from that path."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independent ARQ on each path does not automatically transfer pending retransmissions from a deteriorated path to a better path, limiting cross-path recovery.",
+   "quote": "independent RLC ARQ on each path does not automatically transfer the pending retransmission from the original path to the other path."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A UE-side split between RLC and MAC should be studied as an alternative to avoid the cross-path recovery limitations of 5G-style split bearer.",
+   "quote": "RAN2 should study, as an alternative, a UE-side split between RLC and MAC for aggregation via multiple nodes, and its impact on SN gap handling and cross-path recovery with two network-side RLC entities."
+  }
+ ],
+ "reported": []
+}

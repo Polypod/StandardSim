@@ -1,0 +1,99 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.d",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I17",
+   "option": "I17.d",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I17",
+   "option": "I17.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-layer optimization is needed so that ECN marking remains effective despite lower-layer retransmissions and pre-processing delays",
+   "quote": "RAN2 to investigate cross layer optimization so that the congestion bit setting in IP header remains relevant."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DualQ AQM ensures equal impact on different traffic streams by parallel ECN marking and packet dropping",
+   "quote": "ECN marking in the L4S queue and dropping from the classical queue will happen in parallel with roughly the same probabilities affecting the traffic rate for the different streams equally"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single SN across independently operated split bearer legs is not straightforward because packets are independently distributed and transmitted",
+   "quote": "using only one SN across two independently operated legs with split bearer may not work, since packets are independently distributed and transmitted over the two legs"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC SN overhead can be reduced while keeping separate SNs by exploiting correlation between PDCP and RLC SNs",
+   "quote": "It is still possible to reduce the SN overhead in the RLC header while maintaining separate PDCP and RLC SNs by exploiting the correlation between them."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current L4S bit setting in RAN may be too slow due to buffer build-up and lower-layer retransmissions",
+   "quote": "L4S bit setting in RAN may be slow and occur after the congestion has already built up leading to setting the bit to late"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Pre-encryption of headers in PDCP/RLC prevents later modification of the IP congestion bit",
+   "quote": "pre-processing in PDCP/RLC layers where packets are already stored in L2 buffer with ciphered encrypted header and the bit in these IP header can no longer be set"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Split bearer should be supported in 6G spectrum aggregation for throughput increase and rapid packet splitting",
+   "quote": "to support split bearer can increase the throughput, enable rapid packet splitting and fast packet switching. Therefore, split bearer should be supported in 6G-6G spectrum aggregation."
+  }
+ ],
+ "reported": []
+}

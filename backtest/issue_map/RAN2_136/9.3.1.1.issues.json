@@ -1,0 +1,478 @@
+[
+ {
+  "id": "I1",
+  "title": "Sequence numbering: single SN vs separate SNs",
+  "question": "Should 6G adopt a single sequence number shared between PDCP and RLC, or keep independent SN spaces in PDCP and RLC?",
+  "options": [
+   {
+    "id": "I1.a",
+    "label": "Single SN shared by PDCP and RLC"
+   },
+   {
+    "id": "I1.b",
+    "label": "Separate SNs in PDCP and RLC"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I2",
+  "title": "SN field placement for single SN",
+  "question": "If single SN is adopted, where should the SN be placed so that both layers can use it?",
+  "options": [
+   {
+    "id": "I2.a",
+    "label": "SN carried in PDCP header; RLC parses the PDCP header to reuse it"
+   },
+   {
+    "id": "I2.b",
+    "label": "SN carried in RLC header; PDCP passes the generated SN to RLC at Tx and receives it back from RLC at Rx"
+   },
+   {
+    "id": "I2.c",
+    "label": "Not applicable (separate SNs)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I3",
+  "title": "L2 function distribution between PDCP and RLC",
+  "question": "Which understanding of the L2 protocol architecture should be adopted for 6GR?",
+  "options": [
+   {
+    "id": "I3.a",
+    "label": "Understanding 1: PDCP and RLC kept separated with the same L2 function distribution as NR"
+   },
+   {
+    "id": "I3.b",
+    "label": "Understanding 2: PDCP and RLC kept separated, but L2 function distribution between them may be further discussed (e.g. ARQ moved to PDCP or merged with MAC)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I4",
+  "title": "RLC data transfer modes: separate AM/UM vs unified mode",
+  "question": "Should 6G RLC keep separate AM-like and UM-like data transfer modes, or support a unified/enhanced entity handling both reliability-required and loss-tolerant data?",
+  "options": [
+   {
+    "id": "I4.a",
+    "label": "Separate RLC AM and UM modes retained as baseline"
+   },
+   {
+    "id": "I4.b",
+    "label": "Unified RLC model on a single architecture where retransmission/feedback can be disabled and a unidirectional LCH configured for UM-like operation"
+   },
+   {
+    "id": "I4.c",
+    "label": "Enhanced RLC supporting mixed AMD/UMD within one entity (common header/SN space, intra- or inter-flow mixing, unified window management)"
+   },
+   {
+    "id": "I4.d",
+    "label": "Additional switchable data transfer mode coexisting with TM/UM/AM, where the RLC decides per flow whether ARQ applies"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I5",
+  "title": "Per-bearer vs per-packet reliability configuration",
+  "question": "Is RLC reliability (UM-like or AM-like treatment) configured per bearer as in NR, or should different reliability requirements be supported within the same bearer/entity?",
+  "options": [
+   {
+    "id": "I5.a",
+    "label": "Reliability configured per bearer, as in NR"
+   },
+   {
+    "id": "I5.b",
+    "label": "Support traffic with different reliability requirements within the same RLC entity/bearer at service timescale"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I6",
+  "title": "ARQ window management model",
+  "question": "How should the ARQ window be managed for 6G AM-like operation?",
+  "options": [
+   {
+    "id": "I6.a",
+    "label": "Rx-managed window as in NR: receiver detects gaps (t-Reassembly), triggers status reports and advances its own window"
+   },
+   {
+    "id": "I6.b",
+    "label": "Tx-managed window: transmitter indicates applicable window edges/lower bound to the receiver and polls for status reports based on defined triggers"
+   },
+   {
+    "id": "I6.c",
+    "label": "Window operation not needed: rely on lower-bound indication plus ACK-based retransmission only when timer expires"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I7",
+  "title": "Handling of SN gaps caused by transmitter stop/discard/prioritisation",
+  "question": "How should the receiving RLC handle SN gaps arising because the transmitter stopped (re)transmission or prioritised other SDUs?",
+  "options": [
+   {
+    "id": "I7.a",
+    "label": "Explicit indication from the transmitter (discard/window-move indication, SN gap report, header-only PDU)"
+   },
+   {
+    "id": "I7.b",
+    "label": "No explicit indication: receiver handles gaps autonomously (e.g. packets outside the reordering window are not reported as missing)"
+   },
+   {
+    "id": "I7.c",
+    "label": "Leave FFS / decide once ARQ design is settled"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I8",
+  "title": "Merging of PDCP and RLC retransmission functions",
+  "question": "Should 6G pursue a common L2 retransmission function, or keep RLC ARQ and PDCP retransmission/recovery as separate procedures?",
+  "options": [
+   {
+    "id": "I8.a",
+    "label": "Keep separate retransmission mechanisms in PDCP and RLC"
+   },
+   {
+    "id": "I8.b",
+    "label": "Adopt a common/unified L2 retransmission function"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I9",
+  "title": "Unification of L2 status reports",
+  "question": "Should RLC STATUS and PDCP status reports be unified into a single L2 status report format?",
+  "options": [
+   {
+    "id": "I9.a",
+    "label": "Keep separate RLC and PDCP status reports as in NR"
+   },
+   {
+    "id": "I9.b",
+    "label": "Introduce a unified/common L2 status report covering both RLC ARQ and PDCP retransmissions"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I10",
+  "title": "Placement of the unified L2 status report",
+  "question": "If a unified L2 status report is introduced, which entity generates and sends it?",
+  "options": [
+   {
+    "id": "I10.a",
+    "label": "Generated by the receiving RLC entity (lowest latency, avoids extra F1 round trip)"
+   },
+   {
+    "id": "I10.b",
+    "label": "Generated by the receiving PDCP entity"
+   },
+   {
+    "id": "I10.c",
+    "label": "Not applicable (no unified status report)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I11",
+  "title": "Split bearer support in 6G",
+  "question": "Should split bearer operation across multiple RLC entities/nodes be supported in 6G?",
+  "options": [
+   {
+    "id": "I11.a",
+    "label": "Split bearer supported over multiple local ARQ entities"
+   },
+   {
+    "id": "I11.b",
+    "label": "Split bearer not supported; study alternatives such as fast bearer switching between non-collocated nodes or UE-side split below RLC"
+   },
+   {
+    "id": "I11.c",
+    "label": "Split bearer supported but only under specific SN framework (e.g. leg-specific SN streams per RLC leg)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I12",
+  "title": "Packet duplication",
+  "question": "Should PDU duplication be supported in 6G for reliability enhancement?",
+  "options": [
+   {
+    "id": "I12.a",
+    "label": "PDU duplication supported (same PDCP PDU transmitted over two RLC entities)"
+   },
+   {
+    "id": "I12.b",
+    "label": "Do not introduce duplication now"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I13",
+  "title": "PDCP control PDU sequence numbering",
+  "question": "Under single SN, how should PDCP control PDUs be numbered?",
+  "options": [
+   {
+    "id": "I13.a",
+    "label": "Control PDUs share the common SN space with data PDUs, with Tx prioritisation and Rx processing independent of SN to avoid HOL blocking"
+   },
+   {
+    "id": "I13.b",
+    "label": "Control PDUs use an independent/dedicated SN space separated from data PDUs"
+   },
+   {
+    "id": "I13.c",
+    "label": "Use a dedicated RB/bearer for PDCP control PDUs"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I14",
+  "title": "Selective out-of-order delivery scope",
+  "question": "What granularity of selective out-of-order delivery should be studied at the PDCP receiver?",
+  "options": [
+   {
+    "id": "I14.a",
+    "label": "QoS-flow/IP-flow level: flows explicitly configured or identified as eligible may be delivered out of order while others stay in order"
+   },
+   {
+    "id": "I14.b",
+    "label": "Packet level: individual packets (e.g. pure TCP ACKs, high-PSI PDU sets, transport feedback) may be delivered out of order"
+   },
+   {
+    "id": "I14.c",
+    "label": "Both QoS-flow level and packet-level selective delivery"
+   }
+  ],
+  "exclusive": false
+ },
+ {
+  "id": "I15",
+  "title": "Reordering timer design",
+  "question": "How should the PDCP reordering procedure be designed to limit buffering delay?",
+  "options": [
+   {
+    "id": "I15.a",
+    "label": "Keep a single t-Reordering timer as in NR"
+   },
+   {
+    "id": "I15.b",
+    "label": "Allow more than one t-Reordering timer to run simultaneously when multiple gaps exist"
+   },
+   {
+    "id": "I15.c",
+    "label": "Decouple functions: multiple timers for early data delivery while a single timer governs reception-window advancement"
+   },
+   {
+    "id": "I15.d",
+    "label": "Track highest received SN and forward all packets up to it once the oldest tracked SN reaches a configured reordering delay"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I16",
+  "title": "SDU discard mechanism baseline",
+  "question": "Which discard mechanism should be the baseline for 6G L2?",
+  "options": [
+   {
+    "id": "I16.a",
+    "label": "5G/NR timer-based SDU discard (including Rel-18/19 PDU Set and PSI-based discard) as baseline"
+   },
+   {
+    "id": "I16.b",
+    "label": "Remaining-delay-budget based discard with timely dropping of packets unlikely to meet their PDB"
+   },
+   {
+    "id": "I16.c",
+    "label": "Discard granularity finer than DRB (per QoS flow) with additional triggers such as app buffer level and RLC retransmission buffer level"
+   }
+  ],
+  "exclusive": false
+ },
+ {
+  "id": "I17",
+  "title": "Congestion management approach",
+  "question": "Which congestion management mechanism(s) should 6G prioritize?",
+  "options": [
+   {
+    "id": "I17.a",
+    "label": "Flow-level rate adaptation using Rel-15 recommended bit rate / Rel-19 UL rate control as baseline"
+   },
+   {
+    "id": "I17.b",
+    "label": "Per-packet congestion marking/AQM signalling in L2 (ECN-like bits, queue management indications)"
+   },
+   {
+    "id": "I17.c",
+    "label": "UE-based DL flow control to temporarily limit DL data rate"
+   },
+   {
+    "id": "I17.d",
+    "label": "Cross-layer AQM optimisation preserving IP-header ECN relevance (e.g. DualQ concept)"
+   }
+  ],
+  "exclusive": false
+ },
+ {
+  "id": "I18",
+  "title": "RLC segmentation and header design",
+  "question": "Should a new RLC segmentation method with fixed-size header be studied instead of NR SO-based variable-size segmentation?",
+  "options": [
+   {
+    "id": "I18.a",
+    "label": "Study a fixed-size RLC header for complete SDUs and each segment (removing redundant SO field)"
+   },
+   {
+    "id": "I18.b",
+    "label": "Keep NR SO-based segmentation"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I19",
+  "title": "RLC pre-processing and multiplexing",
+  "question": "Should L2 multiplexing be split into MAC-level inter-LCH and upper-layer intra-LCH multiplexing to enable RLC pre-processing?",
+  "options": [
+   {
+    "id": "I19.a",
+    "label": "Support splitting L2 multiplexing (enables pre-processing, at the cost of increased LCID overhead)"
+   },
+   {
+    "id": "I19.b",
+    "label": "Retain concatenation/multiplexing in RLC as in NR (lower header overhead)"
+   },
+   {
+    "id": "I19.c",
+    "label": "Support pre-processing without removing concatenation (interleaved subheader/PDU format)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I20",
+  "title": "RLC UM SN length and wrap-around",
+  "question": "For RLC UM, should the SN wrap around as in NR or use a longer/sufficiently long SN?",
+  "options": [
+   {
+    "id": "I20.a",
+    "label": "SN wraps around as in NR"
+   },
+   {
+    "id": "I20.b",
+    "label": "Use a sufficiently long (non-wrapping) SN"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I21",
+  "title": "RLC status report adaptation to small grants",
+  "question": "Should RAN2 study how RLC status control PDUs are adapted when the available grant cannot carry a complete report?",
+  "options": [
+   {
+    "id": "I21.a",
+    "label": "Study efficient adaptation/segmentation of RLC status PDUs for small UL grants"
+   },
+   {
+    "id": "I21.b",
+    "label": "Do not study now; require status report to fit within a single TB"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I22",
+  "title": "Out-of-order delivery with ROHC/SCHC",
+  "question": "Should 6G consider supporting the coexistence of out-of-order delivery with ROHCv2 and SCHC?",
+  "options": [
+   {
+    "id": "I22.a",
+    "label": "Consider supporting OoOD together with ROHCv2/SCHC"
+   },
+   {
+    "id": "I22.b",
+    "label": "Do not support; prohibit OoOD with ROHC as in NR"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I23",
+  "title": "PDCP SN/COUNT length for 6G",
+  "question": "Are the existing 18-bit PDCP SN and 32-bit COUNT sufficient for 6G throughput targets?",
+  "options": [
+   {
+    "id": "I23.a",
+    "label": "Keep 18-bit SN and 32-bit COUNT"
+   },
+   {
+    "id": "I23.b",
+    "label": "Study extension of SN length (e.g. 20/22 bits) and/or COUNT size, coordinated with SA3"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I24",
+  "title": "UE aggregation (relay/cooperative forwarding) in 6GR",
+  "question": "Should RAN2 support UE aggregation for data and signalling transmission in 6G release 1?",
+  "options": [
+   {
+    "id": "I24.a",
+    "label": "Support UE aggregation in 6GR day 1 (anchor/assistant UE architecture)"
+   },
+   {
+    "id": "I24.b",
+    "label": "Do not support UE aggregation now"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I25",
+  "title": "Signalling of stale/expired packets and remaining time to discard",
+  "question": "Should RAN2 study UE signalling to the network about stale data and remaining time until discard?",
+  "options": [
+   {
+    "id": "I25.a",
+    "label": "Study UE signalling of stale CBG/TB data to stop further HARQ retransmissions and signalling of remaining time until discard"
+   },
+   {
+    "id": "I25.b",
+    "label": "Do not study such signalling now"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I26",
+  "title": "Evaluation methodology for competing RLC designs",
+  "question": "How should RAN2 compare the alternative 6G RLC designs (SN scheme, ARQ model, gap handling, window, status reporting)?",
+  "options": [
+   {
+    "id": "I26.a",
+    "label": "Assess complete RLC packages against the same baseline, requirements and cases (fair comparison including all costs)"
+   },
+   {
+    "id": "I26.b",
+    "label": "Decide individual components one at a time starting from the 5G RLC AM baseline"
+   }
+  ],
+  "exclusive": true
+ }
+]

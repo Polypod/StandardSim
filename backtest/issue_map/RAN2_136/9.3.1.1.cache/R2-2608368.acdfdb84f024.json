@@ -1,0 +1,142 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reduces AS protocol header overhead by ~2 bytes, which is significant for small payloads like ULBC.",
+   "quote": "reducing the AS protocol header by ~2 bytes through the single SN approach could provide a significant efficiency gain"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN enables unification of transmission/reception windows and status reporting across PDCP and RLC.",
+   "quote": "it has potential benefits on unification on the transmission window and reception window, status reporting in the PDCP and RLC layers"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Option 2 (SN in RLC header) has cleaner design and less standard impact on PDCP and RLC procedures compared to Option 1.",
+   "quote": "we think Option 2 has a cleaner design and may have less standard impact on PDCP and RLC procedures"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Option 1 requires RLC to inspect into RLC SDU to parse the PDCP header, which is not a standard approach.",
+   "quote": "to obtain the SN the RLC entity has to inspect into the RLC SDU to parse the PDCP header. This is normally not in a standard way and can be done by implementation"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Option 2 impacts F1 interface for SN transfer in CU-DU split scenario, though no blocking issue exists.",
+   "quote": "One issue for Option 2 is how to support the SN transfer in CU-DU split scenario. It impacts F1 interface which is in RAN3 domain. Anyway, we think there is no blocking issue on supporting this"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Alternative 1 (common SN space for control PDUs) has lower standard impact and lower complexity than separate bearer or dedicated RB alternatives.",
+   "quote": "we prefer Alternative 1 since it has lower standard impact and lower complexity"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Using a dedicated RB for PDCP Control PDUs increases maintenance cost for sparse packets and involves interaction between different PDCP entities.",
+   "quote": "This alternative involves interaction between different PDCP entities. It may also increase the maintenance cost for a separate RB just for sparce packets"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HOL blocking from control PDUs to SDUs is not critical because control PDUs are much fewer than SDUs.",
+   "quote": "the amount of PDCP Control PDU is much less than that of PDCP SDU"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS-flow-level out-of-order delivery addresses HOL blocking between flows mapped to the same DRB.",
+   "quote": "By different treatment of QoS flows on their in-order delivery configuration inside one DRB, the HOL blocking issue can be addressed to some extent"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet-level selective delivery allows urgent packets like TCP ACKs and high-PSI PDU Sets to bypass reordering wait.",
+   "quote": "TCP ACK packets are important and more urgent for transport layer congestion control so they may be treated differently to allow out of order delivery"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "High-PSI PDU Sets need not wait for discarded low-PSI sets when delivered out of order.",
+   "quote": "PDU Sets with high PSI may not need to wait for the discarded PDU Sets for delivery"
+  }
+ ]
+}

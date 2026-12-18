@@ -1,0 +1,135 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I23",
+   "option": "I23.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single SN does not achieve meaningful header reduction while significantly increasing processing complexity",
+   "quote": "Single SN may not bring the benefit of header reduction without significantly increasing complexity for data processing."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Variable-length RLC header and cross-layer parsing to fetch SN before reassembly significantly complicate receiver operation",
+   "quote": "the variable-length RLC header and requiring the receiving RLC entity to parse into the PDCP header to fetch the SN before reassembly can be done can significantly complicate the receiver operation"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Expanding PDCP SN to full COUNT value almost always increases total header overhead",
+   "quote": "If the PDCP SN in 6G is further expanded to the full COUNT value, as proposed in [4], the total header overhead is always increased for both RLC AM and RLC UM in both option 1 and option 2"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate SN space for control PDUs breaks single-SN concept and requires separate RLC status reports",
+   "quote": "Assigning separate and shorter SNs exclusively for PDCP control PDUs is not preferred, not only because it is no longer a single SN scheme but also because PDCP control PDUs would require separate RLC status report, increasing signaling overhead."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Partitioning COUNT space has security implications, dual tracking burden, and extra signalling overhead",
+   "quote": "Partitioning the COUNT value space into two orthogonal sub-spaces and assigning COUNT value from different sub-spaces for PDCP data PDUs and PDCP control PDUs, respectively, is not preferred either, due to the implications to the COUNT value space usable for AS security, the requirement for tracking two traces of PDCP SNs independently, and the increased signaling overhead for indicating the partitioning."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Shared SN space causes HOL blocking where missing control PDU blocks delivery of subsequent data PDUs",
+   "quote": "there is still the issue of rx HoL blocking where a missing PDCP control PDU may unnecessarily block the on-time delivery of received PDCP data PDUs, which are transmitted after the PDCP control PDU"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Split bearer under single SN creates excessive simultaneous SN gaps and risks incorrect HFN derivation",
+   "quote": "care must be taken by the transmitting PDCP entity in how to split the data PDUs properly"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC cannot distinguish transmission errors from inter-leg mapping, forcing over-reporting of missing SNs",
+   "quote": "Being unable to determine whether a missing SN is due to transmission error or due to the corresponding data PDU being mapped to the other RLC entity, the receiving side of the RLC entity may have to report all missing SNs"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Over-reporting of NACK_SN fields significantly increases signalling overhead",
+   "quote": "increasing the number of NACK_SN and NACK range fields being reported in the RLC status report, increasing the signaling overhead unnecessarily and significantly"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Lower-ledge indication alone cannot resolve multiple simultaneous SN gaps above the ledge",
+   "quote": "We think this issue cannot be fully resolved by informing the receiver of the lower ledge because there still can be multiple simultaneous SN gaps above the lower ledge."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,205 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  },
+  {
+   "item": "O8",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate SNs avoid over-optimizations and redundant approaches in the specification, particularly for features like SN-reuse that would have large impact on overall RLC specification.",
+   "quote": "The main purpose is to avoid over-optimizations by redundant approaches in the specification, in particular for features like SN-reuse which would have large impact to overall RLC specification"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Synchronized window or state variable handling between PDCP and RLC under single SN reuse could be complex with impacts at RLC reset, Control PDUs, etc.",
+   "quote": "While synchronized window or state variable handling could be complex in this case (e.g. see our analysis from [3], impact at RLC reset, Control PDUs, etc.)"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A continuous RLC SN space per leg is needed for reassembly and ARQ, supporting both regular and split bearer operation.",
+   "quote": "We believe a continuous RLC SN space is needed per leg, for reassembly and ARQ and thus propose to use separate SNs in both cases of regular operation and PDCP split bearer / dual RLC operation."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-19 rx-discardTimer allows flexible tuning of AM reliability for latency vs reliability tradeoff without adding complexity beyond existing mechanisms.",
+   "quote": "RLC AM could be flexibly tuned according to QoS requirements."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Synchronizing PDCP receiver/reordering state towards RLC receiver/reassembly state entails higher complexity compared to the Rel-19 rx-discardTimer solution.",
+   "quote": "this entails a higher complexity compared to Rel-19 solution having introduced the rx-discardTimer to achieve similar means."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "t-Reassembly provides a proven mechanism for allowing HARQ recovery before triggering ARQ feedback, ensuring low RTTs while avoiding redundant retransmissions.",
+   "quote": "ARQ retransmissions are mainly NACK-triggered (besides solely relying on timers), this ensures low RTTs while ensuring no redundant retransmissions."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ARQ should not preclude HARQ, requiring margins for HARQ to succeed before triggering status reports.",
+   "quote": "ARQ not precluding HARQ: allowing margins for (more efficient) HARQ to succeed before triggering status report."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single t-Reordering timer can lead to out-of-order delivery delays longer than configured reordering time when multiple SN gaps exist.",
+   "quote": "5G PDCP based on single reorderingTimer may lead to out-of-order delivery delays longer than configured reordering time, in case of multiple SN gaps."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Decoupling in-order delivery from moving the lower window edge enables earlier out-of-order delivery and reduces Rx memory requirements as a general solution.",
+   "quote": "This would be a general solution to reduce in-order delivery delays that doesn't necessarily depend on any packet (type) knowledge"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Any selectiveness in reordering implies per-packet processing complexity to identify packets belonging to certain groups and selectively handle them.",
+   "quote": "any selectiveness implies per-packet processing to identify packet belonging to a certain group (FFS based on which identifier), and selectively keep packets in the reordering buffer for in-order delivery, or delivery out of sequence immediately."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping services to different DRBs avoids HOLB at both transmitter and receiver sides, with tx-side queueing/prioritization having significantly higher impact on HOLB than rx-side reordering.",
+   "quote": "HOLB in transmitter and receiver side is avoided by mapping services to different DRBs."
+  },
+  {
+   "issue": "I21",
+   "option": "I21.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC status report size adaptation is essential for timely retransmissions when small transport blocks cannot carry complete reports including NACK information.",
+   "quote": "In case of small transport block sizes, RLC status report size reduction/adaptation, e.g. segmentation, is essential for timely retransmissions."
+  }
+ ],
+ "reported": []
+}

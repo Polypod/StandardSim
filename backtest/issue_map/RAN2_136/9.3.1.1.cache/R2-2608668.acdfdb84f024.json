@@ -1,0 +1,133 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common SN simplifies packet identification and tracking across upper-L2 functions",
+   "quote": "A common sequence number may simplify packet identification and tracking across upper-L2 protocol functions while reducing duplicated sequence number handling."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate protocol functions may maintain inconsistent views of the same data unit under a common SN",
+   "quote": "When separate upper-L2 protocol functions operate using a common sequence number, different protocol functions may maintain different views of the same data unit."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing gap detection and window advancement mechanisms are insufficient under common-SN operation because gaps have multiple causes",
+   "quote": "A missing sequence number may arise due to different reasons, including delayed reception, ongoing recovery procedures, mobility related events, transmission over multiple paths or legs, packet discard, or permanent packet loss."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common principles for gap interpretation can avoid unnecessary waiting or premature window advancement",
+   "quote": "Such study may help avoid unnecessary waiting, premature advancement, or inconsistent treatment of missing sequence numbers, while supporting operation during recovery procedures, mobility events, and multi-leg transmission scenarios."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The same SN gap may not always imply the same protocol state, so gap handling design should wait for full ARQ understanding",
+   "quote": "As a result, the same sequence number gap may not always imply the same protocol state"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independent timer expiry and state evolution at PDCP and RLC cause divergent interpretations of the same SN",
+   "quote": "Under common-SN operation, independent timer expiry and state evolution at different protocol functions may result in different interpretations of the same sequence number."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common principles for timer and state continuity can prevent premature state transitions and inconsistent treatment",
+   "quote": "Such study may help avoid premature state transitions, unnecessary waiting, or inconsistent treatment of the same sequence number during normal operation as well as during mobility and path change scenarios."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common-SN operation naturally supports multi-leg transmission where the same SN persists across paths",
+   "quote": "In such scenarios, the same sequence number may remain associated with packet processing activities before and after a mobility event or across different transmission paths."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A SN unavailable on one path may still be available through another path under common-SN",
+   "quote": "For example, a sequence number that is unavailable on one path may still be available through another path, or packet processing associated with a sequence number may continue after a mobility event"
+  }
+ ],
+ "reported": []
+}

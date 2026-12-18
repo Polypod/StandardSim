@@ -1,0 +1,35 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Receiver-triggered expedited STATUS reports enable targeted retransmissions only when needed, improving efficiency over blind retransmission.",
+   "quote": "enabling the receiver to trigger an RLC status report (STATUS PDU) with lower latency would allow the transmitter to rapidly identify missing PDUs and perform targeted ARQ retransmissions only when required."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Autonomous ARQ retransmission without receiver feedback wastes radio resources because it retransmits blindly.",
+   "quote": "Since retransmissions are performed without knowledge of the actual reception status, unnecessary retransmissions can occur, resulting in inefficient radio resource utilization and reduced system capacity."
+  }
+ ],
+ "reported": []
+}

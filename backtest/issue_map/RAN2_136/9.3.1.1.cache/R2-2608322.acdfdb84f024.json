@@ -1,0 +1,43 @@
+{
+ "links": [
+  {
+   "item": "unnumbered",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "unnumbered-2",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR PDCP reordering causes high memory requirements, latency and lacks QoE adaptability",
+   "quote": "5G PDCP reordering mechanism causes high Rx memory requirements at DL peak throughput, latency and lacks ability to adapt to QoE."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Windowing is needed to bound receiver memory and status report overhead",
+   "quote": "Relies on a windowing mechanism to bound receiver memory and status report overhead (this does not presuppose whether the SN wraps around)."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Explicit gap indication mechanisms are being considered as FFS",
+   "quote": "explicit indication from the transmitter (e.g. discard/window-move indication, header-only PDU, SN gap reports…) is FFS."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,34 @@
+{
+ "stances": [
+  {
+   "company": "CATT",
+   "stance": "none",
+   "ref": "R2-2608248 P1"
+  },
+  {
+   "company": "NEC",
+   "stance": "aligned",
+   "ref": "R2-2608259 P5"
+  },
+  {
+   "company": "OPPO",
+   "stance": "opposed",
+   "ref": "R2-2608348 P4"
+  },
+  {
+   "company": "Qualcomm",
+   "stance": "aligned",
+   "ref": "R2-2608151 P6"
+  },
+  {
+   "company": "Spreadtrum",
+   "stance": "none",
+   "ref": "R2-2608934 P3"
+  },
+  {
+   "company": "UNISOC",
+   "stance": "none",
+   "ref": "R2-2608934 P3"
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP-only retransmission is inefficient for non-handover cases due to higher latency and F1-U delay, and cannot retransmit SDU segments.",
+   "quote": "PDCP is designed for non-real-time operation, so triggering and executing retransmission in PDCP incurs higher latency than in RLC, an effect that is aggravated by the F1-U delay under the CU-DU split architecture; moreover, PDCP can only retransmit complete SDUs and cannot retransmit SDU segments, leading to unnecessary resource consumption."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC-only retransmission fails during handover because different security keys prevent correct processing at the target side.",
+   "quote": "because the source and target RAN nodes always use different security keys, SDUs/segments retransmitted by RLC on the basis of the source key cannot be correctly processed at the target side."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The two retransmission roles are complementary: RLC handles real-time reliability while PDCP handles lossless delivery during handover.",
+   "quote": "These two roles are in fact complementary: RLC retransmission ensures reliability for real-time data transmission, while PDCP retransmission ensures lossless delivery during handover when the security material changes and RLC ARQ cannot operate across the source and target gNBs."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Under single SN, PDCP and RLC status reports carry essentially the same information (ACK/NACK SNs), making consolidation more efficient.",
+   "quote": "the resulting PDCP and RLC status reports carry essentially the same kind of information, namely SNs with ACK and/or SNs with NACK."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A common status report simplifies L2 signalling and avoids maintaining similar timers at both layers.",
+   "quote": "This could avoid maintaining similar timers (t-RxDiscard, t-reordering) ."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC SN gap reporting enables timely convergence of RLC state machines and window movement, unlike PDCP SN gap reporting which does not resolve RLC gaps.",
+   "quote": "reporting the gap at the RLC SN level not only provides the same information needed by PDCP in single-SN operation, but also allows timely convergence of RLC state machines and window movement."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing reduces complexity at MAC PDU generation time by allowing early channel coding before UL grant arrival.",
+   "quote": "This can reduce the processing complexity at the time of MAC PDU generation when the UL grant arrives, e.g. the channel coding of certain CB(s) can already start early."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "6G demands significantly greater data rates and supports a much wider variety of services requiring pre-processing.",
+   "quote": "6G not only demands significantly greater data rates but also necessitates support for a much wider variety of services, including e.g. immersive communications, AI-native networks, sensing related data."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Split bearer introduces additional PDCP routing, flow control, reordering, configuration and inter-node coordination increasing complexity.",
+   "quote": "introducing a split-bearer architecture would also require additional PDCP routing, flow control, reordering, bearer configuration, and inter-node coordination, thereby increasing protocol and implementation complexity."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without split bearers, a single SN space is more appropriate for each data bearer even when PDCP and RLC are in different nodes.",
+   "quote": "considering a CA-based spectrum aggregation architecture without split-bearer support, it would be more appropriate to maintain a single SN space for both PDCP and RLC for each data bearer, including when the PDCP and RLC layers are located in different nodes."
+  }
+ ]
+}

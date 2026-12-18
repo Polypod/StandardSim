@@ -1,0 +1,211 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I22",
+   "option": "I22.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I22",
+   "option": "I22.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I22",
+   "option": "I22.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "O8",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "O9",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "O10",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate RLC/PDCP layers with separate SNs is the most stable and well-established option proven in real-world deployments",
+   "quote": "These functions were intentionally implemented in both layers to support the diverse scenarios and architectures with a common protocol stack, which have been proven reliable in real-world deployments."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN framework would require significant standardisation effort for only marginal benefit",
+   "quote": "Such marginal gains do not justify the significant standardisation effort and specification impact involved."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single SN has limited adaptability to different architectural options including CU-DU split",
+   "quote": "Moreover, its adaptability to different architectural options including CU-DU split would be limited"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged retransmission would have no reliable state from which to recover SDUs since RLC entity is reset during those events",
+   "quote": "Because the RLC entity itself is reset in exactly those events, a merged retransmission function would have no reliable state from which to recover the affected SDUs, and the PDCP-level recovery would still have to be reintroduced in some form."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate retransmissions preserve clean separation allowing PDCP to remain unaffected by lower-layer reconfiguration and operate across CU-DU split",
+   "quote": "Keeping the two functions separate also preserves the clean separation that allows PDCP to remain unaffected by lower-layer reconfiguration and to operate across CU-DU split deployment."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Unifying status reports adds complexity without functional gain and couples PDCP feedback to lower-layer triggers",
+   "quote": "This adds specification and implementation complexity without any functional gain, and it couples PDCP feedback to lower-layer triggers that PDCP is deliberately independent of."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SO field is redundant in UM mode and wastes 16 bits per middle/last segment",
+   "quote": "The SO field is therefore largely redundant in UM and consumes 16 bits per middle/last segment for no benefit."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed-size header enables hardware-friendly parsing unlike variable-size NR header",
+   "quote": "A variable-length header is not hardware-friendly, as the header length must be parsed before the payload boundary can be determined, which complicates fixed-offset parsing and pipelined processing in the receiver."
+  },
+  {
+   "issue": "I22",
+   "option": "I22.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-order decompression with ROHC/UDC causes protocol failures including buffer resets and data loss",
+   "quote": "Performing out-of-order header decompression for packets compressed by ROHC or UDC to resolve HOLB may lead to protocol failures, including degradation in compression performance, decompression failure, buffer resets, and data loss."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple timers are disproportionately complex compared to benefits since they don't reduce peak memory bounded by window",
+   "quote": "The implementation complexity of multiple reordering timers is disproportionately high compared to its benefits, especially since it does not lower the peak memory requirement bounded by the PDCP window."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple timers do not reduce peak memory because it is already deterministically bounded by reception window size",
+   "quote": "Introducing multiple timers to strictly bound the waiting time does not inherently reduce the absolute maximum (peak) memory requirement, as this is governed by the window mechanism."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple timers are intrinsically coupled with reception window advancement making HFN calculation highly complex",
+   "quote": "Simply introducing multiple t-Reordering timers would lead to highly complex mechanisms as they are intrinsically coupled with the advancement of the reception window."
+  }
+ ],
+ "reported": []
+}

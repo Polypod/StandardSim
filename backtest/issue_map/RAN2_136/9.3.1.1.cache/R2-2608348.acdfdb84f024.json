@@ -1,0 +1,241 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MRSS/CA achieves better throughput than split bearer when using same frequencies",
+   "quote": "using MRSS (Multi-RAT spectrum sharing) between 5G and 6G (i.e. 5G CA and 6G CA using the same frequencies), the UE can have better throughput, compared with 6G-5G (or 5G-6G) split bearer"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Split bearer requires extra implementation complexity for protocol stack coordination across nodes",
+   "quote": "the UE needs extra implementation complexity to support the following combinations of protocol stacks"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN saves ~2 bytes per PDU header, improving spectral efficiency by 2-5% for small packets",
+   "quote": "A single SN removes the duplicated SN field from the combined L2 header, saving about 2 bytes per packet."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reduces user-plane interruption during mobility without RLC reset",
+   "quote": "RLC ARQ and transmission windows can continue without resetting SNs to zero or re-establishing RLC entities"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN enables unified status report at RLC without inter-layer SN mapping",
+   "quote": "a unified status report at RLC can serve both DU-local recovery and CU-level mobility tracking without any inter-layer SN mapping"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN requires extra standard efforts for SN gap handling in split bearer scenarios",
+   "quote": "Compared with dual SN, single SN requires extra standard efforts to handle the SN gap issue in RLC"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Dual SN locks in permanent header and processing overhead with no long-term benefit",
+   "quote": "dual SN allocation and dual window state would lock in permanent header and processing overhead"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-packet congestion marking introduces overhead, complexity, and imprecision",
+   "quote": "Per-packet congestion marking introduce excessive air-interface overhead, implementation complexity, and inherent precision limitations."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-packet AQM is redundant given existing transport-layer AQM in mobile OS",
+   "quote": "it is largely redundant to transport-layer AQM"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate mechanisms respect distinct latency requirements and security anchors of CU vs DU",
+   "quote": "Retaining separate retransmission mechanisms respects the distinct latency requirements, physical termination points, and security anchors of CU and DU."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified status report eliminates control overhead while covering both SDU and segment feedback under single SN",
+   "quote": "Unifying the L2 status report capitalizes on the single SN design to achieve common status reporting across different termination points, eliminating control overhead while satisfying both SDU- and segment-level feedback needs."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "XR workloads demand mixed reliability within one stream, making rigid AM/UM partitioning obsolete",
+   "quote": "next-generation cellular services such as interactive XR have rendered the rigid, per-bearer partitioning of AM and UM obsolete"
+  }
+ ],
+ "reported": []
+}

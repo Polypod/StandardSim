@@ -1,0 +1,174 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC ARQ and PDCP recovery complement each other for different scenarios (air-interface loss vs. handover) and cannot be replaced by a single mechanism.",
+   "quote": "The two mechanisms complement each other and cannot be simply replaced."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate retransmission naturally fits CU-DU split: RLC ARQ at DU meets strict latency, PDCP recovery at CU cooperates with mobility management.",
+   "quote": "It naturally adapts to the CU-DU split architecture: RLC ARQ is deployed in the DU side close to PHY, which meets the strict delay requirement of fast retransmission; PDCP recovery is deployed in the CU side, which cooperates with the mobility management process."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "The separate mechanism is fully verified in LTE/NR commercial networks, reducing standardization and industrialization risk.",
+   "quote": "The mechanism has been fully verified in LTE and NR commercial networks, with high reliability and clear implementation boundary, which can reduce the standardization and industrialization risk of 6G."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Moving ARQ to PDCP introduces F1 interface latency that cannot meet low-latency fast ARQ requirements under CU-DU split.",
+   "quote": "After ARQ is moved up to PDCP, the retransmission path needs to pass through the F1 interface under CU-DU split, which introduces additional transmission delay and cannot meet the low latency requirement of fast ARQ."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Retransmission via PDCP runs on the transport network which may be congested, aggravating F1 load.",
+   "quote": "The retransmission flow runs on the transport network interface which may be congested, which is easy to aggravate the F1 interface load and affect the retransmission efficiency."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Segment-level retransmission cannot be efficiently supported under unified PDCP ARQ, wasting air interface resources.",
+   "quote": "Segment-level retransmission cannot be efficiently supported, and the retransmission of whole SDU will waste air interface resources."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified status report eliminates protocol redundancy by replacing two independent formats with a single format.",
+   "quote": "the unified L2 status reporting eliminates protocol redundancy by replacing NR's two independent status report formats with a single format"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified report accelerates handover data recovery by allowing target RLC to directly generate a report for PDCP without secondary polling.",
+   "quote": "optimises handover recovery by allowing the target RLC to directly generate a unified report for PDCP selective retransmission without secondary PDCP status polling"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified format retains segment-level indication needed for RLC fast ARQ efficiency.",
+   "quote": "preserves retransmission efficiency by fully retaining segment-level indication for RLC fast ARQ"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC at DU is closest to MAC/PHY and earliest point with reliable reception status, ensuring lowest feedback latency.",
+   "quote": "The RLC entity, as the entity closest to the air interface on the receiving side, is the natural and optimal location for generating the unified L2 status report."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Only RLC has visibility into segment-level reception status needed for efficient selective retransmission.",
+   "quote": "only the RLC entity has visibility into segment-level reception status — it performs segmentation and reassembly and knows precisely which segment offset ranges have been received and which are missing"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sharing SN space between control and data PDUs causes HOL blocking and security context association problems.",
+   "quote": "Shared SN space may cause HOL blocking of data PDUs and may bring security context association problems."
+  }
+ ]
+}

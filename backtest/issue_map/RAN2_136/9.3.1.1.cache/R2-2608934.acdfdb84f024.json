@@ -1,0 +1,163 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single SN does not require new HLS mechanisms since existing PDCP discard indication suffices and the SN can be carried in the L2 header.",
+   "quote": "Single SN requires no new HLS mechanism: the PDCP discard indication already exists and the SN can be carried in the L2 header."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "With two RLC entities sharing one SN space, a gap caused by data assigned to the other leg is indistinguishable from actual loss, causing unnecessary retransmissions or unrepaired losses.",
+   "quote": "With two RLC entities sharing one SN space, a gap caused by data assigned to the other leg is indistinguishable from a loss."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Concentrating the window at one RLC entity removes the ambiguity of gap causes between legs.",
+   "quote": "Concentrating the window at one RLC entity removes this ambiguity: the other entity follows its indications in the downlink and forwards received PDCP PDUs to it in the uplink."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A common function cannot satisfy both ARQ and mobility retransmission without either adding F1 latency or losing data across node changes.",
+   "quote": "a common function cannot satisfy both without either traversing F1 for ARQ retransmissions or losing the ability to preserve data across a node change"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ARQ retransmission must respond quickly close to the radio while mobility retransmission must preserve data across node changes; they have fundamentally different anchors and state.",
+   "quote": "The two retransmissions have different anchors and different state"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Anchoring a common function in the CU forces every ARQ retransmission over F1, adding latency and loading the interface.",
+   "quote": "anchored in the CU it forces every ARQ retransmission over F1, which adds latency to the retransmission and loads the interface"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Status reporting that feeds both retransmission functions can usefully be common even if the retransmission functions remain separate.",
+   "quote": "What can usefully be common is the status reporting that feeds the two functions."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining independent RLC and PDCP windows on the same SNs is not hardware-friendly and redundant timers may run for the same event.",
+   "quote": "The RLC window and the PDCP window often advance on the same SNs yet are maintained independently, which is not hardware-friendly, and the two layers may run different timers for the same event."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DL flow control complements the existing per-QoS-flow UL rate control and deserves study for 6G's wider scenario space.",
+   "quote": "with the wider scenario space of 6G, it would complement the uplink rate control and we think it deserves study in the context of congestion management"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-packet ECN-style congestion marking in PDCP/RLC adds header-processing overhead and is inefficient because the receiver must aggregate one-bit signals over many packets.",
+   "quote": "A per-packet indication is not hardware-friendly, since it adds header-processing overhead, and it is inefficient, since the receiver has to aggregate one-bit signals over many packets to track the congestion state."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A per-packet L2 indication cannot be copied directly into the IP ECN field due to IP-header processing requirements including checksum updates.",
+   "quote": "a per-packet indication cannot be copied directly into the IP ECN field, since that requires IP-header processing, including a checksum update in the case of IPv4"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reusing the existing layered congestion framework keeps the upper user plane lean and avoids conflicting markings between RAN and IP layers.",
+   "quote": "Reusing the existing layered congestion framework keeps the upper user plane lean and avoids conflicting markings between the RAN and the IP layers."
+  }
+ ],
+ "reported": []
+}

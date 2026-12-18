@@ -1,0 +1,140 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.d",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single-SN reduces duplicated sequence-number handling between layers.",
+   "quote": "A single-SN approach may reduce duplicated sequence-number handling"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single-SN introduces additional coordination and recovery complexity for state consistency during re-establishment and SN-gap handling.",
+   "quote": "maintaining consistent RLC state across re-establishment and handling SN gaps can introduce additional coordination and recovery complexity"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate SN spaces preserve layer-specific operation.",
+   "quote": "separate SN spaces may preserve layer-specific operation"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate SNs require cross-layer coordination of SN and delivery states, especially during handover, CU-DU split and DC.",
+   "quote": "require coordination between PDCP and RLC sequence-number and delivery states, particularly during handover, CU-DU split operation and DC"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Defining selective-delivery conditions and their interaction with reordering reduces HOL blocking and buffering delay while preserving in-order delivery where needed.",
+   "quote": "defining selective-delivery conditions and their interaction with PDCP reordering could help reduce head-of-line blocking and buffering delay while preserving in-order delivery for traffic that requires it"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Remaining-delay-budget-based discard enables more timely decisions than static timer expiry alone.",
+   "quote": "Considering remaining delay budget and the applicable traffic granularity can enable more timely discard decisions"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static timer expiry does not accurately reflect whether a packet remains useful at the time of the discard decision.",
+   "quote": "A fixed discard timer does not necessarily reflect the usefulness of a packet at the time the discard decision is made"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-QoS-flow discard granularity allows different discard policies for different flows within the same DRB.",
+   "quote": "different discard policies for different flows within same DRB"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configurable retransmission behaviour provides flexibility for different service requirements.",
+   "quote": "how retransmission and feedback behaviour can be made sufficiently flexible for different service requirements"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Excessive configurability risks unnecessary protocol complexity; simplicity of UM-like operation must be preserved.",
+   "quote": "without introducing unnecessary protocol complexity"
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "links": [
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I26",
+   "option": "I26.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I26",
+   "option": "I26.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I26",
+   "option": "I26.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I26",
+   "option": "I26.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I23",
+   "option": "I23.b",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I23",
+   "option": "I23.b",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I26",
+   "option": "I26.a",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I26",
+   "option": "I26.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I26",
+   "option": "I26.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I26",
+   "option": "I26.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I26",
+   "option": "I26.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Deciding RLC components one at a time can lock in a design before interdependencies are resolved.",
+   "quote": "Deciding them one at a time can fix the design prematurely."
+  },
+  {
+   "issue": "I26",
+   "option": "I26.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A fair comparison requires that the 5G AM baseline includes all additions companies consider necessary, not bare 5G RLC-AM.",
+   "quote": "A comparison with 5G RLC AM is fair only if the baseline includes the complete list of additions considered necessary."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified RLC eliminates roughly a dozen requested additions to 5G AM by design, reducing specification complexity.",
+   "quote": "Unified RLC makes many of the requested additions to RLC-AM unnecessary by design."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The common SN never wraps and needs no HFN, eliminating desynchronisation risk present in 5G UM.",
+   "quote": "A common SN that starts at 12 bits and grows with the COUNT never wraps and needs no HFN."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The common SN never carries more overhead than 5G AM (30 or 36 bits) and saves 12-24 bits per PDU for bearers under 393 MB.",
+   "quote": "It never carries more SN bits than 5G AM (30 or 36 bits)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SN size grows smoothly without re-establishment, so every bearer starts with minimum overhead rather than a fixed lifetime size.",
+   "quote": "The SN grows without re-establishment or reconfiguration of the bearer, so every bearer starts with the minimum overhead instead of a size fixed for its lifetime."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Window sized from rate and ARQ loop uses far less buffer than the fixed 197 MB of the 5G AM window at typical rates.",
+   "quote": "A window can be sized from the peak rate and the ARQ loop instead of the SN size: 4.2 to 59 MB at 10 Gbit/s, instead of the 197 MB of the 5G AM window."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple SCA features (in-bearer prioritisation, per-packet discard, stopping retransmissions) all create PDUs the receiver must be explicitly told will not arrive.",
+   "quote": "In-bearer prioritisation, per-packet discard and stopping retransmissions, as requested in the SCA discussion, all create PDUs that the receiver RLC must be told will not arrive."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Receiver-triggered NACK status keeps costs of t-Reassembly tuning and window advance tied to loss report when polling and FARQ already drive recovery.",
+   "quote": "Polling and FARQ make the transmitter the main driver of recovery. A receiver-triggered NACK status next to them keeps its costs: t-Reassembly tuning and a window advance tied to the loss report."
+  },
+  {
+   "issue": "I26",
+   "option": "I26.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current comparisons use different baselines, requirements and scenarios, making fair evaluation impossible without common rules.",
+   "quote": "Designs are currently compared on different bases (baseline, requirements from adjacent layers, scenarios). A fair comparison needs the same baseline, requirements, mechanisms, costs and cases for all designs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For voice in coverage-limited conditions, Unified RLC carries 12 SN bits where 5G UM segmented packets need 24 bits, directly improving coverage.",
+   "quote": "In coverage-limited cases these packets are likely to be segmented, and Unified RLC carries 12 bits where 5G UM carries 12+12 = 24 bits."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With separate SNs, PDCP gap still has to be signalled through the RLC queue which adds delay; gap handling is needed regardless of SN scheme.",
+   "quote": "Gap handling is needed with a separate SN and with a common SN: a separate RLC SN avoids the RLC gap only before the first transmission, and the PDCP gap has to be signalled through the RLC queue."
+  }
+ ],
+ "reported": []
+}

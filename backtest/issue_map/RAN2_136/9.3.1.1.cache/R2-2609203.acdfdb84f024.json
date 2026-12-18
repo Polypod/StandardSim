@@ -1,0 +1,139 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P8",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P9",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P10",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P11",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective out-of-order delivery at PDCP avoids HOL blocking between flows/services mapped to the same DRB, benefiting services with different per-packet delivery requirements.",
+   "quote": "Such a mechanism could be particularly beneficial for services where individual packets have different delivery requirements and where delaying successfully received packets due to a missing or delayed packet is undesirable."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Service-aware reordering mitigates intra-DRB inter-flow HOLB that generic selective OoOD does not address.",
+   "quote": "A service-aware reordering approach can mitigate this issue."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Deep packet inspection introduces additional processing complexity at the receiver.",
+   "quote": "the implementation of packet inspection and the identification of packet delivery requirements would be left to receiver implementation, potentially introducing additional processing complexity."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Linked-list header (delta SN) enables selective reordering without increasing window size or memory beyond NR single-DRB requirements.",
+   "quote": "Though there might be parallel reordering happening, the window size and memory requirements for reordering do not increase from what is required in NR for a single DRB."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current 5G NR-UP protocol lacks a mechanism to convey PDCP SNs of non-discarded packets to RLC, which must be addressed for single-SN design under HLS.",
+   "quote": "The 5G NR User Plane (NR-UP) protocol currently only provides a mechanism to indicate PDCP sequence numbers of discarded packets and does not provide a mechanism to directly convey the PDCP sequence number of packets that are not discarded to RLC."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single UE RLC entity with common SN space avoids RLC SN gaps caused by reception from two network-side RLC entities.",
+   "quote": "As the UE has only one RLC entity, no RLC SN gaps occur due to reception from the two network-side RLC entities."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single UE RLC entity requires coordination of cumulative STATUS reports between two network-side RLC entities via Xn/F1.",
+   "quote": "the single UE RLC entity generates a single cumulative STATUS report, requiring coordination of this report between the two network-side RLC entities via the Xn/F1 interface."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Dual UE RLC entities with single SN for AM DRBs require extensive PDCP-RLC cross-layer coordination for segmentation, retransmission, reassembly and reordering.",
+   "quote": "For AM DRBs, a single-SN design with dual UE RLC entities requires PDCP–RLC coordination for segmentation, retransmission, reassembly and reordering to handle SN gaps."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dual RLC entity approach with PDCP handling retransmission/reordering simplifies receive-window management.",
+   "quote": "Handling retransmission, reassembly, and reordering at the receiving PDCP layer can mitigate the impact of such SN gaps and simplify receive-window management."
+  }
+ ],
+ "reported": []
+}

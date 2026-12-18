@@ -1,0 +1,154 @@
+{
+ "stances": [
+  {
+   "company": "1Finity",
+   "stance": "aligned",
+   "ref": "R2-2608368 O1"
+  },
+  {
+   "company": "Apple",
+   "stance": "opposed",
+   "ref": "R2-2608549 P1"
+  },
+  {
+   "company": "CATT",
+   "stance": "aligned",
+   "ref": "R2-2608247 O4"
+  },
+  {
+   "company": "CMCC",
+   "stance": "none",
+   "ref": "R2-2609093 P2"
+  },
+  {
+   "company": "ETRI",
+   "stance": "none",
+   "ref": "R2-2609032 P4"
+  },
+  {
+   "company": "Fraunhofer HHI",
+   "stance": "none",
+   "ref": "R2-2609160 P6"
+  },
+  {
+   "company": "Fraunhofer IIS",
+   "stance": "none",
+   "ref": "R2-2609160 P6"
+  },
+  {
+   "company": "Futurewei",
+   "stance": "opposed",
+   "ref": "R2-2609309 O1"
+  },
+  {
+   "company": "HONOR",
+   "stance": "none",
+   "ref": "R2-2608294 P3"
+  },
+  {
+   "company": "InterDigital",
+   "stance": "none",
+   "ref": "R2-2608459 P3"
+  },
+  {
+   "company": "LG Electronics",
+   "stance": "none",
+   "ref": "R2-2608534 P6"
+  },
+  {
+   "company": "Lenovo",
+   "stance": "none",
+   "ref": "R2-2608800 P7"
+  },
+  {
+   "company": "Nokia",
+   "stance": "aligned",
+   "ref": "R2-2609332 O10"
+  },
+  {
+   "company": "OPPO",
+   "stance": "aligned",
+   "ref": "R2-2608348 P2"
+  },
+  {
+   "company": "Ofinno",
+   "stance": "opposed",
+   "ref": "R2-2608482 P1"
+  },
+  {
+   "company": "Panasonic",
+   "stance": "opposed",
+   "ref": "R2-2609217 P2"
+  },
+  {
+   "company": "Qualcomm",
+   "stance": "opposed",
+   "ref": "R2-2608151 P3"
+  },
+  {
+   "company": "Rakuten",
+   "stance": "opposed",
+   "ref": "R2-2609240 P1"
+  },
+  {
+   "company": "Samsung",
+   "stance": "opposed",
+   "ref": "R2-2608906 P1"
+  },
+  {
+   "company": "Sanechips",
+   "stance": "aligned",
+   "ref": "R2-2608783 P2"
+  },
+  {
+   "company": "Sharp",
+   "stance": "none",
+   "ref": "R2-2608365 P6"
+  },
+  {
+   "company": "Sony",
+   "stance": "opposed",
+   "ref": "R2-2609262 P3"
+  },
+  {
+   "company": "Spreadtrum",
+   "stance": "aligned",
+   "ref": "R2-2608934 O1"
+  },
+  {
+   "company": "Tejas Network",
+   "stance": "none",
+   "ref": "R2-2608668 P1"
+  },
+  {
+   "company": "Transsion Holdings",
+   "stance": "none",
+   "ref": "R2-2608620 P1"
+  },
+  {
+   "company": "UNISOC",
+   "stance": "aligned",
+   "ref": "R2-2608934 O1"
+  },
+  {
+   "company": "Verizon",
+   "stance": "none",
+   "ref": "R2-2608294 P3"
+  },
+  {
+   "company": "Xiaomi",
+   "stance": "none",
+   "ref": "R2-2608294 P3"
+  },
+  {
+   "company": "ZTE",
+   "stance": "aligned",
+   "ref": "R2-2608783 P2"
+  },
+  {
+   "company": "vivo",
+   "stance": "opposed",
+   "ref": "R2-2608128 P1"
+  }
+ ]
+}

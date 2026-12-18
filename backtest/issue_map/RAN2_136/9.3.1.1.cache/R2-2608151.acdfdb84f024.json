@@ -1,0 +1,217 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I21",
+   "option": "I21.b",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I21",
+   "option": "I21.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I21",
+   "option": "I21.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "against"
+  },
+  {
+   "item": "O9",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I17",
+   "option": "I17.c",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I17",
+   "option": "I17.c",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I17",
+   "option": "I17.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I17",
+   "option": "I17.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A single UE RLC entity mapping to two NW RLC entities makes segmentation aware of NW deployment, which is infeasible.",
+   "quote": "UE segmentation needs to account for the presence of two NW RLCs so UE cannot be agnostic to NW deployment."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Status reporting becomes inefficient because the transmitting RLC entity of a missed PDU is unknown.",
+   "quote": "Inefficient status reporting from the UE, as the transmitting RLC entity of a missed PDU is not known."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Gap detection at the NW side is difficult since each RLC entity only receives a subset of SNs.",
+   "quote": "Difficulty in gap detection at the NW side, since each RLC entity only gets a subset of SNs."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UE L2 buffer requirements increase significantly due to joint window accounting across legs with different RTTs and queuing.",
+   "quote": "Expected significant increase in the UE L2 buffer requirements since the RLC reception window must jointly account for the sum of data rates across RLC entities as well as the discrepancies of RLC RTTs, queuing, etc. across RLC legs, which is different from 5G where the memory requirement is calculated separately for each leg."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rx gap-based detection provides efficient retransmission triggering with bounded memory and low overhead.",
+   "quote": "Rx gap detection and triggering of status reports is an efficient way to trigger RLC retransmissions with bounded Rx memory and low reporting overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate PDCP and RLC SNs are needed in aggregation scenarios to enable local gap-based loss detection per leg.",
+   "quote": "In an aggregation scenario for 6G-6G or 5G-6G, if PDCP PDUs need to be distributed across non-collocated aNBs/DUs, separate PDCP and RLC SNs are needed to enable Rx gap-based loss detection."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-order transmission by the NW mandates separate RLC SNs allocated in transmission order to maintain gap-based detection feasibility.",
+   "quote": "Supporting NW-side out-of-order transmissions of packets (from PDCP SN standpoint) mandates the presence of separate RLC SNs that can be allocated in order of transmission, to maintain the feasibility of gap-based detection."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC UM achieves low latency and low overhead at very low memory, power, and processing cost compared to any AM emulation.",
+   "quote": "RLC UM supports low-latency services (e.g., voice) with low memory, power, and UE processing cost. An RLC AM configuration designed to emulate UM would still require retransmission, window-management, and feedback resources."
+  },
+  {
+   "issue": "I21",
+   "option": "I21.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Requiring status reports to fit within a single TB increases retransmission delay and UL overhead due to truncation and timer gating.",
+   "quote": "Requiring an RLC status report to fit within a single TB can increase retransmission delay and UL overhead due to repeated transmission of truncated status information and t-StatusProhibit gating."
+  },
+  {
+   "issue": "I21",
+   "option": "I21.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Field measurements show 11% of NACK-carrying Status PDUs are truncated, causing performance degradation.",
+   "quote": "Field measurements indicate that truncation of NACK-carrying RLC Status PDUs is common, which causes performance degradation due to truncated status retransmissions."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-packet congestion indications add header-processing overhead and are inefficient due to aggregation of one-bit signals.",
+   "quote": "Per-packet congestion indications are not hardware-friendly because of the additional header-processing overhead and are inefficient because they require aggregation of multiple one-bit signals to track congestion."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A UE-based DL flow control mechanism benefits ROHC deployment and other use cases like overheating and MUSIM contention.",
+   "quote": "In addition to ROHC, a general UE mechanism to temporarily limit DL data rate is useful for use cases that are similar to UE capability change."
+  }
+ ],
+ "reported": []
+}

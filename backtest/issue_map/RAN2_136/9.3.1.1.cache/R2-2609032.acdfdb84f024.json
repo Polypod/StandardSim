@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN eliminates redundant overhead of assigning two separate numbers per packet across layers",
+   "quote": "it also leads to redundant overhead because the same data packet is assigned two different numbers as it moves down the protocol stack."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single SN simplifies the protocol stack by streamlining data processing",
+   "quote": "This approach aims to streamline data processing by operating a single SN across both the PDCP and RLC layers, thereby reducing redundant overhead and simplifying the protocol stack."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independent SN operation causes redundant overhead with dual numbering for every packet",
+   "quote": "While this independent operation ensures clear separation between layers, it also leads to redundant overhead because the same data packet is assigned two different numbers as it moves down the protocol stack."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SN in PDCP header is straightforward to implement especially in functional split environments",
+   "quote": "this method is straightforward to implement, especially when transferring PDCP PDUs to the RLC layer in a functional split environment."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RLC must understand higher-layer PDU format which violates layer independence",
+   "quote": "the RLC must understand the PDU format of a higher layer, which could violate the independence of each protocol layer."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate parameter delivery avoids cross-layer dependency between PDCP and RLC headers",
+   "quote": "the SN is delivered to the RLC layer as a separate parameter through a Service Primitive, rather than being included in the PDCP PDU."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Leg-specific SN streams prevent window stalls and false ARQ retransmissions caused by non-consecutive SNs at each leg",
+   "quote": "these gaps cause serious RLC window stalls and trigger unnecessary, false ARQ retransmissions."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Independent SN streams per leg avoid HOL blocking from delayed control packets on one leg affecting the other",
+   "quote": "With independent SN streams per leg, control packet delays on one leg do not block data flow on the other leg, minimizing end-to-end latency."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Each leg can perform fast closed-loop local ARQ within its own SN space unaffected by backhaul delays",
+   "quote": "each serving node can perform fast, closed-loop local ARQ within its own independent SN space, protecting performance from backhaul delays."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "One-to-one match between PDCP SN and RLC SN per leg preserves header compression benefits",
+   "quote": "because each individual leg maintains a direct one-to-one match between the PDCP SN and RLC SN, the header compression benefits of the Single SN mechanism are fully preserved on both legs."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Assigning SN to control PDUs enables consistent tracking and processing under a common SN system",
+   "quote": "every PDCP PDU generated in the PDCP layer, including both data and control types, is assigned its own SN to ensure consistent tracking and processing."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed-size RLC headers simplify hardware processing logic and improve system performance",
+   "quote": "it is necessary to discuss a method that maintains a fixed size for all RLC headers to simplify processing logic and improve overall system performance."
+  }
+ ],
+ "reported": []
+}

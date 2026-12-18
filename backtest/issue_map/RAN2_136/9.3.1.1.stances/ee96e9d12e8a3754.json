@@ -1,0 +1,69 @@
+{
+ "stances": [
+  {
+   "company": "Apple",
+   "stance": "none",
+   "ref": "R2-2608549 O6"
+  },
+  {
+   "company": "CMCC",
+   "stance": "opposed",
+   "ref": "R2-2609093 O3b"
+  },
+  {
+   "company": "HONOR",
+   "stance": "aligned",
+   "ref": "R2-2608294 O2"
+  },
+  {
+   "company": "InterDigital",
+   "stance": "none",
+   "ref": "R2-2608459 O2.1-4"
+  },
+  {
+   "company": "LG Electronics",
+   "stance": "none",
+   "ref": "R2-2608534 P1"
+  },
+  {
+   "company": "NTT DOCOMO",
+   "stance": "none",
+   "ref": "R2-2608452 P2"
+  },
+  {
+   "company": "OPPO",
+   "stance": "opposed",
+   "ref": "R2-2608348 O10"
+  },
+  {
+   "company": "Ofinno",
+   "stance": "aligned",
+   "ref": "R2-2608294 O2"
+  },
+  {
+   "company": "Samsung",
+   "stance": "aligned",
+   "ref": "R2-2608294 O2"
+  },
+  {
+   "company": "Sharp",
+   "stance": "aligned",
+   "ref": "R2-2608365 P1"
+  },
+  {
+   "company": "Verizon",
+   "stance": "aligned",
+   "ref": "R2-2608294 O2"
+  },
+  {
+   "company": "Xiaomi",
+   "stance": "aligned",
+   "ref": "R2-2608294 O2"
+  },
+  {
+   "company": "vivo",
+   "stance": "aligned",
+   "ref": "R2-2608294 O2"
+  }
+ ]
+}

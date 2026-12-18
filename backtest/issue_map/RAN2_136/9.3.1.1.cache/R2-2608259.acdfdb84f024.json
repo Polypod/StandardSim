@@ -1,0 +1,171 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.d",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Moving ARQ to PDCP enables unified status reporting between layers.",
+   "quote": "One of the benefits of this approach is to support the unified status reporting."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "ARQ over F1 introduces additional delay in HLS architecture, though impact is minimal for eMBB.",
+   "quote": "For eMBB service, the possible of packet failure after 4 times HARQ transmission is ≤0.01%（10⁻⁴）. So ARQ latency may not be the critical issue."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN with Understanding 1 faces multiple unresolved issues including control PDU handling, handover state variables, SN gaps and split bearer.",
+   "quote": "The main remaining issue is the single SN support."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common RLC mode with 'L' indication resolves SN gap problems caused by discard and split bearer.",
+   "quote": "if the common RLC mode in [3] is supported and the transmitter can indicate \"L\" to the receiver, the SN gap is not a major problem."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Transmitter-advertised lower bound L allows receiver to discard stale state and bounds memory efficiently.",
+   "quote": "L therefore does two jobs at once: it bounds the status report (only SNs at or above L are worth reporting) and it caps both sides' memory to the window of PDUs actually in flight."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With single SN, separate RLC and PDCP status reports can be unified since they serve different granularities but same underlying purpose.",
+   "quote": "With the single SN, these can be unified."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unifying RLC and PDCP status reports is feasible when ARQ is moved to PDCP under single SN.",
+   "quote": "One of the benefits of this approach is to support the unified status reporting."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "R18 XR PDU Set-based discard mechanism provides per-DRB and per-packet granularity suitable as 6G baseline.",
+   "quote": "The PDCP SDU discarding mechanism for R18 XR is the baseline for L2 SDU discarding in 6G, i.e., per-DRB-level and per-packet-level SDU discarding."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing L4S/ECN mechanisms cannot capture all L2 congestion sources such as buffer occupancy, queueing delay and CU-DU transport congestion.",
+   "quote": "L2 congestion may arise from buffer occupancy, queueing delay or CU-DU transport congestion, which cannot be fully captured by existing L4S/ECN mechanisms designed for end-to-end congestion management."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 congestion detection should complement rather than replace ECN/L4S mechanisms and cover non-L4S flows.",
+   "quote": "L2-level congestion detection and reporting should be studied as a complementary mechanism that provides congestion visibility in the RAN for both L4S-capable and non-L4S QoS flows."
+  }
+ ],
+ "reported": []
+}

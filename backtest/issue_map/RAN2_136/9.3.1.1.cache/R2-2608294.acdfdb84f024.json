@@ -1,0 +1,112 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The gain of complexity/processing reduction from a sufficiently long SN is not significant since UM operation is already simple.",
+   "quote": "the gain of complexity / processing reduction by using a sufficiently long SN might not be significant."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A sufficiently long SN increases overhead for voice by ~4.4% per additional byte at 5.9 kbps, which may be unacceptable.",
+   "quote": "Such an overhead increase might not be acceptable from a radio resource perspective."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Bearer-level separation of services with different reliability requirements works well in LTE and NR.",
+   "quote": "Such bearer-level separation of services with different reliability requirements works well for LTE and NR."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unification of RLC modes results in longer SN size than NR UM, increasing header overhead unacceptable for low-data-rate services.",
+   "quote": "Unification of RLC modes will result in a longer SN size than in NR RLC UM and therefore increase header overhead."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Configuring a unified RLC mode to behave like UM does not reduce implementation complexity.",
+   "quote": "Configuring a unified RLC mode to behave like RLC UM does not reduce the corresponding implementation complexity."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "It would be difficult to use a single window mechanism for fundamentally different service types (high-reliability vs low-latency).",
+   "quote": "It would be difficult to use a single window mechanism for different type of services."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Keeping separate UM mode has benefits of less overhead and complexity especially for low data rate services like voice, as well as efficient window operation.",
+   "quote": "Keeping separate UM mode has the benefits of less overhead and complexity especially for low data rate services like voice, as well as efficient window operation."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single SN requires additional overhead for split bearer due to SN gap reports or increased status report overhead.",
+   "quote": "for single SN in split bearer, there is additional overhead either due to the SN gap report sent by the transmitter (in receiver-based RLC as in NR) or the increased status report overhead sent by the receiver (in transmitter-based RLC)."
+  }
+ ]
+}

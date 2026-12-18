@@ -1,0 +1,228 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7-1",
+   "issue": "I22",
+   "option": "I22.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7-2",
+   "issue": "I22",
+   "option": "I22.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I22",
+   "option": "I22.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Bearer-level reliability has been widely deployed and works well for diverse services without major issues.",
+   "quote": "This bearer-level approach has been widely deployed and has worked well for various services, e.g., voice, video, and best-effort data, without major issues."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-PDU reliability selection increases implementation complexity.",
+   "quote": "This increases the complexity of implementation."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The benefit of per-PDU reliability is limited because different reliability requirements can already be handled by bearer-level mapping.",
+   "quote": "On the other hand, the benefit is limited, since traffic with different reliability requirements can already be handled by the existing bearer-level approach."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP and RLC retransmissions serve fundamentally different roles (event-triggered non-real-time vs. near-real-time) and should remain separate.",
+   "quote": "Historically, PDCP retransmission is primarily an event-triggered and non-real-time operation."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC ARQ is tightly coupled with MAC scheduling timing to quickly recover from instantaneous radio channel errors.",
+   "quote": "It is tightly coupled with the MAC scheduling timing to quickly recover from instantaneous radio channel errors."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Split bearer enables throughput aggregation and reliable transmission rate in spectrum aggregation scenarios.",
+   "quote": "In spectrum aggregation scenario, split bearer easily enables throughput aggregation and reliable transmission rate, regardless of DC vs CA issues."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Split bearer provides a proven mechanism to dynamically boost throughput and distribute load across links.",
+   "quote": "the network can dynamically boost throughput and distribute load across links according to instantaneous channel conditions"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet duplication enhances both reliability and latency, which is critical for higher frequency bands with abrupt blockage.",
+   "quote": "Packet duplication can enhance both reliability and latency in both DC and CA scenarios."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Duplication reduces L2 latency by eliminating ARQ delay.",
+   "quote": "Also, the reliability tool can reduce the L2 latency by eliminating ARQ delay."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "For AM-like operation, single SN makes it difficult for the receiver to determine which PDUs need retransmission due to ambiguous SN gaps.",
+   "quote": "single SN makes it difficult for the receiver to determine which PDUs actually need to be retransmitted due to SN gaps"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For UM-like operation, single SN brings clear benefits including reduced header overhead and processing latency for latency-critical traffic like XR.",
+   "quote": "applying single SN to UM-like operation brings clear benefits, e.g., reduced header overhead and processing latency, without additional complexity"
+  },
+  {
+   "issue": "I22",
+   "option": "I22.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ROHCv2 can maintain sufficient robustness against packet reordering at the cost of slight compression efficiency reduction.",
+   "quote": "ROHCv2 can maintain robustness against packet reordering at the cost of a slight reduction in header compression efficiency."
+  }
+ ]
+}

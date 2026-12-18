@@ -1,0 +1,156 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I19",
+   "option": "I19.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN introduces cross-layer coupling whose costs outweigh benefits and constrains future evolution",
+   "quote": "costs to solve the issues will outweigh the potential benefits"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Cross-layer SN coupling may constrain future architectural extensions in unanticipated ways",
+   "quote": "the SN coupling it introduces may constrain or complicate future architectural extensions, for instance relay, HLS variants or spectrum aggregation, in ways that cannot be fully anticipated now"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Independent SN management preserves proven layer boundary and eliminates risk class from cross-layer coupling",
+   "quote": "Independent SN management eliminates this entire class of risk and preserves the 5G-proven layer boundary."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fast ARQ triggered by HARQ failure is superior to blind retransmission schemes for timeliness",
+   "quote": "Fast ARQ is timely, and HARQ-failure-triggered ARQ retransmission is superior to blind retransmission in terms of avoiding unnecessary retransmissions."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit Tx notification of discard status allows Rx to slide window confidently and avoid stalling",
+   "quote": "Based on the SDU discard information, Rx RLC could slide window confidently and then window stalling issue could be well addressed."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Autonomous t-RxDiscard mechanism leads to packet loss or window stalling due to timer misconfiguration",
+   "quote": "Inappropriate t-RxDiscard value setting would lead to either packet loss or stalling of Tx and Rx windows."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "t-RxDiscard may mistakenly fake-ACK PDCP control PDUs causing unintended loss",
+   "quote": "The t-RxDiscard based mechanism may lead to unintended PDCP control PDU loss."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "5G discarding mechanisms are applicable to 6G services including mobile AI and should be inherited",
+   "quote": "those PDCP SDU discarding mechanisms specified in 5G shall be inherited in 6G, i.e., timer based SDU discard, PDU Set discard and PSI based SDU discard."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer-grained discard based on congestion and importance achieves better balance between congestion mitigation and QoS",
+   "quote": "the network could achieve a good balance between mitigating radio congestion and providing dynamic QoS guarantees."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Interleaved subheader/SDU format enables pre-processing while multiplexing reduces header overhead",
+   "quote": "RLC layer could perform pre-processing if RLC SDU is interleaved with its subheader in the PDU format."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR approach without concatenation increases L2 header overhead due to more LCID fields per SDU",
+   "quote": "Removing RLC concatenation function in NR enables RLC pre-processing, which can reduce the processing complexity of TB generation after grant reception. One side effect is increased L2 header overhead, e.g., more LCID fields."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiplexing multiple SDUs into one PDU sharing a common LCID reduces overhead",
+   "quote": "Layer 2 header overhead could be reduced if multiple RLC SDUs can be multiplexed into a single RLC PDU and share a common LCID field."
+  }
+ ]
+}

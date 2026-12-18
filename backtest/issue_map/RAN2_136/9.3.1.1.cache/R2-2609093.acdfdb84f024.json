@@ -1,0 +1,237 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3a",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3b",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4a",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4a",
+   "issue": "I4",
+   "option": "I4.d",
+   "stance": "against"
+  },
+  {
+   "item": "O4b",
+   "issue": "I4",
+   "option": "I4.d",
+   "stance": "for"
+  },
+  {
+   "item": "O4b",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.d",
+   "stance": "for"
+  },
+  {
+   "item": "O5a",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5b",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5a",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5b",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Split bearer works with single SN because PDCP allocates once and RLC legs use sparse subsets",
+   "quote": "PDCP allocates SNs once per bearer, and different RLC legs transmit only sparse subsets of this unified SN space."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No per-leg SN spaces or cross-leg mapping needed, reducing complexity",
+   "quote": "No separate per leg SN spaces nor cross leg SN mapping are required, while per leg RLC specific states are preserved."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single discard decision instead of two SN spaces simplifies QoS adjustment handling",
+   "quote": "the packets affected by a dynamic QoS adjustment are then identified once instead of in two SN spaces"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Status reports share same SN so no mapping between two SN spaces is needed",
+   "quote": "the same missing packet carries the same identity in both and no mapping between two SN spaces is needed"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Discard function can be unified under single SN with decision in PDCP and execution in RLC",
+   "quote": "a discard decision is taken once per bearer in PDCP and executed in each affected RLC entity"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "With common SN, status report describes gaps once rather than twice with reconciliation",
+   "quote": "The unification is thus in the object of the report: the gap set on the single SN, and the reception status of each SN are properties of one numbering and can be expressed once"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-RB RLC mode cannot differentiate reliability for heterogeneous traffic in same DRB",
+   "quote": "A per-RB RLC mode cannot provide different reliability treatment to traffic with different reliability requirements that is carried in the same DRB."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "AM retransmits low-importance data unnecessarily while UM leaves high-importance data unprotected",
+   "quote": "AM retransmits low-importance data unnecessarily and consumes radio resources, while UM leaves high-importance data unprotected."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RRC reconfiguration delay cannot follow frame-level XR changes",
+   "quote": "Such a change cannot follow the frame-level changes of an XR service."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified mode avoids mode switch procedure entirely",
+   "quote": "A unified data transfer mode avoids the RLC mode switch procedure"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Switchable mode requires reliable delivery of switch indication to both ends",
+   "quote": "a switchable data transfer mode requires the switch indication to be delivered reliably to both ends and, unless the indication is carried together with the data, cannot provide fast and lossless switching at the same time"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single per-DRB timer cannot satisfy all QoS flows with different delay budgets",
+   "quote": "a single timer value cannot satisfy the requirements of all the data"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Timer-based discard ignores buffer levels and cannot adapt when buffer is bottleneck",
+   "quote": "The timer-based discard does not take into account the buffer level of the upper layer or the retransmission buffer level in RLC, so the discard policy cannot be adapted when the buffer is the bottleneck."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,111 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Packet-level selective delivery based on protocol-specific assumptions may not remain applicable over the 6G lifetime.",
+   "quote": "Selective delivery of PDCP SDUs which are based on too many assumptions about Internet protocol implementation may not be applicable at all or lose applicability over the 6G lifetime."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "TCP ACK selective delivery requires high-degree DPI and risks suboptimal handling by some implementations.",
+   "quote": "such optimization involves a high degree of Deep Packet Inspection (DPI)"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Re-ordering causes duplicate ACKs in QUIC that trigger false loss detection and congestion control responses.",
+   "quote": "re-ordering causes duplicate ACKs and excessive re-ordering (above dup ACK threshold) will be taken as packet loss causing both retransmissions and potentially congestion control"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Internet principles for flow independence are universal and nearly immutable, making them a stable design basis.",
+   "quote": "RAN2 stick to Internet principles which are universal and nearly immutable"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In-order delivery within an IP flow is essential for transport protocols with sliding windows or congestion control.",
+   "quote": "any transport or application protocol which implements sliding windows and/or congestion control will work more smoothly and efficiently if packets are delivered in order"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separating all IP traffic into different QoS flows is impractical due to complexity and pace of new connections.",
+   "quote": "Due to complexity and high pace of establishment of new connections, it is impractical to separate all IP traffic for a UE into different QoS flows."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Designing 6G assuming universal deployment of RACK is risky because host updates take very long.",
+   "quote": "It would be very restrictive to design 6G based on the assumption that all Internet hosts will be updated with a particular TCP/QUIC protocol update."
+  }
+ ],
+ "reported": []
+}

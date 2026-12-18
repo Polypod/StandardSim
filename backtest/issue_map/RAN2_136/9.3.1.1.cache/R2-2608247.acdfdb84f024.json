@@ -1,0 +1,85 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP SN can fully support RLC SDU segmentation/reassembly and reception window management for UM-like mode",
+   "quote": "If the PDCP SN is reused as the RLC SN, it fully supports RLC SDU segmentation/reassembly and reception window management."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "No extra issue for split bearer under UM-like mode when reusing PDCP SN",
+   "quote": "For a split bearer, because UM-like data transfer mode doesn't require transmitting window management, RLC feedback and RLC retransmission, there is no extra issue if PDCP SN is reused as RLC SN."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Consecutive SNs are no longer a fundamental prerequisite given frequent SN gaps in 6G",
+   "quote": "Consecutive sequence numbers starting from 0 at the RLC layer are no longer a fundamental prerequisite, which leaves room for discussion on whether SN allocation at the RLC layer is still needed."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Tx-based AM mode can use PDCP SNs for SN indication without needing independent RLC SN",
+   "quote": "The SN indication can be performed via PDCP SNs which are reused as RLC SNs with single SN mechanism, so independent RLC SN is not essential."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rx-based AM mode can signal SN gap reports via PDCP SNs making independent RLC SN unnecessary",
+   "quote": "PDCP SNs are sufficient for signalling the SN gap report, so independent RLC SN is not required."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independent RLC SN is redundant under either AM-like mode since PDCP SNs can handle gaps",
+   "quote": "The independent RLC SN is redundant under either the Tx-based or Rx-based AM-like data transfer mode, since SN gaps will occur frequently in 6G and the transmitter can handle them using PDCP SNs."
+  }
+ ],
+ "reported": []
+}

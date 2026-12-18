@@ -1,0 +1,247 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I23",
+   "option": "I23.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I21",
+   "option": "I21.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single SN forces RLC loss detection, status triggering or windowing to change for split bearers only, conflicting with the common protocol stack principle.",
+   "quote": "With a single SN, each RLC leg of a split bearer receives a sparse SN sequence, and making this work requires changing RLC loss detection, status triggering or windowing for split bearers only."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate SNs allow split bearer operation with unchanged RLC in each leg.",
+   "quote": "Separate SNs support split bearer with unchanged RLC in each leg."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Under CU-DU split the DU cannot write a single PDCP SN due to integrity protection, creating a conflict with segmentation at the DU.",
+   "quote": "Under CU-DU split a single SN is readable but not writable at the DU, while the DU is the entity that performs segmentation."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Every CU-UP discard creates an RLC gap requiring new Uu signalling under single SN.",
+   "quote": "With a CU-DU split, a single SN turns every CU-UP discard into an RLC gap that the UE's RLC receiver must be told about over Uu."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Specification effort for single SN is substantially larger than for separate SNs across RLC, PDCP, RRC and F1AP.",
+   "quote": "The specification effort for Option 2 is larger than that of Option 1."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "UE implementation impact requires substantial modification of both PDCP and RLC around shared SN plumbing.",
+   "quote": "Substantial modification of both PDCP and RLC around shared SN plumbing"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Header saving from single SN is modest (0.15%–4%) relative to the large implementation cost.",
+   "quote": "Option 2's header saving benefit (0.15% - 4%) is small, but the implementation effort is a large cost that scales with the number of new procedures."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Separate SNs are the already deployed protocol structure compatible with existing CU-DU split and DC.",
+   "quote": "Separate SNs carry none of these costs, need no new procedure, and are the protocol structure already deployed with the CU-DU split and DC."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A common retransmission function would still have two termination points under CU-DU split, putting F1 delay into every RLC retransmission.",
+   "quote": "A common function would therefore still have two termination points."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "After handover, retransmission necessarily involves PDCP regardless of SN structure, so a common function does not eliminate dual termination.",
+   "quote": "after handover, the SDUs have to be handled with the target node's security functions before retransmission, which involves PDCP necessarily"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Mixing reliability classes in one RLC entity causes timer conflicts between best-effort and reliable traffic.",
+   "quote": "A reassembly or reordering timer short enough to release an abandoned best-effort SDU promptly risks giving up on a reliable SDU still under retransmission."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Best-effort losses inflate status reports until the window moves past them.",
+   "quote": "Best-effort losses that will never be repaired stay in the status report until the window moves past them, inflating every report in between."
+  }
+ ],
+ "reported": []
+}

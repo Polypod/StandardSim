@@ -1,0 +1,74 @@
+{
+ "stances": [
+  {
+   "company": "Apple",
+   "stance": "none",
+   "ref": "[R2-2608549 P3]"
+  },
+  {
+   "company": "CANON",
+   "stance": "aligned",
+   "ref": "[R2-2609263 P1]"
+  },
+  {
+   "company": "InterDigital",
+   "stance": "none",
+   "ref": "[R2-2608459 P2]"
+  },
+  {
+   "company": "LG Electronics",
+   "stance": "opposed",
+   "ref": "[R2-2608534 P5]"
+  },
+  {
+   "company": "NEC",
+   "stance": "none",
+   "ref": "[R2-2608259 O1]"
+  },
+  {
+   "company": "Nokia",
+   "stance": "aligned",
+   "ref": "[R2-2609332 O5]"
+  },
+  {
+   "company": "Qualcomm",
+   "stance": "aligned",
+   "ref": "[R2-2608151 O2]"
+  },
+  {
+   "company": "Sanechips",
+   "stance": "none",
+   "ref": "[R2-2608783 P2]"
+  },
+  {
+   "company": "Sony",
+   "stance": "aligned",
+   "ref": "[R2-2609263 P1]"
+  },
+  {
+   "company": "Spreadtrum",
+   "stance": "none",
+   "ref": "[R2-2608934 O3]"
+  },
+  {
+   "company": "TCL",
+   "stance": "none",
+   "ref": "[R2-2608523 P2]"
+  },
+  {
+   "company": "Tejas Network",
+   "stance": "none",
+   "ref": "[R2-2608668 P2]"
+  },
+  {
+   "company": "UNISOC",
+   "stance": "none",
+   "ref": "[R2-2608934 O3]"
+  },
+  {
+   "company": "ZTE",
+   "stance": "none",
+   "ref": "[R2-2608783 P2]"
+  }
+ ]
+}

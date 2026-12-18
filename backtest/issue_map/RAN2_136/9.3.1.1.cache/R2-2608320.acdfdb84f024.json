@@ -1,0 +1,170 @@
+{
+ "links": [
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P9",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P9",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With separate RLC SN, the transmitter does not introduce SN gaps for SDUs not yet submitted to lower layers",
+   "quote": "With a separate RLC SN, the transmitter does not introduce SN gaps for RLC SDUs not yet submitted to lower layers, as in NR."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "With a common SN, SN gaps may occur even for SDUs not yet submitted because RLC cannot reassign the SN",
+   "quote": "With an SN common to PDCP, SN gaps may occur for SDUs not yet submitted to lower layers since RLC cannot reassign the SN."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "With separate SN, prioritisation of incoming SDUs can be left to implementation without protocol-level constraints",
+   "quote": "With a separate RLC SN, this can be left to implementation."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "With a common SN, prioritising new transmissions results in out-of-sequence transmission from the RLC viewpoint since RLC cannot reassign the SN",
+   "quote": "With an SN common to PDCP, this results in out-of-sequence transmission from the viewpoint of the RLC SN, since RLC cannot reassign the SN."
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "Ericsson",
+    "ZTE",
+    "Huawei",
+    "vivo",
+    "Qualcomm",
+    "Apple",
+    "Ofinno",
+    "Samsung",
+    "NEC",
+    "Futurewei",
+    "Rakuten"
+   ],
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for",
+   "quote": "Reliability per PDU: 11 companies (Ericsson, ZTE, Huawei, vivo, Qualcomm, Apple, Ofinno, Samsung, NEC, Futurewei, Rakuten) consider that this is not an established requirement while 13 companies seemed fine with it."
+  },
+  {
+   "companies": [
+    "InterDigital",
+    "vivo",
+    "Panasonic",
+    "HONOR",
+    "Canon"
+   ],
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for",
+   "quote": "Outdated packets: 5 companies (InterDigital, vivo, Panasonic, HONOR, Canon) want to add a requirement to avoid (re)transmission of outdated or discarded SDUs."
+  },
+  {
+   "companies": [
+    "Ericsson",
+    "Qualcomm",
+    "Apple",
+    "Panasonic",
+    "Rakuten"
+   ],
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for",
+   "quote": "Common case: 5 companies (Ericsson, Qualcomm, Apple, Panasonic, Rakuten) want the baseline design to be optimised for the common case (undifferentiated traffic within a DRB, low residual HARQ loss)."
+  },
+  {
+   "companies": [
+    "ZTE",
+    "vivo",
+    "Apple",
+    "NEC",
+    "Rakuten"
+   ],
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for",
+   "quote": "5 companies (ZTE, vivo, Apple, NEC, Rakuten) note that sequence numbering is missing, and its inclusion depends on the single vs separate SN outcome."
+  },
+  {
+   "companies": [
+    "Qualcomm",
+    "Apple",
+    "NEC"
+   ],
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for",
+   "quote": "3 companies (Qualcomm, Apple, NEC) ask that the list identify which functions apply to UM-like and which to AM-like operation, as in TS 38.300."
+  },
+  {
+   "companies": [
+    "Docomo"
+   ],
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for",
+   "quote": "Docomo would move ARQ and (re-)segmentation to MAC.."
+  },
+  {
+   "companies": [
+    "Canon",
+    "MediaTek"
+   ],
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for",
+   "quote": "Timely retransmissions: Canon and MediaTek want this to be clarified as \"in coordination with HARQ/FARQ\"."
+  }
+ ]
+}

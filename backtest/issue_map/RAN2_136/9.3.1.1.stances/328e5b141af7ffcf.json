@@ -1,0 +1,29 @@
+{
+ "stances": [
+  {
+   "company": "InterDigital",
+   "stance": "none",
+   "ref": "R2-2608459 P4"
+  },
+  {
+   "company": "MediaTek",
+   "stance": "aligned",
+   "ref": "R2-2608788 P3"
+  },
+  {
+   "company": "Panasonic",
+   "stance": "none",
+   "ref": "R2-2609217 P1"
+  },
+  {
+   "company": "Quectel",
+   "stance": "none",
+   "ref": "R2-2609253 P1"
+  },
+  {
+   "company": "Samsung",
+   "stance": "aligned",
+   "ref": "R2-2608906 P7"
+  }
+ ]
+}

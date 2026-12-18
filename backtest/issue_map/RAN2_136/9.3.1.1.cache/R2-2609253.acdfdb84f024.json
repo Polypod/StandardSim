@@ -1,0 +1,43 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDU set information and content ratio enable the receiver to determine on a per-packet basis whether selective out-of-order delivery should be applied, avoiding HOL blocking for XR/AI traffic.",
+   "quote": "If this ratio is configured, UE could determine whether to apply the selective out-of-order delivery or not based on the received packet."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Upper layers tolerate some absent packets in low-importance PDU sets, so packet-level granularity is sufficient.",
+   "quote": "for the PDU set with low importance, some absent packets in one PDU set are tolerated by upper layer"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Deep packet inspection at the receiver is not recommended as an alternative approach.",
+   "quote": "The receiver performs deep packet inspection (not recommended)"
+  }
+ ],
+ "reported": []
+}

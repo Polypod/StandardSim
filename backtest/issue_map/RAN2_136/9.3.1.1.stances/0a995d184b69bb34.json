@@ -1,0 +1,89 @@
+{
+ "stances": [
+  {
+   "company": "Apple",
+   "stance": "none",
+   "ref": "R2-2608549 P5"
+  },
+  {
+   "company": "CATT",
+   "stance": "none",
+   "ref": "R2-2608248 O3"
+  },
+  {
+   "company": "CMCC",
+   "stance": "none",
+   "ref": "R2-2609093 O4b"
+  },
+  {
+   "company": "HONOR",
+   "stance": "none",
+   "ref": "R2-2608294 P2"
+  },
+  {
+   "company": "InterDigital",
+   "stance": "none",
+   "ref": "R2-2608459 P2"
+  },
+  {
+   "company": "LG Electronics",
+   "stance": "aligned",
+   "ref": "R2-2608534 P2"
+  },
+  {
+   "company": "NEC",
+   "stance": "none",
+   "ref": "R2-2608259 P2"
+  },
+  {
+   "company": "Nokia",
+   "stance": "none",
+   "ref": "R2-2609332 O9"
+  },
+  {
+   "company": "OPPO",
+   "stance": "none",
+   "ref": "R2-2608348 P6"
+  },
+  {
+   "company": "Ofinno",
+   "stance": "aligned",
+   "ref": "R2-2608482 P4"
+  },
+  {
+   "company": "Panasonic",
+   "stance": "none",
+   "ref": "R2-2609217 P3"
+  },
+  {
+   "company": "Qualcomm",
+   "stance": "none",
+   "ref": "R2-2608151 P4"
+  },
+  {
+   "company": "Samsung",
+   "stance": "none",
+   "ref": "R2-2608294 P2"
+  },
+  {
+   "company": "Transsion Holdings",
+   "stance": "none",
+   "ref": "R2-2608620 P4"
+  },
+  {
+   "company": "Verizon",
+   "stance": "none",
+   "ref": "R2-2608294 P2"
+  },
+  {
+   "company": "Xiaomi",
+   "stance": "none",
+   "ref": "R2-2608294 P2"
+  },
+  {
+   "company": "vivo",
+   "stance": "opposed",
+   "ref": "R2-2608128 O2"
+  }
+ ]
+}

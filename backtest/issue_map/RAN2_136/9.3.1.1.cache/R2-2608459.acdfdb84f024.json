@@ -1,0 +1,193 @@
+{
+ "links": [
+  {
+   "item": "O2.1-3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2.1-4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2.2-2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2.2-2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2.2-3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate UM mode provides inherently simpler Tx and Rx operation than AM mode.",
+   "quote": "This results in inherently simpler Tx and Rx operation than AM mode."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Achieving equally simple operation in a unified RLC mode is difficult.",
+   "quote": "which seems difficult to completely achieve"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Tx has superior knowledge of QoS requirements and data validity compared to Rx.",
+   "quote": "the transmitter has access to the QoS-related information associated with the incoming packets and can also maintain information on the transmission status and remaining usefulness of the data"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Tx-managed windows reduce unnecessary status reporting overhead.",
+   "quote": "This could reduce unnecessary status reporting while retaining receiver feedback when required."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Rx-driven approach requires accounting for HARQ reordering before triggering status reports.",
+   "quote": "In the conventional Rx-driven approach, the Rx needs to allow for possible HARQ reordering before concluding that data is missing and triggering a status report."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate SNs are simpler for Rx-managed ARQ with split bearer because Tx need not indicate all SN gaps to the receiver.",
+   "quote": "separate SN spaces for PDCP and RLC layers seem to be simpler approach rather than making the Tx RLC entity to indicate all the SN gaps in the sequence to the receiver"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With Tx-managed ARQ, single SN supports split bearer since gaps at Rx do not control the ARQ window.",
+   "quote": "single-SN framework can also support split-bearer operation since gaps observed by an individual Rx ARQ entity do not need to control the ARQ window"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single SN avoids duplication of state, timers, and gap-handling between protocol layers.",
+   "quote": "avoiding unnecessary duplication of state, timers, and gap-handling functionality between protocol layers"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different reliability within a DRB prevents either wasting resources or providing insufficient robustness.",
+   "quote": "applying the same retransmission and delivery behaviour to all packets may either consume unnecessary radio resources for delay-sensitive traffic or provide insufficient reliability for traffic requiring more robust delivery"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Remaining-time-based discard optimizes radio resource usage and reduces memory requirements.",
+   "quote": "6GR should enable optimized usage of radio resources and reduce memory requirements by exploiting data discarding based on the remaining time of the packet and the likelihood of its successful delivery within its delay budget"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static discardTimer keeps already-late packets in buffer reserving resources unnecessarily.",
+   "quote": "keeping packets and their retransmissions in the transmission buffer that may already be late to be delivered to the receiving entity unnecessarily reserving memory and computing resources"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Informing the receiver of discarded SNs avoids unnecessary reordering delay for subsequent packets.",
+   "quote": "it is beneficial for the transmitter to inform the receiver of the PDCP SNs corresponding to discarded packets, so that the receiver does not unnecessarily wait for packets that will no longer be transmitted"
+  }
+ ],
+ "reported": []
+}
