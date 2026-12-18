@@ -7,6 +7,8 @@ Exports: ZepGraphMemoryUpdater, ZepGraphMemoryManager, AgentActivity (unchanged)
 """
 
 import asyncio
+import json
+import os
 import threading
 from typing import Dict, Any, List, Optional
 from dataclasses import dataclass
@@ -16,7 +18,7 @@ from queue import Queue, Empty
 from graphiti_core.nodes import EpisodeType
 
 from ....utils.logger import get_logger
-from ...graphiti_client import GraphitiClientFactory, run_async
+from ...graphiti_client import GraphitiClientFactory, activity_mode, run_async
 
 logger = get_logger('mirofish.zep_graph_memory_updater')
 
@@ -31,6 +33,7 @@ class AgentActivity:
     action_args: Dict[str, Any]
     round_num: int
     timestamp: str
+    log_offset: int = -1  # byte offset just after its line in actions.jsonl (-1: not from a log)
 
     def to_episode_text(self) -> str:
         action_descriptions = {
@@ -169,9 +172,14 @@ class ZepGraphMemoryUpdater:
     MAX_RETRIES = 3
     RETRY_DELAY = 2
 
-    def __init__(self, graph_id: str, api_key: Optional[str] = None):
+    def __init__(self, graph_id: str, api_key: Optional[str] = None, cursor_path: Optional[str] = None):
         # api_key kept for interface compatibility; unused.
+        # cursor_path: JSON {platform: byte offset in its actions.jsonl up to which activities were sent}. Activities
+        # at or before it are skipped, so a restarted or reattached backend resends nothing and loses nothing.
         self.graph_id = graph_id
+        self._cursor_path = cursor_path
+        self._cursor: Dict[str, int] = self._load_cursor()
+        self._abandoned = False
         self._graphiti = GraphitiClientFactory.get_client()
         self._activity_queue: Queue = Queue()
         self._platform_buffers: Dict[str, List[AgentActivity]] = {
@@ -186,6 +194,26 @@ class ZepGraphMemoryUpdater:
         self._failed_count = 0
         self._skipped_count = 0
         logger.info(f"ZepGraphMemoryUpdater initialized: graph_id={graph_id}")
+
+    def _load_cursor(self) -> Dict[str, int]:
+        if not self._cursor_path or not os.path.exists(self._cursor_path):
+            return {}
+        try:
+            with open(self._cursor_path, encoding='utf-8') as f:
+                return {k: int(v) for k, v in json.load(f).items()}
+        except (OSError, ValueError, AttributeError) as e:
+            logger.warning(f"Unreadable graph cursor {self._cursor_path} ({e}): starting from the log's beginning")
+            return {}
+
+    def _advance_cursor(self, platform: str, activities: List['AgentActivity']):
+        offset = max((a.log_offset for a in activities), default=-1)
+        if not self._cursor_path or offset <= self._cursor.get(platform, -1) or self._abandoned:
+            return
+        self._cursor[platform] = offset
+        tmp = f"{self._cursor_path}.tmp"
+        with open(tmp, 'w', encoding='utf-8') as f:
+            json.dump(self._cursor, f)
+        os.replace(tmp, self._cursor_path)
 
     def _get_platform_display_name(self, platform: str) -> str:
         return self.PLATFORM_DISPLAY_NAMES.get(platform.lower(), platform)
@@ -218,6 +246,16 @@ class ZepGraphMemoryUpdater:
             self._flush_remaining()
             self._log_stopped()
 
+    def abandon(self):
+        """Stop at once without sending the remainder (the cursor keeps it for the next updater of this log)."""
+        self._abandoned = True
+        self._running = False
+
+    def backlog(self) -> int:
+        """Activities accepted but not sent yet."""
+        with self._buffer_lock:
+            return self._activity_queue.qsize() + sum(len(b) for b in self._platform_buffers.values())
+
     def is_draining(self) -> bool:
         return not self._running and bool(self._worker_thread and self._worker_thread.is_alive())
 
@@ -239,9 +277,11 @@ class ZepGraphMemoryUpdater:
         self._total_activities += 1
         logger.debug(f"Queued activity: {activity.agent_name} - {activity.action_type}")
 
-    def add_activity_from_dict(self, data: Dict[str, Any], platform: str):
+    def add_activity_from_dict(self, data: Dict[str, Any], platform: str, log_offset: int = -1):
         if "event_type" in data:
             return
+        if 0 <= log_offset <= self._cursor.get(platform.lower(), -1):
+            return  # sent before (an earlier backend or run of this log)
         activity = AgentActivity(
             platform=platform,
             agent_id=data.get("agent_id", 0),
@@ -250,12 +290,13 @@ class ZepGraphMemoryUpdater:
             action_args=data.get("action_args", {}),
             round_num=data.get("round", 0),
             timestamp=data.get("timestamp", datetime.now().isoformat()),
+            log_offset=log_offset,
         )
         self.add_activity(activity)
 
     def _worker_loop(self):
         import time
-        while self._running or not self._activity_queue.empty():
+        while (self._running or not self._activity_queue.empty()) and not self._abandoned:
             try:
                 try:
                     activity = self._activity_queue.get(timeout=1)
@@ -276,6 +317,10 @@ class ZepGraphMemoryUpdater:
             except Exception as e:
                 logger.error(f"Worker loop exception: {e}")
                 time.sleep(1)
+        if self._abandoned:
+            logger.info(f"ZepGraphMemoryUpdater abandoned: graph_id={self.graph_id}, backlog={self.backlog()} "
+                        f"(kept by the cursor)")
+            return
         # stopped and the queue is empty: send the partial batches still buffered
         try:
             self._flush_remaining()
@@ -293,6 +338,7 @@ class ZepGraphMemoryUpdater:
         display_name = self._get_platform_display_name(platform)
 
         async def _add():
+            activity_mode()  # this coroutine's context only
             await self._graphiti.add_episode(
                 name=f"{platform}_batch_{ts}",
                 episode_body=combined_text,
@@ -307,6 +353,7 @@ class ZepGraphMemoryUpdater:
                 run_async(_add())
                 self._total_sent += 1
                 self._total_items_sent += len(activities)
+                self._advance_cursor(platform, activities)
                 logger.info(
                     f"Sent {len(activities)} {display_name} activities to group {self.graph_id}"
                 )
@@ -318,6 +365,7 @@ class ZepGraphMemoryUpdater:
                 else:
                     logger.error(f"Batch send failed after {self.MAX_RETRIES} retries: {e}")
                     self._failed_count += 1
+                    self._advance_cursor(platform, activities)  # given up: counted as failed, not retried forever
 
     def _flush_remaining(self):
         while not self._activity_queue.empty():
@@ -357,6 +405,7 @@ class ZepGraphMemoryUpdater:
             "failed_count": self._failed_count,
             "skipped_count": self._skipped_count,
             "queue_size": self._activity_queue.qsize(),
+            "backlog": self.backlog(),
             "buffer_sizes": buffer_sizes,
             "running": self._running,
         }
@@ -371,15 +420,19 @@ class ZepGraphMemoryManager:
     _stop_all_done = False
 
     @classmethod
-    def create_updater(cls, simulation_id: str, graph_id: str) -> ZepGraphMemoryUpdater:
+    def create_updater(cls, simulation_id: str, graph_id: str,
+                       cursor_path: Optional[str] = None) -> ZepGraphMemoryUpdater:
         with cls._lock:
             old = cls._updaters.pop(simulation_id, None)
-            updater = ZepGraphMemoryUpdater(graph_id)
+        if old and cursor_path:
+            old.abandon()  # before the new one reads the cursor: the new one resends the old one's remainder
+        with cls._lock:
+            updater = ZepGraphMemoryUpdater(graph_id, cursor_path=cursor_path)
             updater.start()
             cls._updaters[simulation_id] = updater
-        # the previous run's updater drains in the background: a (force) restart must not wait minutes
-        # for its leftover activities to go through the LLM
-        if old:
+        # without a cursor the previous run's updater drains in the background: a (force) restart must not wait
+        # minutes for its leftover activities to go through the LLM
+        if old and not cursor_path:
             cls._drain(old)
         logger.info(f"Created updater: simulation_id={simulation_id}, graph_id={graph_id}")
         return updater
@@ -396,15 +449,19 @@ class ZepGraphMemoryManager:
         updater.stop(wait=False)
 
     @classmethod
-    def stop_updater(cls, simulation_id: str):
+    def stop_updater(cls, simulation_id: str) -> Optional[ZepGraphMemoryUpdater]:
+        """Stop without waiting; returns the updater, which drains in the background (is_draining())."""
         with cls._lock:
             updater = cls._updaters.pop(simulation_id, None)
         if updater:
             cls._drain(updater)
             logger.info(f"Stopped updater: simulation_id={simulation_id} (remaining activities drain in the background)")
+        return updater
 
     @classmethod
-    def stop_all(cls):
+    def stop_all(cls, drain: bool = True):
+        """drain=False (supervised backend shutdown): abandon the remainder at once; each updater's cursor keeps it
+        and the next backend sends it. drain=True waits until everything queued is sent."""
         if cls._stop_all_done:
             return
         cls._stop_all_done = True
@@ -414,6 +471,9 @@ class ZepGraphMemoryManager:
             cls._draining = []
         for simulation_id, updater in updaters:
             try:
+                if not drain and updater._cursor_path:
+                    updater.abandon()
+                    continue
                 updater.stop()  # waits until its activities are sent
             except Exception as e:
                 logger.error(f"Failed to stop updater {simulation_id}: {e}")

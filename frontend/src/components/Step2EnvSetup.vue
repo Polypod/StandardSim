@@ -199,7 +199,6 @@
                     </div>
                     <div class="agent-tags">
                       <span class="agent-type">{{ agent.entity_type }}</span>
-                      <span class="agent-stance" :class="'stance-' + agent.stance">{{ agent.stance }}</span>
                     </div>
                   </div>
                   
@@ -224,22 +223,8 @@
                     </div>
                   </div>
 
-                  <!-- Behavior Parameters -->
+                  <!-- Behavior Parameters (only those the simulation uses: activity level, active hours) -->
                   <div class="agent-params">
-                    <div class="param-group">
-                      <div class="param-item">
-                        <span class="param-label">Posts/Hour</span>
-                        <span class="param-value">{{ agent.posts_per_hour }}</span>
-                      </div>
-                      <div class="param-item">
-                        <span class="param-label">Comments/Hour</span>
-                        <span class="param-value">{{ agent.comments_per_hour }}</span>
-                      </div>
-                      <div class="param-item">
-                        <span class="param-label">Response Delay</span>
-                        <span class="param-value">{{ agent.response_delay_min }}-{{ agent.response_delay_max }}min</span>
-                      </div>
-                    </div>
                     <div class="param-group">
                       <div class="param-item">
                         <span class="param-label">Activity Level</span>
@@ -247,16 +232,6 @@
                           <span class="mini-bar" :style="{ width: (agent.activity_level * 100) + '%' }"></span>
                           {{ (agent.activity_level * 100).toFixed(0) }}%
                         </span>
-                      </div>
-                      <div class="param-item">
-                        <span class="param-label">Sentiment Bias</span>
-                        <span class="param-value" :class="agent.sentiment_bias > 0 ? 'positive' : agent.sentiment_bias < 0 ? 'negative' : 'neutral'">
-                          {{ agent.sentiment_bias > 0 ? '+' : '' }}{{ agent.sentiment_bias?.toFixed(1) }}
-                        </span>
-                      </div>
-                      <div class="param-item">
-                        <span class="param-label">Influence</span>
-                        <span class="param-value highlight">{{ agent.influence_weight?.toFixed(1) }}</span>
                       </div>
                     </div>
                   </div>
@@ -1653,34 +1628,6 @@ onUnmounted(() => {
   border-radius: 4px;
 }
 
-.agent-stance {
-  font-size: 10px;
-  font-weight: 500;
-  text-transform: uppercase;
-  padding: 2px 8px;
-  border-radius: 4px;
-}
-
-.stance-neutral {
-  background: #F1F5F9;
-  color: #64748B;
-}
-
-.stance-supportive {
-  background: #DCFCE7;
-  color: #16A34A;
-}
-
-.stance-opposing {
-  background: #FEE2E2;
-  color: #DC2626;
-}
-
-.stance-observer {
-  background: #FEF3C7;
-  color: #D97706;
-}
-
 /* Agent Timeline */
 .agent-timeline {
   margin-bottom: 14px;
@@ -1767,22 +1714,6 @@ onUnmounted(() => {
   border-radius: 2px;
   min-width: 4px;
   max-width: 40px;
-}
-
-.param-value.positive {
-  color: #16A34A;
-}
-
-.param-value.negative {
-  color: #DC2626;
-}
-
-.param-value.neutral {
-  color: #64748B;
-}
-
-.param-value.highlight {
-  color: #6366F1;
 }
 
 /* Platforms Grid */

@@ -48,6 +48,33 @@ def _own_systemd_unit() -> Optional[str]:
     return unit if unit.endswith('.service') else None
 
 
+# Graph memory resumes from a cursor (graph_cursor.json: byte offset per action log up to which activities were sent);
+# only the Graphiti backend keeps one. The Zep backend (unmaintained upstream copy) sends only what this backend sees live.
+GRAPH_CURSOR = Config.MEMORY_BACKEND == 'graphiti'
+
+
+def _hold_backend(name: str) -> Optional[str]:
+    """Keep the on-demand backend unit wanted (a transient unit that wants it) while work outlives the simulation
+    scopes, e.g. a graph memory drain. Returns the unit to stop when done; None when not running as a unit."""
+    backend_unit = _own_systemd_unit() if SIMULATION_SYSTEMD_SCOPE else None
+    if not backend_unit:
+        return None
+    unit = f"standardsim-{name}-{int(time.time())}.service"
+    try:
+        subprocess.run(["systemd-run", "--user", "--quiet", "--collect", f"--unit={unit}",
+                        f"--property=Wants={backend_unit}", f"--property=After={backend_unit}",
+                        "/usr/bin/sleep", "infinity"], check=True, timeout=10, capture_output=True)
+    except (OSError, subprocess.SubprocessError) as e:
+        logger.warning(f"Could not hold the backend unit for {name}: {e}")
+        return None
+    return unit
+
+
+def _release_backend(unit: Optional[str]):
+    if unit:
+        subprocess.run(["systemctl", "--user", "stop", unit], timeout=30, capture_output=True)
+
+
 def _pid_alive(pid: int) -> bool:
     """True while pid exists and is not a zombie."""
     try:
@@ -457,7 +484,7 @@ class SimulationRunner:
                 raise ValueError("graph_id is required when graph memory update is enabled")
             
             try:
-                ZepGraphMemoryManager.create_updater(simulation_id, graph_id)
+                cls._create_graph_updater(simulation_id, graph_id)
                 cls._graph_memory_enabled[simulation_id] = True
                 logger.info(f"Graph memory update enabled: simulation_id={simulation_id}, graph_id={graph_id}")
             except Exception as e:
@@ -647,14 +674,7 @@ class SimulationRunner:
             cls._save_run_state(state)
         
         finally:
-            # Stop graph memory updater
-            if cls._graph_memory_enabled.get(simulation_id, False):
-                try:
-                    ZepGraphMemoryManager.stop_updater(simulation_id)
-                    logger.info(f"Graph memory update stopped: simulation_id={simulation_id}")
-                except Exception as e:
-                    logger.error(f"Failed to stop graph memory updater: {e}")
-                cls._graph_memory_enabled.pop(simulation_id, None)
+            cls._stop_graph_updater(simulation_id)
             
             # Clean up process resources
             cls._processes.pop(simulation_id, None)
@@ -701,108 +721,155 @@ class SimulationRunner:
             graph_updater = ZepGraphMemoryManager.get_updater(state.simulation_id)
         
         try:
-            with open(log_path, 'r', encoding='utf-8') as f:
+            with open(log_path, 'rb') as f:
                 f.seek(position)
-                for line in f:
-                    line = line.strip()
-                    if line:
-                        try:
-                            action_data = json.loads(line)
+                data = f.read()
+            # only complete lines: the simulation may be mid-write; the rest is read next time
+            for raw in data[:data.rfind(b"\n") + 1].splitlines(keepends=True):
+                position += len(raw)
+                line = raw.strip()
+                if line:
+                    try:
+                        action_data = json.loads(line)
+                        
+                        # Process event-type entries
+                        if "event_type" in action_data:
+                            event_type = action_data.get("event_type")
                             
-                            # Process event-type entries
-                            if "event_type" in action_data:
-                                event_type = action_data.get("event_type")
+                            # Detect simulation_end event and mark platform as completed
+                            if event_type == "simulation_end":
+                                if platform == "twitter":
+                                    state.twitter_completed = True
+                                    state.twitter_running = False
+                                    logger.info(f"Twitter simulation completed: {state.simulation_id}, total_rounds={action_data.get('total_rounds')}, total_actions={action_data.get('total_actions')}")
+                                elif platform == "reddit":
+                                    state.reddit_completed = True
+                                    state.reddit_running = False
+                                    logger.info(f"Reddit simulation completed: {state.simulation_id}, total_rounds={action_data.get('total_rounds')}, total_actions={action_data.get('total_actions')}")
                                 
-                                # Detect simulation_end event and mark platform as completed
-                                if event_type == "simulation_end":
-                                    if platform == "twitter":
-                                        state.twitter_completed = True
-                                        state.twitter_running = False
-                                        logger.info(f"Twitter simulation completed: {state.simulation_id}, total_rounds={action_data.get('total_rounds')}, total_actions={action_data.get('total_actions')}")
-                                    elif platform == "reddit":
-                                        state.reddit_completed = True
-                                        state.reddit_running = False
-                                        logger.info(f"Reddit simulation completed: {state.simulation_id}, total_rounds={action_data.get('total_rounds')}, total_actions={action_data.get('total_actions')}")
-                                    
-                                    # Check whether all enabled platforms are completed
-                                    # If only one platform is running, check that one
-                                    # If both are running, both must complete
-                                    all_completed = cls._check_all_platforms_completed(state)
-                                    if all_completed:
-                                        state.runner_status = RunnerStatus.COMPLETED
-                                        state.completed_at = datetime.now().isoformat()
-                                        logger.info(f"All platform simulations completed: {state.simulation_id}")
+                                # Check whether all enabled platforms are completed
+                                # If only one platform is running, check that one
+                                # If both are running, both must complete
+                                all_completed = cls._check_all_platforms_completed(state)
+                                if all_completed:
+                                    state.runner_status = RunnerStatus.COMPLETED
+                                    state.completed_at = datetime.now().isoformat()
+                                    logger.info(f"All platform simulations completed: {state.simulation_id}")
+                            
+                            # Update round information (from round_end event)
+                            elif event_type == "round_end":
+                                round_num = action_data.get("round", 0)
+                                simulated_hours = action_data.get("simulated_hours", 0)
                                 
-                                # Update round information (from round_end event)
-                                elif event_type == "round_end":
-                                    round_num = action_data.get("round", 0)
-                                    simulated_hours = action_data.get("simulated_hours", 0)
-                                    
-                                    # Update per-platform rounds and simulated time
-                                    if platform == "twitter":
-                                        if round_num > state.twitter_current_round:
-                                            state.twitter_current_round = round_num
-                                        state.twitter_simulated_hours = simulated_hours
-                                    elif platform == "reddit":
-                                        if round_num > state.reddit_current_round:
-                                            state.reddit_current_round = round_num
-                                        state.reddit_simulated_hours = simulated_hours
-                                    
-                                    # Global round uses the maximum across platforms
-                                    if round_num > state.current_round:
-                                        state.current_round = round_num
-                                    # Global simulated time uses maximum across platforms
-                                    state.simulated_hours = max(state.twitter_simulated_hours, state.reddit_simulated_hours)
+                                # Update per-platform rounds and simulated time
+                                if platform == "twitter":
+                                    if round_num > state.twitter_current_round:
+                                        state.twitter_current_round = round_num
+                                    state.twitter_simulated_hours = simulated_hours
+                                elif platform == "reddit":
+                                    if round_num > state.reddit_current_round:
+                                        state.reddit_current_round = round_num
+                                    state.reddit_simulated_hours = simulated_hours
                                 
-                                continue
+                                # Global round uses the maximum across platforms
+                                if round_num > state.current_round:
+                                    state.current_round = round_num
+                                # Global simulated time uses maximum across platforms
+                                state.simulated_hours = max(state.twitter_simulated_hours, state.reddit_simulated_hours)
                             
-                            action = AgentAction(
-                                round_num=action_data.get("round", 0),
-                                timestamp=action_data.get("timestamp", datetime.now().isoformat()),
-                                platform=platform,
-                                agent_id=action_data.get("agent_id", 0),
-                                agent_name=action_data.get("agent_name", ""),
-                                action_type=action_data.get("action_type", ""),
-                                action_args=action_data.get("action_args", {}),
-                                result=action_data.get("result"),
-                                success=action_data.get("success", True),
-                            )
-                            state.add_action(action)
-                            
-                            # Update round index
-                            if action.round_num and action.round_num > state.current_round:
-                                state.current_round = action.round_num
-                            
-                            # Send activity to Zep if graph memory update is enabled
-                            if graph_updater:
-                                graph_updater.add_activity_from_dict(action_data, platform)
-                            
-                        except json.JSONDecodeError:
-                            pass
-                return f.tell()
+                            continue
+                        
+                        action = AgentAction(
+                            round_num=action_data.get("round", 0),
+                            timestamp=action_data.get("timestamp", datetime.now().isoformat()),
+                            platform=platform,
+                            agent_id=action_data.get("agent_id", 0),
+                            agent_name=action_data.get("agent_name", ""),
+                            action_type=action_data.get("action_type", ""),
+                            action_args=action_data.get("action_args", {}),
+                            result=action_data.get("result"),
+                            success=action_data.get("success", True),
+                        )
+                        state.add_action(action)
+                        
+                        # Update round index
+                        if action.round_num and action.round_num > state.current_round:
+                            state.current_round = action.round_num
+                        
+                        # Send activity to Zep if graph memory update is enabled
+                        if graph_updater:
+                            graph_updater.add_activity_from_dict(action_data, platform, log_offset=position)
+                        
+                    except ValueError:  # JSON (or UTF-8) decode error
+                        pass
+            return position
         except Exception as e:
             logger.warning(f"Failed to read action log: {log_path}, error={e}")
             return position
     
-    @staticmethod
-    def _actions_after(log_path: str, skip: int, end: int) -> List[Dict[str, Any]]:
-        """Agent actions in the first `end` bytes of log_path, after the first `skip` (events don't count)."""
-        with open(log_path, 'rb') as f:
-            data = f.read(end)
-        actions = []
-        for line in data.splitlines():
-            try:
-                d = json.loads(line)
-            except ValueError:
-                continue
-            if "event_type" in d:
-                continue
-            if skip > 0:
-                skip -= 1
-                continue
-            actions.append(d)
-        return actions
+    @classmethod
+    def _graph_cursor_path(cls, simulation_id: str) -> str:
+        return os.path.join(cls.RUN_STATE_DIR, simulation_id, "graph_cursor.json")
+
+    @classmethod
+    def _create_graph_updater(cls, simulation_id: str, graph_id: str):
+        if GRAPH_CURSOR:
+            return ZepGraphMemoryManager.create_updater(simulation_id, graph_id,
+                                                        cursor_path=cls._graph_cursor_path(simulation_id))
+        return ZepGraphMemoryManager.create_updater(simulation_id, graph_id)
+
+    @classmethod
+    def _stop_graph_updater(cls, simulation_id: str):
+        """Stop the simulation's graph updater; its remainder drains in the background while the backend unit is held
+        (on demand it would otherwise stop with the simulation's scope and leave the rest to the next start)."""
+        if not cls._graph_memory_enabled.pop(simulation_id, False):
+            return
+        try:
+            updater = ZepGraphMemoryManager.stop_updater(simulation_id)
+        except Exception as e:
+            logger.error(f"Failed to stop graph memory updater: {e}")
+            return
+        logger.info(f"Graph memory update stopped: simulation_id={simulation_id}")
+        if not (updater and GRAPH_CURSOR and updater.is_draining()):
+            return
+        hold = _hold_backend(f"drain-{simulation_id}")
+        if not hold:
+            return
+
+        def _wait_and_release():
+            updater._worker_thread.join()
+            _release_backend(hold)
+            logger.info(f"Graph memory drained: simulation_id={simulation_id}")
+        threading.Thread(target=_wait_and_release, daemon=True, name=f"drain-{simulation_id}").start()
     
+    @classmethod
+    def _resume_graph_backlog(cls, simulation_id: str, old: 'SimulationRunState'):
+        """An ended simulation whose graph memory drain was cut short (backend stopped mid-drain): send the rest."""
+        cursor_path = cls._graph_cursor_path(simulation_id)
+        if not (GRAPH_CURSOR and old.graph_memory_update and old.graph_id and os.path.exists(cursor_path)):
+            return
+        try:
+            with open(cursor_path, encoding='utf-8') as f:
+                cursor = json.load(f)
+        except (OSError, ValueError):
+            cursor = {}
+        sim_dir = os.path.join(cls.RUN_STATE_DIR, simulation_id)
+        logs = {p: os.path.join(sim_dir, p, "actions.jsonl") for p in ("twitter", "reddit")}
+        if not any(os.path.exists(log) and os.path.getsize(log) > cursor.get(p, 0) for p, log in logs.items()):
+            return
+        try:
+            cls._create_graph_updater(simulation_id, old.graph_id)
+        except Exception as e:
+            logger.error(f"Failed to resume graph memory backlog: {simulation_id}, error={e}")
+            return
+        cls._graph_memory_enabled[simulation_id] = True
+        scratch = SimulationRunState(simulation_id=simulation_id)  # the saved run state stays as it is
+        for platform, log in logs.items():
+            if os.path.exists(log):
+                cls._read_action_log(log, 0, scratch, platform)
+        logger.info(f"Resuming graph memory backlog of ended simulation {simulation_id}")
+        cls._stop_graph_updater(simulation_id)
+
     @classmethod
     def reattach_running_simulations(cls):
         """
@@ -815,8 +882,10 @@ class SimulationRunner:
             return
         for simulation_id in sorted(os.listdir(cls.RUN_STATE_DIR)):
             old = cls._load_run_state(simulation_id)
-            if (not old or simulation_id in cls._processes or old.runner_status not in
-                    (RunnerStatus.STARTING, RunnerStatus.RUNNING, RunnerStatus.PAUSED)):
+            if not old or simulation_id in cls._processes:
+                continue
+            if old.runner_status not in (RunnerStatus.STARTING, RunnerStatus.RUNNING, RunnerStatus.PAUSED):
+                cls._resume_graph_backlog(simulation_id, old)
                 continue
             sim_dir = os.path.join(cls.RUN_STATE_DIR, simulation_id)
             config_path = os.path.join(sim_dir, "simulation_config.json")
@@ -835,13 +904,24 @@ class SimulationRunner:
                 graph_memory_update=old.graph_memory_update,
                 graph_id=old.graph_id,
             )
-            cls._graph_memory_enabled.pop(simulation_id, None)  # replay must not send anything to the graph
+            # Graph memory resumes from its cursor: the replay sends only what no earlier backend sent. Without a cursor
+            # (Zep, or a simulation from before cursors) the replay sends nothing to the graph.
+            cls._graph_memory_enabled.pop(simulation_id, None)
+            resume_graph = bool(GRAPH_CURSOR and old.graph_memory_update and old.graph_id
+                                and os.path.exists(cls._graph_cursor_path(simulation_id)))
+            if resume_graph:
+                try:
+                    cls._create_graph_updater(simulation_id, old.graph_id)
+                    cls._graph_memory_enabled[simulation_id] = True
+                except Exception as e:
+                    logger.error(f"Failed to resume graph memory updates: {simulation_id}, error={e}")
             positions = {}
             for platform in ("twitter", "reddit"):
                 log = os.path.join(sim_dir, platform, "actions.jsonl")
                 positions[platform] = cls._read_action_log(log, 0, state, platform) if os.path.exists(log) else 0
             
             if not alive:
+                cls._stop_graph_updater(simulation_id)  # sends the backlog the previous backend left
                 if state.runner_status != RunnerStatus.COMPLETED:
                     state.runner_status = RunnerStatus.FAILED
                     state.error = "Simulation process ended while no backend was running (exit status unknown)"
@@ -851,21 +931,6 @@ class SimulationRunner:
                 cls._save_run_state(state)
                 logger.warning(f"Simulation {simulation_id} ended while the backend was down: {state.runner_status.value}")
                 continue
-            
-            # Graph memory: the previous backend queued the first <platform>_actions_count actions; send the rest
-            if old.graph_memory_update and old.graph_id:
-                try:
-                    ZepGraphMemoryManager.create_updater(simulation_id, old.graph_id)
-                    cls._graph_memory_enabled[simulation_id] = True
-                    updater = ZepGraphMemoryManager.get_updater(simulation_id)
-                    for platform, done in (("twitter", old.twitter_actions_count), ("reddit", old.reddit_actions_count)):
-                        log = os.path.join(sim_dir, platform, "actions.jsonl")
-                        if positions[platform]:
-                            for action_data in cls._actions_after(log, done, positions[platform]):
-                                updater.add_activity_from_dict(action_data, platform)
-                except Exception as e:
-                    logger.error(f"Failed to resume graph memory updates: {simulation_id}, error={e}")
-                    cls._graph_memory_enabled[simulation_id] = False
             
             cls._processes[simulation_id] = _AdoptedProcess(old.process_pid)
             cls._save_run_state(state)
@@ -998,14 +1063,7 @@ class SimulationRunner:
         state.completed_at = datetime.now().isoformat()
         cls._save_run_state(state)
         
-        # Stop graph memory updater
-        if cls._graph_memory_enabled.get(simulation_id, False):
-            try:
-                ZepGraphMemoryManager.stop_updater(simulation_id)
-                logger.info(f"Graph memory update stopped: simulation_id={simulation_id}")
-            except Exception as e:
-                logger.error(f"Failed to stop graph memory updater: {e}")
-            cls._graph_memory_enabled.pop(simulation_id, None)
+        cls._stop_graph_updater(simulation_id)
         
         logger.info(f"Simulation stopped: {simulation_id}")
         return state
@@ -1330,6 +1388,7 @@ class SimulationRunner:
             "twitter_simulation.db",  # Twitter platform database
             "reddit_simulation.db",   # Reddit platform database
             "env_status.json",        # Environment status file
+            "graph_cursor.json",      # graph memory position in the action logs deleted below
         ]
         
         # Directories to clean (contains action logs)
@@ -1395,7 +1454,9 @@ class SimulationRunner:
         
         # Stop all graph memory updaters first (stop_all logs internally)
         try:
-            ZepGraphMemoryManager.stop_all()
+            # supervised: don't wait for the remainder (systemd's stop timeout would kill us mid-batch); the cursor
+            # keeps it and the next backend sends it
+            ZepGraphMemoryManager.stop_all(drain=not (SIMULATION_SYSTEMD_SCOPE and GRAPH_CURSOR))
         except Exception as e:
             logger.error(f"Failed to stop graph memory updaters: {e}")
         cls._graph_memory_enabled.clear()

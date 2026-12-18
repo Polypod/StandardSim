@@ -85,6 +85,14 @@ def run_async(coro):
 # LLM client
 # ---------------------------------------------------------------------------
 _prompt_name: ContextVar[str] = ContextVar('graphiti_prompt_name', default='unnamed')
+# Simulation activity episodes (short action logs, many of them): no thinking, and the larger output cap for every
+# prompt (entity summary batches of a busy episode outgrew the 4k cap). The graph build keeps its settings.
+_activity_mode: ContextVar[bool] = ContextVar('graphiti_activity_mode', default=False)
+
+
+def activity_mode():
+    """Set inside the coroutine that adds a simulation activity episode (Graphiti's tasks inherit it)."""
+    _activity_mode.set(True)
 
 
 class TruncatedResponseError(Exception):
@@ -155,16 +163,17 @@ class GatewayLLMClient(OpenAIGenericClient):
     async def _generate_response(self, messages, response_model=None, max_tokens=None,
                                  model_size: ModelSize = ModelSize.medium, *, model=None) -> dict[str, typing.Any]:
         prompt = _prompt_name.get()
-        thinking = bool(self.thinking_model) and prompt in self.thinking_prompts
+        activity = _activity_mode.get()
+        thinking = bool(self.thinking_model) and prompt in self.thinking_prompts and not activity
         # Graphiti passes its own limits (up to 16k): the cap applies to all of them.
-        cap = self.thinking_max_tokens if thinking else self.max_tokens
+        cap = self.thinking_max_tokens if thinking or activity else self.max_tokens
         max_tokens = min(max_tokens or cap, cap)
         openai_messages = []
         for m in messages:
             m.content = self._clean_input(m.content)
             if m.role in ('user', 'system'):
                 openai_messages.append({'role': m.role, 'content': m.content})
-        stats_name = f"{prompt} (thinking)" if thinking else prompt
+        stats_name = f"{prompt} (thinking)" if thinking else f"{prompt} (activity)" if activity else prompt
         for attempt in range(self.TRUNCATION_RETRIES + 1):
             start = time.monotonic()
             name = self.thinking_model if thinking else (model or self.model)

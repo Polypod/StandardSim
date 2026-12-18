@@ -19,6 +19,12 @@ from datetime import datetime
 from typing import Dict, Any, Optional
 
 
+
+def configured_rounds(config: Dict[str, Any]) -> int:
+    """Rounds the config asks for: simulated hours / minutes per round (as the simulation loop computes them)."""
+    time_config = config.get("time_config", {})
+    return (time_config.get("total_simulation_hours", 72) * 60) // time_config.get("minutes_per_round", 30)
+
 class PlatformActionLogger:
     """Single-platform action logger"""
     
@@ -95,7 +101,7 @@ class PlatformActionLogger:
             "timestamp": datetime.now().isoformat(),
             "event_type": "simulation_start",
             "platform": self.platform,
-            "total_rounds": config.get("time_config", {}).get("total_simulation_hours", 72) * 2,
+            "total_rounds": configured_rounds(config),
             "agents_count": len(config.get("agent_configs", [])),
         }
         
@@ -268,7 +274,7 @@ class ActionLogger:
             "timestamp": datetime.now().isoformat(),
             "platform": platform,
             "event_type": "simulation_start",
-            "total_rounds": config.get("time_config", {}).get("total_simulation_hours", 72) * 2,
+            "total_rounds": configured_rounds(config),
             "agents_count": len(config.get("agent_configs", [])),
         }
         

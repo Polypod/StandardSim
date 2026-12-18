@@ -135,3 +135,37 @@ class TestRequestOptions:
         monkeypatch.setattr(llm_client.Config, "LLM_REASONING_MAX_TOKENS", 16384)
         assert llm_client.request_options(0.3, 4096) == {"temperature": 0.3, "reasoning_effort": "high", "max_tokens": 16384}
         assert llm_client.request_options(0.3, None)["max_tokens"] == 16384
+
+
+def test_activity_mode_turns_thinking_off_and_raises_the_cap(monkeypatch):
+    import asyncio
+    from types import SimpleNamespace
+    from graphiti_core.llm_client.config import LLMConfig
+    from graphiti_core.prompts.models import Message
+    from backend.app.services import graphiti_client as gc
+
+    sent = []
+
+    class _Completions:
+        async def create(self, **request):
+            sent.append(request)
+            return SimpleNamespace(choices=[SimpleNamespace(finish_reason='stop', message=SimpleNamespace(content='{}'))],
+                                   usage=None)
+
+    client = gc.GatewayLLMClient(LLMConfig(api_key='x', model='m', base_url='http://x'), max_tokens=4096,
+                                 thinking_model='t', thinking_effort='high',
+                                 thinking_prompts=frozenset({'extract_edges.edge'}), thinking_max_tokens=16384)
+    client.client = SimpleNamespace(chat=SimpleNamespace(completions=_Completions()))
+
+    async def call(activity):
+        if activity:
+            gc.activity_mode()
+        gc._prompt_name.set('extract_edges.edge')
+        await client._generate_response([Message(role='user', content='hi')])
+
+    asyncio.run(call(False))  # the build: thinking model, its cap
+    asyncio.run(call(True))   # a simulation activity episode
+    assert (sent[0]['model'], sent[0].get('reasoning_effort'), sent[0]['max_tokens']) == ('t', 'high', 16384)
+    assert (sent[1]['model'], sent[1].get('reasoning_effort'), sent[1]['max_tokens']) == ('m', None, 16384)
+    asyncio.run(call(False))  # the mode does not leak out of its coroutine
+    assert sent[2]['model'] == 't'

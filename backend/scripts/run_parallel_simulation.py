@@ -72,6 +72,7 @@ import multiprocessing
 import random
 import signal
 import sqlite3
+import time
 import warnings
 from datetime import datetime
 from typing import Dict, Any, List, Optional, Tuple
@@ -322,6 +323,7 @@ class ParallelIPCHandler:
         # Ensure directories exist
         os.makedirs(self.commands_dir, exist_ok=True)
         os.makedirs(self.responses_dir, exist_ok=True)
+        self.last_command_at = time.monotonic()  # for the idle timeout of command-wait mode
     
     def update_status(self, status: str):
         """Update environment status"""
@@ -647,6 +649,7 @@ class ParallelIPCHandler:
         command = self.poll_command()
         if not command:
             return True
+        self.last_command_at = time.monotonic()
         
         command_id = command.get("command_id")
         command_type = command.get("command_type")
@@ -1607,6 +1610,13 @@ async def main():
         default=False,
         help='Close environments immediately after simulation; do not enter command-wait mode'
     )
+    parser.add_argument(
+        '--idle-timeout-hours',
+        type=float,
+        default=float(os.environ.get('SIMULATION_IDLE_TIMEOUT_HOURS', '2')),
+        help='Command-wait mode ends after this long without a command (interview, close); 0 = never. '
+             'Default: env SIMULATION_IDLE_TIMEOUT_HOURS or 2'
+    )
     
     args = parser.parse_args()
     
@@ -1686,6 +1696,9 @@ async def main():
         log_manager.info("=" * 60)
         log_manager.info("Entering command-wait mode - environments stay running")
         log_manager.info("Supported commands: interview, batch_interview, close_env")
+        idle_timeout = args.idle_timeout_hours * 3600
+        if idle_timeout:
+            log_manager.info(f"Closes after {args.idle_timeout_hours:g} h without a command")
         log_manager.info("=" * 60)
         
         # Create IPC handler
@@ -1703,6 +1716,9 @@ async def main():
             while not _shutdown_event.is_set():
                 should_continue = await ipc_handler.process_commands()
                 if not should_continue:
+                    break
+                if idle_timeout and time.monotonic() - ipc_handler.last_command_at > idle_timeout:
+                    log_manager.info(f"No command for {args.idle_timeout_hours:g} h: closing")
                     break
                 # Use wait_for instead of sleep so shutdown_event can be handled
                 try:
