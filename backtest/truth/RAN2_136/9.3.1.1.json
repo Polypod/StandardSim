@@ -1,0 +1,352 @@
+{
+ "meeting": "RAN2#136",
+ "agenda_item": "9.3.1.1",
+ "statements": [
+  {
+   "id": "RAN2#136/9.3.1.1/A1",
+   "agenda_item": "9.3.1.1",
+   "topic": "SN framework and RLC modelling",
+   "status": "agreed",
+   "ffs": true,
+   "text": "6G RLC offers the following functions in AM: Transfer of upper layer PDUs; Error Correction through ARQ; Segmentation and re-segmentation of RLC SDUs; Reassembly of SDU; RLC SDU discard; Duplicate Detection; RLC re-establishment. An Editor’s Note will be added for possible FFS in the corresponding TP.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608320",
+    "R2-2608322",
+    "R2-2608534",
+    "R2-2608686",
+    "R2-2608365",
+    "R2-2609532"
+   ],
+   "line": 2602,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A2",
+   "agenda_item": "9.3.1.1",
+   "topic": "SN framework and RLC modelling",
+   "status": "agreed",
+   "ffs": true,
+   "text": "6G RLC supports Protocol error detection in AM (e.g. as in NR based on number of retransmissions). Triggers FFS for normative phase.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608320",
+    "R2-2608322",
+    "R2-2608534",
+    "R2-2608686",
+    "R2-2608365",
+    "R2-2609532"
+   ],
+   "line": 2603,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A3",
+   "agenda_item": "9.3.1.1",
+   "topic": "SN framework and RLC modelling",
+   "status": "agreed",
+   "ffs": false,
+   "text": "ARQ for 6G RLC requires an SN that is unambiguous between the transmitter and the receiver. Note that this implies neither a non-wrapping (longer) SN nor a particular single or separate SN scheme.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608320",
+    "R2-2608322",
+    "R2-2608534",
+    "R2-2608686",
+    "R2-2608365",
+    "R2-2609532"
+   ],
+   "line": 2604,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A4",
+   "agenda_item": "9.3.1.1",
+   "topic": "SN framework and RLC modelling",
+   "status": "agreed",
+   "ffs": false,
+   "text": "6G RLC supports polling. Details of polling functionality is discussed in normative phase.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608320",
+    "R2-2608322",
+    "R2-2608534",
+    "R2-2608686",
+    "R2-2608365",
+    "R2-2609532"
+   ],
+   "line": 2605,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A5",
+   "agenda_item": "9.3.1.1",
+   "topic": "SN framework and RLC modelling",
+   "status": "agreed",
+   "ffs": true,
+   "text": "ARQ for 6G RLC relies on a windowing mechanism to bound receiver memory and status report overhead (this does not presuppose whether the SN wraps around). FFS:",
+   "subitems": [
+    "Whether it is the NR RLC AM window or another mechanism (e.g. lower-edge based), and whether it is specified at both transmitter and receiver;",
+    "How the window advances past SNs the transmitter no longer (re)transmits (see Proposals 7 and 8);",
+    "How the maximum window size is dimensioned (e.g. from SDU size, peak rate, RTT and L2 buffer size)."
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608320",
+    "R2-2608322",
+    "R2-2608534",
+    "R2-2608686",
+    "R2-2608365",
+    "R2-2609532"
+   ],
+   "line": 2606,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A6",
+   "agenda_item": "9.3.1.1",
+   "topic": "SN framework and RLC modelling",
+   "status": "agreed",
+   "ffs": true,
+   "text": "The 6G RLC receiver handles SN gaps resulting from the transmitter stopping (re)transmissions. Mechanisms and/or Indication from the transmitter (e.g. discard/window-move indication, timer, header-only PDU, SN gap reports…) is FFS for normative phase.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608320",
+    "R2-2608322",
+    "R2-2608534",
+    "R2-2608686",
+    "R2-2608365",
+    "R2-2609532"
+   ],
+   "line": 2610,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A7",
+   "agenda_item": "9.3.1.1",
+   "topic": "SN framework and RLC modelling",
+   "status": "agreed",
+   "ffs": false,
+   "text": "the 6G RLC receiver supports out-of-sequence reception (e.g. due to HARQ) and delivers reassembled SDUs to upper layers without reordering.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608320",
+    "R2-2608322",
+    "R2-2608534",
+    "R2-2608686",
+    "R2-2608365",
+    "R2-2609532"
+   ],
+   "line": 2611,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A8",
+   "agenda_item": "9.3.1.1",
+   "topic": "SN framework and RLC modelling",
+   "status": "agreed",
+   "ffs": false,
+   "text": "What information should a 6G RLC status report convey is decided once the ARQ design is settled. Discussed in normative phase once we have better understanding of how things work.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608320",
+    "R2-2608322",
+    "R2-2608534",
+    "R2-2608686",
+    "R2-2608365",
+    "R2-2609532"
+   ],
+   "line": 2612,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A9",
+   "agenda_item": "9.3.1.1",
+   "topic": "SN framework and RLC modelling",
+   "status": "agreed",
+   "ffs": false,
+   "text": "The transmitting RLC entity may stop the (re)transmission of individual RLC SDUs or RLC SDU segments early, at least when PDCP discards them:",
+   "subitems": [
+    "For RLC SDUs already submitted to lower layers (even partially): this introduces gaps at the Rx side (as in NR);",
+    "For RLC SDUs not yet submitted to lower layers:",
+    "With a separate RLC SN, this does not introduce SN gaps if RLC can reassign the SN (as in NR);",
+    "With an SN common to PDCP, this introduces SN gaps since RLC cannot reassign the SN."
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608320",
+    "R2-2608322",
+    "R2-2608534",
+    "R2-2608686",
+    "R2-2608365",
+    "R2-2609532"
+   ],
+   "line": 2613,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A10",
+   "agenda_item": "9.3.1.1",
+   "topic": "SN framework and RLC modelling",
+   "status": "agreed",
+   "ffs": true,
+   "text": "If the transmitting RLC entity prioritize amongst RLC SDUs that have not yet been submitted to lower layers",
+   "subitems": [
+    "With a separate RLC SN as in NR, in-sequence transmission can be ensured by implementation",
+    "With an SN common to PDCP, this results in out-of-sequence transmission from the viewpoint of the RLC SN, since RLC cannot reassign the SN.",
+    "FFS whether to relax the NR rule that retransmissions are prioritised over new transmissions within an RLC entity and how we handle RLC control PDUs."
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608320",
+    "R2-2608322",
+    "R2-2608534",
+    "R2-2608686",
+    "R2-2608365",
+    "R2-2609532"
+   ],
+   "line": 2620,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A11",
+   "agenda_item": "9.3.1.1",
+   "topic": "L2 re-transmissions",
+   "status": "agreed",
+   "ffs": false,
+   "text": "ARQ retransmission and mobility/data-recovery retransmission are kept as separate procedures (as in NR)",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608294",
+    "R2-2608348",
+    "R2-2608452"
+   ],
+   "line": 2704,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A12",
+   "agenda_item": "9.3.1.1",
+   "topic": "Congestion management",
+   "status": "agreed",
+   "ffs": false,
+   "text": "For L2 queue management, do not study per-packet marking mechanisms.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608151",
+    "R2-2608187",
+    "R2-2609212"
+   ],
+   "line": 2782,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A13",
+   "agenda_item": "9.3.1.1",
+   "topic": "Congestion management",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study support for faster DL and UL L2 queue management in 6G RAN by queue management assistance indication in L2 from aNB to UE with AS signaling (e.g. MAC CE).",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608151",
+    "R2-2608187",
+    "R2-2609212"
+   ],
+   "line": 2784,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A14",
+   "agenda_item": "9.3.1.1",
+   "topic": "Congestion management",
+   "status": "agreed",
+   "ffs": true,
+   "text": "At least rate control information is considered. FFS if any additional information is needed (e.g. marking information) in normative phase.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608151",
+    "R2-2608187",
+    "R2-2609212"
+   ],
+   "line": 2786,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.1/A15",
+   "agenda_item": "9.3.1.1",
+   "topic": "Congestion management",
+   "status": "agreed",
+   "ffs": false,
+   "text": "PDCP SN gap indication is supported",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608151",
+    "R2-2608187",
+    "R2-2609212"
+   ],
+   "line": 2788,
+   "confirmed": null,
+   "note": ""
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2608320": [
+   "Noted"
+  ],
+  "R2-2608322": [
+   "Continued by email discussion"
+  ],
+  "R2-2608534": [
+   "Noted"
+  ],
+  "R2-2608686": [
+   "Noted"
+  ],
+  "R2-2608365": [
+   "Noted"
+  ],
+  "R2-2609532": [
+   "Noted"
+  ],
+  "R2-2608452": [
+   "Noted"
+  ],
+  "R2-2608151": [
+   "Noted"
+  ],
+  "R2-2608187": [
+   "Noted"
+  ],
+  "R2-2609212": [
+   "Noted"
+  ]
+ },
+ "source": "chair_notes - RAN2_ChairNotes_11_20_26-final_clean.md"
+}

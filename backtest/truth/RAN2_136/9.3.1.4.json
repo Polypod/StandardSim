@@ -1,0 +1,54 @@
+{
+ "meeting": "RAN2#136",
+ "agenda_item": "9.3.1.4",
+ "statements": [
+  {
+   "id": "RAN2#136/9.3.1.4/A1",
+   "agenda_item": "9.3.1.4",
+   "topic": "MAC PDU design – L field",
+   "status": "agreed",
+   "ffs": true,
+   "text": "Length field in DL MAC subPDUs is always present. Aim for fixed length field for UL, but need to revisit it in normative phase to deal with msg3 when we know more about msg3 size and other details. FFS for normative phase whether we have fixed L field size, whether different MAC CE and SDU L field size and what the size are (2 sizes and 1 bit F field?)",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608111",
+    "R2-2608108",
+    "R2-2608162",
+    "R2-2608553",
+    "R2-2608297",
+    "R2-2608219",
+    "R2-2608566",
+    "R2-2608353",
+    "R2-2608645"
+   ],
+   "line": 3951,
+   "confirmed": null,
+   "note": ""
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2608111": [
+   "Noted"
+  ],
+  "R2-2608108": [
+   "Noted"
+  ],
+  "R2-2608162": [
+   "Noted"
+  ],
+  "R2-2608553": [
+   "Noted"
+  ],
+  "R2-2608297": [
+   "Noted"
+  ],
+  "R2-2608645": [
+   "Noted"
+  ],
+  "R2-2608219": [
+   "Noted"
+  ]
+ },
+ "source": "chair_notes - RAN2_ChairNotes_11_20_26-final_clean.md"
+}

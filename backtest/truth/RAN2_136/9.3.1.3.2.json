@@ -1,0 +1,208 @@
+{
+ "meeting": "RAN2#136",
+ "agenda_item": "9.3.1.3.2",
+ "statements": [
+  {
+   "id": "RAN2#136/9.3.1.3.2/A1",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Framework",
+   "status": "agreed",
+   "ffs": false,
+   "text": "CB-PUSCH applies to BSR/DSR if CB-PUSH is supported. Whether it can apply to data or other use cases (e.g. BIR) should be discussed after we understand details of HARQ operations, RRC mode, RAN1 aspects, etc.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608351",
+    "R2-2608601",
+    "R2-2608811",
+    "R2-2608352",
+    "R2-2608810",
+    "R2-2608258",
+    "R2-2608296",
+    "R2-2609535"
+   ],
+   "line": 3487,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.3.2/A2",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Framework",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Detailed discussion on framework can take place at least in RAN2#137bis",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608351",
+    "R2-2608601",
+    "R2-2608811",
+    "R2-2608352",
+    "R2-2608810",
+    "R2-2608258",
+    "R2-2608296",
+    "R2-2609535"
+   ],
+   "line": 3489,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.3.2/A3",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Framework",
+   "status": "agreed",
+   "ffs": false,
+   "text": "From the UE perspective, positive feedback from NW is needed to declare a successful contention resolution for CB-PUSCH transmission, before the timer is expired. For BSR/DSR user case, the positive feedback can be an uplink grant for initial transmission addressed to UE identity.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608351",
+    "R2-2608601",
+    "R2-2608811",
+    "R2-2608352",
+    "R2-2608810",
+    "R2-2608258",
+    "R2-2608296",
+    "R2-2609535"
+   ],
+   "line": 3491,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.3.2/A4",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Framework",
+   "status": "agreed",
+   "ffs": true,
+   "text": "Network can configure usage eligibility for CB-PUSCH resource per LCH or LCG. FFS other granularity and consideration of dynamic QoS during normative phase.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608351",
+    "R2-2608601",
+    "R2-2608811",
+    "R2-2608352",
+    "R2-2608810",
+    "R2-2608258",
+    "R2-2608296",
+    "R2-2609535"
+   ],
+   "line": 3493,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.3.2/A5",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Framework",
+   "status": "agreed",
+   "ffs": true,
+   "text": "For BSR/DSR use case further study the following options for resource selection between SR and CB-PUSCH resources for initial transmission, when dedicate PUSCH resources are not available",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2608351",
+    "R2-2608601",
+    "R2-2608811",
+    "R2-2608352",
+    "R2-2608810",
+    "R2-2608258",
+    "R2-2608296",
+    "R2-2609535"
+   ],
+   "line": 3495,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.3.2/A6",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "LCP Parameter adaptation",
+   "status": "agreed",
+   "ffs": true,
+   "text": "Token bucket and PBR is used as a baseline for LCP. FFS if other enhancements are needed (e.g. whether we allow the UE to allocate data beyond the token bucket for some use cases, second round, to allow some more flexibility on UE side for some cases )",
+   "subitems": [],
+   "header": "Agreements on LCP",
+   "context_tdocs": [
+    "R2-2608352",
+    "R2-2608417",
+    "R2-2608811",
+    "R2-2608193",
+    "R2-2608552",
+    "R2-2608296",
+    "R2-2608519",
+    "R2-2608462",
+    "R2-2608414",
+    "R2-2608785",
+    "R2-2608161"
+   ],
+   "line": 3683,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#136/9.3.1.3.2/A7",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "LCP Parameter adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study LCP adaptation considering DCI, service differentiation, and understand the key issues that have to be address.",
+   "subitems": [
+    "TP will be updated after RAN#137"
+   ],
+   "header": "Agreements on LCP",
+   "context_tdocs": [
+    "R2-2608352",
+    "R2-2608417",
+    "R2-2608811",
+    "R2-2608193",
+    "R2-2608552",
+    "R2-2608296",
+    "R2-2608519",
+    "R2-2608462",
+    "R2-2608414",
+    "R2-2608785",
+    "R2-2608161"
+   ],
+   "line": 3685,
+   "confirmed": null,
+   "note": ""
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2608601": [
+   "Noted"
+  ],
+  "R2-2608811": [
+   "Noted"
+  ],
+  "R2-2608352": [
+   "Noted"
+  ],
+  "R2-2608810": [
+   "Noted"
+  ],
+  "R2-2608258": [
+   "Noted"
+  ],
+  "R2-2608296": [
+   "Noted"
+  ],
+  "R2-2608462": [
+   "Noted"
+  ],
+  "R2-2608414": [
+   "Noted"
+  ],
+  "R2-2608785": [
+   "Noted"
+  ],
+  "R2-2608161": [
+   "Noted"
+  ]
+ },
+ "source": "chair_notes - RAN2_ChairNotes_11_20_26-final_clean.md"
+}

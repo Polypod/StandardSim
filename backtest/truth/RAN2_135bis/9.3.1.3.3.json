@@ -1,0 +1,226 @@
+{
+ "meeting": "RAN2#135bis",
+ "agenda_item": "9.3.1.3.3",
+ "statements": [
+  {
+   "id": "RAN2#135bis/9.3.1.3.3/A1",
+   "agenda_item": "9.3.1.3.3",
+   "topic": "MAC PDU structure",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Downlink MAC control information is placed at the start of the MAC PDU to enable early processing (e.g. like in NR).",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607520",
+    "R2-2607437"
+   ],
+   "line": 10082,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.3.3/A2",
+   "agenda_item": "9.3.1.3.3",
+   "topic": "MAC PDU structure",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Uplink MAC control information is placed at the end of the MAC PDU to provide sufficient time to generate the information (e.g. like in NR).",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607520",
+    "R2-2607437"
+   ],
+   "line": 10084,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.3.3/A3",
+   "agenda_item": "9.3.1.3.3",
+   "topic": "MAC PDU structure",
+   "status": "agreed",
+   "ffs": true,
+   "text": "Aim at a fixed MAC subheader size for MAC CEs and MAC SDUs with mandatory presence of the “L” field for simplified processing in 6G. FFS length field",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607520",
+    "R2-2607437"
+   ],
+   "line": 10086,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.3.3/A4",
+   "agenda_item": "9.3.1.3.3",
+   "topic": "MAC PDU structure",
+   "status": "agreed",
+   "ffs": false,
+   "text": "The MAC PDU is designed with interleaved MAC subheaders (e.g. like in NR)",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607520",
+    "R2-2607437"
+   ],
+   "line": 10088,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.3.3/A5",
+   "agenda_item": "9.3.1.3.3",
+   "topic": "MAC PDU structure",
+   "status": "agreed",
+   "ffs": false,
+   "text": "MAC PDU format for msg3 will be considered after RAN1 response on size, etc.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607520",
+    "R2-2607437"
+   ],
+   "line": 10090,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.3.3/A6",
+   "agenda_item": "9.3.1.3.3",
+   "topic": "LCID space and MAC CEs",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Downlink MAC control information is placed at the start of the MAC PDU to enable early processing (e.g. like in NR).",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607392",
+    "R2-2606687",
+    "R2-2607465",
+    "R2-2607134"
+   ],
+   "line": 10138,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.3.3/A7",
+   "agenda_item": "9.3.1.3.3",
+   "topic": "LCID space and MAC CEs",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Uplink MAC control information is placed at the end of the MAC PDU to provide sufficient time to generate the information (e.g. like in NR).",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607392",
+    "R2-2606687",
+    "R2-2607465",
+    "R2-2607134"
+   ],
+   "line": 10140,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.3.3/A8",
+   "agenda_item": "9.3.1.3.3",
+   "topic": "LCID space and MAC CEs",
+   "status": "agreed",
+   "ffs": true,
+   "text": "Aim at a fixed MAC subheader size for MAC CEs and MAC SDUs with mandatory presence of the “L” field for simplified processing in 6G. FFS length field",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607392",
+    "R2-2606687",
+    "R2-2607465",
+    "R2-2607134"
+   ],
+   "line": 10142,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.3.3/A9",
+   "agenda_item": "9.3.1.3.3",
+   "topic": "LCID space and MAC CEs",
+   "status": "agreed",
+   "ffs": false,
+   "text": "The MAC PDU is designed with interleaved MAC subheaders (e.g. like in NR)",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607392",
+    "R2-2606687",
+    "R2-2607465",
+    "R2-2607134"
+   ],
+   "line": 10144,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.3.3/A10",
+   "agenda_item": "9.3.1.3.3",
+   "topic": "LCID space and MAC CEs",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Aim to have a forward compatible LCID framework and aim to avoid wasting a lot reserved LCID.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607392",
+    "R2-2606687",
+    "R2-2607465",
+    "R2-2607134"
+   ],
+   "line": 10146,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.3.3/A11",
+   "agenda_item": "9.3.1.3.3",
+   "topic": "LCID space and MAC CEs",
+   "status": "agreed",
+   "ffs": false,
+   "text": "MAC PDU format for msg3 will be considered after RAN1 response on size, etc.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607392",
+    "R2-2606687",
+    "R2-2607465",
+    "R2-2607134"
+   ],
+   "line": 10148,
+   "confirmed": null,
+   "note": ""
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2607520": [
+   "Noted"
+  ],
+  "R2-2607437": [
+   "Noted"
+  ],
+  "R2-2607392": [
+   "Noted"
+  ],
+  "R2-2606687": [
+   "Noted"
+  ],
+  "R2-2607465": [
+   "Noted"
+  ],
+  "R2-2607134": [
+   "Noted"
+  ]
+ },
+ "source": "report - RAN2_135bis_Meeting_Report.md"
+}

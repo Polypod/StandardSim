@@ -1,0 +1,109 @@
+{
+ "meeting": "RAN2#135bis",
+ "agenda_item": "9.3.1.1",
+ "statements": [
+  {
+   "id": "RAN2#135bis/9.3.1.1/A1",
+   "agenda_item": "9.3.1.1",
+   "topic": "PDCP/RLC architecture",
+   "status": "agreed",
+   "ffs": false,
+   "text": "PDCP and RLC layers are kept separated in 6GR",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2606920",
+    "R2-2607438",
+    "R2-2607264",
+    "R2-2607973",
+    "R2-2607204",
+    "R2-2607326"
+   ],
+   "line": 8717,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.1/A2",
+   "agenda_item": "9.3.1.1",
+   "topic": "PDCP/RLC architecture",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Continue studying the single and separate SN, with the aim to agree to single solution at the end",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2606920",
+    "R2-2607438",
+    "R2-2607264",
+    "R2-2607973",
+    "R2-2607204",
+    "R2-2607326"
+   ],
+   "line": 8719,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135bis/9.3.1.1/A3",
+   "agenda_item": "9.3.1.1",
+   "topic": "Reordering and delivery to upper layers",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Support selective out-of-order delivery at PDCP receiver to avoid HOL",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2607131",
+    "R2-2606635",
+    "R2-2607461",
+    "R2-2607510",
+    "R2-2606727",
+    "R2-2606718",
+    "R2-2606995"
+   ],
+   "line": 8859,
+   "confirmed": null,
+   "note": ""
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2606920": [
+   "Noted"
+  ],
+  "R2-2607438": [
+   "Noted"
+  ],
+  "R2-2607264": [
+   "Noted"
+  ],
+  "R2-2607204": [
+   "Noted"
+  ],
+  "R2-2607326": [
+   "Noted"
+  ],
+  "R2-2607131": [
+   "Noted"
+  ],
+  "R2-2606635": [
+   "Noted"
+  ],
+  "R2-2607461": [
+   "Noted"
+  ],
+  "R2-2607510": [
+   "Noted"
+  ],
+  "R2-2606727": [
+   "Noted"
+  ],
+  "R2-2606718": [
+   "Noted"
+  ],
+  "R2-2606995": [
+   "Noted"
+  ]
+ },
+ "source": "report - RAN2_135bis_Meeting_Report.md"
+}
