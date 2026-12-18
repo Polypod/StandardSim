@@ -1,0 +1,49 @@
+{
+ "meeting": "RAN2#136",
+ "agenda_item": "9.3.1.1",
+ "method": "standardsim-report",
+ "predictions": [
+  {
+   "id": "r1",
+   "text": "Upper User Plane functionality placement (where UUP functions should reside) remains open, deferred pending cross-group coordination outcomes with SA4.",
+   "status": "working_assumption",
+   "p": 0.9
+  },
+  {
+   "id": "r2",
+   "text": "The study of single SN versus separate SN architectures continues without a final decision at this meeting, maintaining the aim to agree on a single solution by the end of the study item.",
+   "status": "working_assumption",
+   "p": 0.75
+  },
+  {
+   "id": "r3",
+   "text": "No agreement is reached on data transfer mode and unified RLC architecture; post-meeting email discussion continues on RLC building blocks including reliability, gap handling, tx/rx synchronization, and window operation.",
+   "status": "working_assumption",
+   "p": 0.8
+  },
+  {
+   "id": "r4",
+   "text": "Reliability per PDU is not declared as an essential or non-essential RLC requirement through formal agreement; company positions are noted but no consensus crystallizes into a normative decision.",
+   "status": "working_assumption",
+   "p": 0.65
+  },
+  {
+   "id": "r5",
+   "text": "SDU discarding mechanisms for 6G Upper User Plane remain unresolved, with both receiver-side timer solutions and explicit transmitter indications to be studied further in subsequent meetings.",
+   "status": "working_assumption",
+   "p": 0.7
+  },
+  {
+   "id": "r6",
+   "text": "A process-level working assumption is recorded that companies will apply standardized quantitative evaluation benchmarks and simulation-based comparison before endorsing architectural changes introducing cross-layer dependencies, targeting convergence at RAN2#138.",
+   "status": "working_assumption",
+   "p": 0.7
+  },
+  {
+   "id": "r7",
+   "text": "Delegates proposing architectural solutions acknowledge the dependency on SA4 coordination outcomes regarding packet discarding and TCP delay issues rather than assuming resolution within RAN2.",
+   "status": "working_assumption",
+   "p": 0.9
+  }
+ ]
+}

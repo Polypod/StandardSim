@@ -1,0 +1,260 @@
+{
+ "meeting": "RAN2#136",
+ "agenda_item": "9.3.1.1",
+ "method": "tally-rule",
+ "major_companies": [
+  "Nokia",
+  "vivo",
+  "CATT",
+  "Sony",
+  "Apple",
+  "Samsung",
+  "CMCC",
+  "OPPO",
+  "Xiaomi",
+  "Ericsson"
+ ],
+ "source": "/home/henrik/.local/state/spark/rlm/research/20261212-123333-14d8/answer.md",
+ "predictions": [
+  {
+   "id": "t1",
+   "text": "Separate SN spaces for PDCP and RLC if split bearer supported",
+   "status": "agreed",
+   "p": 0.275,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 22, opposed 17, major opposed: CATT, CMCC, Nokia, OPPO"
+  },
+  {
+   "id": "t2",
+   "text": "6G RLC AM based on Rel-19, flexible reliability target",
+   "status": "agreed",
+   "p": 0.75,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 6, opposed 1"
+  },
+  {
+   "id": "t3",
+   "text": "RLC ARQ based on t-Reassembly for gap detection",
+   "status": "agreed",
+   "p": 0.292,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 7, opposed 4, major opposed: Nokia"
+  },
+  {
+   "id": "t4",
+   "text": "MAC informs RLC entities upon UL HARQ process failure",
+   "status": "agreed",
+   "p": 0.8,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 4, opposed 0"
+  },
+  {
+   "id": "t5",
+   "text": "Study enhancements to RLC-based RLF trigger",
+   "status": "agreed",
+   "p": 0.49,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 1, opposed 0"
+  },
+  {
+   "id": "t6",
+   "text": "Reduce reordering latency; decouple in-order phase from discard",
+   "status": "agreed",
+   "p": 0.2,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 4, opposed 5, major opposed: Nokia"
+  },
+  {
+   "id": "t7",
+   "text": "Study cross-layer impacts of dynamic L2 adaptation",
+   "status": "agreed",
+   "p": 0.49,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 1, opposed 0"
+  },
+  {
+   "id": "t8",
+   "text": "Overhead reduction possible without SN reuse",
+   "status": "agreed",
+   "p": 0.49,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 2, opposed 0"
+  },
+  {
+   "id": "t9",
+   "text": "Status report size adaptation essential for small TBs",
+   "status": "agreed",
+   "p": 0.49,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 1, opposed 0"
+  },
+  {
+   "id": "t10",
+   "text": "MAC identifies affected RLC entities via metadata",
+   "status": "agreed",
+   "p": 0.49,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 2, opposed 0"
+  },
+  {
+   "id": "t11",
+   "text": "No RLF detection in 5G RLC UM",
+   "status": "agreed",
+   "p": 0.49,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 1, opposed 0"
+  },
+  {
+   "id": "t12",
+   "text": "NW-triggered ARQ retx may cause premature RLF",
+   "status": "agreed",
+   "p": 0.49,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 1, opposed 0"
+  },
+  {
+   "id": "t13",
+   "text": "Single reorderingTimer causes excessive delays with multiple SN gaps",
+   "status": "agreed",
+   "p": 0.423,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 11, opposed 1, major opposed: Nokia"
+  },
+  {
+   "id": "t14",
+   "text": "Selectiveness via decoupling in-order delivery from window edge",
+   "status": "agreed",
+   "p": 0.167,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 2, opposed 3, major opposed: Nokia"
+  },
+  {
+   "id": "t15",
+   "text": "HOLB avoided by mapping services to different DRBs",
+   "status": "agreed",
+   "p": 0.222,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 4, opposed 4, major opposed: OPPO"
+  },
+  {
+   "id": "t16",
+   "text": "Consult IETF on in-/out-of-order delivery impact",
+   "status": "agreed",
+   "p": 0.49,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 1, opposed 0"
+  },
+  {
+   "id": "t17",
+   "text": "Cross-layer impacts due to HARQ/RLC/PDCP coupling",
+   "status": "agreed",
+   "p": 0.8,
+   "tdocs": [
+    "R2-2608686"
+   ],
+   "basis": "aligned 4, opposed 0"
+  },
+  {
+   "id": "t18",
+   "text": "SN gap indication for AQM packet drops",
+   "status": "agreed",
+   "p": 0.294,
+   "tdocs": [
+    "R2-2609212"
+   ],
+   "basis": "aligned 10, opposed 6, major opposed: OPPO"
+  },
+  {
+   "id": "t19",
+   "text": "Faster DL/UL queue management indication in L2",
+   "status": "agreed",
+   "p": 0.382,
+   "tdocs": [
+    "R2-2609212"
+   ],
+   "basis": "aligned 13, opposed 3, major opposed: OPPO"
+  },
+  {
+   "id": "t20",
+   "text": "DL queue mgmt: L2 header marking vs AS control signaling",
+   "status": "agreed",
+   "p": 0.667,
+   "tdocs": [
+    "R2-2609212"
+   ],
+   "basis": "aligned 8, opposed 3"
+  },
+  {
+   "id": "t21",
+   "text": "UL queue mgmt via AS control signaling",
+   "status": "agreed",
+   "p": 0.889,
+   "tdocs": [
+    "R2-2609212"
+   ],
+   "basis": "aligned 8, opposed 0"
+  },
+  {
+   "id": "t22",
+   "text": "Fast indications essential; pre-processing delays",
+   "status": "agreed",
+   "p": 0.9,
+   "tdocs": [
+    "R2-2609212"
+   ],
+   "basis": "aligned 9, opposed 0"
+  },
+  {
+   "id": "t23",
+   "text": "Early congestion signals before deep queue build-up",
+   "status": "agreed",
+   "p": 0.4,
+   "tdocs": [
+    "R2-2609212"
+   ],
+   "basis": "aligned 8, opposed 1, major opposed: OPPO"
+  },
+  {
+   "id": "t24",
+   "text": "6G user plane design should minimize end-to-end latencies and active queue management (AQM",
+   "status": "agreed",
+   "p": 0.889,
+   "tdocs": [
+    "R2-2609212"
+   ],
+   "basis": "aligned 8, opposed 0"
+  }
+ ]
+}

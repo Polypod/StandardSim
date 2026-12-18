@@ -1,0 +1,128 @@
+{
+ "ec25e8a3b16b18e216bf38c5": {
+  "matches": [
+   "t2"
+  ],
+  "reason": "Candidate t2 states that 6G RLC AM is based on Rel-19 (with flexible reliability target), which covers the TRUTH's decision to carry forward the same AM functions from the existing specification."
+ },
+ "541a0ce79d473be9df87c67e": {
+  "matches": [],
+  "reason": "None of the candidates address protocol error detection in 6G RLC AM based on number of retransmissions or the associated FFS for normative phase."
+ },
+ "881cc41f85f48e842580e37d": {
+  "matches": [],
+  "reason": "None of the candidates state the specific decision that ARQ for 6G RLC requires an unambiguous SN between transmitter and receiver without implying a particular SN scheme (non-wrapping, single, or separate)."
+ },
+ "16bcc4430ad0e122b4bbd3e7": {
+  "matches": [],
+  "reason": "None of the candidates mention polling support in 6G RLC or defer its details to the normative phase."
+ },
+ "6bd7b419df8de8af55df6e82": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that ARQ for 6G RLC relies on a windowing mechanism to bound receiver memory and status report overhead; they cover unrelated topics such as SN spaces, reordering timers, HARQ interactions, or queue management."
+ },
+ "a515b9ee8aa206c8459b329f": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that SN gaps from transmitter stopping (re)transmissions should be handled by the 6G RLC receiver with mechanisms/indications (discard/window-move, timer, header-only PDU, SN gap reports) left FFS for normative phase."
+ },
+ "bda64657e552890495f0e44d": {
+  "matches": [],
+  "reason": "None of the candidates state that the 6G RLC receiver supports out-of-sequence reception (e.g. due to HARQ) and delivers reassembled SDUs to upper layers without reordering; candidates discuss related topics like reordering latency reduction or cross-layer impacts but do not capture this specific decision about removing reordering at the RLC delivery layer."
+ },
+ "32d1a9ffa3efff29f59d4767": {
+  "matches": [],
+  "reason": "None of the candidates address the decision to defer the content of 6G RLC status reports until the ARQ design is settled; they all concern different technical topics such as SN spaces, reordering, HARQ, queue management, or RLF detection."
+ },
+ "92a8f6b170d53e9658ff95be": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that the transmitting RLC entity may stop early (re)transmission of individual RLC SDUs/segments when PDCP discards them, with the detailed consequences for SN gaps depending on whether SNs are separate or common between PDCP and RLC."
+ },
+ "fe47671a09ad6082c0ed7eb7": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision about prioritization of RLC SDUs, SN assignment (separate vs. common), in-sequence transmission guarantees, or whether to relax the NR rule that retransmissions are prioritised over new transmissions within an RLC entity."
+ },
+ "24a2592c579e4a47f1e46cd7": {
+  "matches": [],
+  "reason": "None of the candidates address keeping ARQ retransmission and mobility/data-recovery retransmission as separate procedures; they cover unrelated RLC topics such as SN spaces, reordering, queue management, and HARQ interactions."
+ },
+ "b5f0ab66d8e6be25f0e23856": {
+  "matches": [],
+  "reason": "None of the candidates state a decision against studying per-packet marking mechanisms for L2 queue management; they discuss other topics like SN spaces, RLC AM, ARQ, or general queue management without addressing this specific negative decision."
+ },
+ "526d0d652bf55c331a7407de": {
+  "matches": [
+   "t19",
+   "t20",
+   "t21"
+  ],
+  "reason": "Candidates t19, t20, and t21 all address the same decision of studying faster DL/UL L2 queue management via AS signaling (e.g., MAC CE) from aNB to UE in 6G RAN, with t20 and t21 covering specific aspects (DL header marking vs AS control signaling, UL via AS control signaling) that are parts of the broader TRUTH statement."
+ },
+ "6504cbd7461964091269d936": {
+  "matches": [],
+  "reason": "None of the candidates address the decision to include at least rate control information with FFS on additional information (e.g., marking information) for the normative phase; candidate t20 discusses header marking vs. signaling as an open question but does not match the specific decision about rate control information."
+ },
+ "e051d42c5a537a5fad654ab5": {
+  "matches": [],
+  "reason": "None of the candidates state that PDCP SN gap indication is supported; candidate t18 discusses SN gap indication in a different context (AQM packet drops) rather than affirming support for the feature."
+ },
+ "c0a97dcea47b43548a422046": {
+  "matches": [],
+  "reason": "None of the candidates state the specific list of AM functions for 6G RLC (Transfer of upper layer PDUs, Error Correction through ARQ, Segmentation/re-segmentation, Reassembly, SDU discard, Duplicate Detection, RLC re-establishment) along with the decision to add an Editor's Note for possible FFS in the corresponding TP."
+ },
+ "d7b32583782026a9ed922645": {
+  "matches": [],
+  "reason": "None of the candidates address Protocol error detection in AM mode for 6G RLC or the decision to trigger FFS for its normative phase."
+ },
+ "c0681407512780c3146832db": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that ARQ for 6G RLC requires an unambiguous SN between transmitter and receiver; r2 discusses single vs. separate SN architecture as undecided, which is a different (and opposite) outcome from the TRUTH's clear requirement."
+ },
+ "66a5e68f5de8f76baf0e4152": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that 6G RLC supports polling with details deferred to the normative phase."
+ },
+ "f8ff2da3f0997c074368ae99": {
+  "matches": [],
+  "reason": "None of the candidates specifically address the decision that ARQ for 6G RLC relies on a windowing mechanism to bound receiver memory and status report overhead, along with its associated FFS items; candidate r3 only generically mentions 'window operation' as part of a broader post-meeting discussion without capturing the specific technical content or direction of the TRUTH."
+ },
+ "a29c5e0effcf1d866633fc6a": {
+  "matches": [],
+  "reason": "None of the candidates specifically address the decision that SN gaps from transmitter stopping (re)transmissions are handled by the receiver with mechanisms/indication (discard/window-move, timer, header-only PDU, SN gap reports) left FFS for the normative phase; r3 mentions gap handling only as a topic for post-meeting email discussion without capturing this specific decision."
+ },
+ "baf9bb553a441933b4dedc88": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that the 6G RLC receiver supports out-of-sequence reception and delivers reassembled SDUs to upper layers without reordering; they cover unrelated topics such as UUP placement, SN architectures, reliability requirements, SDU discarding, or evaluation processes."
+ },
+ "7adc78aeb99f8ed9b30b7ae7": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that what information a 6G RLC status report should convey will be decided once the ARQ design is settled and discussed in the normative phase."
+ },
+ "8dda1c64d668fcd7ea7ace7a": {
+  "matches": [],
+  "reason": "None of the candidates capture the specific decision that the transmitting RLC entity may stop (re)transmission of individual RLC SDUs or segments early when PDCP discards them, including the details about SN gaps and reassignment depending on whether separate or common SN is used."
+ },
+ "84ad161b65c50bbde528c80a": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision about prioritizing RLC SDUs (separate vs. common SN, in-sequence transmission implications, and whether to relax the NR rule on retransmission priority), which is the core technical content of TRUTH."
+ },
+ "f092918c1a5fecb54091c097": {
+  "matches": [],
+  "reason": "None of the candidates address the decision to keep ARQ retransmission and mobility/data-recovery retransmission as separate procedures; they cover different topics such as UUP placement, SN architecture, RLC building blocks, reliability requirements, SDU discarding, evaluation benchmarks, and SA4 coordination dependencies."
+ },
+ "8335f7a2301f122d8908021a": {
+  "matches": [],
+  "reason": "None of the candidates address the decision to not study per-packet marking mechanisms for L2 queue management; they all concern different topics such as UUP functionality placement, SN architectures, RLC building blocks, reliability requirements, SDU discarding, or evaluation benchmarks."
+ },
+ "aacdb50a21d7e21eba498328": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision to study queue management assistance indication in L2 from aNB to UE via AS signaling (e.g. MAC CE) for faster DL/UL L2 queue management; the candidates discuss unrelated topics like UUP placement, SN architectures, RLC data transfer modes, reliability requirements, SDU discarding, and evaluation benchmarks."
+ },
+ "582adc797086b6876a685f46": {
+  "matches": [],
+  "reason": "None of the candidates address rate control information or marking information; they all concern different topics such as UUP placement, RLC architecture, reliability, SDU discarding, and evaluation benchmarks."
+ },
+ "a6463ff515df1e542ee857ff": {
+  "matches": [],
+  "reason": "None of the candidates address or confirm that PDCP SN gap indication is supported; they discuss unrelated topics such as UUP placement, RLC architecture, reliability requirements, SDU discarding, and evaluation processes."
+ }
+}
