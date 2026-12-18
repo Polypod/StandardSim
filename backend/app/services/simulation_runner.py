@@ -495,17 +495,12 @@ class SimulationRunner:
         state.graph_memory_update = cls._graph_memory_enabled[simulation_id]
         state.graph_id = graph_id
         
-        # Determine which script to run (scripts are in backend/scripts/)
-        if platform == "twitter":
-            script_name = "run_twitter_simulation.py"
-            state.twitter_running = True
-        elif platform == "reddit":
-            script_name = "run_reddit_simulation.py"
-            state.reddit_running = True
-        else:
-            script_name = "run_parallel_simulation.py"
-            state.twitter_running = True
-            state.reddit_running = True
+        # One script for every platform choice: the single-platform scripts (run_twitter/run_reddit_simulation.py)
+        # write no actions.jsonl, so neither the monitor nor graph memory would see their actions
+        script_name = "run_parallel_simulation.py"
+        platform_args = {"twitter": ["--twitter-only"], "reddit": ["--reddit-only"]}.get(platform, [])
+        state.twitter_running = platform != "reddit"
+        state.reddit_running = platform != "twitter"
         
         script_path = os.path.join(cls.SCRIPTS_DIR, script_name)
         
@@ -528,6 +523,7 @@ class SimulationRunner:
                 sys.executable,  # Python interpreter
                 script_path,
                 "--config", config_path,  # Use full config file path
+                *platform_args,
             ]
             
             # Add max rounds if specified
