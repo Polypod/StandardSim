@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues methodically through numbered points, building a structured chain of reasoning where each item logically follows from the previous one; relies on specification history and quantitative analysis to support claims, maintaining a measured but firm tone that returns repeatedly to the need for fair comparison baselines without backing down when challenged."
+  },
+  {
+   "how": "Employs simulation results and concrete numerical bounds as primary evidence, citing specific parameter ranges and overhead figures to anchor arguments; persists across multiple contributions reinforcing the same structural concerns about interdependencies and design completeness, yielding only when alternative proposals explicitly address the gaps it has identified."
+  }
+ ]
+}

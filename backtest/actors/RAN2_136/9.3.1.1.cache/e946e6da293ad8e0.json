@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues from deep protocol-stack knowledge and deployment experience, presenting detailed cross-layer interaction analyses (HARQ–RLC–PDCP coupling, UE-gNB alignment) as evidence for its positions. Tone is confident and fact-driven, citing specific timer behaviors and retransmission mechanics to justify claims; yields only on implementation details left open (e.g., 'FFS which signaling') while firmly holding the need for study items and architectural principles."
+  }
+ ]
+}

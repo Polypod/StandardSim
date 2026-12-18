@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "object",
+   "how": "Argues from architectural principles and deployment risk, systematically enumerating concrete failure modes (F1 latency penalties, transport congestion, HOL blocking) to build a cumulative case against consolidation; tone is measured but firm, grounded in the proven NR baseline as evidence of what works, and yields only when a proposal explicitly preserves layer independence or addresses the identified latency concerns."
+  }
+ ]
+}

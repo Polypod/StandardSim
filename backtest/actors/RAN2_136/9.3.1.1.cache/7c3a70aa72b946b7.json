@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Relies heavily on structured, itemized analysis of protocol state interactions and trade-offs, presenting each concern as a distinct architectural observation grounded in specification-level complexity; tone is measured but firm, restating the need for convergence toward unified solutions across repeated contributions rather than conceding that fragmented approaches suffice. Yields only when a proposal demonstrably reduces overall design complexity or aligns with the already-agreed architecture."
+  }
+ ]
+}

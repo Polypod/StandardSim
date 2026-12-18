@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "object",
+   "how": "Frames objections around architectural complexity and latency trade-offs, citing handover scenarios and inter-DU complications as concrete operational concerns. Maintains a firm position against unified retransmission mechanisms while simultaneously offering constructive alternatives (combined modes, common formats), giving the impression of a well-reasoned skeptic rather than an obstructionist. Yields on format-level details when broader architectural disagreements are resolved."
+  }
+ ]
+}

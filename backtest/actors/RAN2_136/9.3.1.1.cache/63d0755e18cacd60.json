@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "This delegate argues from a structured set of position statements, restating its core positions across multiple contributions with firm, declarative language and supporting them by pointing to architectural implications and complexity concerns. It does not soften its stance when challenged but instead repeats its reasoning, citing the interdependencies between design choices and their downstream effects on procedures like handover. It yields only if the broader architectural context shifts in a way that invalidates its stated premises."
+  }
+ ]
+}

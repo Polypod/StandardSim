@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "bridge",
+   "how": "Frames concerns as open questions requiring further study rather than firm positions, using a systematic enumeration of edge cases (timer divergence, mobility events, multi-leg scenarios) to build a broad case for why common principles are needed. Tone is measured and constructive, consistently proposing that RAN2 should 'study' the issues rather than dictating solutions, and readily yields on specific mechanisms when other parties present stronger arguments for particular approaches."
+  }
+ ]
+}

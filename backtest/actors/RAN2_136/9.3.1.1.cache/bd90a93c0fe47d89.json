@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a structured, item-by-item manner, building a logical chain of numbered points where each contribution reinforces the next. Relies heavily on design rationale and architectural reasoning rather than simulation data or deployment experience, presenting its position as a coherent system-level argument. Tone is measured but firm; it does not soften its framing across contributions and restates supporting logic for earlier items when challenged. Yields only if an alternative approach demonstrably achieves the same architectural benefits with less complexity."
+  }
+ ]
+}

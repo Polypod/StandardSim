@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a methodical, evidence-driven manner, building structured lists of specific complications and constraints to demonstrate that an approach introduces more problems than it solves. Relies heavily on detailed technical reasoning about implementation consequences — walking through step-by-step what happens at both transmitter and receiver sides — to show cascading negative effects. Tone is firm and persistent: rather than making broad claims, it accumulates concrete failure scenarios and complexity points as objections, repeating its core concern from multiple angles across successive items. Yields only when the accumulated objections are clearly not being addressed by counter-proposals, but generally maintains its line by adding further granular examples of why the approach breaks down in practice."
+  }
+ ]
+}

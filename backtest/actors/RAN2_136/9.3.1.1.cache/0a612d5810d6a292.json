@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, compromise-oriented manner, grounding its position in practical hardware implementation concerns and the existing specification baseline to show why incremental adjustments are preferable to large structural changes; it acknowledges where alternative approaches have merit but consistently steers toward solutions that minimize new mechanisms, relying on deployment realism and backward compatibility as its primary persuasive tools."
+  }
+ ]
+}

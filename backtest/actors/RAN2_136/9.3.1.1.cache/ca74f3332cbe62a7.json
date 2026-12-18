@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues from concrete protocol-behavior analysis—tracing how specific packet types interact with TCP congestion control and how existing NR procedures handle retransmission—to demonstrate that merging or simplifying would introduce measurable performance degradation. Tone is matter-of-fact and confident, grounded in deployment-level understanding of operator networks; yields only when a counter-proposal demonstrably preserves the latency separation and QoS-aware handling it has identified as essential."
+  }
+ ]
+}

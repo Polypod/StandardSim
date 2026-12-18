@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues persistently from a systems-level architectural perspective, grounding positions in the inherent limitations of independent per-path ARQ and cross-layer coordination challenges; presents detailed structural reasoning about why split-below-PDCP architectures create SN-gap ambiguities that cannot be resolved at individual layers. Tone is measured but firm, restating core principles across multiple items without yielding on the fundamental design direction, though open to study items as alternatives rather than insisting on immediate normative decisions."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues with a measured, authoritative tone grounded in detailed protocol analysis and deployment experience, systematically walking through cross-layer interactions and specification consequences to build an evidence-based case; repeats the same structural arguments across multiple contributions without backing down, yielding only when a counter-proposal demonstrably addresses the specific layer-impact or alignment concern raised."
+  },
+  {
+   "how": "Reinforces the senior delegate's positions with concrete observations drawn from existing specification behavior and real-world protocol stack interactions, restating concerns about complexity and unintended consequences until the group acknowledges them; maintains a persistent but slightly more tactical register than the senior delegate, focusing on practical implementation pitfalls to keep pressure on the argument."
+  }
+ ]
+}

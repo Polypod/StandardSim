@@ -670,7 +670,7 @@
    "tdoc": "R2-2608663",
    "source": "Philips International B.V.",
    "companies": [
-    "Philips International B.V."
+    "Philips"
    ],
    "title": "R2-260xxxx Discussion on common L2 retransmissions",
    "agenda_item": "9.3.1.1",
@@ -830,7 +830,7 @@
     "Wistron",
     "Far EasTone Telecommunications",
     "AT&T",
-    "Philipps",
+    "Philips",
     "Sony"
    ],
    "title": "Support for Fast Queue Management in Access Stratum (AS)",
@@ -882,7 +882,7 @@
    "source": "Sony, CANON",
    "companies": [
     "Sony",
-    "CANON"
+    "Canon"
    ],
    "title": "Fast data recovery enabling quicker receiver feedback",
    "agenda_item": "9.3.1.1",
@@ -894,7 +894,7 @@
    "companies": [
     "CMCC",
     "ZTE",
-    "Mediatek",
+    "MediaTek",
     "vivo",
     "OPPO",
     "CATT",
@@ -7821,7 +7821,7 @@
    "quote": "many LTE/NR functions and implementation which are well understood and tested can be reused. The specification efforts and implementation complexity can be reduced.",
    "tdoc": "R2-2608663",
    "companies": [
-    "Philips International B.V."
+    "Philips"
    ]
   },
   {
@@ -7833,7 +7833,7 @@
    "quote": "Maintaining separate retransmission functions allows each retransmission mechanism to be optimized according to its specific purpose without introducing constraints from the other mechanism.",
    "tdoc": "R2-2608663",
    "companies": [
-    "Philips International B.V."
+    "Philips"
    ]
   },
   {
@@ -7845,7 +7845,7 @@
    "quote": "maintaining separate RLC and PDCP retransmission functions avoids introducing additional F1 latency and enables time-sensitive retransmission procedures to remain local to the DU.",
    "tdoc": "R2-2608663",
    "companies": [
-    "Philips International B.V."
+    "Philips"
    ]
   },
   {
@@ -7857,7 +7857,7 @@
    "quote": "maintaining two windows does not necessarily introduce significant additional complexity.",
    "tdoc": "R2-2608663",
    "companies": [
-    "Philips International B.V."
+    "Philips"
    ]
   },
   {
@@ -7869,7 +7869,7 @@
    "quote": "enforcing a single window across different protocol entities may require additional state synchronization and coordination between CU and DU, which could reduce the benefits of single-window management.",
    "tdoc": "R2-2608663",
    "companies": [
-    "Philips International B.V."
+    "Philips"
    ]
   },
   {
@@ -7881,7 +7881,7 @@
    "quote": "the impact on protocol design and implementation complexity is not yet fully understood.",
    "tdoc": "R2-2608663",
    "companies": [
-    "Philips International B.V."
+    "Philips"
    ]
   },
   {
@@ -7893,7 +7893,7 @@
    "quote": "In case of F1 congestion or increased F1 latency, the retransmissions may experience additional delay.",
    "tdoc": "R2-2608663",
    "companies": [
-    "Philips International B.V."
+    "Philips"
    ]
   },
   {
@@ -7905,7 +7905,7 @@
    "quote": "the PDCP and the RLC status reports may carry similar information, i.e., SNs with ACK and/or SNs with NACK. Therefore, from our perspective, separate PDCP and RLC status report procedures seem redundant",
    "tdoc": "R2-2608663",
    "companies": [
-    "Philips International B.V."
+    "Philips"
    ]
   },
   {
@@ -7917,7 +7917,7 @@
    "quote": "It can be further studied whether and how to unify the two status reports in order to simplify the signalling.",
    "tdoc": "R2-2608663",
    "companies": [
-    "Philips International B.V."
+    "Philips"
    ]
   },
   {
@@ -7929,7 +7929,7 @@
    "quote": "Unified L2 status reporting can avoid redundant reporting procedures and improve signaling efficiency.",
    "tdoc": "R2-2608663",
    "companies": [
-    "Philips International B.V."
+    "Philips"
    ]
   },
   {
@@ -9622,7 +9622,7 @@
     "Wistron",
     "Far EasTone Telecommunications",
     "AT&T",
-    "Philipps",
+    "Philips",
     "Sony"
    ]
   },
@@ -9642,7 +9642,7 @@
     "Wistron",
     "Far EasTone Telecommunications",
     "AT&T",
-    "Philipps",
+    "Philips",
     "Sony"
    ]
   },
@@ -9662,7 +9662,7 @@
     "Wistron",
     "Far EasTone Telecommunications",
     "AT&T",
-    "Philipps",
+    "Philips",
     "Sony"
    ]
   },
@@ -9682,7 +9682,7 @@
     "Wistron",
     "Far EasTone Telecommunications",
     "AT&T",
-    "Philipps",
+    "Philips",
     "Sony"
    ]
   },
@@ -9702,7 +9702,7 @@
     "Wistron",
     "Far EasTone Telecommunications",
     "AT&T",
-    "Philipps",
+    "Philips",
     "Sony"
    ]
   },
@@ -9722,7 +9722,7 @@
     "Wistron",
     "Far EasTone Telecommunications",
     "AT&T",
-    "Philipps",
+    "Philips",
     "Sony"
    ]
   },
@@ -9742,7 +9742,7 @@
     "Wistron",
     "Far EasTone Telecommunications",
     "AT&T",
-    "Philipps",
+    "Philips",
     "Sony"
    ]
   },
@@ -9762,7 +9762,7 @@
     "Wistron",
     "Far EasTone Telecommunications",
     "AT&T",
-    "Philipps",
+    "Philips",
     "Sony"
    ]
   },
@@ -9782,7 +9782,7 @@
     "Wistron",
     "Far EasTone Telecommunications",
     "AT&T",
-    "Philipps",
+    "Philips",
     "Sony"
    ]
   },
@@ -10144,7 +10144,7 @@
    "tdoc": "R2-2609263",
    "companies": [
     "Sony",
-    "CANON"
+    "Canon"
    ]
   },
   {
@@ -10157,7 +10157,7 @@
    "tdoc": "R2-2609263",
    "companies": [
     "Sony",
-    "CANON"
+    "Canon"
    ]
   },
   {
@@ -10171,7 +10171,7 @@
    "companies": [
     "CMCC",
     "ZTE",
-    "Mediatek",
+    "MediaTek",
     "vivo",
     "OPPO",
     "CATT",
@@ -10189,7 +10189,7 @@
    "companies": [
     "CMCC",
     "ZTE",
-    "Mediatek",
+    "MediaTek",
     "vivo",
     "OPPO",
     "CATT",
@@ -10207,7 +10207,7 @@
    "companies": [
     "CMCC",
     "ZTE",
-    "Mediatek",
+    "MediaTek",
     "vivo",
     "OPPO",
     "CATT",
@@ -10544,7 +10544,7 @@
   },
   {
    "companies": [
-    "Docomo"
+    "NTT DOCOMO"
    ],
    "issue": "I3",
    "option": "I3.b",
@@ -11408,14 +11408,6 @@
      "R2-2609263 P1"
     ]
    },
-   "CANON": {
-    "option": "I6.a",
-    "stance": "support",
-    "evidence": [
-     "R2-2609263 O1",
-     "R2-2609263 P1"
-    ]
-   },
    "Nokia": {
     "option": "I6.b",
     "stance": "support",
@@ -11586,7 +11578,7 @@
      "R2-2609212 P4"
     ]
    },
-   "Philipps": {
+   "Philips": {
     "option": "I17.b",
     "stance": "support",
     "evidence": [
@@ -11633,7 +11625,7 @@
      "R2-2608320 P2"
     ]
    },
-   "Docomo": {
+   "NTT DOCOMO": {
     "option": "I3.b",
     "stance": "support",
     "evidence": [
@@ -11696,7 +11688,7 @@
      "R2-2608549 P2"
     ]
    },
-   "Philips International B.V.": {
+   "Philips": {
     "option": "I8.a",
     "stance": "support",
     "evidence": [
@@ -12130,7 +12122,7 @@
      "R2-2608549 P2"
     ]
    },
-   "Philips International B.V.": {
+   "Philips": {
     "option": "I9.b",
     "stance": "support",
     "evidence": [
@@ -12472,7 +12464,7 @@
      "R2-2609285 P2"
     ]
    },
-   "Mediatek": {
+   "MediaTek": {
     "option": "I24.a",
     "stance": "support",
     "evidence": [

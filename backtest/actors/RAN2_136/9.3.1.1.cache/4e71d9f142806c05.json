@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from the existing specification baseline and deployment-level reasoning about latency budgets, citing procedural complexity analysis and signaling efficiency to justify its positions; restates evidence firmly across multiple contributions without softening language. Repeats core claims (e.g., that separate layers remain distinct in the reference architecture) as anchors for its arguments, yielding only when a proposal explicitly addresses the procedural uncertainty or latency concerns it has repeatedly raised."
+  }
+ ]
+}

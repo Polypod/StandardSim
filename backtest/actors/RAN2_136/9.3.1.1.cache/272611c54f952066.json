@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues persistently from a latency-minimization standpoint, grounding positions in end-to-end delay budgets and cross-layer optimization imperatives; cites the need for early congestion signals and fast recovery mechanisms as non-negotiable requirements. Maintains a measured but firm tone across multiple contributions, repeating evidence that existing approaches are insufficient without proactive queue management and rapid retransmission, and yields only on implementation details (e.g., which specific signaling carries an indication) rather than on the underlying objectives."
+  }
+ ]
+}

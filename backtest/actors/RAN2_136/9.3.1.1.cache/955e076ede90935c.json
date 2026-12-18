@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues from a structured architectural analysis, walking through each protocol layer's responsibilities step by step to build a logical case for its position. Relies on identifying concrete failure modes (stalls, blocking) in existing designs as evidence that alternatives are unworkable, and maintains a firm, methodical tone throughout. Repeats the same structural arguments across multiple points rather than yielding on details, treating each observation as reinforcing the others."
+  }
+ ]
+}

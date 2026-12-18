@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Builds a tightly chained logical argument from architectural design principles, methodically dismantling counter-proposals by showing that the underlying protocol structure makes simplification illusory. Tone is firm and structured, presenting numbered observations as evidence of deep understanding of legacy design intent and operational consequences. Relies on reasoning about deployment realities (split bearers, reordering complexity) rather than simulations, and does not yield easily because each point reinforces the next in a cumulative case."
+  }
+ ]
+}

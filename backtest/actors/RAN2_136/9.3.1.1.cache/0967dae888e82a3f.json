@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Frames the requirement assertively using 'shall' language, presenting it as a clear necessity for specific service types rather than an open question. Grounds the position in concrete use-case categories (XR, AI traffic) and relies on the logical dependency between receiver behavior and the information provided, repeating that without explicit indication the desired outcome cannot be achieved."
+  }
+ ]
+}

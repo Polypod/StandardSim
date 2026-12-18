@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Builds a systematic, multi-point case by walking through concrete implementation consequences—complexity, overhead arithmetic, split-bearer behavior, and feedback signaling—to demonstrate that a given approach creates cascading practical problems. Tone is measured but firm, relying on logical deduction from protocol mechanics rather than simulation results, and does not yield easily because each observation point reinforces the others."
+  }
+ ]
+}

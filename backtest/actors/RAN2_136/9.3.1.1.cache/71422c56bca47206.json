@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from detailed protocol-stack analysis and specification-level observations, systematically walking through cross-layer interactions to demonstrate why its position is technically necessary; repeats the same evidence across meetings with a measured but firm tone, yielding only when a compromise preserves the core mechanism it has outlined in detail."
+  },
+  {
+   "how": "Reinforces the company's line by citing deployment-relevant alignment issues between UE and network, framing arguments around concrete operational consequences such as unnecessary retransmissions or premature failure triggers; restates evidence persistently rather than conceding on substance, though may accept minor wording changes that do not alter the underlying design principle."
+  }
+ ]
+}

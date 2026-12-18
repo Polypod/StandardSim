@@ -147,7 +147,7 @@ def check(doc: dict, raw: dict, issues: List[dict]) -> dict:
         if not T.quote_in(e.get("quote", ""), doc["body"]):
             dropped["quote_not_found"] += 1
             continue
-        named = [c for c in e.get("companies", []) if c and T.normalize(c) in body_norm]
+        named = list(dict.fromkeys(T.canonical(c) for c in e.get("companies", []) if c and T.normalize(c) in body_norm))
         dropped["company_not_named"] += len(e.get("companies", [])) - len(named)
         if named:
             reported.append({"companies": named, "issue": e["issue"], "option": e["option"], "stance": e["stance"],

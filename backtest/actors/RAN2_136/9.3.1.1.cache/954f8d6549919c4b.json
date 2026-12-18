@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues with a measured, authoritative tone grounded in prototype results, field-trial data, and commercial deployment timelines; cites concrete performance figures and procurement milestones as evidence that the topic is already validated outside the room. Repeats the same evidence across successive contributions until agreement is reached, yielding only when a counter-proposal addresses every cited trial result or timeline concern without weakening the core ask."
+  },
+  {
+   "how": "Reinforces the senior delegate's positions by supplementing them with specification-level reasoning and operational detail drawn from existing system behaviour; uses structured problem statements (current limitation → why workarounds fail → what is needed) to build cumulative pressure. Holds its line firmly, restating the gap analysis verbatim if challenged, and concedes on wording of supporting text only when the substantive requirement it has outlined is preserved intact."
+  }
+ ]
+}

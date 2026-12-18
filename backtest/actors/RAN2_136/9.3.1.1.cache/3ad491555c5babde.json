@@ -1,0 +1,9 @@
+{
+ "delegates": [
+  {
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues from deployment-level latency requirements and system-level reasoning, framing positions around end-to-end performance targets rather than implementation convenience. Presents multiple parallel proposals with clear problem statements before each solution, using a measured but firm tone that signals these are non-negotiable design goals. Rarely yields on the underlying principle but is willing to discuss the specific signaling mechanism (e.g., header marking vs. control signaling) as open for further study."
+  }
+ ]
+}
