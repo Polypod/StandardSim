@@ -3,6 +3,8 @@
 The item parser is a copy of spark-stack rlm/skills/3gpp/helpers.py (tdoc_items, companies), the parser the
 research harness is measured with; keep the two in step when one changes.
 """
+import functools
+import json
 import pathlib
 import re
 from typing import Dict, List
@@ -14,8 +16,29 @@ _COMPANY_SUFFIX = re.compile(r"\s*(\(Rapporteur\)|,?\s*(Inc\.?|Incorporated|Corp
 _FIELD = re.compile(r'^(\w+): "(.*)"$')
 
 
+@functools.lru_cache(maxsize=1)
+def registry() -> dict:
+    """companies.json: canonical names, aliases, classes."""
+    return json.loads((pathlib.Path(__file__).with_name("companies.json")).read_text())
+
+
+@functools.lru_cache(maxsize=1)
+def _canon_map() -> Dict[str, str]:
+    m = {}
+    for name, c in registry()["companies"].items():
+        for n in [name] + c.get("aliases", []):
+            m[n.lower()] = name
+    return m
+
+
+def canonical(name: str) -> str:
+    """One spelling per company ('Interdigital' -> 'InterDigital', 'Philipps' -> 'Philips'); unknown names unchanged."""
+    return _canon_map().get(name.lower(), name)
+
+
 def companies(source: str) -> List[str]:
-    """'Huawei, HiSilicon' -> ['Huawei', 'HiSilicon']; 'Nokia (Rapporteur)' -> ['Nokia']; legal suffixes dropped."""
+    """'Huawei, HiSilicon' -> ['Huawei', 'HiSilicon']; 'Nokia (Rapporteur)' -> ['Nokia']; legal suffixes dropped;
+    names made canonical (companies.json)."""
     out = []
     for part in re.split(r",\s*(?![^()]*\))|\s+and\s+|;", source or ""):
         part = part.strip()
@@ -24,8 +47,8 @@ def companies(source: str) -> List[str]:
             if new == part:
                 break
             part = new
-        if part:
-            out.append(part)
+        if part and canonical(part) not in out:
+            out.append(canonical(part))
     return out
 
 

@@ -1,0 +1,30 @@
+{
+ "_doc": "Canonical company names (aliases = other spellings in Tdoc sources, matched case-insensitively) and class for the D4 weight defaults. Unknown companies: class other. Edit freely.",
+ "classes": {"infra_vendor": 1.0, "chipset": 1.0, "operator": 0.9, "device": 0.7, "ip": 0.5, "research": 0.4, "other": 0.5},
+ "companies": {
+  "Ericsson": {"class": "infra_vendor"}, "Nokia": {"class": "infra_vendor", "aliases": ["Nokia Shanghai Bell"]},
+  "Huawei": {"class": "infra_vendor"}, "ZTE": {"class": "infra_vendor"}, "Samsung": {"class": "infra_vendor"},
+  "NEC": {"class": "infra_vendor"}, "Futurewei": {"class": "infra_vendor"}, "1Finity": {"class": "infra_vendor"},
+  "Tejas Network": {"class": "infra_vendor", "aliases": ["Tejas Networks"]}, "CATT": {"class": "infra_vendor"},
+  "Qualcomm": {"class": "chipset"}, "MediaTek": {"class": "chipset"}, "Intel": {"class": "chipset"},
+  "Spreadtrum": {"class": "chipset"}, "UNISOC": {"class": "chipset"}, "HiSilicon": {"class": "chipset"},
+  "Sanechips": {"class": "chipset"},
+  "AT&T": {"class": "operator"}, "Bell Mobility": {"class": "operator"}, "CMCC": {"class": "operator", "aliases": ["China Mobile"]},
+  "Charter Communications": {"class": "operator"}, "China Telecom": {"class": "operator"},
+  "China Unicom": {"class": "operator"}, "Deutsche Telekom": {"class": "operator"},
+  "Far EasTone Telecommunications": {"class": "operator"}, "Jio Platforms": {"class": "operator"},
+  "KDDI": {"class": "operator"}, "NTT DOCOMO": {"class": "operator", "aliases": ["DOCOMO"]},
+  "Rakuten": {"class": "operator"}, "T-Mobile USA": {"class": "operator"}, "Turkcell": {"class": "operator"},
+  "Verizon": {"class": "operator"}, "Vodafone": {"class": "operator"}, "Orange": {"class": "operator"},
+  "ASUSTeK": {"class": "device"}, "Apple": {"class": "device"}, "Canon": {"class": "device"}, "Google": {"class": "device"},
+  "HONOR": {"class": "device"}, "Kyocera": {"class": "device"}, "LG Electronics": {"class": "device"},
+  "Lenovo": {"class": "device"}, "OPPO": {"class": "device"}, "Panasonic": {"class": "device"},
+  "Philips": {"class": "device", "aliases": ["Philipps", "Philips International B.V."]}, "Quectel": {"class": "device"},
+  "Sharp": {"class": "device"}, "Sony": {"class": "device"}, "TCL": {"class": "device"},
+  "Transsion Holdings": {"class": "device"}, "Wistron": {"class": "device"}, "Xiaomi": {"class": "device"},
+  "vivo": {"class": "device"},
+  "InterDigital": {"class": "ip"}, "Ofinno": {"class": "ip"}, "WILUS": {"class": "ip"},
+  "CEWiT": {"class": "research"}, "ETRI": {"class": "research"}, "Fraunhofer HHI": {"class": "research"},
+  "Fraunhofer IIS": {"class": "research"}, "III": {"class": "research"}, "Pengcheng Laboratory": {"class": "research"}
+ }
+}
