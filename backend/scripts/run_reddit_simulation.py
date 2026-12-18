@@ -15,6 +15,7 @@ Usage:
 
 import argparse
 import asyncio
+import time
 import json
 import logging
 import os
@@ -158,6 +159,7 @@ class IPCHandler:
         # Ensure directories exist
         os.makedirs(self.commands_dir, exist_ok=True)
         os.makedirs(self.responses_dir, exist_ok=True)
+        self.last_command_at = time.monotonic()  # for the idle timeout of command wait mode
     
     def update_status(self, status: str):
         """Update environment status."""
@@ -350,6 +352,7 @@ class IPCHandler:
         command = self.poll_command()
         if not command:
             return True
+        self.last_command_at = time.monotonic()
         
         command_id = command.get("command_id")
         command_type = command.get("command_type")
@@ -402,7 +405,7 @@ class RedditSimulationRunner:
         ActionType.MUTE,
     ]
     
-    def __init__(self, config_path: str, wait_for_commands: bool = True):
+    def __init__(self, config_path: str, wait_for_commands: bool = True, idle_timeout_hours: float = 2):
         """
         Initialize the simulation runner.
         
@@ -414,6 +417,7 @@ class RedditSimulationRunner:
         self.config = self._load_config()
         self.simulation_dir = os.path.dirname(config_path)
         self.wait_for_commands = wait_for_commands
+        self.idle_timeout = idle_timeout_hours * 3600  # command wait mode ends after this long without a command
         self.env = None
         self.agent_graph = None
         self.ipc_handler = None
@@ -670,6 +674,9 @@ class RedditSimulationRunner:
                     should_continue = await self.ipc_handler.process_commands()
                     if not should_continue:
                         break
+                    if self.idle_timeout and time.monotonic() - self.ipc_handler.last_command_at > self.idle_timeout:
+                        print(f"\nNo command for {self.idle_timeout / 3600:g} h: closing")
+                        break
                     try:
                         await asyncio.wait_for(_shutdown_event.wait(), timeout=0.5)
                         break  # Received shutdown signal
@@ -712,6 +719,13 @@ async def main():
         default=False,
         help='Close environment immediately after simulation, do not enter command wait mode'
     )
+    parser.add_argument(
+        '--idle-timeout-hours',
+        type=float,
+        default=float(os.environ.get('SIMULATION_IDLE_TIMEOUT_HOURS', '2')),
+        help='Command wait mode ends after this long without a command; 0 = never. '
+             'Default: env SIMULATION_IDLE_TIMEOUT_HOURS or 2'
+    )
     
     args = parser.parse_args()
     
@@ -729,7 +743,8 @@ async def main():
     
     runner = RedditSimulationRunner(
         config_path=args.config,
-        wait_for_commands=not args.no_wait
+        wait_for_commands=not args.no_wait,
+        idle_timeout_hours=args.idle_timeout_hours,
     )
     await runner.run(max_rounds=args.max_rounds)
 
