@@ -1,0 +1,103 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Quantitative TTA from reference point enables accurate time offset reporting with compact encoding",
+   "quote": "TTA is expressed as a quantitative time offset measured from a reference time point to the arrival in AS buffer of the first PDU in the burst."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Variable BIR size when using quantitative TTA representation",
+   "quote": "With this option, UE may be able to indicate an accurate TTA, but the size of BIR may be variable."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed table indexing provides only rough TTA and may not suit diverse applications",
+   "quote": "This option may only provide a rough TTA, but the size could be compact and fixed. In addition, it may be problematic if various mobile AI traffic and other applications require to apply a single table for the TTA prediction."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NW-configured window reduces scheduling latency and signalling overhead by enabling multi-burst reporting",
+   "quote": "if UE can report more than one subsequent burst information within a BIR, it may benefit the overall system performance wherein the scheduling latency and signalling overhead may be extremely reduced."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single-burst BIR provides no significant benefit over legacy SR/BSR",
+   "quote": "If a BIR is only permitted to transmit one burst information (size and arrival time), it doesn't provide significant benefits as comparing with SR/BSR."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static RRC L2 configurations force compromise degrading AI inference UX or wasting radio resources",
+   "quote": "Static RRC configurations force a compromise that either degrades AI inference user experience or wastes radio resources."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including QoS/L2 parameter prediction in BIR gives NW more information for near-future resource arrangement",
+   "quote": "if UE can indicate that prediction as a scheduling information, NW may have more information to arrange the resources grant in near future."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Minimal additional overhead since less than two bits suffice for QoS indication",
+   "quote": "it is not expected that many L2 adaptation sets are configured and less than two-bit field may be sufficient to enable the QoS information reporting in the BIR."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uncoordinated BSR/DSR triggering after BIR wastes UE power and increases control signalling overhead",
+   "quote": "This uncoordinated triggering wastes UE transmission power and increases unnecessary control signalling overhead."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,103 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-layer optimization keeps L4S ECN bit setting relevant by providing early indication from lower layers about retransmissions before congestion builds up.",
+   "quote": "An early indication from lower layers to application layer about retransmissions may result in L4S bits being set early enough to maintain its usefulness."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current L4S bit setting is slow because ARQ/HARQ retransmissions cause buffer build-up before the bit is set, making it useless.",
+   "quote": "L4S bit setting in 3GPP systems may be slow and occur after the congestion has already built up leading to setting the bit as useless."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Discarding packets in UE before sending over Uu avoids wasting radio resources on packets that will be discarded anyway.",
+   "quote": "the packet discarding should preferably be handled in the UE before sending the data over the Uu interface"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate PDCP and RLC layers serve different reliability and security functions; merging creates issues with RLC reset when security keys are not changed.",
+   "quote": "RLC and PDCP layer serves different handling of reliability and security. The RLC layer is mainly responsible for reliable transmission while PDCP is responsible for security and header compression."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers are needed for packet duplication in DC/split bearer scenarios which is critical for 6G reliability KPIs.",
+   "quote": "If PDCP and RLC were combined, we need to solve the issue of how to perform packet duplication which is very important to achieve the reliability KPI in 6G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers avoid increased handover interruption time and packet loss that would result from simultaneous security reset and packet retransmission in a merged layer.",
+   "quote": "a handover would require resetting the security and packets retransmission at the same time, which is going to increase the interruption time and packet loss"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CU-DU split with merged PDCP-RLC would require splitting mid-layer, introducing unnecessary complexity in RAN3 procedures and questionable interoperability.",
+   "quote": "For a combined PDCP-RLC entity, CU-DU split may require the split somewhere in the middle of a protocol layer and it will introduce unnecessary complexity in RAN3 procedures while specifying F1 like interface."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With separate layers, PDCP SR and RLC SR have different purposes (e.g., dual connectivity or handover), justifying their separation.",
+   "quote": "PDCP SR has a different purpose as compared to RLC SR e.g. for dual connectivity or handover"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reduces header overhead, simplifies packet identification across layers, and lowers processing complexity.",
+   "quote": "A single sequence number (SN) across user-plane protocol functions could provide several benefits, including reduced header overhead, simplified packet identification across protocol layers, and lower processing complexity."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,14 @@
+{
+ "links": [],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCP-based priority information should be used for scheduling decisions, implying additional information types beyond buffer size and remaining time are useful",
+   "quote": "RAN2 to study scheduling of UL traffic types based on SCP whose priority can change under network congestion when either single DRB or multiple DRBs are configured for a UE."
+  }
+ ],
+ "reported": []
+}

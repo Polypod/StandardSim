@@ -1,0 +1,211 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer with distributed functions is compatible with HLS and avoids MAC-based segmentation and ARQ over F1-U while keeping fast ARQ gain.",
+   "quote": "A merged layer whose functions are distributed along this split point on the network side is compatible with the RANP decision on HLS and by performing (re)segmentation, reassembly and ARQ in the lower part of the merged layer (DU), neither MAC-based segmentation nor ARQ over F1-U is needed, and the fast ARQ gain is kept."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged layer avoids the segmentation and PDCP control PDU handling issues that plague separate layers.",
+   "quote": "A merged layer does not have issues related to segmentation and PDCP control PDU handling whose are issues for the separate layer option."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "UE maintains only one SN space, one window, and one receive timer, simplifying UE implementation.",
+   "quote": "With the merged layer, the UE maintains one SN space, one window, and one receive timer."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "One retransmission function and one status report handle both triggers on a single SN space, avoiding window reset and blind data recovery at intra-CU mobility.",
+   "quote": "With the merged layer, one retransmission function and one status report handle both triggers on a single SN space, keeping Uu-loss retransmission and fast ARQ in the DU, avoiding window reset and blind data recovery at intra-CU mobility."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Header size saving of 2-3 bytes per SDU compared to 5G separate layers.",
+   "quote": "The saving applies per SDU, including the UM case, which is widely used for VoIP."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Placing all retransmission in CU-UP means every packet's recovery pays CU-DU interface latency.",
+   "quote": "every packet's recovery may pay CU-DU interface latency"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Segment retransmission from CU requires excessive signaling overhead for segmentation state over F1-U.",
+   "quote": "This creates excessive signaling overhead, complex tight interactions between CU and DU, and breaks the functional isolation between layers."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fast ARQ gains are diminished by F1 latency when retransmission is in CU-UP.",
+   "quote": "if only one window is placed in the PDCP, the gains of fast ARQ would be diminished by the F1 latency between the DU and the CU-UP, since a retransmission triggered by a HARQ failure indication would have to await a decision taken on the far side of the interface."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation of existing parameters avoids adding new timers, windows, and reception buffers.",
+   "quote": "Option 1 adapts the existing parameters, whereas Option 2 adds timers, windows and reception buffers per flow, and a per-flow window requires the flow to be identified per packet."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Receiver can dynamically shorten wait when recovery is not expected based on observed gaps and buffer occupancy.",
+   "quote": "the receiver directly observes the gaps, the reception buffer occupancy and the status of the missing packets (e.g., retransmission pending or discarded), and can shorten the wait when recovery is not expected and keep it when a retransmission is pending."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-SDU retransmission control avoids wasting radio resources on low-importance SDUs under congestion.",
+   "quote": "with the baseline, a low-importance SDU is retransmitted until its discard timer expires, consuming radio resources that could serve high-importance or new data exactly when the load is high."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "5G NR RLC AM is widely deployed and already enhanced in Rel-19, providing a mature basis.",
+   "quote": "Since the 5G RLC AM have been widely deployed and were already enhanced in Rel-19 for latency-sensitive traffic (e.g., XR), we think these should be the starting point for 6G"
+  }
+ ],
+ "reported": []
+}

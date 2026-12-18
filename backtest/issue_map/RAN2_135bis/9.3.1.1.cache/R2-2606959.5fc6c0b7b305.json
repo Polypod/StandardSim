@@ -1,0 +1,169 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer with MAC segmentation brings high standard impact and implementation complexity",
+   "quote": "If merged layer architecture is supported, segmentation and reassembly are handled by MAC layer. It will bring high standard impact and implementation complexity."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer makes split bearer, DC and HLS-based architectures challenging to support",
+   "quote": "Support for split bearer, DC and HLS-based architecture becomes challenging if merged layer is supported."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Separate layers align with existing network architectures and market demand",
+   "quote": "Market demand appears to be more focused on leveraging existing network architectures efficiently rather than introducing new architectural changes that would require substantial redesign."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate PDCP/RLC is a natural architecture given the agreed CU-DU split",
+   "quote": "We then consider the separation of PDCP and RLC to be a more natural architecture, especially considering the existing CU-DU split."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SN in RLC header (Option 2) has cleaner design and less standard impact on PDCP and RLC procedures",
+   "quote": "we think Option 2 has a cleaner design and may have less standard impact on PDCP and RLC procedures."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RLC parsing PDCP header to get SN is not a standard approach and relies on implementation",
+   "quote": "This is normally not in a standard way and can be done by implementation."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Common SN space for control PDUs has lower standard impact and lower complexity than alternatives",
+   "quote": "Among these alternatives, we prefer Alternative 1 since it has lower standard impact and lower complexity."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Dedicated RB for control PDUs increases maintenance cost for sparse packets",
+   "quote": "It may also increase the maintenance cost for a separate RB just for sparce packets."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Current discard mechanisms interwork together and introduce complexities; unification yields cleaner design",
+   "quote": "These discard related mechanisms are interworking together and introduce complexities in standardization and implementation."
+  }
+ ],
+ "reported": []
+}

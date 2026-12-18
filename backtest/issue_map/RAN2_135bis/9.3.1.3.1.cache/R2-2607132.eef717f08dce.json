@@ -1,0 +1,79 @@
+{
+ "links": [
+  {
+   "item": "P5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate BSR and DSR cause redundant reporting of buffer size data, increasing UL overhead",
+   "quote": "The buffer size reported in BSR includes both the buffer size reported in DSR and the buffer size that is not reported in DSR, which increases the UL reporting overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Independent trigger conditions for BSR and DSR make the procedure unnecessarily complicated",
+   "quote": "independent trigger conditions make the DSR/BSR reporting procedure complicated"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified solution avoids redundant buffer size reporting between BSR and DSR",
+   "quote": "In 6G, a unified solution can be used for buffer status reporting and delay status reporting; for example, one buffer status and delay status reporting MAC CE is used for both delay-critical data reporting and other AS buffered data reporting."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Exponential distribution provides good balance between quantization error and reporting overhead",
+   "quote": "This provides a good balance between the relative quantization error from the BSR reports and the overhead of the BSR size."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 buffer sizes and early/predicted data have different maximum values and should use separate tables",
+   "quote": "the design of this buffer size should be considered independently from the BSR for L2 buffer sizes"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early reporting data may be larger than L2 buffer data since it includes application-level predicted data",
+   "quote": "This data may be even larger than the data in L2 buffer since this may be application-level data which may be generated in future."
+  }
+ ],
+ "reported": []
+}

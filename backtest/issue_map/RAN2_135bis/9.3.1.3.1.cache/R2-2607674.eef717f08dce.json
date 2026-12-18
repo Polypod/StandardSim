@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-QoS-flow granularity bounds prediction error by isolating individual flows and minimizing uncertainty sources.",
+   "quote": "isolating individual flows minimizes the number of uncertainty sources in the prediction pipeline, thereby bounding the propagated error and improving the accuracy of Early Reporting"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Interval relative to report transmission time gives a deterministic reference enabling Just-in-Time scheduling.",
+   "quote": "Standardizing timing as an interval relative to reporting transmission provides a deterministic reference for gNB \"Just-in-Time\" scheduling, ensuring implementation-agnostic interpretation and eliminating scheduling ambiguity."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Referencing interval to transmission time avoids unknown data generation time and varying UE-side processing latencies.",
+   "quote": "By referencing the interval to the transmission time rather than the data generation time—which is unknown to the gNB and subject to varying UE-side OS/hardware processing latencies—we ensure an implementation-agnostic interpretation."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Implementation-agnostic timing definition is vital for multi-vendor interoperability.",
+   "quote": "This is vital for maintaining consistent multi-vendor interoperability."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Testing standardized triggering conditions is questionable, adding unnecessary complexity.",
+   "quote": "even we standardize the triggering condition, how we test it is still questionable."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can self-regulate by suppressing reports when prediction accuracy degrades, making standardized triggers unnecessary.",
+   "quote": "The UE autonomously determines when its prediction confidence level is sufficient to warrant a report, and may self-regulate by suppressing reports when prediction accuracy degrades."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Complementary operation ensures system robustness with graceful degradation via UE self-regulation.",
+   "quote": "Operating Early SR/BSR as a complementary mechanism ensures system robustness and enables graceful degradation via UE self-regulation without standardized real-time monitoring."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Normal BSR acts as definitive source of truth ensuring reliability when predictions are inaccurate.",
+   "quote": "The normal SR/BSR acts as the definitive \"source of truth\" based on confirmed buffer occupancy, ensuring system reliability when traffic predictions are unavailable or inaccurate."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate early reporting avoids instability from scheduling based on probabilistic estimates.",
+   "quote": "avoiding instability caused by scheduling based on probabilistic estimates"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Complementary architecture allows incremental deployment with natural fallback to standard scheduling.",
+   "quote": "this framework allows for incremental deployment and graceful degradation, ensuring that system performance naturally reverts to standard scheduling if a prediction is missed or a UE does not support the feature."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Lower priority for Early BSR protects normal SR/BSR signaling path from contention-induced instability.",
+   "quote": "assigning a lower priority to the Early BSR is mandatory to protect the normal SR/BSR signaling path"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE SCP information helps the network determine which services benefit from early reporting.",
+   "quote": "UE can provide Service Characteristic Profile (SCPs) information to aNB for early reporting purpose."
+  }
+ ],
+ "reported": []
+}

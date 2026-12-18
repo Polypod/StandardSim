@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues persistently by citing deployment-level concerns about control-plane overhead and implementation complexity, repeating its position across multiple contribution items without backing down. Relies on structural reasoning about system design trade-offs rather than conceding alternatives are viable."
+  },
+  {
+   "how": "Reiterates the same firm stance across several related points, framing arguments around what RAN2 'should' study or retain in directive language. Does not soften when alternative approaches are raised, instead reinforcing its line with references to specification continuity and procedural scope."
+  }
+ ]
+}

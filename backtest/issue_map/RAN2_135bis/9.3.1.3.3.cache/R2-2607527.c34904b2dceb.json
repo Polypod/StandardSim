@@ -1,0 +1,22 @@
+{
+ "links": [],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Redundant information in MAC sub-PDU headers wastes wireless resources, especially when most SDUs share the same size",
+   "quote": "Redundant information in the MAC headers of the MAC sub-PDUs lead to wireless resource wastage."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sequential header processing in NR MAC increases latency in MAC PDU processing",
+   "quote": "sequential header processing as in the 5G NR MAC layer will lead to increased latency in the MAC PDU processing"
+  }
+ ],
+ "reported": []
+}

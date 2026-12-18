@@ -1,0 +1,161 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH provides better latency and resource efficiency than SR when collision is manageable",
+   "quote": "Compared to SR, CB-PUSCH has better latency/resource efficiency when the collision level is manageable."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CG with dedicated DMRS is only viable for small UE counts due to per-UE resource inefficiency",
+   "quote": "Regardless of the traffic load, shared PUSCH with dedicated DMRS (i.e., CG) can be used only if the number of UE is small, due to resource inefficiency to allocate dedicated DMRS for each UE."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback based on attempt count ensures BSR transmission with bounded latency despite repeated CB-PUSCH failures",
+   "quote": "the UE should be allowed to fallback another mechanism, in order to ensure the transmission of BSR with bounded latency."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "LCH restriction avoids additional LCP procedure steps and reduces UE complexity compared to prioritization approach",
+   "quote": "it would be simpler to use the additional indication for finer granularity UL grant as an additional LCH restriction, rather than defining additional steps for LCP procedure."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCH restriction enables flexible HARQ operation tailored to specific LCH traffic characteristics",
+   "quote": "it would be better to use the finer granularity UL grant as a LCH restriction, since the network may be able to adjust the HARQ operation based on traffic characteristics of indicated LCH(s)."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restriction may waste UL resources if grant size exceeds data buffered for indicated LCHs",
+   "quote": "Option 2 may waste the UL resource, if the size of allocated UL grant is larger than the amount of data buffered for indicate LCHs."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization provides better resource efficiency by allowing remaining resources to serve other LCHs",
+   "quote": "For Option 1, it provides better resource efficiency since the UE is allowed to allocate the UL-SCH resource to other LCH, after prioritizing the UL-SCH resource for indicated LCH(s)."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "PHY priority serves RAN1 purposes (overlap resolution, power allocation) and is not appropriate for service differentiation in LCP",
+   "quote": "PHY priority is defined mainly for RAN1 functionalities, which may not be appropriate to reuse for service differentiation."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Service differentiation belongs in RAN2 scope and should be decoupled from PHY priority",
+   "quote": "Since the service differentiation is associated with the LCP operation which is pure RAN2 functionality, it should be de-coupled from PHY priority which is mainly defined for RAN1 functionalities."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NR LCP provides good balance between QoS requirements of GBR flows and fairness among logical channels",
+   "quote": "LCP procedure provides a good balance between the QoS requirements of GBR flows and the fairness among the logical channels, it should be considered as a baseline in 6G as well."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy per-MAC-entity LCP causes inflexibility for service differentiation in mixed traffic scenarios",
+   "quote": "LCP procedure in 5G NR is performed among all the selected logical channels in the MAC entity, causing inflexibility to schedule the uplink grant for service differentiation for mixed traffic (e.g. for XR or AI service)."
+  }
+ ],
+ "reported": []
+}

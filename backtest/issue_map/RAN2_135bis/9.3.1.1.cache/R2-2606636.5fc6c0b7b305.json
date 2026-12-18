@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC UM mode has less signalling overhead due to optimized header format design and no RLC STATUS PDU.",
+   "quote": "RLC UM mode has less signalling overhead due to optimized header format design and no RLC STATUS PDU."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RLC UM has less operating complexity due to no Tx window maintenance and no need to support ARQ operations.",
+   "quote": "RLC UM has less operating complexity due to no Tx window maintenance and no need to support those operations required for ARQ."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Catering for UM-like operation in a unified RLC mode inevitably complicates its design.",
+   "quote": "to cater for a particular UM-like type of operation in the unified RLC mode design will inevitably complicate its design."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Benefits of a unified mode design are still unclear.",
+   "quote": "the benefits of a unified mode design are still unclear."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "6G FARQ is NACK-triggered and does not incur unnecessary retransmissions, making it sufficient for timeliness.",
+   "quote": "FARQ is sufficient timely. Additionally, it is also NACK-triggered ARQ retransmission which does not incur unnecessary RLC retransmission."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Avoiding unnecessary retransmission of outdated SDUs saves radio resources and prevents blocking subsequent SDUs.",
+   "quote": "(re)transmission for an outdated RLC SDU will result in radio resource waste and also affect the transmission of subsequent SDUs, which should be terminated as soon as possible."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Tx sharing discard status with Rx avoids window stalling issues caused by inappropriate t-RxDiscard timer values.",
+   "quote": "The Tx RLC entity could notify the Rx RLC entity of RLC SDU discard status to facilitate sliding of Tx window and Rx window."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A fixed t-RxDiscard timer value is unsuitable for 6G dynamic QoS where delay requirements vary per packet.",
+   "quote": "A fixed t-RxDiscard timer value is obvious not suitable."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Removing concatenation enables RLC pre-processing, reducing TB generation complexity after grant reception.",
+   "quote": "Removing RLC concatenation function in NR enables RLC pre-processing, which can reduce the processing complexity of TB generation after grant reception."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Removing concatenation increases L2 header overhead due to more LCID fields.",
+   "quote": "One side effect is increased L2 header overhead, e.g., more LCID fields."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiplexing multiple RLC SDUs into a single RLC PDU sharing a common LCID reduces header overhead.",
+   "quote": "Layer 2 header overhead could be reduced if multiple RLC SDUs can be multiplexed into a single RLC PDU and share a common LCID field."
+  }
+ ],
+ "reported": []
+}

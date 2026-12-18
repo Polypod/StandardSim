@@ -1,0 +1,235 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "against"
+  },
+  {
+   "item": "O8",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "item": "O10",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O13",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DU-based ARQ enables slot-level HARQ/ARQ synchronization needed for FARQ",
+   "quote": "FARQ requires slot-level HARQ/ARQ state synchronization. DU-based ARQ is the practical choice to enable such synchronization."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DU-based ARQ maintains low RLC RTT, reducing E2E latency and UE memory requirements",
+   "quote": "E2E latency is highly affected by RLC RTT. RLC RTT also impacts t-reassembly (or equivalent) configuration which directly impacts latency and UE memory requirement. DU-based ARQ maintains a low RLC RTT."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CU-ARQ placement makes slot-level HARQ/ARQ synchronization impractical over backhaul",
+   "quote": "This may make CU-ARQ placement (i.e., in the PDCP) somewhat impractical, as slot-level synchronization will be challenging over backhaul."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CU-ARQ mandates high t-reassembly values that negatively impact latency and UE memory",
+   "quote": "A CU-ARQ architecture would mandate that t-reassembly (or equivalent) be set to a high value to account for backhaul RTT latency, which would negatively impact latency and UE memory used to support high throughput."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate PDCP and RLC SNs are needed when non-collocated aggregation with non-ideal backhaul is supported",
+   "quote": "In case aggregation is supported between non-collocated aNBs with non-ideal backhaul (up to 10 ms), two RLC (ARQ + segmentation) entities are needed to support local fast retransmission at each Uu link. This implies that separate PDCP and RLC SNs are needed."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unifying PDCP recovery and RLC retransmission is pointless since PDCP recovery only happens during mobility with RLC re-establishment",
+   "quote": "We also do not see the point in unifying PDCP recovery and RLC retransmission mechanisms, since PDCP recovery only happens for mobility when RLC must be re-established."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Requiring status PDU to fit in single TB causes repeated truncated transmissions and delay accumulation",
+   "quote": "Requiring an RLC Status PDU to fit within a single TB can increase retransmission delay and UL overhead due to repeated transmission of truncated status information and t-StatusProhibit gating."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Field data shows 11% of NACK-carrying status PDUs are truncated, degrading performance",
+   "quote": "Field measurements indicate that truncation of NACK-carrying RLC Status PDUs is common, which causes performance degradation due to truncated status retransmissions."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-packet congestion indications add hardware complexity and require inefficient aggregation of one-bit signals",
+   "quote": "Per-packet congestion indications are not hardware-friendly because of the additional header-processing overhead and are inefficient because they require aggregation of multiple one-bit signals to track congestion."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing L3 AQM/ECN mechanisms already handle congestion control without L2 per-packet marking",
+   "quote": "Congestion-management AQM mechanisms, including ECN marking, can be supported in existing UE and network L3 implementations."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ROHC in higher-throughput applications faces CPU bottlenecks and stalls from decompression workload that flow control can alleviate",
+   "quote": "Supporting ROHC in higher-throughput applications is challenging due to decompression-computation requirements."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static per-packet discard timer discards entire bursts without considering QoE impact",
+   "quote": "The Rel-19 XR discard feature is limited to static timer-based packet discard and may discard entire packet bursts without considering overall QoE impact."
+  }
+ ],
+ "reported": []
+}

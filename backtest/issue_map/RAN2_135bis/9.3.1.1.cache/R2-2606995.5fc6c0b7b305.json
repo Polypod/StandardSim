@@ -1,0 +1,163 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NR L2 separate layers proven reliable in real-world deployments across diverse scenarios",
+   "quote": "These functions were intentionally implemented in both layers to support the diverse scenarios and architectures with a common protocol stack, which have been proven reliable in real-world deployments."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer stability unproven while providing only marginal benefit",
+   "quote": "Even if all the open issues were resolved, its stability and compatibility across diverse services would remain unproven while it would provide marginal benefit."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Significant standardization effort not justified by marginal gains",
+   "quote": "Such marginal gains do not justify the significant standardisation effort and specification impact involved."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Limited adaptability to CU-DU split architecture",
+   "quote": "Moreover, its adaptability to different architectural options including CU-DU split would be limited"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC ARQ and PDCP retransmission serve different purposes on different time scales; merging forces one mechanism to cover two unrelated requirements",
+   "quote": "RLC ARQ and PDCP retransmission serve different purposes and operate on different time scales, so merging them would not remove a duplicated functionality but would instead force one mechanism to cover two unrelated requirements."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged function lacks reliable state after RLC reset events (handover, reconfiguration)",
+   "quote": "Because the RLC entity itself is reset in exactly those events, a merged retransmission function would have no reliable state from which to recover the affected SDUs, and the PDCP-level recovery would still have to be reintroduced in some form."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separation allows PDCP to remain unaffected by lower-layer reconfiguration and operate across CU-DU split",
+   "quote": "Keeping the two functions separate also preserves the clean separation that allows PDCP to remain unaffected by lower-layer reconfiguration and to operate across CU-DU split deployment."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Each status report format is optimized for its specific loss pattern",
+   "quote": "PDCP and RLC status reports differ in every essential respect, i.e., trigger condition, ACK/NACK granularity, SN space and encoding format and each format is optimised for the loss pattern it is designed to report."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Unified format adds complexity without functional gain and couples PDCP to lower-layer triggers",
+   "quote": "This adds specification and implementation complexity without any functional gain, and it couples PDCP feedback to lower-layer triggers that PDCP is deliberately independent of."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SO field redundant in UM mode wastes 16 bits per middle/last segment",
+   "quote": "The SO field is therefore largely redundant in UM and consumes 16 bits per middle/last segment for no benefit."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed-size header enables hardware-friendly fixed-offset parsing and pipelined processing",
+   "quote": "A variable-length header is not hardware-friendly, as the header length must be parsed before the payload boundary can be determined, which complicates fixed-offset parsing and pipelined processing in the receiver."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combined delivery reduces latency and avoids unnecessary head-of-line blocking while preserving in-order delivery where needed",
+   "quote": "This can reduce latency and avoid unnecessary head-of-line blocking while preserving in-order delivery for traffic that requires it."
+  }
+ ],
+ "reported": []
+}

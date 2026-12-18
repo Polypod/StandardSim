@@ -1,0 +1,207 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "item": "O10",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P8",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Common SN simplifies identification and tracking of a data unit across protocol functions",
+   "quote": "using a common sequence number across separate upper-L2 protocol functions could simplify the identification and tracking of a data unit throughout its processing"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common SN reduces duplicated sequence-number information and simplifies inter-layer interactions",
+   "quote": "It may also reduce duplicated sequence-number information and simplify interactions between the relevant protocol functions."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Independent SN spaces require additional mapping and state maintenance overhead",
+   "quote": "The use of independent sequence-number spaces across separate upper-L2 protocol functions may require additional sequence-number mapping and state maintenance for the same data unit."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-PDU reliability adaptation enables efficient radio resource utilization for heterogeneous traffic within a flow",
+   "quote": "Restricting all packets to a single reliability behavior may lead to inefficient utilization of radio resources and reduced flexibility for supporting diverse service requirements."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Future services have packets with different reliability needs even within the same flow",
+   "quote": "Future 6GR services may contain packets with different reliability and latency requirements within the same traffic flow."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Segmentation-aware reordering reduces unnecessary buffering and HOL blocking",
+   "quote": "Independent operation of reassembly and reordering procedures may result in additional buffering and HOL blocking."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst traffic causes severe HOL blocking from few missing packets, requiring enhanced reordering",
+   "quote": "In burst traffic scenarios, a small number of missing packets may cause Head-of-Line (HOL) blocking for a large amount of successfully received data, leading to increased buffering requirements and packet delivery latency"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Queue-level congestion isolation avoids penalizing non-contributing traffic sharing the bearer",
+   "quote": "Congestion originating from a subset of traffic queues may unnecessarily affect other traffic if congestion-control actions are applied at a broader granularity."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-packet marking imposes excessive overhead that should be avoided",
+   "quote": "This requires studying how congestion can be isolated across traffic queues and how the affected traffic can be identified without imposing excessive per-packet overhead."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Recovery handling based on sustained improvement prevents premature release causing repeated build-up or delayed release causing throughput loss",
+   "quote": "Temporary improvement of queue conditions may not indicate completion of congestion recovery, and premature or delayed release of congestion-control actions may respectively cause repeated queue build-up or unnecessary throughput reduction."
+  }
+ ],
+ "reported": []
+}

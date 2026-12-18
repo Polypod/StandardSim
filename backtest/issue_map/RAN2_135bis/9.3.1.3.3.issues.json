@@ -1,0 +1,346 @@
+[
+ {
+  "id": "I1",
+  "title": "CG framework: unified vs. separate types",
+  "question": "Should 6G adopt a single unified CG framework or retain Type 1 and Type 2 as separate CG types?",
+  "options": [
+   {
+    "id": "I1.a",
+    "label": "Single unified CG type supporting immediate activation and dynamic (de-)activation/adjustment"
+   },
+   {
+    "id": "I1.b",
+    "label": "Retain Type 1 and Type 2 as distinct baseline CG types"
+   },
+   {
+    "id": "I1.c",
+    "label": "Wait for RAN1 progress before deciding on unification"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I2",
+  "title": "CG parameter adaptation scope",
+  "question": "Which CG parameters should be dynamically adaptable, and by what signalling?",
+  "options": [
+   {
+    "id": "I2.a",
+    "label": "Limit dynamic adjustment to NR Type 2 modifiable parameters (MCS, TBS, start time); additional parameters require strong justification"
+   },
+   {
+    "id": "I2.b",
+    "label": "Allow broader adaptation including scheduling-related parameters (periodicity, number of occasions) via L2 signalling"
+   },
+   {
+    "id": "I2.c",
+    "label": "Use DCI for DCI-compatible parameters and small RRC messages for other parameters (e.g., periodicity)"
+   },
+   {
+    "id": "I2.d",
+    "label": "Postpone parameter classification to WI phase / wait for RAN1 progress"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I3",
+  "title": "CG adaptation: override RRC configuration",
+  "question": "Should DCI/MAC CE-based commands be able to override an RRC-configured and RRC-activated CG?",
+  "options": [
+   {
+    "id": "I3.a",
+    "label": "DCI/MAC CE shall not override RRC-activated CG; adaptation only applies to DCI-activated CGs"
+   },
+   {
+    "id": "I3.b",
+    "label": "Lower-layer signalling may override RRC-configured values regardless of initial activation state"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I4",
+  "title": "HARQ handling during CG adaptation",
+  "question": "Should ongoing HARQ processes be reset upon every CG adaptation, or maintained when the adaptation does not invalidate them?",
+  "options": [
+   {
+    "id": "I4.a",
+    "label": "Always stop all running configuredGrantTimers and reset HARQ upon CG activation/adaptation (NR baseline)"
+   },
+   {
+    "id": "I4.b",
+    "label": "Maintain HARQ state when the adaptation does not invalidate ongoing HARQ processes"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I5",
+  "title": "UE-initiated CG assistance",
+  "question": "Should the UE be able to request or influence CG operations (adaptation, activation/deactivation, release)?",
+  "options": [
+   {
+    "id": "I5.a",
+    "label": "Support UE-assisted/requested CG adaptation, (de-)activation, and/or resource release"
+   },
+   {
+    "id": "I5.b",
+    "label": "Network-only initiated CG control; no UE-initiated mechanism needed"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I6",
+  "title": "UL skipping support in 6G",
+  "question": "Should UL skipping (including for DG and CG) be supported in 6G as a baseline feature?",
+  "options": [
+   {
+    "id": "I6.a",
+    "label": "Yes, support UL skipping with Rel-16 design as baseline"
+   },
+   {
+    "id": "I6.b",
+    "label": "Do not include UL skipping; address via other mechanisms"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I7",
+  "title": "MAC subheader size: fixed vs. variable",
+  "question": "Should 6G MAC PDU use fixed-size subheaders or retain variable-size subheaders?",
+  "options": [
+   {
+    "id": "I7.a",
+    "label": "Fixed-size MAC subheaders for uniform parsing"
+   },
+   {
+    "id": "I7.b",
+    "label": "Retain variable-size subheaders as in NR"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I8",
+  "title": "L field in MAC subheader for fixed-size MAC CEs",
+  "question": "Should a mandatory L field be included in MAC subheaders for fixed-size MAC CEs?",
+  "options": [
+   {
+    "id": "I8.a",
+    "label": "Yes, include mandatory L field for all MAC CEs"
+   },
+   {
+    "id": "I8.b",
+    "label": "No, omit L field for fixed-size MAC CEs to save overhead"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I9",
+  "title": "LCID space extensibility design",
+  "question": "How should the LCID space be designed to avoid exhaustion and support forward compatibility?",
+  "options": [
+   {
+    "id": "I9.a",
+    "label": "Two-tier approach: dedicated LCIDs for essential MAC CEs + variable-length container with command IDs for others"
+   },
+   {
+    "id": "I9.b",
+    "label": "Hierarchical/two-level identification: LCID for MAC CE group + MAC CE ID within group"
+   },
+   {
+    "id": "I9.c",
+    "label": "Configurable LCID mapping for optional MAC CEs"
+   },
+   {
+    "id": "I9.d",
+    "label": "Simply enlarge the LCID space without structural change"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I10",
+  "title": "Transparent container in MAC CE payload",
+  "question": "Should MAC CEs without critical timelines support transparent containers carrying externally-encoded messages (e.g., ASN.1)?",
+  "options": [
+   {
+    "id": "I10.a",
+    "label": "Yes, support transparent container with known encoding formats"
+   },
+   {
+    "id": "I10.b",
+    "label": "No, define all MAC CE formats natively in MAC specification"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I11",
+  "title": "Separate MAC subheader formats for MAC CEs and MAC SDUs",
+  "question": "Should separate subheader formats and LCID spaces be defined for MAC CEs versus MAC SDUs?",
+  "options": [
+   {
+    "id": "I11.a",
+    "label": "Yes, define separate formats allowing independent optimization of each LCID space and subheader fields"
+   },
+   {
+    "id": "I11.b",
+    "label": "No, maintain a single shared subheader format as in NR"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I12",
+  "title": "MAC CE security support",
+  "question": "Should MAC CE security (integrity protection and/or ciphering) be supported in 6G?",
+  "options": [
+   {
+    "id": "I12.a",
+    "label": "Yes, support MAC CE security with grouped/secured MAC CEs identifiable at RX"
+   },
+   {
+    "id": "I12.b",
+    "label": "No MAC CE security needed"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I13",
+  "title": "DL MAC PDU structure: parallel processing vs. sequential",
+  "question": "Should the DL MAC PDU allow parallel/pre-processing of MAC CEs and MAC SDUs, or retain sequential interleaved subheader-data structure?",
+  "options": [
+   {
+    "id": "I13.a",
+    "label": "Design to enable parallel processing of MAC CEs and MAC SDUs (e.g., separate grouping or metadata)"
+   },
+   {
+    "id": "I13.b",
+    "label": "Keep interleaved subheader-data format as in NR for hardware simplicity"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I14",
+  "title": "CBG alternative for large TBs",
+  "question": "Should alternatives to the CBG mechanism be studied for 6G TBs containing hundreds of code blocks?",
+  "options": [
+   {
+    "id": "I14.a",
+    "label": "Yes, study two-stage selective HARQ with L1 ACK/NACK and L2 CB-level report"
+   },
+   {
+    "id": "I14.b",
+    "label": "No, retain CBG or do not study alternatives now"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I15",
+  "title": "Differentiated HARQ processing based on QoS",
+  "question": "Should 6G support differentiated HARQ processing according to QoS requirements or data characteristics?",
+  "options": [
+   {
+    "id": "I15.a",
+    "label": "Yes, support differentiated HARQ processing per QoS/data characteristics"
+   },
+   {
+    "id": "I15.b",
+    "label": "No, retain uniform HARQ processing as in NR"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I16",
+  "title": "Last HARQ feedback omission",
+  "question": "Should the last HARQ feedback be omittable when it serves no useful purpose for buffer management?",
+  "options": [
+   {
+    "id": "I16.a",
+    "label": "Study conditions under which last HARQ feedback can be omitted"
+   },
+   {
+    "id": "I16.b",
+    "label": "Always send HARQ feedback; do not study omission"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I17",
+  "title": "Multi-PUSCH occasion CG and dynamic adaptation",
+  "question": "Should multiple PUSCH transmission occasions per CG period be supported, and how should unused occasions be handled?",
+  "options": [
+   {
+    "id": "I17.a",
+    "label": "Support multi-PUSCH CG with dynamic adaptation of periodicity and number of occasions"
+   },
+   {
+    "id": "I17.b",
+    "label": "Handle multi-occasion needs via dynamic grant enhancements rather than CG adaptation"
+   },
+   {
+    "id": "I17.c",
+    "label": "Defer to RAN1 progress on this topic"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I18",
+  "title": "CG suspension mechanism",
+  "question": "Should a temporary suspension mechanism be supported for active CG configurations?",
+  "options": [
+   {
+    "id": "I18.a",
+    "label": "Yes, support CG suspension with indicated duration and automatic resumption"
+   },
+   {
+    "id": "I18.b",
+    "label": "No, rely on existing deactivation/reactivation mechanism"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I19",
+  "title": "Cross-carrier HARQ entity modelling",
+  "question": "Should cross-carrier HARQ and HARQ entity modelling (per cell vs. per group vs. per MAC) be studied for 6G?",
+  "options": [
+   {
+    "id": "I19.a",
+    "label": "Yes, study cross-carrier HARQ and HARQ entity modelling"
+   },
+   {
+    "id": "I19.b",
+    "label": "No, retain NR HARQ entity model"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I20",
+  "title": "Robust DCI-based switching procedures",
+  "question": "Should methods to ensure robust DCI-based switching (BWP/SSSG adaptation) be studied to minimize network-UE out-of-sync events?",
+  "options": [
+   {
+    "id": "I20.a",
+    "label": "Yes, study robustness methods for DCI-based switching"
+   },
+   {
+    "id": "I20.b",
+    "label": "No, not needed now"
+   }
+  ],
+  "exclusive": true
+ }
+]

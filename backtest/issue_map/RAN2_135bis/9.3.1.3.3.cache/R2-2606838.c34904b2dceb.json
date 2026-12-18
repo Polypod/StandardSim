@@ -1,0 +1,119 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "DCI override of RRC-configured CG parameters creates CU-DU inconsistency and ambiguity for delta reconfiguration",
+   "quote": "If the DU subsequently modifies these parameters through DCI without informing the CU, the RRC configuration maintained by the CU may become inconsistent with the operational parameters used by the DU and the UE."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Additional CU-DU interaction required to keep reference configuration synchronized when DCI overrides RRC",
+   "quote": "this approach would require additional CU-DU interaction to keep the reference configuration synchronized"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple preconfigured parameter sets avoid RRC-inconsistency issues while enabling dynamic adaptation",
+   "quote": "multiple CG transmission parameter sets may be preconfigured by the gNB, with an appropriate set dynamically selected by either the UE or the gNB"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can leverage AI/ML to predict conditions and select optimal parameter set proactively",
+   "quote": "the UE may leverage AI/ML-based methods to predict transmission conditions and select a suitable parameter set in advance"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Suspension allows efficient dynamic resource assignment without needing reactivation DCI afterwards",
+   "quote": "This would allow the network to assign the resources by dynamic scheduling during this time and wouldn't require an additional DCI to re-start/re-activate the SPS/CG after that time."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Suspension improves scheduling efficiency for highly varying 6G traffic types",
+   "quote": "a SPS/CG PDSCH/PUSCH pausing/skipping mechanism is considered useful to improve the resource scheduling efficiency in particular for the envisioned highly varying traffic types supported for 6G"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Resetting HARQ on CG activation discards pending data requiring costly RLC recovery",
+   "quote": "the affected data may need to be recovered through RLC retransmission, potentially increasing the transmission delay"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining HARQ avoids unnecessary reset when previous transmissions are still pending",
+   "quote": "Stopping all running configuredGrantTimers upon reception of a CG activation command will reset associated HARQ processes and initialize them for new initial HARQ transmissions, even when previous CG HARQ transmissions have not yet been successfully completed."
+  }
+ ],
+ "reported": []
+}

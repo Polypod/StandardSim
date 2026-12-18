@@ -1,0 +1,91 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A single unified CG type is sufficient, avoiding the complexity of maintaining two separate types.",
+   "quote": "In our view, one unified UL CG type is sufficient."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Optional features under a unified type allow flexible NW configuration for diverse service requirements.",
+   "quote": "All features, e.g. CG resource configuration via RRC signaling and DCI for activation/deactivation, may be made optional."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "No strong motivation for UE-triggered CG activation/deactivation because the network can already obtain the needed information through other means.",
+   "quote": "there is no strong motivation to introduce UE-triggered CG activation/deactivation since the NW can also acquire such information via service awareness and/or BSR reporting"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "It is premature to decide which parameters are dynamically adjustable before WI-phase specification details are available.",
+   "quote": "Since the detailed RRC parameters will be specified in WI phase, it is too early to discuss which parameters can be adjusted dynamically now."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The question of whether DCI can override RRC-configured parameters should be deferred pending RAN1 progress on parameter classification.",
+   "quote": "the detailed DCI format and whether the parameters in DCI can override the RRC-configured parameter can be left for further study together with RAN1"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For delay-critical services, immediate activation upon configuration is supported within the unified framework.",
+   "quote": "for delay-critical service, the NW may configure UL CG resources via RRC signaling and the UL CG resources can be activated upon configuration"
+  }
+ ],
+ "reported": []
+}

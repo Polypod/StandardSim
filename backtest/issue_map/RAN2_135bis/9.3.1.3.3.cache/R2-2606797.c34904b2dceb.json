@@ -1,0 +1,149 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2a",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2b",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2c",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4a",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4b",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Scheduling-related parameters have no impact on other users and fall within MAC's primary function.",
+   "quote": "scheduling is one of the primary functions of the MAC entity and these parameters have no impact on other users."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Power control, waveform, DMRS and HARQ parameters must not be L2-modifiable because they cause excessive interference to other users.",
+   "quote": "they would directly increase the UL interference to other UEs in the cell and to neighboring cells and break the power control convergence point and the existing assumptions of inter-cell interference coordination"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Periodicity adaptation via L2 avoids slow RRC reconfiguration delay.",
+   "quote": "the transmission periodicity can skip RRC modification, as the periodicity is a pure scheduling parameter that only changes the repetition rate of the resources already allocated to the UE."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-initiated release removes resource reservation when traffic has ended, improving resource utilization.",
+   "quote": "A release that can be started from the UE would remove the reservation of the resources once the UE no longer has data for the CG."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Hard-coded MAC CE design makes extension difficult and leads to LCID exhaustion.",
+   "quote": "adding a field to an existing MAC CE typically requires a new MAC CE and an additional LCID. Together with the MAC CEs introduced for new features, this has led to LCID exhaustion and the introduction of the eLCID."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Extensible MAC CE format avoids LCID exhaustion and enhances forward compatibility.",
+   "quote": "in order to avoid LCID exhaustion, enhance forward compatibility and reduce UE processing complexity."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed-size subheaders enable uniform non-branching parsing and reduce UE processing complexity.",
+   "quote": "so that the UE can parse the MAC PDU with a uniform, non-branching step, pre-process MAC CEs and MAC SDUs in an order suited to its processing needs, and thereby reduce UE processing complexity."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sequential interleaved parsing prevents parallel or optimized-order processing of MAC CEs and SDUs.",
+   "quote": "each parsing step depends on the previous one, which prevents the UE from pre-processing MAC CEs and MAC SDUs in an order optimised for its processing needs."
+  }
+ ],
+ "reported": []
+}

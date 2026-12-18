@@ -1,0 +1,131 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Distant-future predictions have degraded accuracy and limited scheduling value while adding overhead; a time window avoids both.",
+   "quote": "If the UE reports the predicted uplink traffic which is expected to arrive in the distant future, the prediction accuracy may degrade. Besides, this kind of information may have limited value for near-term scheduling, while introducing unnecessary signalling overhead."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A configured time window improves usefulness of reported info while avoiding excessive reporting overhead.",
+   "quote": "Such a mechanism can improve the usefulness of the reported information while avoiding excessive reporting overhead."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS flow provides finer granularity than LCH for distinguishing traffic with different QoS requirements.",
+   "quote": "Compared with LCH, QoS flow provides a finer granularity for distinguishing different traffic with different QoS requirements."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS flow is directly associated with delay-related QoS characteristics useful for determining which traffic benefits from early reporting.",
+   "quote": "QoS flow is directly associated with QoS characteristics, e.g. delay-related requirements, which can be useful for determining which traffic benefits from early reporting."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Large predicted volume or short arrival time justifies advance reporting so the network can prepare resources timely.",
+   "quote": "when the predicted burst is expected to become available within a relatively short time, or when the predicted data volume is sufficiently large, reporting the burst information in advance may allow the network to better prepare for the upcoming data transmission."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Continuous reporting of burst info is wasteful when the burst is far in the future.",
+   "quote": "continuously reporting burst information may not be necessary when the predicted burst is expected to arrive in the distant future."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When predictions change significantly, stale info misrepresents the burst; update keeps network informed without overhead for small changes.",
+   "quote": "triggering an update report can allow the network to obtain more up-to-date burst information while avoiding unnecessary reporting for small changes."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current scheduling treats UL and DL independently, leaving the network unaware of expected DL responses triggered by UL transmissions.",
+   "quote": "the current scheduling mechanism treats uplink and downlink independently. Consequently, the network is not aware of whether an uplink transmission is expected to trigger a downlink response, nor the characteristics of the corresponding downlink transmission."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL-DL association info enables proactive DRX adaptation so the UE is active when the DL response arrives, reducing waiting time.",
+   "quote": "the network may proactively adapt the DRX configuration such that the UE is active when the corresponding downlink response arrives, thereby avoiding unnecessary waiting time caused by the DRX cycle."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without a new trigger, additional data beyond the max buffer size does not trigger a Regular BSR, delaying network awareness.",
+   "quote": "If more data then arrives for the same LCG, no Regular BSR is triggered, which means that the network learns only that the buffer size is still at or above the maximum value, and only from the next Periodic BSR or a padding BSR."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unknown actual buffer size beyond the max leads to grants that are either too small or waste radio resources.",
+   "quote": "since the actual amount is unknown, the grant can be too small, or too large and waste radio resources."
+  }
+ ],
+ "reported": []
+}

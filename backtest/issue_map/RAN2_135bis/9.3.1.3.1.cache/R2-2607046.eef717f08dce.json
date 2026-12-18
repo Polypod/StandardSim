@@ -1,0 +1,103 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Keeping BSR and DSR separate avoids protocol complexity from unifying different trigger conditions and contents.",
+   "quote": "If BSR and DSR were unified, it could make the protocol relatively complex and would require redesigning the contents and trigger conditions of BSR and DSR."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate MAC CEs for BSR and DSR is a simpler and more effective approach.",
+   "quote": "using different MAC CEs to transmit DSR and BSR is simpler and more effective."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A network-configured arrival time threshold allows the network to control when burst reporting provides benefit.",
+   "quote": "the network can configure a threshold according to its own requirements and UE triggers the reporting of burst information when the burst data arrival time meets the threshold."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst information far in the future provides limited benefit, so a configurable threshold limits reporting to useful cases.",
+   "quote": "When the burst arrival time is relatively far in the future, such information may provide relatively limited benefits for the network."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cancellation prevents the network from acting on incorrect or outdated scheduling information.",
+   "quote": "This cancellation is intended to prevent the network from receiving incorrect or outdated scheduling information."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Updates are needed when blocking conditions resolve or predictions change to correct previously reported content.",
+   "quote": "Updates in these two scenarios will trigger burst information reporting in order to correct the previously reported content."
+  }
+ ],
+ "reported": []
+}

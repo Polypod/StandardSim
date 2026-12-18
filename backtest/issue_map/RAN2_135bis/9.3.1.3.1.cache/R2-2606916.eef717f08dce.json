@@ -1,0 +1,101 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible configurable tables can adapt to the broadening dynamic range of 6G services and reduce quantization error",
+   "quote": "For 6G, the buffered data dynamic range is expected to broaden significantly across diverse services, and stricter latency/efficiency requirements make grant-to-data mismatch increasingly costly."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Fixed tables per service are not forward-compatible and cannot cover evolving traffic ranges",
+   "quote": "Defining additional fixed tables per service is not forward-compatible and cannot cover the wide and evolving range of 6G traffic with small quantization error."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy exponential quantization produces large absolute step sizes for large buffer volumes",
+   "quote": "the absolute step size grows with the index value, resulting in large quantization error for large buffered data volumes"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Rel-18 refined table only covers XR range up to ~750KB; outside that range falls back to legacy table",
+   "quote": "this table is also pre-defined and hardcoded, and thus only covers the targeted XR range; buffer sizes outside this range still fall back to the legacy table with the same quantization issue"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG granularity may be insufficient for finer scheduling in 6G",
+   "quote": "such granularity of reporting may not sufficient to support finer scheduling granularly in 6G"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity is more suitable for new services like XR and AI with mixed QoS characteristics",
+   "quote": "The per-LCH or per-QoS flow reporting is much more suitable for new service such as XR and AI which exhibit mixed QoS characteristics."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Conditional triggering of finer-granularity reporting keeps overhead controllable",
+   "quote": "it is more resource-efficient if finer-granularity reporting is triggered only when necessary, rather than being reported persistently"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG reporting hides intra-LCG distribution when one LCH dominates",
+   "quote": "When the buffered data of one LCH reaches a configured volume threshold, or dominates the LCG while other LCHs are nearly empty, per-LCG reporting hides this situation and finer-granularity reporting reveals the per-LCH distribution."
+  }
+ ],
+ "reported": []
+}

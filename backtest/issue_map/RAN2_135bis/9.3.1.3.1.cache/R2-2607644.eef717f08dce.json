@@ -1,0 +1,143 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early reporting and BSR serve fundamentally different purposes, have different reliability characteristics, and require different triggers, justifying separate mechanisms.",
+   "quote": "Early reporting and BSR have different purposes (pre-allocation vs. immediate allocation), different reliability (inherently uncertain vs. always accurate), and different triggers."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Integrating early reporting into BSR would mix reliable and unreliable information in a single report, complicating network processing.",
+   "quote": "Forcing both into a single mechanism would require a single trigger to serve two different purposes, and would obscure the critical reliability distinction."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Complete separation of early reporting and BSR can incur unnecessary signaling overhead when both are frequently active.",
+   "quote": "Complete separation can incur unnecessary signaling overhead when both are frequently active."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "An optional network-configured combination provides flexibility to reduce overhead while maintaining clean architectural separation as baseline.",
+   "quote": "A network-controlled combination option provides flexibility to reduce overhead."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A prediction window provides a natural configurable boundary between near-term concrete data and long-term speculative data.",
+   "quote": "The window boundary provides a natural, configurable distinction between near-term concrete data and long-term speculative data."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network configurability allows the network to control how much early visibility it wants and how much prediction uncertainty it tolerates.",
+   "quote": "The window duration is network-configurable, allowing the network to control how much early visibility it wants and how much prediction uncertainty it is willing to tolerate."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reliability-gated triggers distinguish reliable Type 2 data from speculative Type 3 data using configurable thresholds for accuracy, delay budget, and volume.",
+   "quote": "The trigger design must balance reporting value against signaling overhead, and must distinguish reliable Type 2 data (report directly) from speculative Type 3 data (report only when reliability conditions are met)."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "An overly aggressive trigger generates excessive overhead for predictions the network cannot use; an overly conservative one degenerates into BSR.",
+   "quote": "If the trigger is too aggressive (e.g., reporting any predicted data), the UE will generate excessive signaling overhead for predictions that the network cannot use."
+  }
+ ],
+ "reported": []
+}

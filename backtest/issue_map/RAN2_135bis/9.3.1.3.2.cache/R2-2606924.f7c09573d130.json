@@ -1,0 +1,187 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Access scaling factor provides a simple mechanism to control initial attempt load on CB-PUSCH with a clear probability-based approach.",
+   "quote": "Reducing the access scaling factor to e.g. 50% divide the initial attempt rate by 2, with the tradeoff of doubling the latency of the initial attempt."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Device/service type restriction prevents one frequent-small-traffic service from monopolizing CB-PUSCH resources and overloading the channel.",
+   "quote": "if a service has very frequent small traffics, it may occupy most of the CB-PUSCH resources, resulting in congestion."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without restrictions, simultaneous frequent traffic from multiple UEs can overload CB-PUSCH so severely that the network cannot decode any transmission or identify problematic UEs.",
+   "quote": "If several UEs starts such traffic simultaneously, the channel may become overloaded such that the NW can no longer decode any transmission and may not be able to identify and reconfigure problematic UEs."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Random backoff reduces back-to-back collisions during reattempt, especially when FDM resources are limited or absent.",
+   "quote": "Hence, random backoff should be supported."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The existing 5G priority index already enables network to control which LCHs can use grant resources for service differentiation.",
+   "quote": "5G priority index based UL grant already allows network to schedule a specific LCH."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Finer per-LCH granularity risks resource wastage or shortage when network estimation of UE traffic characteristics is inaccurate.",
+   "quote": "aNB can hardly estimate UE traffic characteristics and buffer status accurately and timely."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCP restriction and adaptation already match each QoS flow's unique traffic characteristics without needing finer grant granularity.",
+   "quote": "LCP restriction and adaptation can already match each QoS flow's unique traffic characteristics and meet their dynamic QoS requirement."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The legacy two-phase LCP already supports condition-triggered dynamic swapping and can be seamlessly extended for 6G dynamic adaptation.",
+   "quote": "Specifically, 5G LCP already supports condition-triggered dynamic swapping (e.g., applying additionalPriority)."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Retaining the token-bucket mechanism prevents starvation even when PBR/BSD are dynamically adjusted.",
+   "quote": "retaining the token-bucket mechanism prevents starvation; even if PBR/BSD are dynamically adjusted to rescue critical bursts, maximum resource allocation remains mathematically bounded, thereby protecting other DRBs/SRBs from starvation."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic token-bucket parameter adaptation is essential for bursty services like XR where partial delivery of a frame is useless and causes head-of-line blocking.",
+   "quote": "Delivering such a burst as a complete entity is critical, as partial delivery of an XR frame provides no value to the application layer and only causes head-of-line blocking."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Priority-only adaptation without token-bucket adaptation fails to deliver complete bursts because elevated LCH is still bounded by its configured token bucket size.",
+   "quote": "in LCP Step 1, the elevated LCH is still bounded by its configured token bucket size (Bj)."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping LCHs to different LCGs preserves per-LCH buffer/delay information at the network while keeping reporting at LCG granularity.",
+   "quote": "By mapping different LCHs to different LCGs, network can still get per LCH buffer/delay status information to support finer granularity scheduling."
+  }
+ ],
+ "reported": []
+}

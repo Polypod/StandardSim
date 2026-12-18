@@ -1,0 +1,167 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early congestion signals before deep queue build-up are essential for fast congestion control and lower overall latency.",
+   "quote": "Early transport layer congestion signals before deep queue build-up are essential for fast congestion control and lower overall latency."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "In 5G, AQM indications to the transport layer are delayed by pre-processing and reordering behaviour.",
+   "quote": "In 5G, this is not always the case, as it conflicts with pre-processing and reordering behaviour."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Head-of-queue marking achieves lower queueing delays than tail marking.",
+   "quote": "the benefits of head-marking for achieving lower queueing delays have been identified"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 header bit marking allows conveying congestion signal quickly despite ciphering preventing IP ECN access.",
+   "quote": "RAN can mark packets at the head of the queue individually by setting a L2 header bit."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ECN is widely supported on the Internet so 6G RAN should leverage it for congestion signalling.",
+   "quote": "ECN is already supported by many endpoints and preserved on many Internet paths, so 6G RAN should be able to make use of it."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AS control signaling in UL enables faster rate adaptation at the UE application server compared to routing through UPF.",
+   "quote": "this is not the fastest way to convey the congestion signal to the application server which is hosted in the UE"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common AS-level control indication supports a wider range of applications and transport layers beyond just ECN/L4S.",
+   "quote": "This enables a common signaling support for a wider range of applications and transport layers with different support for features like L4S/ECN."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing 5G mechanisms do not provide sufficiently fast congestion management due to delays from pre-processing and PDCP reordering.",
+   "quote": "such gap indication signaling in PDCP would need to undergo queueing in RLC which also comes with a delay"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SN gap indication at RLC avoids reordering delays that occur when AQM drops packets after SN assignment.",
+   "quote": "support SN gap indication (UL/DL) to avoid reordering delays after AQM packet dropping"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "PDCP SN gap indication modelled as PDCP control PDU incurs additional queueing delay in RLC below.",
+   "quote": "without the need to undergo queueing delays as it would be right now the case of the SN gap indication modelled as PDCP control PDU undergoing queueing in below RLC"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Tail marking loses much benefit over drop-tail because the queue has already built up and the congestion signal reaches the source too late.",
+   "quote": "if marking is only performed when the packet would otherwise reach the equivalent of a 50 ms tail queue, the gain over traditional drop-tail behaviour becomes much smaller: the queue has already built up, the congestion signal reaches the source later, and the transport reaction can only reduce further growth rather than prevent the latency increase"
+  }
+ ],
+ "reported": []
+}

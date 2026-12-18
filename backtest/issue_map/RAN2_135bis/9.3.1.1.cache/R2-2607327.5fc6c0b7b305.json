@@ -1,0 +1,95 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified mode efficiently handles mixed traffic types within a single DRB by allowing per-packet reliability decisions.",
+   "quote": "Unify AM-like and UM-like operations into a single mechanism (i.e., unified data transfer mode) to efficiently handle mixed traffic types."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed per-DRB transfer mode is inefficient for mixed-type packet flows where each packet has different characteristics.",
+   "quote": "We think that this fixed per DRB transfer mode would be inefficient for such mixed‑type packet flows since required characteristic for each packet is different"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "NR's assumption of similar QoS within a DRB is obsolete given emerging AI and XR services with mixed characteristics.",
+   "quote": "new emerging services like AI and XR make such assumption obsolete"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet reliability handling is needed because AI/XR traffic has mixed characteristics (e.g., I-frame vs P/B-frame in XR, inference vs training in AI).",
+   "quote": "AI and XR-like traffic flow has a mixed characteristic within the same traffic flow"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Changing transfer mode requires DRB release and addition, making it impossible to adapt within a DRB lifetime.",
+   "quote": "the only way to change the transfer mode for the traffic flow is DRB release and addition"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "With unified mode there is no need to differentiate between DRB types; a single DRB serves both lossless and lossy transmission.",
+   "quote": "With this unified data transfer mode, there is no need to differentiate between DRB types, i.e. AM DRB or UM DRB. A single DRB can serve both lossless and lossy transmission per packet basis."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Lower bound indication eliminates the need for window operation at both transmitter and receiver, simplifying protocol design.",
+   "quote": "With the lower bound information of packets considered for retransmission, window operation does not need to be defined."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Lower bound information allows the receiver to simplify its reception status management and status report.",
+   "quote": "If the transmitter indicates which of the previously transmitted packets will not be retransmitted, the receiver can simplify its reception status management, and the status report used for acknowledgement can also be simplified."
+  }
+ ],
+ "reported": []
+}

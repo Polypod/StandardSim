@@ -1,0 +1,169 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Simpler header design improves protocol clarity, ease of implementation, and long-term maintainability.",
+   "quote": "Layer 2 header formats should be designed with simplicity, extensibility, and implementation efficiency in mind, even if this entails a marginal increase in overhead. This would improve protocol clarity, ease of implementation, and long-term maintainability of the specifications."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Bit-level overhead optimization in 5G led to complex and fragmented header structures.",
+   "quote": "While this approach minimizes signaling overhead, it has resulted in complex and fragmented format/header structures in the specifications."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-order delivery for delay-critical packets without waiting for missing SDUs improves user experience.",
+   "quote": "Also, for delay-critical packets, out-of-order delivery could be performed, and these packets could be delivered directly without waiting for missing SDU."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single static PDCP discard timer per DRB is insufficient when packets have different requirements.",
+   "quote": "In 5G NR there is a single static PDCP discard timer configuration per DRB/PDCP entity applied, even though packets of the DRB may have different reliability/latency requirements."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP-only retransmission incurs higher latency than RLC due to non-real-time design and F1-U delay.",
+   "quote": "PDCP is designed for non-real-time operation, so triggering and executing retransmission in PDCP incurs higher latency than in RLC, an effect that is aggravated by the F1-U delay under the CU-DU split architecture"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC-only retransmission fails during handover because security keys differ between source and target.",
+   "quote": "because the source and target RAN nodes always use different security keys, SDUs/segments retransmitted by RLC on the basis of the source key cannot be correctly processed at the target side"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The two retransmission roles are complementary: RLC for real-time reliability, PDCP for lossless handover.",
+   "quote": "These two roles are in fact complementary: RLC retransmission ensures reliability for real-time data transmission, while PDCP retransmission ensures lossless delivery during handover when the security material changes and RLC ARQ cannot operate across the source and target gNBs."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Under single SN, PDCP and RLC status reports carry essentially the same information and can be consolidated.",
+   "quote": "the resulting PDCP and RLC status reports carry essentially the same kind of information, namely SNs with ACK and/or SNs with NACK"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC SN gap reporting resolves both PDCP and RLC gaps more efficiently than separate PDCP SN gap reporting.",
+   "quote": "reporting the gap at the RLC SN level not only provides the same information needed by PDCP in single-SN operation, but also allows timely convergence of RLC state machines and window movement"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Split bearer introduces significant additional complexity in routing, flow control, reordering, and coordination.",
+   "quote": "supporting a split-bearer architecture introduces additional PDCP routing, flow control, reordering, bearer configuration, and inter-node coordination, increasing protocol and implementation complexity and potentially duplicating the split-bearer framework of NR DC"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Moving split from PDCP to RLC does not eliminate complexity but merely shifts it.",
+   "quote": "Moving the data split from the PDCP layer to the RLC layer does not eliminate the need for flow control and inter-node coordination in a dual-scheduler architecture. Instead, it shifts part of the complexity from PDCP routing and independent per-leg RLC operation to RLC data distribution, segmentation/re-segmentation, buffer handling, and cross-node coordination."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single SN space for PDCP and RLC is more appropriate for CA-based spectrum aggregation without split bearers.",
+   "quote": "considering a CA-based spectrum aggregation architecture without split-bearer support, it would be more appropriate to maintain a single SN space for both PDCP and RLC for each data bearer, including when the PDCP and RLC layers are located in different nodes."
+  }
+ ],
+ "reported": []
+}

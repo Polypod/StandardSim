@@ -1,0 +1,203 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "All CB-PUSCH building blocks already exist in the 2-step RA framework, making a separate scheme redundant.",
+   "quote": "All building blocks required for CB-PUSCH (payload with SR/B-DSR/data, UE ID, DMRS, beam association, HARQ/retransmission, contention resolution, backoff and failure handling) are already provided by the 2-step RA framework."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate CB-PUSCH would duplicate existing procedures and require new selection rules with no added benefit.",
+   "quote": "A separate CB-PUSCH configuration would therefore duplicate an existing procedure, add a second shared resource pool per SSB, and require new selection rules, with no additional benefits."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate pools double the overhead of contention-based resources across all SSBs/beams.",
+   "quote": "This causes significant overhead, which doubles if CB-PUSCH and 2-step RA use separate pools."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR-to-RA fallback triggers already exist in NR and can be reused unchanged for contention-based transmission.",
+   "quote": "SR already falls back to RA in NR, so the triggers for contention-based SR/BSR transmission already exist and can be reused unchanged."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "RA-based contention UL is an established direction already supported in Rel-19 IoT-NTN for both TN and NTN.",
+   "quote": "Contention-based UL within the RA procedure is already supported in Rel-19 IoT-NTN (CB-EDT for Msg3), so RA-based contention transmission is an established direction for both TN and NTN"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The only difference between CB-PUSCH and 2-step RA is the preamble, which is unnecessary when TA is valid.",
+   "quote": "The only functional difference is the MsgA preamble, which is needed mainly for TA estimation and is redundant when the UE already has a valid TA – RAN1 has already been asked to investigate whether it is feasible to drop preamble when there is valid TA"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Defining overlapping features for the same issue leads to duplication of work and specification effort.",
+   "quote": "For 6G, it has been agreed that the design should not define overlapping features for a given issue. Thus, at the end we should have a harmonized solution for contention-based UL transmissions and we should avoid duplication of work and specification."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCP must handle diverse QoS requirements including GBR, priority, PDB, fairness, dynamic changes, and HoL blocking.",
+   "quote": "6G LCP should consider at least the following aspects: - QoS requirement in QoS flow, such as: GBR assurance, Priority level, PDB; - Fairness between different logical channels; - Dynamic changes to priority between logical channels (for fast QoS changes) and within logical channel to avoid HoL blocking."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic QoS parameter changes require LCP to adapt priority dynamically between and within logical channels.",
+   "quote": "Dynamic changes to priority between logical channels (for fast QoS changes) and within logical channel to avoid HoL blocking."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL grant usage restriction enables proper isolation through LCP restriction rules ensuring critical traffic receives appropriate resources.",
+   "quote": "This enables the network to explicitly designate grant priority (e.g., corresponding to specific logical channels), ensuring that critical, time-sensitive traffic receives appropriate uplink resources while maintaining proper isolation through LCP restriction rules."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing 5G DCI priority indication mechanism can be reused or enhanced for 6G service differentiation.",
+   "quote": "In 5G, the priority indication in DCI for dynamic grants can be used to signal whether an uplink grant is intended for high-priority services."
+  }
+ ],
+ "reported": []
+}

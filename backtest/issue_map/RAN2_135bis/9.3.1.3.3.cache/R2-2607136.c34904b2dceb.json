@@ -1,0 +1,155 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 1 CG suits periodic fixed-size URLLC services while Type 2 CG offers flexibility for voice and similar services, justifying both types.",
+   "quote": "For 6GR, Type 1 CG can be used for periodical services with fixed packet size and periodicity, such as URLLC service, like in NR. Type 2 CG with more flexibility in resource allocation can be used for voice service or other similar services."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-PUSCH CG accommodates dynamic traffic patterns (AI, XR) with variable packet arrival time and size, reducing latency.",
+   "quote": "Multi-PUSCH CG can provide additional flexibility to accommodate packet arrival jitter, allowing data packets that arrive earlier or later than expected to still be transmitted within the configured grant period, thereby reducing latency and improving transmission efficiency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamically adjusting RRC-configured parameters like periodicity allows CG resources to adapt to bursty uplink traffic.",
+   "quote": "the RRC configured CG parameters, such as periodicity and the number of CG PUSCH transmission occasions in a CG period (nrofSlotsInCG-Period), could also be dynamically adjusted so that the allocated CG resources can adapt to UE's uplink traffic burstiness."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "If HARQ-affecting parameters are absent from the adaptation DCI, the network can preserve ongoing HARQ retransmissions rather than flushing buffers.",
+   "quote": "If the network wants to continue the HARQ retransmissions, the parameters impacting the HARQ process IDs of the CG can be absent in the DCI of CG adaptation, and the UE can keep the data in the HARQ processes for the CG after receiving the DCI"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "An L field in every MAC subheader enables direct boundary determination without LCID-based length derivation, simplifying parsing and improving efficiency.",
+   "quote": "Having an L field in the MAC subheader for all MAC CEs would simplify MAC PDU parsing and improve processing efficiency at the receiver."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Current approach of determining MAC CE length via LCID mapping adds processing steps, increasing parsing latency and reducing decoding efficiency.",
+   "quote": "This additional processing step must be followed for all MAC CEs and leads to increased MAC PDU parsing latency and reduced decoding efficiency."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Successive LCID enhancements (eLCID, LX) across releases have increased subheader complexity and signaling overhead.",
+   "quote": "These mechanisms have increased MAC subheader complexity and signaling overhead."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Certain MAC CEs carrying critical information (measurement reports, BSR) need higher reliability than currently provided.",
+   "quote": "Specific MAC CEs in 6GR may require higher reliability."
+  }
+ ],
+ "reported": []
+}

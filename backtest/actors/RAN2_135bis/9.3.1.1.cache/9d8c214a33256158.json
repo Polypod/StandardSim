@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, analytical tone, building cases through structured lists of concrete impacts on existing procedures and deployment realities, and systematically weighing pros and cons before drawing conclusions. Frequently proposes postponing discussion until prerequisite architectural decisions are settled, positioning itself as pragmatic rather than obstructive. Yields when the broader specification effort or implementation cost argument becomes overwhelming against its preferred approach."
+  }
+ ]
+}

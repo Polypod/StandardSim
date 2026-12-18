@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from concrete operational scenarios involving timing measurements and buffer states, presenting observed or predictable behaviours under load as the basis for its position; uses measured or predicted latency values to ground its reasoning rather than abstract arguments. Tone is matter-of-fact and evidence-driven rather than confrontational, and it is willing to yield on specific parameter choices or procedural details when other companies present stronger implementation experience or clearer specification rationale."
+  }
+ ]
+}

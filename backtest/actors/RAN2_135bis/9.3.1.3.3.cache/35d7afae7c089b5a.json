@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, constructive tone, grounding positions in legacy design rationale and implementation complexity trade-offs; acknowledges where existing mechanisms already address requirements before proposing incremental additions. Yields on points where specification effort or deployment experience clearly supports an alternative, but consistently pushes for forward-compatible design choices by citing past design shortcomings."
+  }
+ ]
+}

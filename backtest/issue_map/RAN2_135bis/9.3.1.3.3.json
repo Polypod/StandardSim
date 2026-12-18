@@ -1,0 +1,5985 @@
+{
+ "meeting": "RAN2#135bis",
+ "agenda_item": "9.3.1.3.3",
+ "issues": [
+  {
+   "id": "I1",
+   "title": "CG framework: unified vs. separate types",
+   "question": "Should 6G adopt a single unified CG framework or retain Type 1 and Type 2 as separate CG types?",
+   "options": [
+    {
+     "id": "I1.a",
+     "label": "Single unified CG type supporting immediate activation and dynamic (de-)activation/adjustment"
+    },
+    {
+     "id": "I1.b",
+     "label": "Retain Type 1 and Type 2 as distinct baseline CG types"
+    },
+    {
+     "id": "I1.c",
+     "label": "Wait for RAN1 progress before deciding on unification"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I2",
+   "title": "CG parameter adaptation scope",
+   "question": "Which CG parameters should be dynamically adaptable, and by what signalling?",
+   "options": [
+    {
+     "id": "I2.a",
+     "label": "Limit dynamic adjustment to NR Type 2 modifiable parameters (MCS, TBS, start time); additional parameters require strong justification"
+    },
+    {
+     "id": "I2.b",
+     "label": "Allow broader adaptation including scheduling-related parameters (periodicity, number of occasions) via L2 signalling"
+    },
+    {
+     "id": "I2.c",
+     "label": "Use DCI for DCI-compatible parameters and small RRC messages for other parameters (e.g., periodicity)"
+    },
+    {
+     "id": "I2.d",
+     "label": "Postpone parameter classification to WI phase / wait for RAN1 progress"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I3",
+   "title": "CG adaptation: override RRC configuration",
+   "question": "Should DCI/MAC CE-based commands be able to override an RRC-configured and RRC-activated CG?",
+   "options": [
+    {
+     "id": "I3.a",
+     "label": "DCI/MAC CE shall not override RRC-activated CG; adaptation only applies to DCI-activated CGs"
+    },
+    {
+     "id": "I3.b",
+     "label": "Lower-layer signalling may override RRC-configured values regardless of initial activation state"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I4",
+   "title": "HARQ handling during CG adaptation",
+   "question": "Should ongoing HARQ processes be reset upon every CG adaptation, or maintained when the adaptation does not invalidate them?",
+   "options": [
+    {
+     "id": "I4.a",
+     "label": "Always stop all running configuredGrantTimers and reset HARQ upon CG activation/adaptation (NR baseline)"
+    },
+    {
+     "id": "I4.b",
+     "label": "Maintain HARQ state when the adaptation does not invalidate ongoing HARQ processes"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I5",
+   "title": "UE-initiated CG assistance",
+   "question": "Should the UE be able to request or influence CG operations (adaptation, activation/deactivation, release)?",
+   "options": [
+    {
+     "id": "I5.a",
+     "label": "Support UE-assisted/requested CG adaptation, (de-)activation, and/or resource release"
+    },
+    {
+     "id": "I5.b",
+     "label": "Network-only initiated CG control; no UE-initiated mechanism needed"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I6",
+   "title": "UL skipping support in 6G",
+   "question": "Should UL skipping (including for DG and CG) be supported in 6G as a baseline feature?",
+   "options": [
+    {
+     "id": "I6.a",
+     "label": "Yes, support UL skipping with Rel-16 design as baseline"
+    },
+    {
+     "id": "I6.b",
+     "label": "Do not include UL skipping; address via other mechanisms"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I7",
+   "title": "MAC subheader size: fixed vs. variable",
+   "question": "Should 6G MAC PDU use fixed-size subheaders or retain variable-size subheaders?",
+   "options": [
+    {
+     "id": "I7.a",
+     "label": "Fixed-size MAC subheaders for uniform parsing"
+    },
+    {
+     "id": "I7.b",
+     "label": "Retain variable-size subheaders as in NR"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I8",
+   "title": "L field in MAC subheader for fixed-size MAC CEs",
+   "question": "Should a mandatory L field be included in MAC subheaders for fixed-size MAC CEs?",
+   "options": [
+    {
+     "id": "I8.a",
+     "label": "Yes, include mandatory L field for all MAC CEs"
+    },
+    {
+     "id": "I8.b",
+     "label": "No, omit L field for fixed-size MAC CEs to save overhead"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I9",
+   "title": "LCID space extensibility design",
+   "question": "How should the LCID space be designed to avoid exhaustion and support forward compatibility?",
+   "options": [
+    {
+     "id": "I9.a",
+     "label": "Two-tier approach: dedicated LCIDs for essential MAC CEs + variable-length container with command IDs for others"
+    },
+    {
+     "id": "I9.b",
+     "label": "Hierarchical/two-level identification: LCID for MAC CE group + MAC CE ID within group"
+    },
+    {
+     "id": "I9.c",
+     "label": "Configurable LCID mapping for optional MAC CEs"
+    },
+    {
+     "id": "I9.d",
+     "label": "Simply enlarge the LCID space without structural change"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I10",
+   "title": "Transparent container in MAC CE payload",
+   "question": "Should MAC CEs without critical timelines support transparent containers carrying externally-encoded messages (e.g., ASN.1)?",
+   "options": [
+    {
+     "id": "I10.a",
+     "label": "Yes, support transparent container with known encoding formats"
+    },
+    {
+     "id": "I10.b",
+     "label": "No, define all MAC CE formats natively in MAC specification"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I11",
+   "title": "Separate MAC subheader formats for MAC CEs and MAC SDUs",
+   "question": "Should separate subheader formats and LCID spaces be defined for MAC CEs versus MAC SDUs?",
+   "options": [
+    {
+     "id": "I11.a",
+     "label": "Yes, define separate formats allowing independent optimization of each LCID space and subheader fields"
+    },
+    {
+     "id": "I11.b",
+     "label": "No, maintain a single shared subheader format as in NR"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I12",
+   "title": "MAC CE security support",
+   "question": "Should MAC CE security (integrity protection and/or ciphering) be supported in 6G?",
+   "options": [
+    {
+     "id": "I12.a",
+     "label": "Yes, support MAC CE security with grouped/secured MAC CEs identifiable at RX"
+    },
+    {
+     "id": "I12.b",
+     "label": "No MAC CE security needed"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I13",
+   "title": "DL MAC PDU structure: parallel processing vs. sequential",
+   "question": "Should the DL MAC PDU allow parallel/pre-processing of MAC CEs and MAC SDUs, or retain sequential interleaved subheader-data structure?",
+   "options": [
+    {
+     "id": "I13.a",
+     "label": "Design to enable parallel processing of MAC CEs and MAC SDUs (e.g., separate grouping or metadata)"
+    },
+    {
+     "id": "I13.b",
+     "label": "Keep interleaved subheader-data format as in NR for hardware simplicity"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I14",
+   "title": "CBG alternative for large TBs",
+   "question": "Should alternatives to the CBG mechanism be studied for 6G TBs containing hundreds of code blocks?",
+   "options": [
+    {
+     "id": "I14.a",
+     "label": "Yes, study two-stage selective HARQ with L1 ACK/NACK and L2 CB-level report"
+    },
+    {
+     "id": "I14.b",
+     "label": "No, retain CBG or do not study alternatives now"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I15",
+   "title": "Differentiated HARQ processing based on QoS",
+   "question": "Should 6G support differentiated HARQ processing according to QoS requirements or data characteristics?",
+   "options": [
+    {
+     "id": "I15.a",
+     "label": "Yes, support differentiated HARQ processing per QoS/data characteristics"
+    },
+    {
+     "id": "I15.b",
+     "label": "No, retain uniform HARQ processing as in NR"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I16",
+   "title": "Last HARQ feedback omission",
+   "question": "Should the last HARQ feedback be omittable when it serves no useful purpose for buffer management?",
+   "options": [
+    {
+     "id": "I16.a",
+     "label": "Study conditions under which last HARQ feedback can be omitted"
+    },
+    {
+     "id": "I16.b",
+     "label": "Always send HARQ feedback; do not study omission"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I17",
+   "title": "Multi-PUSCH occasion CG and dynamic adaptation",
+   "question": "Should multiple PUSCH transmission occasions per CG period be supported, and how should unused occasions be handled?",
+   "options": [
+    {
+     "id": "I17.a",
+     "label": "Support multi-PUSCH CG with dynamic adaptation of periodicity and number of occasions"
+    },
+    {
+     "id": "I17.b",
+     "label": "Handle multi-occasion needs via dynamic grant enhancements rather than CG adaptation"
+    },
+    {
+     "id": "I17.c",
+     "label": "Defer to RAN1 progress on this topic"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I18",
+   "title": "CG suspension mechanism",
+   "question": "Should a temporary suspension mechanism be supported for active CG configurations?",
+   "options": [
+    {
+     "id": "I18.a",
+     "label": "Yes, support CG suspension with indicated duration and automatic resumption"
+    },
+    {
+     "id": "I18.b",
+     "label": "No, rely on existing deactivation/reactivation mechanism"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I19",
+   "title": "Cross-carrier HARQ entity modelling",
+   "question": "Should cross-carrier HARQ and HARQ entity modelling (per cell vs. per group vs. per MAC) be studied for 6G?",
+   "options": [
+    {
+     "id": "I19.a",
+     "label": "Yes, study cross-carrier HARQ and HARQ entity modelling"
+    },
+    {
+     "id": "I19.b",
+     "label": "No, retain NR HARQ entity model"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I20",
+   "title": "Robust DCI-based switching procedures",
+   "question": "Should methods to ensure robust DCI-based switching (BWP/SSSG adaptation) be studied to minimize network-UE out-of-sync events?",
+   "options": [
+    {
+     "id": "I20.a",
+     "label": "Yes, study robustness methods for DCI-based switching"
+    },
+    {
+     "id": "I20.b",
+     "label": "No, not needed now"
+    }
+   ],
+   "exclusive": true
+  }
+ ],
+ "documents": [
+  {
+   "tdoc": "R2-2606629",
+   "source": "Qualcomm Incorporated",
+   "companies": [
+    "Qualcomm"
+   ],
+   "title": "Discussion on other MAC functionalities",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2606640",
+   "source": "vivo",
+   "companies": [
+    "vivo"
+   ],
+   "title": "Considerations on 6G Configured Grant",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2606687",
+   "source": "NEC",
+   "companies": [
+    "NEC"
+   ],
+   "title": "Discussion on CG and MAC CE",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2606728",
+   "source": "Huawei, HiSilicon",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ],
+   "title": "Discussion on MAC functionalities",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2606797",
+   "source": "CMCC",
+   "companies": [
+    "CMCC"
+   ],
+   "title": "Considerations on CG and MAC PDU",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2606838",
+   "source": "Lenovo",
+   "companies": [
+    "Lenovo"
+   ],
+   "title": "Discussion of configured grant transmission operation",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2606929",
+   "source": "OPPO",
+   "companies": [
+    "OPPO"
+   ],
+   "title": "Discussion on configured grant and MAC PDU design",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2606947",
+   "source": "TCL",
+   "companies": [
+    "TCL"
+   ],
+   "title": "Discussion on HARQ Retransmission and Feedback for 6GR",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607013",
+   "source": "Sharp",
+   "companies": [
+    "Sharp"
+   ],
+   "title": "Discussion on MAC Other Issues in 6GR",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607039",
+   "source": "CATT, Ericsson, LGE, Nokia, China Telecom",
+   "companies": [
+    "CATT",
+    "Ericsson",
+    "LGE",
+    "Nokia",
+    "China Telecom"
+   ],
+   "title": "Further Discussion on UL CG and DL SPS",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607048",
+   "source": "HONOR",
+   "companies": [
+    "HONOR"
+   ],
+   "title": "Discussion on Other MAC functionalities",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607134",
+   "source": "ZTE Corporation, Sanechips",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ],
+   "title": "Other MAC issues",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607136",
+   "source": "Philips International B.V.",
+   "companies": [
+    "Philips"
+   ],
+   "title": "Discussion on other MAC functions",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607155",
+   "source": "Samsung",
+   "companies": [
+    "Samsung"
+   ],
+   "title": "MAC PDU, MAC CE Format and CG aspects",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607240",
+   "source": "Ofinno",
+   "companies": [
+    "Ofinno"
+   ],
+   "title": "Discussion on 6G Configured Grant",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607283",
+   "source": "ETRI",
+   "companies": [
+    "ETRI"
+   ],
+   "title": "Considerations on Dynamic Adaptation of Configured Grant",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607304",
+   "source": "III",
+   "companies": [
+    "III"
+   ],
+   "title": "Considerations on adaptive configured uplink resource usage for 6GR",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607392",
+   "source": "Nokia",
+   "companies": [
+    "Nokia"
+   ],
+   "title": "Other MAC Functionalities",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607437",
+   "source": "Ericsson",
+   "companies": [
+    "Ericsson"
+   ],
+   "title": "Configured grant and MAC PDU structures",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607465",
+   "source": "InterDigital, Inc.",
+   "companies": [
+    "InterDigital"
+   ],
+   "title": "Other MAC functionalities",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607520",
+   "source": "MediaTek Inc.",
+   "companies": [
+    "MediaTek"
+   ],
+   "title": "On MAC PDU design principles",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607527",
+   "source": "CEWiT",
+   "companies": [
+    "CEWiT"
+   ],
+   "title": "Discussion on MAC PDU design",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2607724",
+   "source": "Fraunhofer IIS, Fraunhofer HHI",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ],
+   "title": "Selective HARQ – a L2 approach",
+   "agenda_item": "9.3.1.3.3",
+   "summary": false
+  }
+ ],
+ "items": [
+  {
+   "ref": "R2-2606629 O1",
+   "tdoc": "R2-2606629",
+   "kind": "observation",
+   "text": "With the flat, unstructured LCID space in 5G, parsing complexity and processing latency of MAC CEs increase with their numbers, as the UE must perform sequential lookup across many unrelated MAC CEs."
+  },
+  {
+   "ref": "R2-2606629 P1",
+   "tdoc": "R2-2606629",
+   "kind": "proposal",
+   "text": "Study designs that can enable more efficient processing of MAC CEs, e.g. - Use a hierarchical structure for LCID assignment; - The length field is mandatory for all DL MAC CEs."
+  },
+  {
+   "ref": "R2-2606629 P2",
+   "tdoc": "R2-2606629",
+   "kind": "proposal",
+   "text": "For MAC CEs without critical timelines, support the use of transparent container in their payload to carry messages encoded in various known formats (e.g. ASN.1)."
+  },
+  {
+   "ref": "R2-2606629 P3",
+   "tdoc": "R2-2606629",
+   "kind": "proposal",
+   "text": "Assign MAC CEs to only a small number of standardized priority levels. During multiplexing, the order among MAC CEs with the same priority is up to UE implementation."
+  },
+  {
+   "ref": "R2-2606629 O2",
+   "tdoc": "R2-2606629",
+   "kind": "observation",
+   "text": "Network can adapt CG’s RRC configuration parameters by pre-configuring multiple CG configurations with different parameter values and switching between them by the de-/activation DCI."
+  },
+  {
+   "ref": "R2-2606629 O3",
+   "tdoc": "R2-2606629",
+   "kind": "observation",
+   "text": "In some scenarios, the UE has better knowledge than the network whether its CG parameters (both L1 and L3 ones) are sub-optimal."
+  },
+  {
+   "ref": "R2-2606629 P4",
+   "tdoc": "R2-2606629",
+   "kind": "proposal",
+   "text": "Support adaptation of both L1 and L3 CG parameters based on UE request. FFS which parameters and signaling mechanism."
+  },
+  {
+   "ref": "R2-2606629 O4",
+   "tdoc": "R2-2606629",
+   "kind": "observation",
+   "text": "UL skipping is beneficial to both UE and network, by not transmitting padding PDUs."
+  },
+  {
+   "ref": "R2-2606629 P5",
+   "tdoc": "R2-2606629",
+   "kind": "proposal",
+   "text": "Support UL skipping for DG and CG in 6G, with the Rel-16 design as the baseline. In addition, UL skipping does not change the UE’s DRX operation."
+  },
+  {
+   "ref": "R2-2606629 O5",
+   "tdoc": "R2-2606629",
+   "kind": "observation",
+   "text": "For non-real-time traffic, a PDU does not need to be discarded after its buffering time exceeds the UL delay budget. In fact, early discards should be avoided as it can reduce the throughput."
+  },
+  {
+   "ref": "R2-2606629 P6",
+   "tdoc": "R2-2606629",
+   "kind": "proposal",
+   "text": "Network can configure a UL delay budget for a QoS flow, which is separate from PDCP discard timer, for UE to evaluate delay status of PDUs in Layer-2 procedures"
+  },
+  {
+   "ref": "R2-2606629 O6",
+   "tdoc": "R2-2606629",
+   "kind": "observation",
+   "text": "In the field, network and UE often become out of sync during DCI-based switching procedures (e.g. BWP/SSSG adaptation), due to missing or false DCIs and absence of inactivity timer."
+  },
+  {
+   "ref": "R2-2606629 P7",
+   "tdoc": "R2-2606629",
+   "kind": "proposal",
+   "text": "Study methods to ensure robust DCI-based switching (e.g. in procedures such as BWP adaptation), to minimize out-of-sync events between network and UEs."
+  },
+  {
+   "ref": "R2-2606687 P1",
+   "tdoc": "R2-2606687",
+   "kind": "proposal",
+   "text": "For CG in 6G, a unified CG should be studied in 6G to meet the service latency and changes in service packet attributes. That is, the type 1 like CG can be revised via DCI in the same way as type 2 CG. - The following parameters, including CS-RNRI, CG periodicity, nrofHARQ-Process cannot be changed via DCI. No notification from DU to CU due to the dynamic change. - When the serving cell is deactivated or active a dormant BWP, then the UE should: - Fall back to and/or suspend this configured uplink grant configured from RRC; - Clear this configured uplink grant configured from DCI if any."
+  },
+  {
+   "ref": "R2-2606687 P2",
+   "tdoc": "R2-2606687",
+   "kind": "proposal",
+   "text": "RAN2 can consider configuring a shared configured grant for a group of UEs."
+  },
+  {
+   "ref": "R2-2606687 P3",
+   "tdoc": "R2-2606687",
+   "kind": "proposal",
+   "text": "RAN2 study MAC CE/MAC SDU identification, considering following pain points we had in 5G NR: - Underestimation on the amount of MAC CEs introduced in later releases, which in turn caused the LCID extension - Rigid MAC CE format, which cause many more different MAC CE format variations for the same feature e.g. 17 BSR/DSR - LCID of CCCH channel has been redefined also for earlier capability indication in msg3"
+  },
+  {
+   "ref": "R2-2606687 P4",
+   "tdoc": "R2-2606687",
+   "kind": "proposal",
+   "text": "Considering following requirements for 6G MAC CE/MAC SDU design and identification - Strive not to extend LCID at later release, by assuming more MAC CE types and RBs than 5G NR will be supported. - Variable sized MAC CE format could be extendable at later release, fix sized MAC CE is introduced Only if deemed necessary. - Study other options for earlier capability indication in msg3 rather than LCID."
+  },
+  {
+   "ref": "R2-2606687 P5",
+   "tdoc": "R2-2606687",
+   "kind": "proposal",
+   "text": "In order to utilize the LCID reasonably and effectively, RAN2 study following MAC CE identification ways: - Option 1: LCID for some optional supported MAC CEs formats could be configurable. - Option 2: using two-level identification method, i.e. LCID (for MAC CE group) + MAC CE ID (within the MAC CE group)"
+  },
+  {
+   "ref": "R2-2606728 O1-1",
+   "tdoc": "R2-2606728",
+   "kind": "observation",
+   "text": "The main application scenario for CG type1 in the legacy is URLLC with delay-critical services and mMTC."
+  },
+  {
+   "ref": "R2-2606728 O1-2",
+   "tdoc": "R2-2606728",
+   "kind": "observation",
+   "text": "The legacy CG type1 mechanism also resolve the missing DCI issue at CG activation/deactivation."
+  },
+  {
+   "ref": "R2-2606728 P1",
+   "tdoc": "R2-2606728",
+   "kind": "proposal",
+   "text": "CG type 1 is supported as a baseline for fulfilling the agreed requirement of immediate activation."
+  },
+  {
+   "ref": "R2-2606728 O2-1",
+   "tdoc": "R2-2606728",
+   "kind": "observation",
+   "text": "For CG type 2 and SPS, part of the parameters, like periodicities and offsets, are provided by RRC configuration and the other parts like TDRA/FDRA, MCS are provided by DCI."
+  },
+  {
+   "ref": "R2-2606728 O2-2",
+   "tdoc": "R2-2606728",
+   "kind": "observation",
+   "text": "CG type 2 and SPS parameters can be adapted dynamically by DCI reactivation or by DCI switching between activated CG/SPS configurations when multiple CG type 2s or SPSs are configured."
+  },
+  {
+   "ref": "R2-2606728 P2",
+   "tdoc": "R2-2606728",
+   "kind": "proposal",
+   "text": "CG type 2 and SPS are supported as a baseline for fulfilling the agreed requirements of (de-)activation and parameter adaptation. Leave further enhancements of CG and SPS parameter adaptation to RAN1."
+  },
+  {
+   "ref": "R2-2606728 O3",
+   "tdoc": "R2-2606728",
+   "kind": "observation",
+   "text": "Not including the L field in the MAC subheader for the fixed-sized MAC CE saves only a small bit of overhead but significantly increases the processing and implementation complexity."
+  },
+  {
+   "ref": "R2-2606728 P3",
+   "tdoc": "R2-2606728",
+   "kind": "proposal",
+   "text": "RAN2 to add the L field for fixed-size MAC CE."
+  },
+  {
+   "ref": "R2-2606728 O4",
+   "tdoc": "R2-2606728",
+   "kind": "observation",
+   "text": "The 5G LCID design lacked forward scalability, forcing incremental fixes (e.g., eLCID field or LX field) that increased overhead and complexity."
+  },
+  {
+   "ref": "R2-2606728 P4",
+   "tdoc": "R2-2606728",
+   "kind": "proposal",
+   "text": "RAN2 to study the design of LCID within MAC PDU format with forward-compatibility being considered."
+  },
+  {
+   "ref": "R2-2606728 O5",
+   "tdoc": "R2-2606728",
+   "kind": "observation",
+   "text": "In legacy RA, UE needs to first monitor and receive the PDCCH, then receive and parse the whole MAC PDU scheduled by the PDCCH, after which the UE sequentially read content in the MAC PDU to determine whether the MAC PDU includes RAR of the UE. The UE’s power consumption and processing for the MAC PDU becomes useless if the MAC PDU doesn’t include UE’s RAR."
+  },
+  {
+   "ref": "R2-2606728 P5",
+   "tdoc": "R2-2606728",
+   "kind": "proposal",
+   "text": "RAN2 to study how the UE can avoid or reduce unnecessary RAR MAC PDU decoding."
+  },
+  {
+   "ref": "R2-2606797 O1",
+   "tdoc": "R2-2606797",
+   "kind": "observation",
+   "text": "CB-PUSCH resources can be configured based on configured grant, allowing the aNB MAC entity to reuse existing CG mechanisms. The configured CG resources can also be dynamically modified by DCI, providing a means to control the number of UEs contending on the same CB resource and consequently the collision probability."
+  },
+  {
+   "ref": "R2-2606797 P1",
+   "tdoc": "R2-2606797",
+   "kind": "proposal",
+   "text": "RAN2 agrees CG can be used to configure CB-PUSCH resources, so that the network can control the collision probability by adjusting CG resource using DCI or UE configured with CB-CG."
+  },
+  {
+   "ref": "R2-2606797 O2a",
+   "tdoc": "R2-2606797",
+   "kind": "observation",
+   "text": "Some RRC parameters in the CG configuration, e.g. power control, waveform, DMRS and HARQ related parameters, cannot be modified by L2 signalling, since they affect other users, e.g. by causing excessive UL interference."
+  },
+  {
+   "ref": "R2-2606797 O2b",
+   "tdoc": "R2-2606797",
+   "kind": "observation",
+   "text": "Other CG parameters that are scheduling-related, e.g. the transmission periodicity and the UL grant details, can be modified by L2 signalling, since scheduling is one of the primary functions of the MAC entity and these parameters have no impact on other users."
+  },
+  {
+   "ref": "R2-2606797 O2c",
+   "tdoc": "R2-2606797",
+   "kind": "observation",
+   "text": "For the remaining parameters not covered above, RAN2 can discuss case by case whether they can be modified by L2 signalling."
+  },
+  {
+   "ref": "R2-2606797 P2",
+   "tdoc": "R2-2606797",
+   "kind": "proposal",
+   "text": "RAN2 should study a mechanism that adapts the RRC configured, scheduling-relate parameters of a CG, at least for CG periodicity, by L2 signaling according to the needs of the UE."
+  },
+  {
+   "ref": "R2-2606797 O3",
+   "tdoc": "R2-2606797",
+   "kind": "observation",
+   "text": "In NR, the release of a CG is performed by the gNB and the UE can only skip the UL transmission at the CG occasions when it has no data available for transmission, so the resources of the CG remain reserved until the gNB releases the CG."
+  },
+  {
+   "ref": "R2-2606797 P3",
+   "tdoc": "R2-2606797",
+   "kind": "proposal",
+   "text": "RAN2 should support a release of the CG resources that is requested by the UE when it has no more data for CG."
+  },
+  {
+   "ref": "R2-2606797 O4a",
+   "tdoc": "R2-2606797",
+   "kind": "observation",
+   "text": "The hard-coded MAC CE format design mainly aimed at reducing L2 signaling overhead when the TBS was small. With the larger TBS in 6GR, signaling overhead is no longer a major concern."
+  },
+  {
+   "ref": "R2-2606797 O4b",
+   "tdoc": "R2-2606797",
+   "kind": "observation",
+   "text": "The hard-coded MAC CE design makes extension of MAC CE difficult, since adding a field to an existing MAC CE typically requires a new MAC CE and an additional LCID. Together with the MAC CEs introduced for new features, this has led to LCID exhaustion and the introduction of the eLCID. 6GR will face similar problem."
+  },
+  {
+   "ref": "R2-2606797 P4",
+   "tdoc": "R2-2606797",
+   "kind": "proposal",
+   "text": "RAN2 should study an easily extensible MAC CE format design, in order to avoid LCID exhaustion, enhance forward compatibility and reduce UE processing complexity."
+  },
+  {
+   "ref": "R2-2606797 O5",
+   "tdoc": "R2-2606797",
+   "kind": "observation",
+   "text": "The locations of MAC CEs and MAC SDUs in a MAC PDU are determined by the preceding MAC subheaders, therefore, the receiver has to parse all preceding MAC subheaders sequentially, and each parsing step depends on the previous one, which prevents the UE from pre-processing MAC CEs and MAC SDUs in an order optimised for its processing needs."
+  },
+  {
+   "ref": "R2-2606797 P5",
+   "tdoc": "R2-2606797",
+   "kind": "proposal",
+   "text": "RAN2 should study a MAC PDU design based on a fixed-size MAC subheader, so that the UE can parse the MAC PDU with a uniform, non-branching step, pre-process MAC CEs and MAC SDUs in an order suited to its processing needs, and thereby reduce UE processing complexity."
+  },
+  {
+   "ref": "R2-2606838 O1",
+   "tdoc": "R2-2606838",
+   "kind": "observation",
+   "text": "In a CU-DU split architecture, the Type 1 CG parameters conveyed through RRC signaling are determined by the DU and provided to the CU for delivery to the UE."
+  },
+  {
+   "ref": "R2-2606838 O2",
+   "tdoc": "R2-2606838",
+   "kind": "observation",
+   "text": "If the DU subsequently modifies selected Type 1 CG parameters through DCI without informing the CU, the reference RRC configuration maintained by the CU may become inconsistent with the operational configuration shared by the DU and the UE, creating ambiguity for subsequent delta RRC reconfiguration."
+  },
+  {
+   "ref": "R2-2606838 P1",
+   "tdoc": "R2-2606838",
+   "kind": "proposal",
+   "text": "RAN2 to study UE-triggered and gNB-controlled adaptation of CG transmission parameters among RRC-configured CG transmission parameter sets, including the signaling mechanism for indicating the UE-selected parameter set to the network. - CG/SPS Suspension"
+  },
+  {
+   "ref": "R2-2606838 P2",
+   "tdoc": "R2-2606838",
+   "kind": "proposal",
+   "text": "RAN2 to study mechanism to pause/suspend activated SPS/CG transmissions. During the suspension time the network can efficiently assign the resources by dynamic signalling, and the UE can save processing power. - CG Timer Handling upon CG Activation"
+  },
+  {
+   "ref": "R2-2606838 O3",
+   "tdoc": "R2-2606838",
+   "kind": "observation",
+   "text": "Stopping all running configuredGrantTimers upon reception of a CG activation command will reset associated HARQ processes and initialize them for new initial HARQ transmissions, even when previous CG HARQ transmissions have not yet been successfully completed."
+  },
+  {
+   "ref": "R2-2606838 O4",
+   "tdoc": "R2-2606838",
+   "kind": "observation",
+   "text": "UE terminates pending HARQ retransmissions and flushes the corresponding HARQ buffers, in which case the affected data may need to be recovered through RLC retransmission, potentially increasing the transmission delay."
+  },
+  {
+   "ref": "R2-2606838 P3",
+   "tdoc": "R2-2606838",
+   "kind": "proposal",
+   "text": "RAN2 to discuss whether the UE should always stop all running configuredGrantTimers associated with the relevant CG HARQ processes upon reception of a CG activation command, considering pending CG HARQ transmissions that have not yet been successfully completed."
+  },
+  {
+   "ref": "R2-2606929 P1",
+   "tdoc": "R2-2606929",
+   "kind": "proposal",
+   "text": "For the UL traffic with high and variable data rate (e.g., XR), RAN2 discusses whether to reuse the legacy NR mechanisms to 1) configure multiple CG PUSCH transmission occasions in a CG period, and 2) allow the UE to report unused CG PUSCH occasion(s) of a CG configuration."
+  },
+  {
+   "ref": "R2-2606929 P2",
+   "tdoc": "R2-2606929",
+   "kind": "proposal",
+   "text": "For dynamic adaptation of CG RRC configuration parameters, RAN2 waits for further progress in RAN1 first."
+  },
+  {
+   "ref": "R2-2606929 P3",
+   "tdoc": "R2-2606929",
+   "kind": "proposal",
+   "text": "The MAC PDU design principles include: - The UL MAC PDU allows data pre-processing at the UE. - The DL MAC PDU allows MAC CE fast-processing at the UE. - The DL MAC PDU allows parallel processing of MAC CEs and MAC SDUs at the UE. - Support transparent MAC PDU for paging and SIB, like 5G - Single UL MAC PDU format, like 5G - Aim to have a single DL MAC PDU format for RAR, MAC SDU and MAC CE"
+  },
+  {
+   "ref": "R2-2606929 P4",
+   "tdoc": "R2-2606929",
+   "kind": "proposal",
+   "text": "To support MAC CE security, the MAC CEs requiring integrity protection and/or cyphering are grouped together."
+  },
+  {
+   "ref": "R2-2606947 O1",
+   "tdoc": "R2-2606947",
+   "kind": "observation",
+   "text": "A HARQ process can carry data that changes over time and may have different requirements, while the HARQ process state cannot express the current reliability, delay and recovery requirements of that data. Therefore, HARQ handling may not match the actual data transmission requirements."
+  },
+  {
+   "ref": "R2-2606947 P1",
+   "tdoc": "R2-2606947",
+   "kind": "proposal",
+   "text": "RAN2 should study the conditions under which service differentiation with dynamic grants is sufficient to represent the HARQ reliability and delay requirements of the resulting TB, and the mismatches that remain when prioritisation allows data with different requirements to be included in the same TB."
+  },
+  {
+   "ref": "R2-2606947 O2",
+   "tdoc": "R2-2606947",
+   "kind": "observation",
+   "text": "When FARQ is not enabled or is not applicable, and no retransmission remains after the last HARQ transmission, the last HARQ feedback may not change the behaviour of the transmitting side if the corresponding buffer handling is already determined, and may only add signalling and processing overhead."
+  },
+  {
+   "ref": "R2-2606947 P2",
+   "tdoc": "R2-2606947",
+   "kind": "proposal",
+   "text": "RAN2 should study the conditions at the end of transmission under which the last HARQ feedback still serves a useful purpose, and whether this feedback can be omitted without affecting HARQ buffer management and transmission reliability."
+  },
+  {
+   "ref": "R2-2607013 O1",
+   "tdoc": "R2-2607013",
+   "kind": "observation",
+   "text": "UL skipping minimizes both inter-cell and intra-cell interference when there is no available data for uplink transmission."
+  },
+  {
+   "ref": "R2-2607013 O2",
+   "tdoc": "R2-2607013",
+   "kind": "observation",
+   "text": "CG parameter adaptation may be initiated either by the network or by the UE, depending on the available information and the parameter to be adapted."
+  },
+  {
+   "ref": "R2-2607013 O3",
+   "tdoc": "R2-2607013",
+   "kind": "observation",
+   "text": "To achieve adaptation to fast link and traffic variations, dynamic parameter updates signaled by lower layers need to take precedence over the semi-static RRC configuration."
+  },
+  {
+   "ref": "R2-2607013 O4",
+   "tdoc": "R2-2607013",
+   "kind": "observation",
+   "text": "Including separate metadata at the start of a TB prevents on-the-fly MAC PDU generation and imposes a real-time processing burden on the transmitter."
+  },
+  {
+   "ref": "R2-2607013 O5",
+   "tdoc": "R2-2607013",
+   "kind": "observation",
+   "text": "In NR, despite expanding the LCID space to 6 bits, the ID space became fully exhausted at an early stage due to the static LCID allocation and sharing the space with data logical channels, necessitating complex eLCID extensions. This is one of 5G pain points."
+  },
+  {
+   "ref": "R2-2607013 P1",
+   "tdoc": "R2-2607013",
+   "kind": "proposal",
+   "text": "NR Uplink CG skipping is a baseline of 6GR CG mechanism."
+  },
+  {
+   "ref": "R2-2607013 P2",
+   "tdoc": "R2-2607013",
+   "kind": "proposal",
+   "text": "RAN2 agrees to support network-initiated CG parameter adaptation, and to further consider whether UE-initiated adaptation is needed for specific CG parameters."
+  },
+  {
+   "ref": "R2-2607013 P3",
+   "tdoc": "R2-2607013",
+   "kind": "proposal",
+   "text": "If applicable CG transmission parameters are updated by lower-layer signaling, the updated values override the RRC-configured values."
+  },
+  {
+   "ref": "R2-2607013 P4",
+   "tdoc": "R2-2607013",
+   "kind": "proposal",
+   "text": "For hardware-friendly design, no separate metadata in a MAC PDU is introduced, and the interleaved subheader-data (i.e., subheader-data-subheader-data) format is kept as in NR."
+  },
+  {
+   "ref": "R2-2607013 P5",
+   "tdoc": "R2-2607013",
+   "kind": "proposal",
+   "text": "RAN2 should consider a sufficiently large and inherently extensible MAC CE ID space to prevent ID space shortage. Detailed size and subheader formatting are left to the WI phase."
+  },
+  {
+   "ref": "R2-2607039 P1",
+   "tdoc": "R2-2607039",
+   "kind": "proposal",
+   "text": "A single unified CG type is supported which supports CG resources activation upon configuration, as well as dynamic activation/deactivation/adjustment."
+  },
+  {
+   "ref": "R2-2607039 P2",
+   "tdoc": "R2-2607039",
+   "kind": "proposal",
+   "text": "The following two UL CG activation/deactivation mechanisms should be supported: - Indicating the activation/deactivation state of the UL CG resource in the RRC signaling implicitly or explicitly; - Activating/deactivating UL CG resources via DCI."
+  },
+  {
+   "ref": "R2-2607039 P3",
+   "tdoc": "R2-2607039",
+   "kind": "proposal",
+   "text": "Whether and which RRC parameters can be dynamically adjusted can be postponed to work item or wait for more RAN1 progress."
+  },
+  {
+   "ref": "R2-2607039 P4",
+   "tdoc": "R2-2607039",
+   "kind": "proposal",
+   "text": "UE can be configured with one or multiple DL SPS configurations, and more than one DL SPS configuration can be active simultaneously."
+  },
+  {
+   "ref": "R2-2607039 P5",
+   "tdoc": "R2-2607039",
+   "kind": "proposal",
+   "text": "RAN2 confirms that DL SPS can be activated/deactivated via DCI, and RRC activation is not needed."
+  },
+  {
+   "ref": "R2-2607039 P6",
+   "tdoc": "R2-2607039",
+   "kind": "proposal",
+   "text": "RAN2 sends LS to RAN1 to inform the latest RAN2 agreements on UL CG and DL SPS."
+  },
+  {
+   "ref": "R2-2607048 P1",
+   "tdoc": "R2-2607048",
+   "kind": "proposal",
+   "text": "RAN2 to support the PBR/BSD adjustment for LCP considering dynamic QoS."
+  },
+  {
+   "ref": "R2-2607048 P2",
+   "tdoc": "R2-2607048",
+   "kind": "proposal",
+   "text": "RAN2 to study CG activation/deactivation as follows: - Initial activation state indication in RRC configuration - Explicit DCI indication for CG activation/deactivation"
+  },
+  {
+   "ref": "R2-2607048 P3",
+   "tdoc": "R2-2607048",
+   "kind": "proposal",
+   "text": "RAN2 to study a mechanism to activate multiple CG configurations via a single DCI."
+  },
+  {
+   "ref": "R2-2607048 P4",
+   "tdoc": "R2-2607048",
+   "kind": "proposal",
+   "text": "RAN2 to study whether to introduce MAC CE for CG (de)activation and/or parameters adjustment."
+  },
+  {
+   "ref": "R2-2607134 O1",
+   "tdoc": "R2-2607134",
+   "kind": "observation",
+   "text": "The static allocation of LCID for all MAC CEs result in additional overhead (e.g. when using eLCID space) and/or wastage of LCID space (for unused/unsupported features)"
+  },
+  {
+   "ref": "R2-2607134 O2",
+   "tdoc": "R2-2607134",
+   "kind": "observation",
+   "text": "Some MAC CEs, however, are “mandatory” for both network and UE to support and are important from both overhead and latency perspective – for such MAC CEs, reserving fixed (and small) LCID value makes sense especially to avoid overhead/processing latency"
+  },
+  {
+   "ref": "R2-2607134 P1",
+   "tdoc": "R2-2607134",
+   "kind": "proposal",
+   "text": "RAN2 should aim at reducing the inefficiency and overhead caused by the static reservation of LCID/eLCID values for all MAC CEs"
+  },
+  {
+   "ref": "R2-2607134 P2",
+   "tdoc": "R2-2607134",
+   "kind": "proposal",
+   "text": "In 6G, only a (small) set of essential MAC CEs (e.g., BSR, PHR, C-RNTI, TA command, UE Contention Resolution Identity, Padding etc) – Tier 1 MAC CEs – are assigned a dedicated LCID in the MAC spec. The exact list is FFS (left to stage 3)"
+  },
+  {
+   "ref": "R2-2607134 P3",
+   "tdoc": "R2-2607134",
+   "kind": "proposal",
+   "text": "In addition to the above, introduce a variable-length MAC command container associated with one LCID in each direction (DL/UL). The container carries one or more MAC commands, each identified by a command ID included in the container – used for Tier 2 MAC CEs"
+  },
+  {
+   "ref": "R2-2607134 P4",
+   "tdoc": "R2-2607134",
+   "kind": "proposal",
+   "text": "For the Tier 2 MAC CEs (see P3), the content of each MAC command is defined using ASN.1, in a MAC-specific ASN.1 module maintained in the MAC specification, independent of the RRC ASN.1 – details of coding are FFS"
+  },
+  {
+   "ref": "R2-2607134 O3",
+   "tdoc": "R2-2607134",
+   "kind": "observation",
+   "text": "Both type 1 and type 2 like CG schemes at a highlevel have already been agreed (to be studied) for 6G."
+  },
+  {
+   "ref": "R2-2607134 O4",
+   "tdoc": "R2-2607134",
+   "kind": "observation",
+   "text": "The following open issues for CG framework in 6G need to be addressed: - whether Type 1 / Type 2 are kept as distinct types –details can be decided in stage3 - signalling for dynamic adjustment (DCI, MAC CE, both) and whether adjustment restarts the CG – depends on RAN1 progress - confirmation of L1 commands – depends on RAN1 progress - the rule for selecting one CG when occasions of several active CGs overlap on a cell – stage 3 detail - HARQ process mapping and retransmission mode – stage 3 detail - form of unused-resource indication – (details can be left to stage 3) - which dynamic adaptation model applies to each of the CG parameters – RAN1 input is needed and details can be left to stage 3 - RAN1 L1 design (DCI formats, validation, periodicity values) – up to RAN1"
+  },
+  {
+   "ref": "R2-2607134 P5",
+   "tdoc": "R2-2607134",
+   "kind": "proposal",
+   "text": "RAN2 should wait for the progress of the DCI design and other RAN1 related design aspects for CG type 1 and type 2 before further discussing the details of CG framework and unification"
+  },
+  {
+   "ref": "R2-2607134 P6",
+   "tdoc": "R2-2607134",
+   "kind": "proposal",
+   "text": "Once the details of CG framework and the L1 design are clear, RAN2 should aim to design a unified framework for CG type 1 and type 2 whilst retaining the overall functionality provided by both types of CG"
+  },
+  {
+   "ref": "R2-2607134 P7",
+   "tdoc": "R2-2607134",
+   "kind": "proposal",
+   "text": "Cross carrier HARQ should be studied for 6G and the modelling of the HARQ entity (per cell vs per group of cells vs per MAC etc) and how HARQ process IDs are determined shall be studied further in RAN2 and RAN1 involvement can be considered for DCI design once we reach some preliminary agreements 6. References"
+  },
+  {
+   "ref": "R2-2607136 O1",
+   "tdoc": "R2-2607136",
+   "kind": "observation",
+   "text": "For 6GR, Type 1 CG can be used for periodical services with fixed packet size and periodicity, such as URLLC service, like in NR. Type 2 CG with more flexibility in resource allocation can be used for voice service or other similar services."
+  },
+  {
+   "ref": "R2-2607136 P1",
+   "tdoc": "R2-2607136",
+   "kind": "proposal",
+   "text": "Support Type 1 CG and Type 2 CG as baseline in 6GR."
+  },
+  {
+   "ref": "R2-2607136 P2",
+   "tdoc": "R2-2607136",
+   "kind": "proposal",
+   "text": "Multi-PUSCH CG is supported in 6GR."
+  },
+  {
+   "ref": "R2-2607136 P3",
+   "tdoc": "R2-2607136",
+   "kind": "proposal",
+   "text": "RAN2 to study dynamic adjustment of CG periodicity and number of CG PUSCH transmission occasions of a CG configuration."
+  },
+  {
+   "ref": "R2-2607136 P4",
+   "tdoc": "R2-2607136",
+   "kind": "proposal",
+   "text": "RAN2 to study the impact of dynamically changing CG parameters on HARQ process ID determination."
+  },
+  {
+   "ref": "R2-2607136 O2",
+   "tdoc": "R2-2607136",
+   "kind": "observation",
+   "text": "Having an L field in the MAC subheader for all MAC CEs would simplify MAC PDU parsing and improve processing efficiency at the receiver."
+  },
+  {
+   "ref": "R2-2607136 O3",
+   "tdoc": "R2-2607136",
+   "kind": "observation",
+   "text": "LCID/eLCID/LX mechanisms in NR have increased MAC subheader complexity and signaling overhead."
+  },
+  {
+   "ref": "R2-2607136 P5",
+   "tdoc": "R2-2607136",
+   "kind": "proposal",
+   "text": "RAN2 to study enhancements to MAC CE format to improve scalability, efficiency, and implementation simplicity."
+  },
+  {
+   "ref": "R2-2607136 O4",
+   "tdoc": "R2-2607136",
+   "kind": "observation",
+   "text": "Specific MAC CEs in 6GR may require higher reliability."
+  },
+  {
+   "ref": "R2-2607136 P6",
+   "tdoc": "R2-2607136",
+   "kind": "proposal",
+   "text": "RAN2 to study how to improve the reliability of MAC CEs."
+  },
+  {
+   "ref": "R2-2607155 O1",
+   "tdoc": "R2-2607155",
+   "kind": "observation",
+   "text": "8 different types of MAC subheader are used for MAC CE"
+  },
+  {
+   "ref": "R2-2607155 P1",
+   "tdoc": "R2-2607155",
+   "kind": "proposal",
+   "text": "Support a unified CG configuration, where: - CG resources can be initially configured via RRC and (de)activation status can be configured by RRC. - CG resource’s Phy parameters (such as MCS, TBS) can be dynamically adjusted via DCI. - For dynamic adjustment of periodicity, multiple CG configurations can be configured and DCI can dynamically (de)activate CG configuration."
+  },
+  {
+   "ref": "R2-2607155 P2",
+   "tdoc": "R2-2607155",
+   "kind": "proposal",
+   "text": "Study MAC CE format for 6G to address the NR pain point (e.g. large number of MAC sub headers, extensibility)."
+  },
+  {
+   "ref": "R2-2607155 P3",
+   "tdoc": "R2-2607155",
+   "kind": "proposal",
+   "text": "MAC PDU format in 6G should support - multiplexing of MAC SDUs from one or more LCH(s) and MAC CE(s) - fast processing of DL MAC CEs - parallel processing of UL MAC CEs and MAC SDUs from LCH(s)."
+  },
+  {
+   "ref": "R2-2607240 O1",
+   "tdoc": "R2-2607240",
+   "kind": "observation",
+   "text": "In 5G, the activation behavior of a CG is tied to the CG type: a CG that is usable immediately after configuration cannot be deactivated or adapted by L1/L2 signalling, and a CG that can be adapted by DCI cannot be used before the activation DCI."
+  },
+  {
+   "ref": "R2-2607240 O2",
+   "tdoc": "R2-2607240",
+   "kind": "observation",
+   "text": "With network-controlled activation, the first transmission on a deactivated CG is delayed by at least one SR/BSR round trip plus the activation command, which is the latency the CG is meant to remove for bursty and event-driven traffic."
+  },
+  {
+   "ref": "R2-2607240 O3",
+   "tdoc": "R2-2607240",
+   "kind": "observation",
+   "text": "The UE knows the start, the end and the pattern of its UL traffic before the network, which only learns about the traffic indirectly through SR and BSR.."
+  },
+  {
+   "ref": "R2-2607240 O4",
+   "tdoc": "R2-2607240",
+   "kind": "observation",
+   "text": "In 5G, the only way to temporarily stop the transmissions of an active CG is to deactivate and later re-activate the CG, which requires two commands and resets the HARQ processes and CG timers of the CG."
+  },
+  {
+   "ref": "R2-2607240 O5",
+   "tdoc": "R2-2607240",
+   "kind": "observation",
+   "text": "In 5G, whether a configured grant is suspended or cleared upon BWP switching or SCell deactivation, and how it is re-initialized upon reactivation, is determined by the CG type; a 6G CG configuration activated by RRC and later deactivated, re-activated or adjusted by DCI fits neither type, so the CG type alone can no longer determine this behavior."
+  },
+  {
+   "ref": "R2-2607240 O6",
+   "tdoc": "R2-2607240",
+   "kind": "observation",
+   "text": "In 5G, retransmission on CG resources is only supported for operation with shared spectrum; in licensed spectrum every retransmission of a CG initial transmission requires a dynamic grant, which reintroduces the PDCCH overhead and the scheduling latency the CG is meant to avoid."
+  },
+  {
+   "ref": "R2-2607240 O7",
+   "tdoc": "R2-2607240",
+   "kind": "observation",
+   "text": "In 5G, a change of the parameters of an active Type 2 CG is only possible by re-activation, which resets the HARQ processes of the CG and stops the CG timer, and a change of a Type 1 CG requires RRC reconfiguration."
+  },
+  {
+   "ref": "R2-2607240 O8",
+   "tdoc": "R2-2607240",
+   "kind": "observation",
+   "text": "If the RRC configuration provides the candidate values of the adaptable CG parameters and the L1/L2 signalling only selects among them, the applied CG parameters always stay within the RRC configuration."
+  },
+  {
+   "ref": "R2-2607240 P1",
+   "tdoc": "R2-2607240",
+   "kind": "proposal",
+   "text": "Support a single CG framework in 6G: the RRC configuration of a CG indicates whether the CG is activated immediately after the configuration (initial state), and any CG configuration can be activated/deactivated and/or adapted by L1/L2 signaling regardless of its initial state."
+  },
+  {
+   "ref": "R2-2607240 P2",
+   "tdoc": "R2-2607240",
+   "kind": "proposal",
+   "text": "RAN2 to study UE-assisted CG (de-)activation, where the UE indicates its preferred (de-)activation of a CG configuration to the network and the network makes the decision on the (de-)activation."
+  },
+  {
+   "ref": "R2-2607240 P3",
+   "tdoc": "R2-2607240",
+   "kind": "proposal",
+   "text": "RAN2 to study the temporary suspension of an active CG configuration by L1/L2 signaling with an indicated duration, after which the CG is automatically resumed without re-activation signaling."
+  },
+  {
+   "ref": "R2-2607240 P4",
+   "tdoc": "R2-2607240",
+   "kind": "proposal",
+   "text": "RAN2 to study the MAC behavior of 6G CG/SPS configuration upon BWP switch and SCell (de-)activation, considering that the CG/SPS configuration can be activated by RRC and/or (re)activated, deactivated, or adjusted by DCI."
+  },
+  {
+   "ref": "R2-2607240 P5",
+   "tdoc": "R2-2607240",
+   "kind": "proposal",
+   "text": "RAN2 to study the CG resources that can be configured for HARQ retransmission."
+  },
+  {
+   "ref": "R2-2607240 P6",
+   "tdoc": "R2-2607240",
+   "kind": "proposal",
+   "text": "For the adaptation of CG configuration parameters, RAN2 to classify the CG configuration parameters into:"
+  },
+  {
+   "ref": "R2-2607283 O1",
+   "tdoc": "R2-2607283",
+   "kind": "observation",
+   "text": "Dynamic adjustment of CG parameters can be classified into transmission-level adaptation, which maintains the basic CG timing structure, and configuration-level adaptation, which changes the timing characteristics of the CG configuration."
+  },
+  {
+   "ref": "R2-2607283 O2",
+   "tdoc": "R2-2607283",
+   "kind": "observation",
+   "text": "Resetting the associated HARQ state for every CG adjustment may unnecessarily interrupt ongoing HARQ retransmissions, in particular when the adjustment does not affect the validity of the ongoing HARQ process."
+  },
+  {
+   "ref": "R2-2607283 O3",
+   "tdoc": "R2-2607283",
+   "kind": "observation",
+   "text": "Dynamic adaptation within a CG configuration and activation/deactivation of multiple CG configurations can be complementary mechanisms for adapting CG operation to different traffic and channel conditions."
+  },
+  {
+   "ref": "R2-2607283 P1",
+   "tdoc": "R2-2607283",
+   "kind": "proposal",
+   "text": "RAN2 to study which RRC-configured CG parameters can be dynamically adjusted and how the applicability of the dynamically adjusted parameters is determined."
+  },
+  {
+   "ref": "R2-2607283 P2",
+   "tdoc": "R2-2607283",
+   "kind": "proposal",
+   "text": "RAN2 to study HARQ handling during CG adaptation and whether the associated HARQ state can be maintained when the CG adaptation does not invalidate the ongoing HARQ process."
+  },
+  {
+   "ref": "R2-2607283 P3",
+   "tdoc": "R2-2607283",
+   "kind": "proposal",
+   "text": "RAN2 to consider both dynamic adaptation within a CG configuration and activation/deactivation of multiple CG configurations when studying CG adaptation for different traffic and channel conditions."
+  },
+  {
+   "ref": "R2-2607304 O1",
+   "tdoc": "R2-2607304",
+   "kind": "observation",
+   "text": "A fixed configured uplink resource occurrence pattern may result in inefficient radio-resource utilization when UE traffic activity varies over time."
+  },
+  {
+   "ref": "R2-2607304 P1",
+   "tdoc": "R2-2607304",
+   "kind": "proposal",
+   "text": "RAN2 should study mechanisms allowing configured or semi-static uplink resource usage for 6GR to adapt to changes in UE uplink activity while limiting additional dynamic scheduling signaling."
+  },
+  {
+   "ref": "R2-2607304 O2",
+   "tdoc": "R2-2607304",
+   "kind": "observation",
+   "text": "Adaptive configured uplink operation may require mechanisms for maintaining UE/network alignment regarding the applicable configured-resource usage state."
+  },
+  {
+   "ref": "R2-2607304 O3",
+   "tdoc": "R2-2607304",
+   "kind": "observation",
+   "text": "Uplink decoding failures may cause temporary inconsistency between the UE-side and network-side understanding of configured uplink resource usage."
+  },
+  {
+   "ref": "R2-2607304 O4",
+   "tdoc": "R2-2607304",
+   "kind": "observation",
+   "text": "Resource reuse should take account of possible UE/network state inconsistency in order to reduce the risk of conflicting uplink resource usage."
+  },
+  {
+   "ref": "R2-2607304 P2",
+   "tdoc": "R2-2607304",
+   "kind": "proposal",
+   "text": "RAN2 should consider UE/network state-alignment and resource-reuse aspects associated with adaptive configured uplink operation, including the impact of uplink decoding failures."
+  },
+  {
+   "ref": "R2-2607392 P1",
+   "tdoc": "R2-2607392",
+   "kind": "proposal",
+   "text": "Immediate and dynamic activation/deactivation functionalities shall be supported in parallel by a single 6G CG scheme."
+  },
+  {
+   "ref": "R2-2607392 P2",
+   "tdoc": "R2-2607392",
+   "kind": "proposal",
+   "text": "The same parameter adaptation mechanism shall apply regardless of the CG activation scheme."
+  },
+  {
+   "ref": "R2-2607392 P3",
+   "tdoc": "R2-2607392",
+   "kind": "proposal",
+   "text": "RAN2 to adopt the NR Type 2 CG modifiable parameter list as a starting point for discussion. Modification of any additional parameter (ex. periodicity) requires strong justification."
+  },
+  {
+   "ref": "R2-2607392 P4",
+   "tdoc": "R2-2607392",
+   "kind": "proposal",
+   "text": "For MAC CEs, RAN2 should aim at reducing inefficiency and overhead caused by the static reservation of LCID/eLCID values."
+  },
+  {
+   "ref": "R2-2607392 P5",
+   "tdoc": "R2-2607392",
+   "kind": "proposal",
+   "text": "If MAC CE security is supported in 6G, MAC RX must be able to determine which MAC CEs use security."
+  },
+  {
+   "ref": "R2-2607437 O1",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "The size of the 5G MAC subheader depends on the “F” and “LCID” values in the MAC subheader."
+  },
+  {
+   "ref": "R2-2607437 O2",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "A unified CG framework can be observed from both ASN.1 and functional"
+  },
+  {
+   "ref": "R2-2607437 O3",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "RRC configuration is generally suited for long-term settings and provides secure and reliable delivery through HARQ/ARQ mechanisms, whereas DCI-based indication is better suited for short-term control requiring low latency, but without HARQ/ARQ, or security protection."
+  },
+  {
+   "ref": "R2-2607437 O4",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "RRC commands are handled by the CU, whereas DCI/MAC CE commands are handled by the DU; therefore, any misalignment between the two nodes may inadvertently affect the RRC configuration."
+  },
+  {
+   "ref": "R2-2607437 O5",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "A CG configured and activated by RRC should not be re-activated, modified, or overridden by DCI."
+  },
+  {
+   "ref": "R2-2607437 O6",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "For parameters previously indicated by DCI, DCI signalling may be used to modify or override the earlier DCI indication."
+  },
+  {
+   "ref": "R2-2607437 O7",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "Traffic-pattern-based adaptation may be beneficial across multiple features, such as CG resource adaptation and DRX adaptation, since common trigger conditions and validity timing can be reused to align updates with expected traffic behavior."
+  },
+  {
+   "ref": "R2-2607437 O8",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "In NR, HARQ processes associated with a given CG configuration are reset upon activation or reactivation of that CG configuration, and the corresponding configured grant timers, such as CGT in NR/NR-U and CGRT in NR-U, are stopped."
+  },
+  {
+   "ref": "R2-2607437 O9",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "The impact of HARQ reset caused by CG updates using NR activation DCI may be limited by scheduling implementation, for example by transmitting the update when no CG HARQ retransmissions are ongoing."
+  },
+  {
+   "ref": "R2-2607437 O10",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "Updates to TBS-related parameters, such as MCS, SLIV related, cannot be applied ongoing (retransmission) HARQs due to combining constraints. On the other hand, updates to pattern-related parameters, such as periodicity change does not impact ongoing (retransmission) HARQs."
+  },
+  {
+   "ref": "R2-2607437 O11",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "Skip uplink provides both benefits and drawbacks. It can reduce unnecessary transmissions and improve UE battery efficiency, but frequent use may also lead to unused configured resources and increased decoding uncertainty at the network receiver."
+  },
+  {
+   "ref": "R2-2607437 O12",
+   "tdoc": "R2-2607437",
+   "kind": "observation",
+   "text": "In NR, skip uplink is not applied when control information is pending, even if no MAC SDU is available for transmission. This may lead to CG transmissions carrying only control information, including cases where the control information is not delay-critical."
+  },
+  {
+   "ref": "R2-2607437 P1",
+   "tdoc": "R2-2607437",
+   "kind": "proposal",
+   "text": "Aim at a fixed MAC subheader size with mandatory presence of the “L” field for simplified processing in 6G."
+  },
+  {
+   "ref": "R2-2607437 P2",
+   "tdoc": "R2-2607437",
+   "kind": "proposal",
+   "text": "Consider a unified CG framework in which DCI/MAC CE-based commands, such as adaptation, do not override an RRC configuration."
+  },
+  {
+   "ref": "R2-2607437 P3",
+   "tdoc": "R2-2607437",
+   "kind": "proposal",
+   "text": "Discuss and capture analysis on signalling alternatives (DCI, MAC CE and small RRC) as means to adapt CG parameters configured and activated by RRC or DCI."
+  },
+  {
+   "ref": "R2-2607437 P4",
+   "tdoc": "R2-2607437",
+   "kind": "proposal",
+   "text": "RAN2 to consider utilizing DCI activation-based signalling for adapting DCI-compatible parameters (such as MCS, FDRA, and TDRA) of DCI-activated CGs, and additionally, small RRC message-based signalling for adapting parameters (such as MCS and periodicity) of both RRC and DCI-activated CGs."
+  },
+  {
+   "ref": "R2-2607437 P5",
+   "tdoc": "R2-2607437",
+   "kind": "proposal",
+   "text": "RAN2 to discuss a common signalling method enabling adaptation across multiple features, such as CG and DRX."
+  },
+  {
+   "ref": "R2-2607437 P6",
+   "tdoc": "R2-2607437",
+   "kind": "proposal",
+   "text": "RAN2 to discuss impact of adaptation on ongoing HARQ process context."
+  },
+  {
+   "ref": "R2-2607437 P7",
+   "tdoc": "R2-2607437",
+   "kind": "proposal",
+   "text": "RAN2 to discuss CG skip-uplink including potential enhancements to improve UE power saving and resource efficiency while reducing receiver ambiguity and unnecessary CG transmissions triggered by pending MAC CEs."
+  },
+  {
+   "ref": "R2-2607465 O1",
+   "tdoc": "R2-2607465",
+   "kind": "observation",
+   "text": "Effectiveness of multiple CGs/CG occasions to address data burst variability is not clear for irregular or non-periodic traffic, given the overprovisioning overhead and variable traffic arrival time."
+  },
+  {
+   "ref": "R2-2607465 P1",
+   "tdoc": "R2-2607465",
+   "kind": "proposal",
+   "text": "Avoid dynamic adjustment of CG parameters that cause miss synchronization issues between the UE and the NW when an adjustment DCI indication is missed (e.g. periodicity adjustment). Confirmation MAC CE remains a baseline for acknowledging changes indicated by DCI."
+  },
+  {
+   "ref": "R2-2607465 P2",
+   "tdoc": "R2-2607465",
+   "kind": "proposal",
+   "text": "Dynamic adjustment of CG resource parameters is limited to MCS, TBS and start time."
+  },
+  {
+   "ref": "R2-2607465 P3",
+   "tdoc": "R2-2607465",
+   "kind": "proposal",
+   "text": "Dynamic resource allocation of multiple PUSCH occasions is better supported by dynamic grant enhancement rather than CG adaptation."
+  },
+  {
+   "ref": "R2-2607465 P4",
+   "tdoc": "R2-2607465",
+   "kind": "proposal",
+   "text": "An EDR can indicate one or more preferred CG configurations or CG occasions for the reported upcoming UL traffic."
+  },
+  {
+   "ref": "R2-2607465 O2",
+   "tdoc": "R2-2607465",
+   "kind": "observation",
+   "text": "One HARQ entity serves one serving cell, including a “multi-carrier cell”."
+  },
+  {
+   "ref": "R2-2607465 O3",
+   "tdoc": "R2-2607465",
+   "kind": "observation",
+   "text": "NR HARQ operation does not support differentiated HARQ processing according to dynamically changing QoS requirements or characteristics of the data associated with a HARQ process or transport block."
+  },
+  {
+   "ref": "R2-2607465 P5",
+   "tdoc": "R2-2607465",
+   "kind": "proposal",
+   "text": "6GR supports differentiated UL HARQ processing based on the QoS requirements or characteristics of the transmitted data."
+  },
+  {
+   "ref": "R2-2607465 O4",
+   "tdoc": "R2-2607465",
+   "kind": "observation",
+   "text": "Front-loaded subheaders interleaved along with the corresponding data/control units in MAC enables pipeline processing which enables processing friendly multiplexing and demultiplexing."
+  },
+  {
+   "ref": "R2-2607465 P6",
+   "tdoc": "R2-2607465",
+   "kind": "proposal",
+   "text": "MAC (de-)multiplexing shall be designed to support efficient processing of MAC PDU at both transmitter and receiver by using fixed sized subheaders located before their respective data/control units in a MAC PDU."
+  },
+  {
+   "ref": "R2-2607465 O5",
+   "tdoc": "R2-2607465",
+   "kind": "observation",
+   "text": "With MAC CEs and MAC SDUs grouped separately as in the legacy MAC PDU structure, separate subheader formats and LCID spaces can be considered for control and data. This could provide a larger LCID space for MAC CEs while allowing the MAC SDU subheader to use a smaller LCID field and use the remaining subheader bits for other data-specific information."
+  },
+  {
+   "ref": "R2-2607465 P7",
+   "tdoc": "R2-2607465",
+   "kind": "proposal",
+   "text": "Define separate MAC subheader formats for MAC CEs and MAC SDUs, allowing the respective LCID spaces and subheader fields to be optimized independently."
+  },
+  {
+   "ref": "R2-2607520 P1",
+   "tdoc": "R2-2607520",
+   "kind": "proposal",
+   "text": "As in NR, downlink MAC control information is placed at the start of the MAC PDU to enable early processing."
+  },
+  {
+   "ref": "R2-2607520 P2",
+   "tdoc": "R2-2607520",
+   "kind": "proposal",
+   "text": "As in NR, uplink MAC control information is placed at the end of the MAC PDU to provide sufficient time to generate the information."
+  },
+  {
+   "ref": "R2-2607520 P3",
+   "tdoc": "R2-2607520",
+   "kind": "proposal",
+   "text": "As in NR, the MAC PDU is designed with MAC subheaders that are of a fixed format and fixed size."
+  },
+  {
+   "ref": "R2-2607520 P4",
+   "tdoc": "R2-2607520",
+   "kind": "proposal",
+   "text": "If MAC control information security is needed, these information elements would be collocated in the MAC PDU and jointly secured."
+  },
+  {
+   "ref": "R2-2607724 O1",
+   "tdoc": "R2-2607724",
+   "kind": "observation",
+   "text": "6G radio Transport Blocks (TBs) may have hundreds of Code Blocks (CBs)."
+  },
+  {
+   "ref": "R2-2607724 O2",
+   "tdoc": "R2-2607724",
+   "kind": "observation",
+   "text": "When a TB contains hundreds of CBs, the error rate for each CB needs to be extremely low. (e.g. 0.0002 CB error rate for 500 CBs in a TB)."
+  },
+  {
+   "ref": "R2-2607724 O3",
+   "tdoc": "R2-2607724",
+   "kind": "observation",
+   "text": "When a TB contains hundreds of CBs, most TB decoding failures will be limited to a few CBs not decoded correctly."
+  },
+  {
+   "ref": "R2-2607724 O4",
+   "tdoc": "R2-2607724",
+   "kind": "observation",
+   "text": "The CBG mechanism has a high overhead and cannot scale to a large number of groups, because the overhead in UCI and DCI depends on the number of groups."
+  },
+  {
+   "ref": "R2-2607724 O5",
+   "tdoc": "R2-2607724",
+   "kind": "observation",
+   "text": "The high UCI/DCI overhead of CBG is fixed and is there even when there are no errors or a single CB error, i.e. the most common cases by far."
+  },
+  {
+   "ref": "R2-2607724 O6",
+   "tdoc": "R2-2607724",
+   "kind": "observation",
+   "text": "By separating HARQ feedback in two stages, a L1 (ACK/NACK) feedback and a L2 HARQ report, the HARQ protocol can be optimized for the common cases and the selective HARQ retransmission (on a CB-level) can be implemented."
+  },
+  {
+   "ref": "R2-2607724 P1",
+   "tdoc": "R2-2607724",
+   "kind": "proposal",
+   "text": "Study alternatives to the CBG mechanism."
+  },
+  {
+   "ref": "R2-2607724 P2",
+   "tdoc": "R2-2607724",
+   "kind": "proposal",
+   "text": "RAN2 to study two-stage selective HARQ protocol, with L1 ACK/NACK feedback and a L2 HARQ report"
+  },
+  {
+   "ref": "R2-2607724 P3",
+   "tdoc": "R2-2607724",
+   "kind": "proposal",
+   "text": "RAN2 to study potential designs for a L2 HARQ report listing individual CB failures."
+  }
+ ],
+ "links": [
+  {
+   "ref": "R2-2606629 O1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606629 O1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606629 P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606629 P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606629 P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606629 O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606629 P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606629 O4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606629 P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606629 O6",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606629 P7",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606687 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606687 P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2606687 P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606687 P3",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606687 P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606687 P5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606687 P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606728 P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606728 O1-2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606728 P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606728 P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606728 P2",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2606728 O2-1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606728 O2-2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606728 P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606728 O3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606728 P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2606728 P4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2606728 P4",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2606728 P4",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2606797 O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606797 P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606797 O2a",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606797 O2b",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606797 O2c",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2606797 P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606797 P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606797 O4a",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606797 O4b",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606797 P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606797 O5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606797 P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606797 P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606838 O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2606838 O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2606838 P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606838 P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606838 P2",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606838 O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2606838 O4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2606838 P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606929 P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606929 P2",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606929 P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606947 O1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606947 P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2606947 O2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2606947 P2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607013 O1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607013 P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607013 O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607013 P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607013 O3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607013 P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607013 O4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607013 P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607013 O5",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607013 P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607039 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607039 P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607039 P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607039 P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607039 P3",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607039 P5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607048 P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607048 P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607048 P4",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607134 O1",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607134 P1",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607134 O2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607134 P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607134 P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607134 P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607134 P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607134 O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607134 O4",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607134 O4",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607134 P5",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607134 P6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607134 P7",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607136 O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607136 P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607136 P2",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607136 P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607136 P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607136 O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607136 O3",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607136 P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607136 P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607136 P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607136 P5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607136 P5",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607136 O4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607136 P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607155 O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607155 O1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607155 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607155 P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607155 P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607155 P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607155 P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607240 O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607240 O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607240 O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607240 O4",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607240 O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607240 O6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607240 O7",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607240 O8",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607240 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607240 P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607240 P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607240 P3",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607240 P3",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607240 P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607240 P6",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607240 P6",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607283 O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607283 O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607283 O3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607283 P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607283 P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607283 P3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607304 O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607304 P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607304 P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607304 P1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607304 P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607304 O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607304 P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607392 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607392 P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607392 P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607392 P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607392 P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607392 P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607392 P4",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607392 P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607437 O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607437 O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 O4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 O5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 O6",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607437 O8",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 O9",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607437 O10",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 O11",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607437 O12",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 P3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 P4",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 P5",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607437 P6",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607437 P7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 O1",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607465 P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 P3",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 O2",
+   "issue": "I19",
+   "option": "I19.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 O3",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2607465 P5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 O4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 P6",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 O5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607465 O5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607465 P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607520 P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607520 P2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607520 P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607520 P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607520 P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2607724 O1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607724 O2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607724 O3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607724 O4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607724 O5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607724 O6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607724 P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607724 P2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2607724 P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Hierarchical LCID reduces parsing complexity from O(N) to O(√N)",
+   "quote": "Such a structure reduces the parsing complexity from O(N) to O(√N), by reducing one long sequential lookup to two much shorter ones.",
+   "tdoc": "R2-2606629",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Hierarchical LCID allows adding new MAC CEs with minimal impact on existing design",
+   "quote": "it allows new DL and UL MAC CEs to be added within an existing functionality group with minimal impact on the overall LCID space and existing parsing logic.",
+   "tdoc": "R2-2606629",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mandatory L field enables UE to identify boundaries of all MAC CEs/subPDUs before decoding any",
+   "quote": "if the length field is mandatory for all types of DL MAC CEs, the UE can quickly identify the boundaries of all MAC CEs and subPDUs in a TB before it needs to decode any of them.",
+   "tdoc": "R2-2606629",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Transparent container reduces standardization effort for non-time-critical MAC CEs",
+   "quote": "This makes it easy for MAC CEs to support different types of messages (e.g. RRC IEs, PHY-layer control messages), with much less standardization efforts.",
+   "tdoc": "R2-2606629",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE has better and sooner knowledge of suboptimal CG parameters than network",
+   "quote": "the UE can have its local knowledge better and sooner, sometimes it may even be able to predict it before it actually happens",
+   "tdoc": "R2-2606629",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Signaling overhead for UE-initiated adaptation request is minimal",
+   "quote": "Since CG is readily available for UL transmission, the UE can use the next available CG occasion to send its request.",
+   "tdoc": "R2-2606629",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL skipping saves UE power by avoiding padding PDU generation and processing",
+   "quote": "It is a useful feature for UEs, because it saves UE power by not transmitting padding PDUs.",
+   "tdoc": "R2-2606629",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL skipping reduces uplink interference across cells",
+   "quote": "It is beneficial for network too, because it helps reduce uplink interference across cells by less UL transmissions.",
+   "tdoc": "R2-2606629",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-16 design fixed UCI dropping issue during skipped PUSCH",
+   "quote": "The Rel-16 design fixed this problem by mandating PUSCH transmission if there is a pending UCI overlapping with the PUSCH.",
+   "tdoc": "R2-2606629",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-sync events cause service interruption and radio link failure",
+   "quote": "Any mismatch between network and UE in their operating BWP/SSSG can impact their performance, cause service interruption and often results in radio link failure.",
+   "tdoc": "R2-2606629",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Inactivity timers are almost never configured by infra vendors in practice",
+   "quote": "these timers are optional parameters in RRC configurations and almost never configured by any infra vendors.",
+   "tdoc": "R2-2606629",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "CG type design depends on RAN1 L1 procedures, so RAN2 discussion should wait for RAN1 consensus.",
+   "quote": "detailed discussions in RAN2 on whether there still exist types of CG should be postponed until the prerequisite RAN1 consensus is reached",
+   "tdoc": "R2-2606640",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "RAN1 has already agreed to address CG types in October meeting, providing a natural timeline for resolution.",
+   "quote": "RAN1 FL plans to address CG type issue in the October meeting, which is triggered by RAN2 LS about CG functionalities.",
+   "tdoc": "R2-2606640",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adapting periodicity dynamically optimizes resource utilization in response to service state changes.",
+   "quote": "Dynamically adapting traffic-dependent parameters according to service state change optimizes resource utilization.",
+   "tdoc": "R2-2606640",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "XR and cloud gaming services have multiple rendering refresh rates that require flexible periodicity switching.",
+   "quote": "the pose/motion tracking data in XR service or the controller or touch input data in cloud gaming has several certain rendering refresh rates (e.g., 30/60/90/120 FPS) to switch in between",
+   "tdoc": "R2-2606640",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "In NR, changing periodicity via RRC reconfiguration incurs relatively long latency.",
+   "quote": "In NR, the change of periodicity can only be realized by RRC reconfiguration, which requires a relatively long latency.",
+   "tdoc": "R2-2606640",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Adapting HARQ-related parameters risks UE-NW misalignment if handling rules are not properly specified.",
+   "quote": "the adaption of parameters that has impact on HARQ operation requires a careful investigation, due to a potential risk of UE and NW misalignment",
+   "tdoc": "R2-2606640",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reducing HARQ processes when traffic becomes sparse improves resource efficiency.",
+   "quote": "when the CG is configured for UL traffic that initially arrives in a burst manner shifting into a sparse arrival, i.e., the periodicity rises, the number of HARQ process allowed in such CG configuration can be reduced accordingly",
+   "tdoc": "R2-2606640",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining strict synchronization between UE and NW on HARQ process ID recalculation timing is practically challenging.",
+   "quote": "it is practically challenging to maintain a strict synchronization between UE and NW on the timing of the re-calculation on HARQ process ID is valid",
+   "tdoc": "R2-2606640",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Reusing NR Type 2 framework with multiple configurations for parameter adaptation incurs huge RRC signaling overhead.",
+   "quote": "this way seems to incur huge RRC signaling overhead",
+   "tdoc": "R2-2606640",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Candidate values configured via RRC within a single CG configuration and switched via DCI avoids overhead of multiple configurations.",
+   "quote": "for CG parameters that are infrequently changed but of some typical candidate values, they can be configured via RRC within a single CG configuration, and can be activated and thereafter switched via DCI",
+   "tdoc": "R2-2606640",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE is most aware of its own UL traffic characteristics, making UE-initiated adaptation preferable.",
+   "quote": "from UE's perspective, it is itself that is most aware of the UL traffic, leading that UE's suggestion on parameter adaptation becomes more preferable",
+   "tdoc": "R2-2606640",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified CG meets service latency and changing packet attributes by allowing DCI revision of Type 1-like CG.",
+   "quote": "a unified CG for CG type 1 and CG type 2 can be considered in 6G",
+   "tdoc": "R2-2606687",
+   "companies": [
+    "NEC"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Certain parameters such as CS-RNTI, periodicity, and nrofHARQ-Process cannot practically be changed via DCI.",
+   "quote": "the network can not change all configuration from RRC, e.g., at least CS-RNTI cannot changed by DCI",
+   "tdoc": "R2-2606687",
+   "companies": [
+    "NEC"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Changing periodicity and HARQ process count dynamically is unnecessary because the main driver is jitter and variable packet size.",
+   "quote": "So we cannot see the necessary to change CG periodicity, nrofHARQ-Process.",
+   "tdoc": "R2-2606687",
+   "companies": [
+    "NEC"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two-level identification avoids LCID exhaustion by grouping MAC CEs under a single LCID with sub-identifiers.",
+   "quote": "LCID (for MAC CE group) + MAC CE ID (within the MAC CE group)",
+   "tdoc": "R2-2606687",
+   "companies": [
+    "NEC"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configurable LCIDs allow optional-feature MAC CEs to reuse LCID space when features are not supported.",
+   "quote": "to utilize the LCID reasonably and effectively, if an UE A is going support one feature and so support a set of associated MAC CEs, these MAC CEs could be enabled and together configured with their dedicated LCIDs",
+   "tdoc": "R2-2606687",
+   "companies": [
+    "NEC"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When a UE does not support a feature, its reserved LCIDs can be used for other purposes.",
+   "quote": "if an UE B does not support the feature, then the same LCIDs can be reserved for other use",
+   "tdoc": "R2-2606687",
+   "companies": [
+    "NEC"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Direct LCID extension has already been necessitated by underestimation of MAC CE types in later releases.",
+   "quote": "Underestimation on the amount of MAC CEs introduced in later releases, which in turn caused the LCID extension",
+   "tdoc": "R2-2606687",
+   "companies": [
+    "NEC"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Variable-sized MAC CE formats are more extendable at later releases compared to fixed-size formats.",
+   "quote": "Variable sized MAC CE format could be extendable at later release, fix sized MAC CE is introduced Only if deemed necessary.",
+   "tdoc": "R2-2606687",
+   "companies": [
+    "NEC"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG Type 1 serves URLLC delay-critical and mMTC scenarios requiring immediate activation after configuration",
+   "quote": "The main application scenario for CG type1 in the legacy is URLLC with delay-critical services and mMTC.",
+   "tdoc": "R2-2606728",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG Type 1 resolves the missing DCI problem at CG activation/deactivation via reliable RRC mechanism",
+   "quote": "The legacy CG type1 mechanism also resolve the missing DCI issue at CG activation/deactivation.",
+   "tdoc": "R2-2606728",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "For mMTC, frequent scheduling requests from Type 2 approach could cause channel congestion with large number of UEs",
+   "quote": "for eMTC, the frequent scheduling request could cause channel congestion with large amount of UEs",
+   "tdoc": "R2-2606728",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN1 has already started studying CG parameter adaptation so further discussion should be left to RAN1",
+   "quote": "Since RAN1 has already started the CG parameters adaptation and most of CG parameters are L1 parameters, we think discussion on the further enhancements could be left to RAN1.",
+   "tdoc": "R2-2606728",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Without L field, UE must maintain LCID-to-length mapping and continuously update it for new MAC CEs across releases, which is especially difficult in hardware",
+   "quote": "the UE would need to continuously update the maintained mapping relationship to add newly defined MAC CEs after each release of the spec, regardless of whether UE supports these newly defined fixed-sized MAC CEs. This is difficult to achieve, especially if the mapping relationship is maintained through hardware.",
+   "tdoc": "R2-2606728",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Overhead saved by omitting L field is negligible compared to complexity cost",
+   "quote": "Not including the L field in the MAC subheader for the fixed-sized MAC CE saves only a small bit of overhead but significantly increases the processing and implementation complexity.",
+   "tdoc": "R2-2606728",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Incremental patch-based fixes like eLCID and LX fields increased overhead and complexity without solving root scalability problem",
+   "quote": "the 5G protocol was not designed with future scalability and forward-compatibility in mind from the first release, and thus could only address future expansions through some patch-based solutions, resulting in complex formats in the spec.",
+   "tdoc": "R2-2606728",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Scheduling-related parameters have no impact on other users and fall within MAC's primary function.",
+   "quote": "scheduling is one of the primary functions of the MAC entity and these parameters have no impact on other users.",
+   "tdoc": "R2-2606797",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Power control, waveform, DMRS and HARQ parameters must not be L2-modifiable because they cause excessive interference to other users.",
+   "quote": "they would directly increase the UL interference to other UEs in the cell and to neighboring cells and break the power control convergence point and the existing assumptions of inter-cell interference coordination",
+   "tdoc": "R2-2606797",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Periodicity adaptation via L2 avoids slow RRC reconfiguration delay.",
+   "quote": "the transmission periodicity can skip RRC modification, as the periodicity is a pure scheduling parameter that only changes the repetition rate of the resources already allocated to the UE.",
+   "tdoc": "R2-2606797",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-initiated release removes resource reservation when traffic has ended, improving resource utilization.",
+   "quote": "A release that can be started from the UE would remove the reservation of the resources once the UE no longer has data for the CG.",
+   "tdoc": "R2-2606797",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Hard-coded MAC CE design makes extension difficult and leads to LCID exhaustion.",
+   "quote": "adding a field to an existing MAC CE typically requires a new MAC CE and an additional LCID. Together with the MAC CEs introduced for new features, this has led to LCID exhaustion and the introduction of the eLCID.",
+   "tdoc": "R2-2606797",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Extensible MAC CE format avoids LCID exhaustion and enhances forward compatibility.",
+   "quote": "in order to avoid LCID exhaustion, enhance forward compatibility and reduce UE processing complexity.",
+   "tdoc": "R2-2606797",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed-size subheaders enable uniform non-branching parsing and reduce UE processing complexity.",
+   "quote": "so that the UE can parse the MAC PDU with a uniform, non-branching step, pre-process MAC CEs and MAC SDUs in an order suited to its processing needs, and thereby reduce UE processing complexity.",
+   "tdoc": "R2-2606797",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sequential interleaved parsing prevents parallel or optimized-order processing of MAC CEs and SDUs.",
+   "quote": "each parsing step depends on the previous one, which prevents the UE from pre-processing MAC CEs and MAC SDUs in an order optimised for its processing needs.",
+   "tdoc": "R2-2606797",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "DCI override of RRC-configured CG parameters creates CU-DU inconsistency and ambiguity for delta reconfiguration",
+   "quote": "If the DU subsequently modifies these parameters through DCI without informing the CU, the RRC configuration maintained by the CU may become inconsistent with the operational parameters used by the DU and the UE.",
+   "tdoc": "R2-2606838",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Additional CU-DU interaction required to keep reference configuration synchronized when DCI overrides RRC",
+   "quote": "this approach would require additional CU-DU interaction to keep the reference configuration synchronized",
+   "tdoc": "R2-2606838",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple preconfigured parameter sets avoid RRC-inconsistency issues while enabling dynamic adaptation",
+   "quote": "multiple CG transmission parameter sets may be preconfigured by the gNB, with an appropriate set dynamically selected by either the UE or the gNB",
+   "tdoc": "R2-2606838",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can leverage AI/ML to predict conditions and select optimal parameter set proactively",
+   "quote": "the UE may leverage AI/ML-based methods to predict transmission conditions and select a suitable parameter set in advance",
+   "tdoc": "R2-2606838",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Suspension allows efficient dynamic resource assignment without needing reactivation DCI afterwards",
+   "quote": "This would allow the network to assign the resources by dynamic scheduling during this time and wouldn't require an additional DCI to re-start/re-activate the SPS/CG after that time.",
+   "tdoc": "R2-2606838",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Suspension improves scheduling efficiency for highly varying 6G traffic types",
+   "quote": "a SPS/CG PDSCH/PUSCH pausing/skipping mechanism is considered useful to improve the resource scheduling efficiency in particular for the envisioned highly varying traffic types supported for 6G",
+   "tdoc": "R2-2606838",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Resetting HARQ on CG activation discards pending data requiring costly RLC recovery",
+   "quote": "the affected data may need to be recovered through RLC retransmission, potentially increasing the transmission delay",
+   "tdoc": "R2-2606838",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining HARQ avoids unnecessary reset when previous transmissions are still pending",
+   "quote": "Stopping all running configuredGrantTimers upon reception of a CG activation command will reset associated HARQ processes and initialize them for new initial HARQ transmissions, even when previous CG HARQ transmissions have not yet been successfully completed.",
+   "tdoc": "R2-2606838",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-18 XR introduced multiple CG PUSCH transmission occasions to address high data rate requirements of XR service.",
+   "quote": "Rel-18 XR has introduced the configuration of multiple CG PUSCH transmission occasions within a single CG period to address the high data rate requirements of the XR service.",
+   "tdoc": "R2-2606929",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The existing UTO-UCI mechanism increases signalling overhead and complicates UE behaviours because UTO-UCI bits must be transmitted in each occasion even when usage state is unchanged.",
+   "quote": "once the UTO-UCI mechanism is enabled, the UTO-UCI bits must be transmitted in each CG PUSCH occasion, even if the usage state of those CG occasions remains unchanged. This approach increases the signalling overhead and complicates the UE behaviours.",
+   "tdoc": "R2-2606929",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "More efficient reporting mechanisms for unused CG occasions could be explored, such as L1 signalling before the corresponding transmission.",
+   "quote": "For 6GR, more efficient reporting mechanisms could be explored. For example, the UE could report the unused CG occasions via, e.g., L1 signalling, before executing the corresponding CG PUSCH transmission.",
+   "tdoc": "R2-2606929",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN1 is also engaged in dynamic adjustment discussions so RAN2 should wait for progress before deciding on parameter adaptation scope.",
+   "quote": "Since RAN1 is also engaged in these discussions, it is recommended that RAN2 waits for more progress in other WGs (e.g., RAN1).",
+   "tdoc": "R2-2606929",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "If DCI modifies CG RRC parameters, the target gNB may not be aware of the latest CG configuration due to lack of CU-DU interaction reflecting DCI updates, creating handover issues.",
+   "quote": "the target aNB may not be aware of the latest CG configuration due to the lack of CU-DU interaction reflecting the DCI updates for CG RRC configuration parameters.",
+   "tdoc": "R2-2606929",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parallel processing of MAC CEs and MAC SDUs allows the UE to process each subPDU independently after reading all subheaders, enabling faster handling.",
+   "quote": "To allow the parallel processing for the MAC CEs and MAC SDUs in a downlink MAC PDU, the MAC should be able to locate each MAC subPDU while the MAC subheader. Then after reading the MAC subheaders, the UE is able to processing each MAC CE and each MAC SDU independently.",
+   "tdoc": "R2-2606929",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing of MAC subheaders at UL allows the UE to create L2 headers before an uplink grant arrives, reducing latency upon grant reception.",
+   "quote": "when an IP packet arrives at the L2, the UE should be able to create the corresponding L2 headers (including PDCP/RLC header and MAC subheader). As such when an uplink grant arrives, the UE can concatenate each MAC subPDUs in a MAC PDU, without extra processing of creating the MAC subheader.",
+   "tdoc": "R2-2606929",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Grouping secured MAC CEs together ensures continuous bit stream for encryption/integrity protection and minimizes impact on UE buffer.",
+   "quote": "To minimize the impact on the UE buffer, we think that MAC CEs requiring integrity protection and/or cyphering should be grouped together.",
+   "tdoc": "R2-2606929",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uniform HARQ retransmission handling cannot match the actual number of retransmissions needed for current TB contents whose requirements change over time.",
+   "quote": "uniform or predetermined HARQ retransmission handling may not match the number of retransmissions actually needed for the current TB contents.",
+   "tdoc": "R2-2606947",
+   "companies": [
+    "TCL"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single TB can contain data with different remaining delay budgets and reliability requirements, making uniform HARQ processing suboptimal.",
+   "quote": "a PDU may contain data with different remaining delay budgets and reliability requirements",
+   "tdoc": "R2-2606947",
+   "companies": [
+    "TCL"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Stopping retransmissions because some data is obsolete may reduce protection for remaining data that still needs reliable delivery.",
+   "quote": "Stopping retransmissions solely because some data has become obsolete may reduce protection for the remaining data; continuing retransmissions only for the remaining data may still consume resources on obsolete data.",
+   "tdoc": "R2-2606947",
+   "companies": [
+    "TCL"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Service differentiation via dynamic grants alone does not establish sufficient coverage of per-TB HARQ requirements, especially when prioritisation allows mixed-requirement multiplexing.",
+   "quote": "The RAN2#135 study on service differentiation and LCP does not, by itself, establish that the former is sufficient to represent the latter.",
+   "tdoc": "R2-2606947",
+   "companies": [
+    "TCL"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The base station generally lacks knowledge of current data requirements inside the UE MAC PDU, limiting its ability to control HARQ appropriately.",
+   "quote": "The base station knows the HARQ process state and reception results, but generally does not know the current requirements of the different data carried in the UE MAC PDU.",
+   "tdoc": "R2-2606947",
+   "companies": [
+    "TCL"
+   ]
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When FARQ is not enabled and no retransmission remains, last HARQ feedback cannot change transmitting-side behaviour and only adds overhead.",
+   "quote": "the last HARQ feedback may not change the behaviour of the transmitting side if the corresponding buffer handling is already determined, and may only add signalling and processing overhead.",
+   "tdoc": "R2-2606947",
+   "companies": [
+    "TCL"
+   ]
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sending unnecessary final feedback consumes downlink control resources and UE processing power without benefit.",
+   "quote": "sending feedback again only adds downlink control resource consumption and UE processing overhead.",
+   "tdoc": "R2-2606947",
+   "companies": [
+    "TCL"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL skipping reduces interference and power consumption by avoiding unnecessary transmissions when buffer is empty.",
+   "quote": "NR uplink CG skipping mechanism has proven its effectiveness in reducing power consumption and interference.",
+   "tdoc": "R2-2607013",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Minimizes both inter-cell and intra-cell interference when no data is available for UL transmission.",
+   "quote": "UL skipping minimizes both inter-cell and intra-cell interference when there is no available data for uplink transmission.",
+   "tdoc": "R2-2607013",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Ensures periodic resources are utilized only when actual payload is present, avoiding wasted padding BSRs or empty PDUs.",
+   "quote": "it is essential to avoid sending unnecessary padding BSRs or empty PDU when a CG resource occurs but the buffer is empty.",
+   "tdoc": "R2-2607013",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Lower-layer signaling override enables effective adaptation to fast link and traffic variations that RRC cannot handle due to latency.",
+   "quote": "To achieve adaptation to fast link and traffic variations, dynamic parameter updates signaled by lower layers need to take precedence over the semi-static RRC configuration.",
+   "tdoc": "R2-2607013",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Override can be easily realized without disrupting the fundamental RRC configuration framework.",
+   "quote": "It can be easily realized without disrupting the fundamental RRC configuration framework.",
+   "tdoc": "R2-2607013",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Interleaved subheader-data format supports on-the-fly MAC PDU assembly, avoiding pre-calculation or buffering of entire TB before transmission.",
+   "quote": "Including separate metadata at the start of a TB prevents on-the-fly MAC PDU generation and imposes a real-time processing burden on the transmitter.",
+   "tdoc": "R2-2607013",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Legacy interleaved format is hardware-friendly and should be kept as a processing friendly principle in 6G.",
+   "quote": "This processing friendly principle should be kept in 6G.",
+   "tdoc": "R2-2607013",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's static LCID allocation with shared space between data logical channels and MAC CEs led to early exhaustion despite expanding to 6 bits.",
+   "quote": "the ID space became fully exhausted at an early stage due to the static LCID allocation and sharing the space with data logical channels, necessitating complex eLCID extensions.",
+   "tdoc": "R2-2607013",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "eLCID mechanisms introduced complicated MAC parsing and increased signaling overhead as a pain point of NR.",
+   "quote": "This forced 3GPP to introduce extended LCID (eLCID) mechanisms, which introduced complicated MAC parsing and increased signaling overhead.",
+   "tdoc": "R2-2607013",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A single unified CG type is sufficient, avoiding the complexity of maintaining two separate types.",
+   "quote": "In our view, one unified UL CG type is sufficient.",
+   "tdoc": "R2-2607039",
+   "companies": [
+    "CATT",
+    "Ericsson",
+    "LGE",
+    "Nokia",
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Optional features under a unified type allow flexible NW configuration for diverse service requirements.",
+   "quote": "All features, e.g. CG resource configuration via RRC signaling and DCI for activation/deactivation, may be made optional.",
+   "tdoc": "R2-2607039",
+   "companies": [
+    "CATT",
+    "Ericsson",
+    "LGE",
+    "Nokia",
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "No strong motivation for UE-triggered CG activation/deactivation because the network can already obtain the needed information through other means.",
+   "quote": "there is no strong motivation to introduce UE-triggered CG activation/deactivation since the NW can also acquire such information via service awareness and/or BSR reporting",
+   "tdoc": "R2-2607039",
+   "companies": [
+    "CATT",
+    "Ericsson",
+    "LGE",
+    "Nokia",
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "It is premature to decide which parameters are dynamically adjustable before WI-phase specification details are available.",
+   "quote": "Since the detailed RRC parameters will be specified in WI phase, it is too early to discuss which parameters can be adjusted dynamically now.",
+   "tdoc": "R2-2607039",
+   "companies": [
+    "CATT",
+    "Ericsson",
+    "LGE",
+    "Nokia",
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The question of whether DCI can override RRC-configured parameters should be deferred pending RAN1 progress on parameter classification.",
+   "quote": "the detailed DCI format and whether the parameters in DCI can override the RRC-configured parameter can be left for further study together with RAN1",
+   "tdoc": "R2-2607039",
+   "companies": [
+    "CATT",
+    "Ericsson",
+    "LGE",
+    "Nokia",
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For delay-critical services, immediate activation upon configuration is supported within the unified framework.",
+   "quote": "for delay-critical service, the NW may configure UL CG resources via RRC signaling and the UL CG resources can be activated upon configuration",
+   "tdoc": "R2-2607039",
+   "companies": [
+    "CATT",
+    "Ericsson",
+    "LGE",
+    "Nokia",
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The two CG types have distinct activation modes that serve different use cases; an initial activation state indication in RRC allows the network to choose per configuration.",
+   "quote": "allowing the network to make initial activation decisions per CG configuration",
+   "tdoc": "R2-2607048",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit DCI indication replaces implicit validation mechanism, simplifying UE processing and allowing lower-layer override of RRC-configured CGs.",
+   "quote": "This would replace the implicit validation mechanism in NR and simplify UE processing.",
+   "tdoc": "R2-2607048",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static LCID allocation causes overhead with eLCIDs and wastes space for unused features",
+   "quote": "The static allocation of LCID for all MAC CEs result in additional overhead (e.g. when using eLCID space) and/or wastage of LCID space (for unused/unsupported features)",
+   "tdoc": "R2-2607134",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dedicated LCIDs for essential MAC CEs minimize overhead and processing latency",
+   "quote": "reserving fixed (and small) LCID value makes sense especially to avoid overhead/processing latency",
+   "tdoc": "R2-2607134",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Variable-length container with command IDs provides a simple extensible framework avoiding permanent LCID reservation",
+   "quote": "this will provide a simple extensible framework for MAC CE signalling whilst avoiding permanent reservation of LCIDs for unsupported features",
+   "tdoc": "R2-2607134",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "ASN.1-defined MAC commands are extensible and future-proof",
+   "quote": "in order to make this extensible and futureproof, the content of each MAC command can be defined using ASN.1 and the ASN.1 for these can be kept and maintained within the MAC spec",
+   "tdoc": "R2-2607134",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "CG details depend largely on RAN1 progress so discussion should wait",
+   "quote": "the progress on CG configuration details depend largely on RAN1 progress",
+   "tdoc": "R2-2607134",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework should retain functionality of both CG types",
+   "quote": "RAN2 should aim to design a unified framework for CG type 1 and type 2 whilst retaining the overall functionality provided by both types of CG",
+   "tdoc": "R2-2607134",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-carrier HARQ significantly improves link performance via frequency diversity",
+   "quote": "Supporting cross carrier retransmissions using HARQ will significantly improve the link performance as the HARQ retransmissions benefit from the frequency diversity",
+   "tdoc": "R2-2607134",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 1 CG suits periodic fixed-size URLLC services while Type 2 CG offers flexibility for voice and similar services, justifying both types.",
+   "quote": "For 6GR, Type 1 CG can be used for periodical services with fixed packet size and periodicity, such as URLLC service, like in NR. Type 2 CG with more flexibility in resource allocation can be used for voice service or other similar services.",
+   "tdoc": "R2-2607136",
+   "companies": [
+    "Philips"
+   ]
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-PUSCH CG accommodates dynamic traffic patterns (AI, XR) with variable packet arrival time and size, reducing latency.",
+   "quote": "Multi-PUSCH CG can provide additional flexibility to accommodate packet arrival jitter, allowing data packets that arrive earlier or later than expected to still be transmitted within the configured grant period, thereby reducing latency and improving transmission efficiency.",
+   "tdoc": "R2-2607136",
+   "companies": [
+    "Philips"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamically adjusting RRC-configured parameters like periodicity allows CG resources to adapt to bursty uplink traffic.",
+   "quote": "the RRC configured CG parameters, such as periodicity and the number of CG PUSCH transmission occasions in a CG period (nrofSlotsInCG-Period), could also be dynamically adjusted so that the allocated CG resources can adapt to UE's uplink traffic burstiness.",
+   "tdoc": "R2-2607136",
+   "companies": [
+    "Philips"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "If HARQ-affecting parameters are absent from the adaptation DCI, the network can preserve ongoing HARQ retransmissions rather than flushing buffers.",
+   "quote": "If the network wants to continue the HARQ retransmissions, the parameters impacting the HARQ process IDs of the CG can be absent in the DCI of CG adaptation, and the UE can keep the data in the HARQ processes for the CG after receiving the DCI",
+   "tdoc": "R2-2607136",
+   "companies": [
+    "Philips"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "An L field in every MAC subheader enables direct boundary determination without LCID-based length derivation, simplifying parsing and improving efficiency.",
+   "quote": "Having an L field in the MAC subheader for all MAC CEs would simplify MAC PDU parsing and improve processing efficiency at the receiver.",
+   "tdoc": "R2-2607136",
+   "companies": [
+    "Philips"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Current approach of determining MAC CE length via LCID mapping adds processing steps, increasing parsing latency and reducing decoding efficiency.",
+   "quote": "This additional processing step must be followed for all MAC CEs and leads to increased MAC PDU parsing latency and reduced decoding efficiency.",
+   "tdoc": "R2-2607136",
+   "companies": [
+    "Philips"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Successive LCID enhancements (eLCID, LX) across releases have increased subheader complexity and signaling overhead.",
+   "quote": "These mechanisms have increased MAC subheader complexity and signaling overhead.",
+   "tdoc": "R2-2607136",
+   "companies": [
+    "Philips"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Certain MAC CEs carrying critical information (measurement reports, BSR) need higher reliability than currently provided.",
+   "quote": "Specific MAC CEs in 6GR may require higher reliability.",
+   "tdoc": "R2-2607136",
+   "companies": [
+    "Philips"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified CG avoids the trade-off between low-latency initial transmission and dynamic adjustability inherent in having two separate types.",
+   "quote": "Configured grant Type 1 provides low latency for initial transmission but dynamic adjustment (e.g. due to change in channel conditions or traffic) of allocated resources is not possible.",
+   "tdoc": "R2-2607155",
+   "companies": [
+    "Samsung"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple CG configurations with DCI-based activation can handle periodicity adaptation, removing the need for separate CG types.",
+   "quote": "For dynamic adjustment of periodicity to support different traffic types, its sufficient to have multiple CG configurations and DCI can dynamically activate/deactivate CG configuration.",
+   "tdoc": "R2-2607155",
+   "companies": [
+    "Samsung"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including a length field for fixed-size MAC CEs creates unnecessary overhead that is especially critical during random access.",
+   "quote": "always including length field for fixed length MAC CEs is unnecessary overhead which is critical when transmitting such MAC CEs in Msg3/MsgA during random access procedure.",
+   "tdoc": "R2-2607155",
+   "companies": [
+    "Samsung"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The original 6-bit LCID space exhaustion forced NR to adopt 8 different MAC subheader types, complicating processing.",
+   "quote": "the originally designed LCID space (6 bits) was not large enough to accommodate the number of MAC CEs introduced over various releases.",
+   "tdoc": "R2-2607155",
+   "companies": [
+    "Samsung"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Minimizing the number of MAC subheader types eases processing in 6G.",
+   "quote": "the number of MAC subheader for MAC CE should be minimized for easy processing.",
+   "tdoc": "R2-2607155",
+   "companies": [
+    "Samsung"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating the MAC CE ID space from the LCH ID space allows independent optimization.",
+   "quote": "ID space to identify different type of MAC CEs can be different from ID space used for LCH for RBs.",
+   "tdoc": "R2-2607155",
+   "companies": [
+    "Samsung"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Version numbers within the MAC CE identifier support forward compatibility for enhanced versions of the same MAC CE.",
+   "quote": "Version # can be introduced to support enhanced versions of same MAC CE introduced in later releases.",
+   "tdoc": "R2-2607155",
+   "companies": [
+    "Samsung"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing DL MAC CEs before MAC SDUs enables faster processing of control information.",
+   "quote": "This enables faster processing of MAC control and should be supported in 6G.",
+   "tdoc": "R2-2607155",
+   "companies": [
+    "Samsung"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parallel processing of UL MAC CEs and MAC SDUs reduces UE processing latency.",
+   "quote": "This enables parallel processing of UL MAC CEs and MAC SDUs and reduces UE processing latency.",
+   "tdoc": "R2-2607155",
+   "companies": [
+    "Samsung"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework allows any CG to be adapted by L1/L2 regardless of initial state, removing the 5G limitation where immediately-activated CGs cannot be deactivated or adapted.",
+   "quote": "Regardless of the initial state, any CG configuration can then be activated/deactivated, suspended and adapted by L1/L2 signaling.",
+   "tdoc": "R2-2607240",
+   "companies": [
+    "Ofinno"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Different traffic types are handled by configuration rather than separate CG types, simplifying the framework.",
+   "quote": "Different traffic types are handled by the configuration rather than by different CG types",
+   "tdoc": "R2-2607240",
+   "companies": [
+    "Ofinno"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-controlled activation introduces SR/BSR round-trip latency that defeats the purpose of CG for bursty traffic.",
+   "quote": "With network-controlled activation, the first transmission on a deactivated CG is delayed by at least one SR/BSR round trip plus the activation command, which is the latency the CG is meant to remove for bursty and event-driven traffic.",
+   "tdoc": "R2-2607240",
+   "companies": [
+    "Ofinno"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The UE has earlier knowledge of traffic patterns than the network, which should be exploited for faster CG activation.",
+   "quote": "The UE sees the arrival of the data, the start and the end of a burst, and the pattern of the application traffic (e.g., periodicity, packet size and jitter) before anything is transmitted, while the network only learns about the traffic indirectly through SR and BSR",
+   "tdoc": "R2-2607240",
+   "companies": [
+    "Ofinno"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-assisted activation avoids the dynamic grant and BSR steps, reducing the time before the CG becomes usable.",
+   "quote": "Compared to the 5G, the dynamic grant and the BSR are not needed before the CG becomes usable, and the network activates directly the CG that fits the traffic.",
+   "tdoc": "R2-2607240",
+   "companies": [
+    "Ofinno"
+   ]
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Temporary suspension preserves HARQ processes and CG timers unlike deactivation/re-activation which resets them.",
+   "quote": "Since the CG remains configured and activated, the HARQ processes and the CG timers are kept during the suspension, and the UE can save the processing associated with the skipped occasions.",
+   "tdoc": "R2-2607240",
+   "companies": [
+    "Ofinno"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "By constraining L1/L2 adaptation to RRC-configured candidate values, there is no conflict with RRC and the RRC entity does not need to track the current state.",
+   "quote": "In this way the applied CG parameters always stay within what RRC has configured, the RRC entity does not need to know which candidate is currently applied, and the parameters that are not in the candidate set cannot be changed at all.",
+   "tdoc": "R2-2607240",
+   "companies": [
+    "Ofinno"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In-place adaptation avoids the HARQ reset and timer stop caused by 5G re-activation-based parameter changes, which was reported as a field problem.",
+   "quote": "in 5G, a Type 2 CG can only be updated by the re-activation DCI, which resets the HARQ processes of the CG and stops configuredGrantTimer, and this was reported as a problem in the field when the CG is changed frequently.",
+   "tdoc": "R2-2607240",
+   "companies": [
+    "Ofinno"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parameters such as periodicity, number of PUSCH occasions and CG timers should be adaptable by L1/L2 within RRC-configured candidates.",
+   "quote": "The second group contains the parameters that are RRC-only in 5G but whose adaptation was proposed at RAN2#135 by several companies, e.g., the start offset, the number of PUSCH occasions or the time pattern of the CG resources, and the CG timers.",
+   "tdoc": "R2-2607240",
+   "companies": [
+    "Ofinno"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining HARQ state avoids unnecessary interruption of ongoing retransmissions when adaptation does not invalidate them.",
+   "quote": "Resetting the associated HARQ state for every CG adjustment may unnecessarily interrupt ongoing HARQ retransmissions, in particular when the adjustment does not affect the validity of the ongoing HARQ process.",
+   "tdoc": "R2-2607283",
+   "companies": [
+    "ETRI"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Always resetting HARQ upon any CG adjustment is wasteful when the adjustment only changes transmission parameters.",
+   "quote": "If similar behaviour is applied whenever CG parameters are dynamically adapted, frequent CG adaptation may unnecessarily interrupt ongoing HARQ retransmissions.",
+   "tdoc": "R2-2607283",
+   "companies": [
+    "ETRI"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment of scheduling-related parameters like periodicity and number of occasions enables better adaptation to traffic variations without RRC reconfiguration.",
+   "quote": "dynamic adjustment of CG parameters can be useful to adapt the configured resources without requiring frequent RRC reconfiguration.",
+   "tdoc": "R2-2607283",
+   "companies": [
+    "ETRI"
+   ]
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combining dynamic adaptation within a CG configuration with multiple pre-configured CG configurations provides complementary mechanisms for different traffic conditions.",
+   "quote": "Dynamic adaptation within a CG configuration and activation/deactivation of multiple CG configurations can be complementary mechanisms for adapting CG operation to different traffic and channel conditions.",
+   "tdoc": "R2-2607283",
+   "companies": [
+    "ETRI"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed CG patterns waste resources when traffic varies, motivating dynamic adaptation of CG parameters.",
+   "quote": "A fixed configured uplink resource occurrence pattern may result in inefficient radio-resource utilization when UE traffic activity varies over time.",
+   "tdoc": "R2-2607304",
+   "companies": [
+    "III"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Adaptation must not negate the signaling-efficiency benefit of CG by adding excessive dynamic scheduling overhead.",
+   "quote": "RAN2 should study mechanisms allowing configured or semi-static uplink resource usage for 6GR to adapt to changes in UE uplink activity while limiting additional dynamic scheduling signaling.",
+   "tdoc": "R2-2607304",
+   "companies": [
+    "III"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Adaptive CG operation introduces complexity in maintaining UE/network state alignment about which resources are currently applicable.",
+   "quote": "Adaptive configured uplink operation may require mechanisms for maintaining UE/network alignment regarding the applicable configured-resource usage state.",
+   "tdoc": "R2-2607304",
+   "companies": [
+    "III"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Uplink decoding failures can cause temporary misalignment between UE and network views of CG resource usage.",
+   "quote": "Uplink decoding failures may cause temporary inconsistency between the UE-side and network-side understanding of configured uplink resource usage.",
+   "tdoc": "R2-2607304",
+   "companies": [
+    "III"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The network cannot reliably know the UE's buffer state, so the UE needs autonomy in adapting CG usage with limited signaling.",
+   "quote": "the network may not always have explicit and reliable knowledge of the UE's instantaneous buffer state or intended use of each configured uplink opportunity",
+   "tdoc": "R2-2607304",
+   "companies": [
+    "III"
+   ]
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unused CG occasions during low-activity periods waste radio resources, supporting dynamic adaptation of periodicity and number of occasions.",
+   "quote": "If the same configured resource occurrence pattern is maintained independently of the UE's actual traffic activity, a number of configured uplink opportunities may remain unused.",
+   "tdoc": "R2-2607304",
+   "companies": [
+    "III"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified CG framework avoids the artificial split into two types and enables full gNB configurability.",
+   "quote": "simply reusing the 5G NR CG types is not an optimal approach. The 6G CG design should support both functionalities within a single framework, allowing full aNB configurability to address the envisioned scenarios and requirements agreed at the previous RAN2 meeting.",
+   "tdoc": "R2-2607392",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Type 1 CG cannot modify resources without RRC reconfiguration, forcing selection of overly robust MCS for long-duration reliability.",
+   "quote": "once the CG resource (i.e. the configured uplink grant including time and frequency domain allocation, transmission format incl. MCS, etc.) is RRC configured, it cannot be modified without RRC reconfiguration. One drawback of this operation is that a more robust MCS is likely selected to achieve the required reliability over a long duration.",
+   "tdoc": "R2-2607392",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Type 2 CG lacks automatic activation upon RRC configuration and cannot be applied to certain scenarios such as CG-SDT or RACH-less HO.",
+   "quote": "(Type 2) Lack of automatic activation upon RRC configuration and relies on the explicit DCI-based activation. Moreover, it cannot be applied to certain scenarios incl. CG-SDT, RACH-less HO or RACH-less LTM cell switch.",
+   "tdoc": "R2-2607392",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parameter adaptation should be decoupled from activation scheme so that any CG can benefit from dynamic parameter updates regardless of how it was activated.",
+   "quote": "There is no reason why the MCS could not be modified when the unified CG framework uses Type 1-based activation.",
+   "tdoc": "R2-2607392",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restricting parameter modification to only DCI-activated CGs creates an unnecessary limitation forcing networks to choose between adaptability and immediate activation.",
+   "quote": "This unnecessary limitation forces the network to choose between using Type 1 CG without parameter adaptation and using Type 2 CG, which requires an additional DCI message for activation.",
+   "tdoc": "R2-2607392",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The NR Type 2 modifiable parameter list is a proven starting point; expanding it adds complexity and requires RAN1 involvement.",
+   "quote": "the NR Type 2 CG modifiable parameter list a good starting point, and modification of any additional parameter requires strong justification. Furthermore, RAN1 involvement becomes necessary if the updated parameters are carried over DCI.",
+   "tdoc": "R2-2607392",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic modification of RRC-configured parameters like periodicity raises concerns at the DU level.",
+   "quote": "there are concerns regarding modification of RRC-configured parameters at the DU. We acknowledge this concern and do not support dynamic modification of certain parameters, such as CG periodicity.",
+   "tdoc": "R2-2607392",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static LCID reservation wastes overhead for UEs not supporting specific features like sidelink or NR-U.",
+   "quote": "many of the LCID or eLCID values reserved for the MAC CEs appear unnecessarily reserved for the UE not supporting or not configured with a certain feature. For instance, LCIDs reserved for the MAC CEs related to sidelink or NR-U are just wasted for the UEs not supporting or not configured with sidelink or NR-U operation.",
+   "tdoc": "R2-2607392",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible (e)LCID configuration allows features relevant to the UE to benefit from low-overhead LCIDs while still reserving essential ones.",
+   "quote": "the network should be able to configure an (e)LCID for the MAC CEs flexibly considering the features configured or supported for the UE, while still reserving some LCIDs for essential type of MAC CEs such as BSR/DSR, and PHR, etc. This way would allow more relevant features – that matters to the UE – to benefit from the low overhead LCID.",
+   "tdoc": "R2-2607392",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Fixed-size subheaders simplify parsing at the receiver and construction at the transmitter.",
+   "quote": "A fixed size would also be beneficial for faster header construction on the transmitter side.",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Variable-size subheaders slow down parsing because the receiver must interpret F and LCID fields to locate the next subPDU.",
+   "quote": "This slows down the parsing procedure.",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The overhead savings from variable subheader sizes are negligible relative to overall MAC PDU payload.",
+   "quote": "the gain achieved by over-optimizing the size of the MAC subheader may vanish and appear neglectable compared to the additional complexity for processing the MAC subheader",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mandatory L field enables direct reading of subPDU length without interpreting other fields.",
+   "quote": "the MAC receiver cannot simply read the \"L\" field of the MAC subheader to determine the length of the MAC subPDU",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RRC provides secure and reliable delivery through HARQ/ARQ, which DCI lacks.",
+   "quote": "RRC configuration is generally suited for long-term settings and provides secure and reliable delivery through HARQ/ARQ mechanisms, whereas DCI-based indication is better suited for short-term control requiring low latency, but without HARQ/ARQ, or security protection.",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CU-DU split means DCI/MAC CE commands can inadvertently misalign with RRC configuration.",
+   "quote": "RRC commands are handled by the CU, whereas DCI/MAC CE commands are handled by the DU; therefore, any misalignment between the two nodes may inadvertently affect the RRC configuration.",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DCI provides fast adaptation with low signalling latency for time-critical parameters.",
+   "quote": "Provides fast adaptation with low signaling latency.",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "DCI introduces additional blind decoding complexity if new formats or sizes are needed.",
+   "quote": "May increase blind decoding complexity if additional DCI formats or sizes are introduced.",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining HARQ state when adaptation does not invalidate ongoing processes improves resource efficiency.",
+   "quote": "There might be situations where the HARQ context can remain intact even at an adaptation (update) since that might improve resource efficiency",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Updates to TBS-related parameters cannot be applied to ongoing retransmission HARQs due to combining constraints.",
+   "quote": "Updates to TBS-related parameters, such as MCS, SLIV related, cannot be applied ongoing (retransmission) HARQs due to combining constraints.",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Skip uplink reduces unnecessary transmissions and improves UE battery efficiency.",
+   "quote": "It can reduce unnecessary transmissions and improve UE battery efficiency",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent skip uplink leads to unused resources and decoding uncertainty at the network.",
+   "quote": "frequent use may also lead to unused configured resources and increased decoding uncertainty at the network receiver.",
+   "tdoc": "R2-2607437",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Limiting dynamic adjustment to MCS, TBS and start time reduces the impact of a missed DCI by allowing blind decoding under either assumption.",
+   "quote": "Limiting dynamic adjustment to MCS, TBS and start time can reduce the impact of a missed adjustment DCI.",
+   "tdoc": "R2-2607465",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic periodicity adaptation causes persistent mismatch if DCI is missed, as UE and NW diverge on future CG occasions.",
+   "quote": "If the UE misses a DCI changing the periodicity, it continues transmitting according to the old periodicity, while the NW expects transmissions according to the new one.",
+   "tdoc": "R2-2607465",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple PUSCH occasions are better handled via dynamic grant enhancements rather than CG adaptation, avoiding CG reconfiguration complexity.",
+   "quote": "extending dynamic grant to efficiently allocate multiple PUSCH occasions provides greater flexibility without increasing CG configuration complexity.",
+   "tdoc": "R2-2607465",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple CGs/CGOs for burst variability suffer from overprovisioning overhead and unclear effectiveness for irregular traffic.",
+   "quote": "Effectiveness of multiple CGs/CG occasions to address data burst variability is not clear for irregular or non-periodic traffic, given the overprovisioning overhead and variable traffic arrival time.",
+   "tdoc": "R2-2607465",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "EDR indicating preferred CG configurations provides earlier indication to the network compared to UTO-UCI, reducing unnecessary provisioning.",
+   "quote": "This can be an alternative to the UTO-UCI mechanism specified in Release 18 XR by providing the network with an earlier indication of the CG resources that are preferred for the upcoming traffic, rather than only indicating CG occasions that will not be used.",
+   "tdoc": "R2-2607465",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Differentiated HARQ processing allows latency-sensitive traffic to avoid unnecessary retransmissions while high-reliability traffic benefits from robust handling.",
+   "quote": "latency-sensitive or low-value traffic may not benefit from additional or faster retransmissions, whereas traffic with higher reliability requirements may benefit from more robust or relaxed HARQ processing.",
+   "tdoc": "R2-2607465",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR HARQ was not designed to handle dynamically changing QoS requirements or heterogeneous simultaneous traffic types.",
+   "quote": "NR HARQ operation was not designed to provide differentiated HARQ processing according to dynamically changing QoS requirements or characteristics of the data associated with a HARQ process or transport block.",
+   "tdoc": "R2-2607465",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I19",
+   "option": "I19.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "One HARQ entity per cell enables cross-carrier retransmissions within multi-carrier cells and keeps soft buffer memory predictable.",
+   "quote": "This also keeps the soft buffer memory requirement at the UE in check, regardless of the cell type in the physical layer, and addresses a pain point for some UE capabilities as the implementation would not need to scale the soft buffer memory dynamically by the number of cells but can rather support a predictable number of HARQ processes configured by the network.",
+   "tdoc": "R2-2607465",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed-size subheaders enable efficient pipeline processing at both transmitter and receiver.",
+   "quote": "MAC (de-)multiplexing shall be designed to support efficient processing of MAC PDU at both transmitter and receiver by using fixed sized subheaders located before their respective data/control units in a MAC PDU.",
+   "tdoc": "R2-2607465",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate LCID spaces allow larger space for MAC CEs while SDU subheader uses smaller LCID field with remaining bits for data-specific information.",
+   "quote": "separate LCID spaces could be provided for control and data. The size of the LCID field could then be optimized independently for the two cases, e.g., by using a larger LCID space for control while using a smaller one for data and the remaining SDU-subheader bits could be used for other information associated with the corresponding MAC SDU.",
+   "tdoc": "R2-2607465",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The shared LCID space constrains MAC CE codepoints as the number and variety of MAC CEs has continuously increased during NR evolution.",
+   "quote": "the basic LCID space available for MAC CEs has become increasingly constrained and the eLCID has been introduced to overcome this restriction.",
+   "tdoc": "R2-2607465",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing DL MAC CEs at the start enables early processing so the UE can act on them within strict deadlines.",
+   "quote": "the placement of this information at the start of the MAC PDU would ensure that the UE has sufficient time to process the information as quickly as possible.",
+   "tdoc": "R2-2607520",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing UL MAC CEs at the end gives the UE sufficient time to generate control information whose contents depend on the uplink grant.",
+   "quote": "placing such information at the end of the MAC PDU allows the UE sufficient time to do so.",
+   "tdoc": "R2-2607520",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Fixed-format and fixed-size subheaders enable hardware-friendly processing of MAC PDUs.",
+   "quote": "to have simple subheaders in the MAC PDU that are of a fixed format and length, to enable hardware processing of MAC PDUs.",
+   "tdoc": "R2-2607520",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The NR interspersed subheader structure keeps header structures simple and valid even for 6G.",
+   "quote": "This design structure was carefully thought through during NR's discussions and remain valid even for the 6G era.",
+   "tdoc": "R2-2607520",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independently securing each small MAC CE significantly increases overhead due to key initialization and integrity protection signatures.",
+   "quote": "if we end up independently securing each MAC CE (i.e. a few bytes of information) the processing and transmission overheads will significantly go up due to key initialisation and the integrity protection signature respectively.",
+   "tdoc": "R2-2607520",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Jointly securing collocated MAC CEs as a single block is a better choice than per-CE security.",
+   "quote": "it would be a better choice to have the MAC control elements jointly secured as a single block in the MAC PDU.",
+   "tdoc": "R2-2607520",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Redundant information in MAC sub-PDU headers wastes wireless resources, especially when most SDUs share the same size",
+   "quote": "Redundant information in the MAC headers of the MAC sub-PDUs lead to wireless resource wastage.",
+   "tdoc": "R2-2607527",
+   "companies": [
+    "CEWiT"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sequential header processing in NR MAC increases latency in MAC PDU processing",
+   "quote": "sequential header processing as in the 5G NR MAC layer will lead to increased latency in the MAC PDU processing",
+   "tdoc": "R2-2607527",
+   "companies": [
+    "CEWiT"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CBG overhead is fixed and always present even in the most common successful transmission cases, wasting bandwidth.",
+   "quote": "The high UCI/DCI overhead of CBG is fixed and is there even when there are no errors or a single CB error, i.e. the most common cases by far.",
+   "tdoc": "R2-2607724",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two-stage HARQ optimizes for common success cases with minimal overhead (1 bit per TB).",
+   "quote": "the most common case (90%) of successful transmission can be finalized quickly with very low overhead (1 bit per TB)",
+   "tdoc": "R2-2607724",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CBG cannot scale to hundreds of CBs because overhead grows with number of groups in both UCI and DCI.",
+   "quote": "The CBG mechanism has a high overhead and cannot scale to a large number of groups, because the overhead in UCI and DCI depends on the number of groups.",
+   "tdoc": "R2-2607724",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Most decoding failures affect only a few CBs, making selective retransmission highly efficient versus full TB retransmission.",
+   "quote": "most TB decoding failures will be limited to a few CBs not decoded correctly",
+   "tdoc": "R2-2607724",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Listing individual failed CB indices is far more efficient than bitmap-based reporting for large TBs.",
+   "quote": "if the original transmission had a maximum of 512 CBs , 9 bits can be used to represent the CB index. Thus, listing 1, 2 or 3 CBs in failure will take 9, 18 or 27 bits respectively with a high probability of only taking 9 bits.",
+   "tdoc": "R2-2607724",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 approach provides flexibility for cross-carrier and multi-HARQ-process reporting without complex L1 multiplexing rules.",
+   "quote": "On L2 the flexibility of having decoded fields allows us to design a report which could range all the way from a single CB in a single HARQ process to a larger report over multiple carriers and HARQ processes.",
+   "tdoc": "R2-2607724",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "No coverage, robustness, or delay issues since missing L2 report falls back gracefully to TB-level retransmission.",
+   "quote": "there is no issue with coverage, robustness or delay. If the L2 HARQ report is missing or delayed, the only consequence is that the transmitter will have to retransmit based on a TB (based on the L1 feedback).",
+   "tdoc": "R2-2607724",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Even with maximum 8 CBGs in NR, hundreds of CBs would still waste significant bandwidth on retransmission.",
+   "quote": "with hundreds of CBs, even using 8 CBGs (maximum at NR) would still waste a lot of bandwidth for retransmission",
+   "tdoc": "R2-2607724",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Increasing CBG count introduces L1 UCI coverage concerns.",
+   "quote": "More CBGs also bring concerns of L1 UCI coverage.",
+   "tdoc": "R2-2607724",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  }
+ ],
+ "reported": [],
+ "positions": {
+  "I9": {
+   "Qualcomm": {
+    "option": "I9.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2606629 O1",
+     "R2-2606629 P1"
+    ]
+   },
+   "NEC": {
+    "option": "I9.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2606687 P3",
+     "R2-2606687 P5"
+    ]
+   },
+   "Huawei": {
+    "option": "I9.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2606728 P4"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I9.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2606728 P4"
+    ]
+   },
+   "CMCC": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606797 O4b",
+     "R2-2606797 P4"
+    ]
+   },
+   "Sharp": {
+    "option": "I9.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607013 O5",
+     "R2-2607013 P5"
+    ]
+   },
+   "ZTE": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607134 O1",
+     "R2-2607134 O2",
+     "R2-2607134 P1",
+     "R2-2607134 P2",
+     "R2-2607134 P3",
+     "R2-2607134 P4"
+    ]
+   },
+   "Sanechips": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607134 O1",
+     "R2-2607134 O2",
+     "R2-2607134 P1",
+     "R2-2607134 P2",
+     "R2-2607134 P3",
+     "R2-2607134 P4"
+    ]
+   },
+   "Philips": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607136 O3",
+     "R2-2607136 P5"
+    ]
+   },
+   "Samsung": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607155 O1",
+     "R2-2607155 P2"
+    ]
+   },
+   "Nokia": {
+    "option": "I9.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2607392 P4"
+    ]
+   }
+  },
+  "I11": {
+   "Qualcomm": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606629 O1"
+    ]
+   },
+   "InterDigital": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607465 O5",
+     "R2-2607465 P7"
+    ]
+   },
+   "MediaTek": {
+    "option": "I11.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607520 P3"
+    ]
+   }
+  },
+  "I8": {
+   "Qualcomm": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606629 P1"
+    ]
+   },
+   "Huawei": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606728 O3",
+     "R2-2606728 P3"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606728 O3",
+     "R2-2606728 P3"
+    ]
+   },
+   "Philips": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607136 O2",
+     "R2-2607136 P5"
+    ]
+   },
+   "Ericsson": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607437 P1"
+    ]
+   }
+  },
+  "I10": {
+   "Qualcomm": {
+    "option": "I10.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606629 P2"
+    ]
+   },
+   "ZTE": {
+    "option": "I10.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607134 P4"
+    ]
+   },
+   "Sanechips": {
+    "option": "I10.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607134 P4"
+    ]
+   }
+  },
+  "I5": {
+   "Qualcomm": {
+    "option": "I5.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606629 O3",
+     "R2-2606629 P4"
+    ]
+   },
+   "CMCC": {
+    "option": "I5.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606797 P3"
+    ]
+   },
+   "Lenovo": {
+    "option": "I5.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606838 P1"
+    ]
+   },
+   "Sharp": {
+    "option": "I5.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607013 O2",
+     "R2-2607013 P2"
+    ]
+   },
+   "CATT": {
+    "option": "I5.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607039 P2"
+    ]
+   },
+   "Ericsson": {
+    "option": "I5.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607039 P2"
+    ]
+   },
+   "LGE": {
+    "option": "I5.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607039 P2"
+    ]
+   },
+   "Nokia": {
+    "option": "I5.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607039 P2"
+    ]
+   },
+   "China Telecom": {
+    "option": "I5.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607039 P2"
+    ]
+   },
+   "Ofinno": {
+    "option": "I5.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607240 O2",
+     "R2-2607240 O3",
+     "R2-2607240 O6",
+     "R2-2607240 P2"
+    ]
+   },
+   "III": {
+    "option": "I5.b",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2607304 P1"
+    ]
+   },
+   "InterDigital": {
+    "option": "I5.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607465 P4"
+    ]
+   }
+  },
+  "I6": {
+   "Qualcomm": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606629 O4",
+     "R2-2606629 P5"
+    ]
+   },
+   "Sharp": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607013 O1",
+     "R2-2607013 P1"
+    ]
+   },
+   "Ericsson": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607437 O11",
+     "R2-2607437 O12",
+     "R2-2607437 P7"
+    ]
+   }
+  },
+  "I20": {
+   "Qualcomm": {
+    "option": "I20.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606629 O6",
+     "R2-2606629 P7"
+    ]
+   }
+  },
+  "I1": {
+   "NEC": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606687 P1"
+    ]
+   },
+   "Huawei": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2606728 O1-2",
+     "R2-2606728 P1",
+     "R2-2606728 P2"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2606728 O1-2",
+     "R2-2606728 P1",
+     "R2-2606728 P2"
+    ]
+   },
+   "CATT": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607039 P1",
+     "R2-2607039 P5"
+    ]
+   },
+   "Ericsson": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607039 P1",
+     "R2-2607039 P5",
+     "R2-2607437 O2",
+     "R2-2607437 P2"
+    ]
+   },
+   "LGE": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607039 P1",
+     "R2-2607039 P5"
+    ]
+   },
+   "Nokia": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607039 P1",
+     "R2-2607039 P5",
+     "R2-2607392 P1"
+    ]
+   },
+   "China Telecom": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607039 P1",
+     "R2-2607039 P5"
+    ]
+   },
+   "HONOR": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607048 P2"
+    ]
+   },
+   "ZTE": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2607134 O3",
+     "R2-2607134 O4",
+     "R2-2607134 P5",
+     "R2-2607134 P6"
+    ]
+   },
+   "Sanechips": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2607134 O3",
+     "R2-2607134 O4",
+     "R2-2607134 P5",
+     "R2-2607134 P6"
+    ]
+   },
+   "Philips": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607136 O1",
+     "R2-2607136 P1"
+    ]
+   },
+   "Samsung": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607155 P1"
+    ]
+   },
+   "Ofinno": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607240 O1",
+     "R2-2607240 O5",
+     "R2-2607240 P1",
+     "R2-2607240 P4"
+    ]
+   }
+  },
+  "I2": {
+   "NEC": {
+    "option": "I2.c",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2606687 P1"
+    ]
+   },
+   "Huawei": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2606728 O2-1",
+     "R2-2606728 O2-2",
+     "R2-2606728 P2"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2606728 O2-1",
+     "R2-2606728 O2-2",
+     "R2-2606728 P2"
+    ]
+   },
+   "CMCC": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2606797 O1",
+     "R2-2606797 O2a",
+     "R2-2606797 O2b",
+     "R2-2606797 O2c",
+     "R2-2606797 P1",
+     "R2-2606797 P2"
+    ]
+   },
+   "Lenovo": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2606838 P1"
+    ]
+   },
+   "OPPO": {
+    "option": "I2.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2606929 P2"
+    ]
+   },
+   "CATT": {
+    "option": "I2.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2607039 P3"
+    ]
+   },
+   "Ericsson": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2607039 P3",
+     "R2-2607437 P3",
+     "R2-2607437 P4",
+     "R2-2607437 P5"
+    ]
+   },
+   "LGE": {
+    "option": "I2.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2607039 P3"
+    ]
+   },
+   "Nokia": {
+    "option": "I2.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2607039 P3",
+     "R2-2607392 P3"
+    ]
+   },
+   "China Telecom": {
+    "option": "I2.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2607039 P3"
+    ]
+   },
+   "HONOR": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2607048 P4"
+    ]
+   },
+   "ZTE": {
+    "option": "I2.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2607134 O4"
+    ]
+   },
+   "Sanechips": {
+    "option": "I2.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2607134 O4"
+    ]
+   },
+   "Philips": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607136 P3"
+    ]
+   },
+   "Samsung": {
+    "option": "I2.c",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607155 P1"
+    ]
+   },
+   "Ofinno": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2607240 P6"
+    ]
+   },
+   "ETRI": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607283 O1",
+     "R2-2607283 P1"
+    ]
+   },
+   "III": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607304 O1",
+     "R2-2607304 O2",
+     "R2-2607304 P1",
+     "R2-2607304 P2"
+    ]
+   },
+   "InterDigital": {
+    "option": "I2.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607465 P1",
+     "R2-2607465 P2"
+    ]
+   }
+  },
+  "I7": {
+   "NEC": {
+    "option": "I7.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2606687 P4"
+    ]
+   },
+   "CMCC": {
+    "option": "I7.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606797 O4a",
+     "R2-2606797 P5"
+    ]
+   },
+   "Samsung": {
+    "option": "I7.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607155 O1",
+     "R2-2607155 P2"
+    ]
+   },
+   "Ericsson": {
+    "option": "I7.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607437 O1",
+     "R2-2607437 P1"
+    ]
+   },
+   "InterDigital": {
+    "option": "I7.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607465 P6"
+    ]
+   },
+   "MediaTek": {
+    "option": "I7.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607520 P3"
+    ]
+   }
+  },
+  "I13": {
+   "CMCC": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606797 O5",
+     "R2-2606797 P5"
+    ]
+   },
+   "OPPO": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606929 P3"
+    ]
+   },
+   "Sharp": {
+    "option": "I13.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607013 O4",
+     "R2-2607013 P4"
+    ]
+   },
+   "Samsung": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607155 P3"
+    ]
+   },
+   "InterDigital": {
+    "option": "I13.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607465 O4",
+     "R2-2607465 P6"
+    ]
+   },
+   "MediaTek": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607520 P1",
+     "R2-2607520 P2"
+    ]
+   }
+  },
+  "I3": {
+   "Lenovo": {
+    "option": "I3.b",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2606838 O1",
+     "R2-2606838 O2"
+    ]
+   },
+   "Sharp": {
+    "option": "I3.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607013 O3",
+     "R2-2607013 P3"
+    ]
+   },
+   "HONOR": {
+    "option": "I3.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607048 P2"
+    ]
+   },
+   "Ofinno": {
+    "option": "I3.b",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607240 O8"
+    ]
+   },
+   "Nokia": {
+    "option": "I3.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607392 P2"
+    ]
+   },
+   "Ericsson": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607437 O3",
+     "R2-2607437 O4",
+     "R2-2607437 O5",
+     "R2-2607437 O6",
+     "R2-2607437 P2"
+    ]
+   }
+  },
+  "I18": {
+   "Lenovo": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606838 P2"
+    ]
+   },
+   "Ofinno": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607240 O4",
+     "R2-2607240 P3"
+    ]
+   },
+   "III": {
+    "option": "I18.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607304 P1"
+    ]
+   }
+  },
+  "I4": {
+   "Lenovo": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2606838 O3",
+     "R2-2606838 O4",
+     "R2-2606838 P3"
+    ]
+   },
+   "Philips": {
+    "option": "I4.b",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607136 P4"
+    ]
+   },
+   "Ofinno": {
+    "option": "I4.a",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2607240 O7"
+    ]
+   },
+   "ETRI": {
+    "option": "I4.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607283 O2",
+     "R2-2607283 P2"
+    ]
+   },
+   "Ericsson": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607437 O10",
+     "R2-2607437 O8",
+     "R2-2607437 O9",
+     "R2-2607437 P6"
+    ]
+   }
+  },
+  "I17": {
+   "OPPO": {
+    "option": "I17.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606929 P1"
+    ]
+   },
+   "Philips": {
+    "option": "I17.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607136 P2"
+    ]
+   },
+   "ETRI": {
+    "option": "I17.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607283 O3",
+     "R2-2607283 P3"
+    ]
+   },
+   "III": {
+    "option": "I17.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607304 P1"
+    ]
+   },
+   "InterDigital": {
+    "option": "I17.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607465 O1",
+     "R2-2607465 P3"
+    ]
+   }
+  },
+  "I15": {
+   "TCL": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606947 O1",
+     "R2-2606947 P1"
+    ]
+   },
+   "InterDigital": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607465 O3",
+     "R2-2607465 P5"
+    ]
+   }
+  },
+  "I16": {
+   "TCL": {
+    "option": "I16.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2606947 O2",
+     "R2-2606947 P2"
+    ]
+   }
+  },
+  "I19": {
+   "ZTE": {
+    "option": "I19.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607134 P7"
+    ]
+   },
+   "Sanechips": {
+    "option": "I19.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607134 P7"
+    ]
+   },
+   "InterDigital": {
+    "option": "I19.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2607465 O2"
+    ]
+   }
+  },
+  "I12": {
+   "Philips": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607136 O4",
+     "R2-2607136 P6"
+    ]
+   },
+   "Nokia": {
+    "option": "I12.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607392 P5"
+    ]
+   },
+   "InterDigital": {
+    "option": "I12.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607465 O5"
+    ]
+   },
+   "MediaTek": {
+    "option": "I12.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2607520 P4"
+    ]
+   }
+  },
+  "I14": {
+   "Fraunhofer IIS": {
+    "option": "I14.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607724 O1",
+     "R2-2607724 O2",
+     "R2-2607724 O3",
+     "R2-2607724 O4",
+     "R2-2607724 O5",
+     "R2-2607724 O6",
+     "R2-2607724 P1",
+     "R2-2607724 P2",
+     "R2-2607724 P3"
+    ]
+   },
+   "Fraunhofer HHI": {
+    "option": "I14.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2607724 O1",
+     "R2-2607724 O2",
+     "R2-2607724 O3",
+     "R2-2607724 O4",
+     "R2-2607724 O5",
+     "R2-2607724 O6",
+     "R2-2607724 P1",
+     "R2-2607724 P2",
+     "R2-2607724 P3"
+    ]
+   }
+  }
+ },
+ "dropped": {
+  "quote_not_found": 1
+ }
+}

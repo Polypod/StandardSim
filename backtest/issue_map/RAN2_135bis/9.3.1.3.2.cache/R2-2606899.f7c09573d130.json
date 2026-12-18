@@ -1,0 +1,141 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single fixed SR periodicity cannot efficiently serve heterogeneous latency flows on the same LCH, motivating dynamic adaptation.",
+   "quote": "a single fixed SR periodicity cannot efficiently serve both latency-tolerant and latency-critical flows on the same LCH"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH latency is non-deterministic and unsuitable for traffic with stringent delay requirements like XR.",
+   "quote": "The latency performance of CB-PUSCH is inherently non-deterministic and depends on factors such as CB occasion periodicity, the number of UEs sharing the resources, and traffic load variations"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH/LCG configuration of BSR resource type allows matching each service to the most appropriate UL request mechanism.",
+   "quote": "a static configuration of either CB-PUSCH or legacy mechanisms for all traffic is inefficient"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-configured buffer-level thresholds and allowed BSR types help control CB-PUSCH collision probability.",
+   "quote": "To help control the collision probability, it is worth further studying, for an LCH already configured to allow CB-PUSCH, the additional network-configured conditions under which the UE actually uses CB-PUSCH."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting CB-PUSCH to lightweight reports (e.g., short BSR only) reduces contention overhead.",
+   "quote": "only lightweight reports contend on CB-PUSCH"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Additional LCP restriction enables isolating transmission of data with different QoS requirements into separate transport blocks for tailored HARQ behavior.",
+   "quote": "additional LCP restriction can be considered to isolate the transmission of service data of different QoS requirements"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-LCH/LCG indication in DCI maximizes control signaling overhead.",
+   "quote": "This offers the finest granularity but maximizes control signaling overhead."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Per-HARQ-mode approach balances scheduling flexibility against signaling overhead and favors lower UE complexity.",
+   "quote": "This balances scheduling flexibility against control signaling overhead, and is more favorable from a UE complexity standpoint."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed PBR and other LCP parameters cannot adapt to the varying QoS requirements of data currently buffered.",
+   "quote": "other LCP parameters, e.g. PBR, are fixed which is not able to adaptive to the requirements of the data currently in the buffer"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy two-phase LCP procedure and parameter structure can be retained while making parameters adaptive.",
+   "quote": "We think the two-phase LCP procedure and legacy LCP parameters can be retained."
+  }
+ ],
+ "reported": []
+}

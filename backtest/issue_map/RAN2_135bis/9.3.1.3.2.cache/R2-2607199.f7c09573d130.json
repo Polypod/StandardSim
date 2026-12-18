@@ -1,0 +1,79 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Avoiding SR/BSR cycles for DL-triggered UL traffic can significantly improve app-layer throughput for small transfers",
+   "quote": "Simulation results show that the app layer throughput can be largely improved for small transfers, if a few UL resources can be granted timely to the UE, already before TCP ACKs are generated."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DL data arrival deterministically triggers UL data arrival shortly after in TCP/QUIC, enabling predictive scheduling",
+   "quote": "In TCP/QUIC traffic, the arrival of DL data triggers UL data arrival shortly after."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current 5G NR mechanisms (CG, DPI) cannot effectively address TCP/QUIC latency due to E2E encryption and bursty traffic",
+   "quote": "the increased usage of E2E encryption (QUIC and IPSec) poses new challenges."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SR periodicity artificially inflates end-to-end RTT during slow start phase, degrading user experience",
+   "quote": "The end-to-end latency of TCP/QUIC traffic is artificially increased during slow start phase because of the resource request cycle (e.g SR periodicity). This has negative effect on end user experience."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Even for larger transfers (100MB), DL-triggered UL scheduling yields solid throughput gains over baseline",
+   "quote": "even for relatively sized objects of 100MB a solid 20% gain over the baseline (SR period of 20 ms) is possible."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Latency reduction techniques benefit NTN deployments where propagation delays compound resource request cycles",
+   "quote": "Reducing UL resource request delay is very important for NTNs. At a later stage, it may be useful to evaluate if the techniques studied for TNs are also suitable for NTNs."
+  }
+ ],
+ "reported": []
+}

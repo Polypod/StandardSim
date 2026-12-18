@@ -1,0 +1,227 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified BDSR avoids duplicated MAC subheader and overlapping buffer size information, reducing overhead.",
+   "quote": "A single unified BSR/DSR (BDSR) MAC CE that carries both buffer status and delay status per LCG avoids the duplicated MAC subheader and the overlapping buffer size information."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate BSR/DSR requires handling interaction between two reports, adding specification and implementation complexity.",
+   "quote": "It also adds specification and implementation complexity, since the interaction between the two reports (e.g., prioritization and multiplexing in the same MAC PDU) has to be handled."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified BDSR gives the network a consistent simultaneous view of buffer and delay status.",
+   "quote": "It also gives the aNB a consistent view of the buffer status and delay status of each LCG at the same time instance."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Conditional inclusion keeps overhead for non-delay-critical LCGs the same as legacy BSR.",
+   "quote": "Including it only for such LCGs keeps the overhead for other LCGs the same as that of the legacy BSR."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Always including delay fields introduces unnecessary overhead for LCGs without delay-sensitive traffic.",
+   "quote": "If the BDSR MAC CE always carried delay status fields for all LCGs, it would introduce unnecessary overhead, especially for LCGs without delay-sensitive/critical traffic."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy exponential quantization causes unmatched UL grants leading to resource waste or additional latency.",
+   "quote": "more grant than actual buffer size will result in resource waste, while, less grant than the actual buffer size will increase latency caused by additional grant for residual data."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Indicating pending MAC CEs and their sizes helps the network allocate suitable UL grants efficiently.",
+   "quote": "It is beneficial to trigger BSR and include information to indicate the pending MAC CE(s) and their potential size."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NW-activated adaptation via MAC CE avoids RRC reconfiguration overhead and latency for long-term changes.",
+   "quote": "the network can activate a timer value matching the new traffic without RRC reconfiguration"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Semi-static configuration forces choice between conservative and relaxed values, causing either overhead or inaccurate buffer status.",
+   "quote": "A conservative value (e.g., a short periodic BSR timer) causes unnecessary reporting overhead. A relaxed value (e.g., a long periodic BSR timer) leaves the gNB with inaccurate buffer status."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "BSR/DSR and BIR are driven by disjoint data so merging them provides little benefit with increased complexity.",
+   "quote": "there is little benefit with increased complexity in merging them into a single framework"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Integrating BIR into BSR/DSR would unnecessarily impact all UEs including those without BIR support.",
+   "quote": "Since BIR is configured only when needed/supported, including it in the BSR/DSR framework would unnecessarily impact all UEs, including those without BIR support or configuration."
+  }
+ ],
+ "reported": []
+}

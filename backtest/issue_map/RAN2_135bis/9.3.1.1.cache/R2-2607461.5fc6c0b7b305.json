@@ -1,0 +1,253 @@
+{
+ "links": [
+  {
+   "item": "O2.1-1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2.1-2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2.1-3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2.1-4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2.1-5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2.1-5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2.2-1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2.2-2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2.2-2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2.2-3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2.3-1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "for"
+  },
+  {
+   "item": "O2.4-1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2.4-2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2.4-3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate UM mode provides inherently simpler Tx and Rx operation without ARQ buffers or window management.",
+   "quote": "It does not require maintenance of re-transmission buffers, Rx window management is different, as well as there is no ARQ control."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Making both Tx and Rx operations equally simple with a unified/flexible RLC mode seems difficult to completely achieve.",
+   "quote": "unless both the Tx and Rx side operation can be made equally simple with the \"flexible/unified RLC mode\" – which seems difficult to completely achieve"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The transmitter has access to QoS-related information and remaining usefulness of data, enabling per-packet treatment decisions within a DRB.",
+   "quote": "the transmitter could take a stronger role in managing the retransmissions and determining which data remains subject to reliable delivery"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Applying the same retransmission behaviour to all packets in a DRB wastes resources for delay-sensitive traffic or provides insufficient reliability for robust-delivery traffic.",
+   "quote": "applying the same retransmission and delivery behaviour to all packets may either consume unnecessary radio resources for delay-sensitive traffic or provide insufficient reliability for traffic requiring more robust delivery"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing ARQ in the DU enables efficient FARQ operation for the DL direction by leveraging HARQ failure indications locally.",
+   "quote": "To support FARQ efficiently also for DL direction, ARQ functionality should be in the DU at the NW"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With Tx-managed AM-like transfer, single-SN framework supports split-bearer because gaps at individual Rx do not need to control the ARQ window.",
+   "quote": "single-SN framework can also support split-bearer operation since gaps observed by an individual Rx ARQ entity do not need to control the ARQ window"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Tx-managed model allows the Tx to distinguish actual losses from SNs transmitted over another leg based on its knowledge.",
+   "quote": "the Tx can distinguish actual losses from SNs transmitted over another leg based on its knowledge of transmitted SNs in the given leg"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-flow reordering timers decouple upper-layer delivery from RB-level reordering, reducing HOL blocking for multiplexed QoS flows.",
+   "quote": "traffic-specific reordering timers would control when received data belonging to the corresponding traffic is released to upper layers"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Remaining-time-based discarding enables optimized radio resource usage and reduces memory requirements compared to static timer configuration.",
+   "quote": "6GR should enable optimized usage of radio resources and reduce memory requirements by exploiting data discarding based on the remaining time of the packet and the likelihood of its successful delivery within its delay budget"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Informing the receiver of discarded PDCP SNs avoids unnecessary reordering delay caused by SN gaps.",
+   "quote": "it is beneficial for the transmitter to inform the receiver of the PDCP SNs corresponding to discarded packets, so that the receiver does not unnecessarily wait for packets that will no longer be transmitted"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FARQ reduces reliance on Rx status reports, enabling less frequent status reporting and separating status reporting from window determination.",
+   "quote": "Such architecture would separate two functions that are coupled in legacy AM operation: status reporting and determination of which data remains within the reliable-delivery window"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR XR solutions resulted in overlapping mechanisms at RLC and PDCP layers for progressing past missing/obsolete data.",
+   "quote": "the XR solutions were introduced on top of the legacy AM mode operation and resulted in partly overlapping mechanisms for progressing past missing/obsolete data at RLC and PDCP"
+  }
+ ],
+ "reported": []
+}

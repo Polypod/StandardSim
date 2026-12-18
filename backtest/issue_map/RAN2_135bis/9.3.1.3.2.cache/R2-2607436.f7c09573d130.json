@@ -1,0 +1,201 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR LCP cannot follow dynamic network scheduling intentions due to static configuration",
+   "quote": "The NR LCP resource allocation is unable to follow the dynamic scheduling intentions by the network."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static LCP cannot provide needed dynamicity for QoE targets and starvation avoidance",
+   "quote": "The static nature of the NR LCP mechanism is unable to provide the dynamicity in UL scheduling needed to achieve QoE targets when possible and avoid starvation when needed."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PBR fails to bound commitment flow rate because second LCP round overrides bucket limits",
+   "quote": "In NR LCP the prioritized bitrate does not bound the served rate of the commitment flow, because the second LCP round returns in priority order what the bucket withheld in the first."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PBR has almost no influence on served rate across a 64-fold sweep",
+   "quote": "the PBR has almost no influence on the served rate. Across the whole 64-fold sweep the mean served rate of the commitment flow moves by about 12 per cent"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-flow scenarios require flexible UL resource allocation for targeted QoE while avoiding starvation",
+   "quote": "To support multi-flow scenarios in 6G, the UL resource allocation needs to be flexible to achieve targeted QoE levels across flows while avoiding starvation."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Hybrid framework with RRC baseline plus dynamic network override preserves fallback while enabling control",
+   "quote": "a hybrid LCP framework should be introduced, consisting of RRC pre-configured baseline behavior combined with dynamic network override through UL grants"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network can ensure indicated LCH uses grant resources while baseline LCP handles remaining per default rules",
+   "quote": "By providing a per-LCH indication in the grant, the network can ensure that the indicated LCH will use the grant resources when it has data available."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH indication in UL grant enables network to align UE resource allocation with scheduling intention",
+   "quote": "A LCH granting solution direction enables the network to dynamically align the UE resource allocation with the network scheduling intention, while maintaining the UE-side LCP as a baseline fallback behaviour."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Keeping baseline LCP reduces complexity by layering network control on top of existing mechanism",
+   "quote": "The baseline UE-side LCP algorithm can remain in place (e.g. similar to the NR LCP), ensuring a baseline behavior that avoids starvation and radio link failures when the network does not intervene."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic LCH priority indication alone enables achieving rate commitment targets",
+   "quote": "Increased dynamic parameter control (e.g. dynamic LCH priority indication) enables more flexible LCP behavior, e.g. achieve rate commitment targets."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified reporting avoids duplicated signalling overhead compared to separate BSR and DSR",
+   "quote": "The legacy BSR and DSR mechanisms may lead to duplicated information reporting and unnecessary signalling overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Legacy separate MAC CE formats cannot be reused because each lacks the other's fields, requiring a new format anyway",
+   "quote": "it is infeasible to reuse the legacy MAC CE format in 6G, and a new MAC CE format should be introduced"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delay status included only when triggered avoids unnecessary overhead for non-delay-critical LCGs",
+   "quote": "the inclusion of delay status for specific LCG(s) depends on the event that triggers the reporting"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Always including delay status leads to duplicated information and unnecessary overhead",
+   "quote": "If the DSR and BSR are triggered sequentially, reporting both BSR and DSR to the network results in unnecessary signalling overhead."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG granularity balances signalling overhead and reporting accuracy",
+   "quote": "it makes sense to reuse the reporting granularity designed for the legacy BSR/DSR to balance signalling overhead and reporting accuracy"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 2/3 data triggers differ from L2 buffer triggers so simultaneous reporting is uncommon and unnecessary",
+   "quote": "the triggers for reporting them should be different from those for L2 buffer data. Consequently, it is less common and usually unnecessary to report L2 buffer information and early scheduling information of type2/3 data simultaneously."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Content differs between AS buffer info and type 2/3 burst info (e.g., size mandatory vs. optional)",
+   "quote": "data size information should be mandatory when reporting the AS buffer status, but it may not always be available or predictive when reporting type2/3 data status"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Different trigger conditions make integration into unified BDSR impractical",
+   "quote": "both data in the non-AS buffer and expected data have not yet arrived in the L2 buffer, so the triggers for reporting them should be different from those for L2 buffer data"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG reporting aligns with existing BSR granularity agreed in RAN2#135",
+   "quote": "We suggest reusing the same reporting granularity as the legacy BSR/DSR for 6G BSR."
+  }
+ ],
+ "reported": []
+}

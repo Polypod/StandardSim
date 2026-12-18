@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured but firm manner, grounding its position in detailed specification-level observations about existing mechanisms and their limitations. Repeats evidence from current system behaviour to justify its calls for further study or justification of additional complexity, and yields only when another party provides concrete deployment data or simulation results that directly address the quantisation or timing concerns it raises."
+  }
+ ]
+}

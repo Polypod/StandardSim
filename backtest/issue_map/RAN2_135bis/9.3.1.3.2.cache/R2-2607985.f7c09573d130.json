@@ -1,0 +1,101 @@
+{
+ "links": [
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "CB-PUSCH as a separate framework requires lower design effort than adapting 2-step RACH",
+   "quote": "Low to moderate; purpose-built for contention-based BSR transmission"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Reusing 2-step RACH requires high design effort due to preamble dependency and connected-mode adaptation",
+   "quote": "High; requires adaptation to remove preamble dependency and support frequent connected-mode BSR transmission"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH reduces BSR latency compared to legacy SR/BSR when collision probability is low",
+   "quote": "Compared with 5G SR/BSR, CB-PUSCH for BSR may reduce the BSR transmission latency when the collision probability is below a certain level."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH improves radio resource efficiency by eliminating the separate PUCCH SR + PUSCH BSR two-step",
+   "quote": "Compared with 5G SR/BSR (i.e. PUCCH for SR + PUSCH for BSR), CB-PUSCH for BSR (i.e. only PUSCH for BSR) may improve the radio resource efficiency (i.e. overall PRBs for the transmission of BSR) when the collision probability is below a certain level"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH reduces PDCCH load by avoiding the initial small UL grant used in SR-based procedure",
+   "quote": "CB BSR also generally reduces PDCCH load because it avoids the initial small uplink grant used for BSR transmission in the SR-based procedure."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH significantly improves application-layer performance over SR",
+   "quote": "compared with a typical 20 ms SR periodicity, CB BSR improves the web-page downloading bitrate by 47% and the small-object upload bitrate by 68%"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff reduces collision probability on re-attempts according to simulation results",
+   "quote": "In some simulation results, using backoff of CB-PUSCH resources may reduce the collision probability at CB-PUSCH (re)attempt."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to RACH after threshold of failed attempts provides a safety net without premature abandonment",
+   "quote": "UE fallback to RACH procedure when the number of BSR attempts exceed a threshold."
+  }
+ ],
+ "reported": []
+}

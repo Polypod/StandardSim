@@ -1,0 +1,213 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  },
+  {
+   "item": "O8",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers with single SN can reuse the 5G CU-DU split architecture",
+   "quote": "Compared to the merged layer, the separate layers with single SN hold advantages for HLS as it can reuse the 5G CU-DU split."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer causes massive intra-entity interactions over F1 when split at CU/DU",
+   "quote": "for a merged layer, splitting the merged layer to CU/DU, at least the real-time functions (e.g., segmentation, (re)segmentation, reassembly) resided in the DU, causes massive intra-entity interactions over the F1 interface"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer violates modular design and makes configuration rigid",
+   "quote": "a merged layer integrating too many functions not only violates the modular functional design principle, but also makes procedures such as functional configuration rigid and inflexible"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer cannot efficiently support data duplication needed for HRLLC",
+   "quote": "it would be hard for the merged layer to efficiently enable data duplication (e.g., PDCP duplication). The 6G would lose an essential mechanism required for HRRLC"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "SN not in PDCP PDU requires heavy inter-layer interactions at both TX and RX",
+   "quote": "Without the SN in the PDCP PDU, heavy inter-layer interactions between PDCP and RLC would be introduced at both TX and RX."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single L2 retransmission in PDCP introduces complexity for segment-level status reports",
+   "quote": "The single L2 retransmission function in PDCP will introduce complexity in the status report to support retransmission based on SDU segments."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single window management may cause SN wrapping errors in RLC and more inter-layer interactions",
+   "quote": "The single window management under single L2 retransmission function in PDCP may introduce SN wrapping in RLC and more inter-layer interactions."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate windows provide clear functional division between reordering and reassembly",
+   "quote": "the PDCP window is responsible for reordering, while the RLC window is responsible for reassembly. Each window performs its own distinct duty, leading to a very clear functional division between the two layers."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Non-wrapping long SNs cause significant header overhead contradicting 6G principles",
+   "quote": "An RLC framework that eliminates window management via longer SNs would cause significant header overhead and would contradict 6G design principles."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet reliability transmission suits mixed reliability requirements within same flow",
+   "quote": "Option 2 is more suitable for mixed reliability requirements and could be further studied."
+  }
+ ],
+ "reported": []
+}

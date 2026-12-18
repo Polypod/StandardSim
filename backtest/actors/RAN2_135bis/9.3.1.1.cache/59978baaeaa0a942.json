@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "A senior delegate who argues methodically through structured lists of technical issues, deployment evidence, and specification-cost assessments rather than rhetorical pressure; it lays out problems in numbered observations and lets the weight of accumulated complexity speak for itself. It invokes mature field deployments and consensus history to anchor its position but frames conclusions as cost-benefit judgments (e.g., \"the cost outweighs the benefits\") rather than demands, leaving room for the committee to accept a compromise that preserves existing baselines. It yields on granular implementation details—such as exact discard-timer behavior or congestion-signaling format—when it has already secured the architectural principle it cares about, and it tends to propose study items or further-assessment language when full agreement is not yet reachable."
+  }
+ ]
+}

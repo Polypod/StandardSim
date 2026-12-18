@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, compromise-seeking manner, grounding its position in protocol-level reasoning about real-world traffic behaviour and simulation results that quantify performance gaps. It presents multiple alternatives side by side with their trade-offs (scalability, complexity, resource efficiency) rather than pushing a single solution, and explicitly acknowledges where network implementation choices or further discussion remain open. It yields on specific design details when the broader study scope is agreed, but consistently insists that evaluation text and coexistence rules be captured formally in deliverables."
+  }
+ ]
+}

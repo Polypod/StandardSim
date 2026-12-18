@@ -1,0 +1,147 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A unified report covering all four data types would be overly complex since DSR information differs significantly from Type-1/2/3 burst information.",
+   "quote": "since the information reported by DSR differs significantly from that by Type-1/2/3 bursts, a unified report covering all these four data types could result in an overly complex report format."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Different burst types are triggered independently and used differently by the network scheduler, making integration impractical.",
+   "quote": "different types of bursts are not always triggered together or must be reported simultaneously. Their information is also used differently by the network."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-configured reporting conditions prevent excessive signaling overhead and unreliable scheduling decisions.",
+   "quote": "if every predicted burst is reported regardless of their size and accuracy, the UE may generate excessive BIRs and may cause the scheduler to react to information that is too small or insufficiently reliable to be useful."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without network control over reporting, the network loses visibility into bursts that would affect scheduling decisions.",
+   "quote": "If the UE suppresses reports, for example out of concern that its reporting may be disabled by the network, the network may lose visibility into bursts that would have affected its scheduling decisions."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Network-configured accuracy thresholds as part of triggering conditions is much simpler than a feedback-based approach.",
+   "quote": "It should be clear from the above analysis that Alt 2 is much simpler, from signaling and UE implementation perspective."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without shared understanding of prediction accuracy, UE reports too many or too few bursts, reducing BIR benefits.",
+   "quote": "If the UE and the network do not share a common understanding of the target prediction accuracy, the UE may report either too many or too few Type-3 bursts, thereby reducing the benefits of BIR."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Update/cancellation keeps the network's view aligned with latest predictions and avoids wasting resources on data that will not arrive.",
+   "quote": "This keeps the network's view aligned with the latest prediction while avoiding unnecessary updates for small variations that are unlikely to affect scheduling."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Accurate reporting reduces risk that network reacts to outdated predictions or loses confidence in UE capability.",
+   "quote": "More accurate reporting reduces the risk that the network reacts to outdated predictions or loses confidence in the UE's capability."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptive UE-side triggering within a network-configured limit provides more flexibility than fixed timers while maintaining overhead control.",
+   "quote": "Compared with a fixed periodic BSR timer, this approach provides the same level of overhead control while giving the UE more flexibility in deciding whether to trigger more or less reports, depending on the actual data arrival pattern."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Semi-statically configured timers are not well suited to highly dynamic traffic patterns such as mobile AI traffic.",
+   "quote": "semi-statically configured timers are not well suited to highly dynamic traffic patterns such as mobile AI traffic, where optimal reporting behavior can vary significantly as traffic type changes."
+  }
+ ],
+ "reported": []
+}

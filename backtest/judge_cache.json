@@ -1732,5 +1732,497 @@
    ],
    "reason": "The TRUTH decision is to study LCP adaptation considering DCI and service differentiation; candidates 26, 27, and 28 all address the same topic of using DCI fields for service differentiation in LCP (prioritization, restriction, or both), which aligns with studying LCP adaptation considering DCI and service differentiation."
   }
+ },
+ "65f1ac6e49393ce9545ba3bd": {
+  "matches": [
+   "c-I1.a"
+  ],
+  "reason": "Candidate 1 explicitly states that PDCP and RLC layers are kept separate as the baseline for the L2 protocol stack in 6G, which directly matches the TRUTH decision.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 explicitly states that PDCP and RLC layers are kept separate as the baseline for the L2 protocol stack in 6G, which directly matches the TRUTH decision."
+  }
+ },
+ "c6746cc72310a51b5a92b003": {
+  "matches": [
+   "c-I2.a"
+  ],
+  "reason": "Candidate 4 supports adopting a single SN across PDCP and RLC, which aligns with TRUTH's direction of continuing to study toward agreeing on a single SN solution.",
+  "raw": {
+   "matches": [
+    4
+   ],
+   "reason": "Candidate 4 supports adopting a single SN across PDCP and RLC, which aligns with TRUTH's direction of continuing to study toward agreeing on a single SN solution."
+  }
+ },
+ "24b380a4a6f9bc6571eedeaa": {
+  "matches": [
+   "c-I13.a"
+  ],
+  "reason": "Candidate 32 supports selective out-of-order delivery at PDCP based on per-SDU/per-flow requirements, which matches the TRUTH decision to support selective out-of-order delivery at PDCP receiver to avoid HOL.",
+  "raw": {
+   "matches": [
+    32
+   ],
+   "reason": "Candidate 32 supports selective out-of-order delivery at PDCP based on per-SDU/per-flow requirements, which matches the TRUTH decision to support selective out-of-order delivery at PDCP receiver to avoid HOL."
+  }
+ },
+ "0414bf6d4e4af16c27246430": {
+  "matches": [
+   "e-I1.a"
+  ],
+  "reason": "Candidate 1 explicitly states adopting separate PDCP and RLC layers as the baseline for the 6G L2 protocol stack, which directly matches the TRUTH decision to keep PDCP and RLC separated in 6GR.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 explicitly states adopting separate PDCP and RLC layers as the baseline for the 6G L2 protocol stack, which directly matches the TRUTH decision to keep PDCP and RLC separated in 6GR."
+  }
+ },
+ "4c47958576d6b1a9311f723c": {
+  "matches": [
+   "e-I2.a"
+  ],
+  "reason": "Candidate 4 supports a single SN across PDCP and RLC, which aligns with the TRUTH's decision to continue studying toward agreement on a single SN solution.",
+  "raw": {
+   "matches": [
+    4
+   ],
+   "reason": "Candidate 4 supports a single SN across PDCP and RLC, which aligns with the TRUTH's decision to continue studying toward agreement on a single SN solution."
+  }
+ },
+ "55be106253a5b9dcf6a7e7a8": {
+  "matches": [
+   "e-I13.a"
+  ],
+  "reason": "Candidate 32 supports selective out-of-order delivery at PDCP based on per-SDU/per-flow requirements, which directly matches the TRUTH decision to support selective out-of-order delivery at PDCP receiver to avoid HOL blocking.",
+  "raw": {
+   "matches": [
+    32
+   ],
+   "reason": "Candidate 32 supports selective out-of-order delivery at PDCP based on per-SDU/per-flow requirements, which directly matches the TRUTH decision to support selective out-of-order delivery at PDCP receiver to avoid HOL blocking."
+  }
+ },
+ "ae419d0d9c3980763de95b67": {
+  "matches": [
+   "c-I6.a"
+  ],
+  "reason": "Candidate 12 directly states that Type 1 burst information can be reported via the existing BSR/DSR procedure without additional BIR, which matches the TRUTH that type 1 burst reporting is realized by BSR/DSR.",
+  "raw": {
+   "matches": [
+    12
+   ],
+   "reason": "Candidate 12 directly states that Type 1 burst information can be reported via the existing BSR/DSR procedure without additional BIR, which matches the TRUTH that type 1 burst reporting is realized by BSR/DSR."
+  }
+ },
+ "933d34cb78dfb2b83d907d25": {
+  "matches": [
+   "c-I5.a"
+  ],
+  "reason": "Candidate 10 explicitly states a separate dedicated BIR MAC CE and procedure for Type 2/3 data, which directly matches the TRUTH decision that burst information of non-AS buffer data (type 2) and expected data (type 3) is reported via a dedicated BIR MAC CE separate from the BSR/DSR framework.",
+  "raw": {
+   "matches": [
+    10
+   ],
+   "reason": "Candidate 10 explicitly states a separate dedicated BIR MAC CE and procedure for Type 2/3 data, which directly matches the TRUTH decision that burst information of non-AS buffer data (type 2) and expected data (type 3) is reported via a dedicated BIR MAC CE separate from the BSR/DSR framework."
+  }
+ },
+ "e1ee6f2ccd29267f87e500cf": {
+  "matches": [
+   "c-I2.a"
+  ],
+  "reason": "Candidate 3 addresses conditional inclusion of delay/timing information in reports, which aligns with the TRUTH that the UE may not always be able to report both timing and size information even if configured.",
+  "raw": {
+   "matches": [
+    3
+   ],
+   "reason": "Candidate 3 addresses conditional inclusion of delay/timing information in reports, which aligns with the TRUTH that the UE may not always be able to report both timing and size information even if configured."
+  }
+ },
+ "fc4874a32a9178cb46eae7f7": {
+  "matches": [
+   "c-I11.c"
+  ],
+  "reason": "Candidate 26 states that the expected burst arrival time in BIR is referenced to the transmission time of the report, which matches TRUTH's decision that timing information indicates the estimated time interval between the first transmission of the BIR and the expected arrival time of the first packet.",
+  "raw": {
+   "matches": [
+    26
+   ],
+   "reason": "Candidate 26 states that the expected burst arrival time in BIR is referenced to the transmission time of the report, which matches TRUTH's decision that timing information indicates the estimated time interval between the first transmission of the BIR and the expected arrival time of the first packet."
+  }
+ },
+ "30b8392748f5d633260b7505": {
+  "matches": [],
+  "reason": "None of the candidates address deferring the discussion of BIR triggers to the normative phase; candidate [16] states no standardized triggering conditions are needed (a different outcome), and candidate [30]'s FFS note refers to other new trigger events, not specifically deferring all BIR trigger discussions to the normative phase.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address deferring the discussion of BIR triggers to the normative phase; candidate [16] states no standardized triggering conditions are needed (a different outcome), and candidate [30]'s FFS note refers to other new trigger events, not specifically deferring all BIR trigger discussions to the normative phase."
+  }
+ },
+ "104cf1a85b32a602abef3202": {
+  "matches": [
+   "e-I6.a"
+  ],
+  "reason": "Candidate 12 states that Type 1 burst information can be reported via the existing BSR/DSR procedure without needing an additional BIR, which directly matches the TRUTH that type 1 burst reporting is realized by BSR/DSR.",
+  "raw": {
+   "matches": [
+    12
+   ],
+   "reason": "Candidate 12 states that Type 1 burst information can be reported via the existing BSR/DSR procedure without needing an additional BIR, which directly matches the TRUTH that type 1 burst reporting is realized by BSR/DSR."
+  }
+ },
+ "d2ad40629bb7c980a47c0c78": {
+  "matches": [
+   "e-I5.a"
+  ],
+  "reason": "Candidate 10 explicitly states a separate dedicated BIR MAC CE and procedure for Type 2/3 data, which directly matches the TRUTH that burst information of non-AS buffer data (type 2) and expected data (type 3) is reported via a dedicated Burst Information Report (BIR) MAC CE separate from the BSR/DSR framework.",
+  "raw": {
+   "matches": [
+    10
+   ],
+   "reason": "Candidate 10 explicitly states a separate dedicated BIR MAC CE and procedure for Type 2/3 data, which directly matches the TRUTH that burst information of non-AS buffer data (type 2) and expected data (type 3) is reported via a dedicated Burst Information Report (BIR) MAC CE separate from the BSR/DSR framework."
+  }
+ },
+ "2ede125b606387c17442de2b": {
+  "matches": [
+   "e-I2.a"
+  ],
+  "reason": "Candidate 3 addresses the conditional inclusion of delay/timing status information, which encompasses the TRUTH's decision that the UE may not always be able to report both timing and size information even when configured.",
+  "raw": {
+   "matches": [
+    3
+   ],
+   "reason": "Candidate 3 addresses the conditional inclusion of delay/timing status information, which encompasses the TRUTH's decision that the UE may not always be able to report both timing and size information even when configured."
+  }
+ },
+ "422bf68ede860aef12b66f0a": {
+  "matches": [
+   "e-I11.c"
+  ],
+  "reason": "Candidate 26 matches the TRUTH decision that timing information in BIR indicates a time interval relative to the transmission time of the report (i.e., estimated interval between first transmission of BIR and expected arrival of first packet), while other candidates either address different aspects or specify absolute arrival times rather than relative intervals.",
+  "raw": {
+   "matches": [
+    26
+   ],
+   "reason": "Candidate 26 matches the TRUTH decision that timing information in BIR indicates a time interval relative to the transmission time of the report (i.e., estimated interval between first transmission of BIR and expected arrival of first packet), while other candidates either address different aspects or specify absolute arrival times rather than relative intervals."
+  }
+ },
+ "f2aa4aba30eddfd1f9cc8674": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that triggers for BIR (Burst Information Reporting) will be discussed in the normative phase; candidate [16] states no standardized triggering conditions are needed, which is a different outcome from deferring trigger discussion to the normative phase.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision that triggers for BIR (Burst Information Reporting) will be discussed in the normative phase; candidate [16] states no standardized triggering conditions are needed, which is a different outcome from deferring trigger discussion to the normative phase."
+  }
+ },
+ "254a8c8b66c20a056d42938c": {
+  "matches": [
+   "c-I4.a"
+  ],
+  "reason": "Candidate 10 addresses the backoff mechanism for CB-PUSCH re-attempts with random backoff as baseline, which aligns with TRUTH's statement that configuration flexibility is needed to control collision probability and that backoff may be network-indicated (similar to RACH).",
+  "raw": {
+   "matches": [
+    10
+   ],
+   "reason": "Candidate 10 addresses the backoff mechanism for CB-PUSCH re-attempts with random backoff as baseline, which aligns with TRUTH's statement that configuration flexibility is needed to control collision probability and that backoff may be network-indicated (similar to RACH)."
+  }
+ },
+ "cb546beb33c28821ff8a15c7": {
+  "matches": [
+   "c-I5.a"
+  ],
+  "reason": "Candidate 12 explicitly states studying differentiation of CB-BSR operation according to the priority of the service/traffic triggering it, which matches TRUTH's decision to study differentiation of CB-PUSCH configuration considering characteristics like priority of the triggering service/traffic.",
+  "raw": {
+   "matches": [
+    12
+   ],
+   "reason": "Candidate 12 explicitly states studying differentiation of CB-BSR operation according to the priority of the service/traffic triggering it, which matches TRUTH's decision to study differentiation of CB-PUSCH configuration considering characteristics like priority of the triggering service/traffic."
+  }
+ },
+ "6c3e61a872a34e1c23c5a1f5": {
+  "matches": [
+   "c-I14.c"
+  ],
+  "reason": "Candidate 40 states FFS on CB-PUSCH payload capabilities with details dependent on RAN1 feasibility and available resources, which aligns with the TRUTH's decision to leave for further study how CB-PUSCH is configured considering current RACH/CG configuration resources.",
+  "raw": {
+   "matches": [
+    40
+   ],
+   "reason": "Candidate 40 states FFS on CB-PUSCH payload capabilities with details dependent on RAN1 feasibility and available resources, which aligns with the TRUTH's decision to leave for further study how CB-PUSCH is configured considering current RACH/CG configuration resources."
+  }
+ },
+ "023b005a5027d796a5b20431": {
+  "matches": [
+   "c-I3.a"
+  ],
+  "reason": "Candidate 7 addresses CB-PUSCH failure handling with a fallback mechanism, which is the closest to TRUTH's decision on failure handling (FFS), though it specifies fallback direction rather than timer-based detection; no candidate explicitly matches the timer-expiry detection or the FFS status of failure handling.",
+  "raw": {
+   "matches": [
+    7
+   ],
+   "reason": "Candidate 7 addresses CB-PUSCH failure handling with a fallback mechanism, which is the closest to TRUTH's decision on failure handling (FFS), though it specifies fallback direction rather than timer-based detection; no candidate explicitly matches the timer-expiry detection or the FFS status of failure handling."
+  }
+ },
+ "c8fefb46381f2cb7ac53738a": {
+  "matches": [
+   "c-I9.b",
+   "c-I10.b",
+   "c-I10.d"
+  ],
+  "reason": "Candidates 22, 25, and 27 all describe the decision to study an UL grant (DCI) enhancement indicating allowed LCHs/LCGs for service differentiation during LCP, which is broader than or encompasses TRUTH's statement that a new DCI field enables service differentiation with FFS on whether it is used for restriction or prioritization.",
+  "raw": {
+   "matches": [
+    22,
+    25,
+    27
+   ],
+   "reason": "Candidates 22, 25, and 27 all describe the decision to study an UL grant (DCI) enhancement indicating allowed LCHs/LCGs for service differentiation during LCP, which is broader than or encompasses TRUTH's statement that a new DCI field enables service differentiation with FFS on whether it is used for restriction or prioritization."
+  }
+ },
+ "221848a43d58dfb8241e671b": {
+  "matches": [
+   "c-I10.a"
+  ],
+  "reason": "Candidate 24 discusses reusing/extending the NR priority index indication in DCI with a field size of '1-bit or multi-bit, left to RAN1', which aligns with TRUTH's decision that the field should be at least 1 bit and no more than 3 bits with further discussion on required granularity taking into account RAN1 response.",
+  "raw": {
+   "matches": [
+    24
+   ],
+   "reason": "Candidate 24 discusses reusing/extending the NR priority index indication in DCI with a field size of '1-bit or multi-bit, left to RAN1', which aligns with TRUTH's decision that the field should be at least 1 bit and no more than 3 bits with further discussion on required granularity taking into account RAN1 response."
+  }
+ },
+ "11d1369ff374be3010c0de6b": {
+  "matches": [],
+  "reason": "None of the candidates mention sending an LS to RAN1 about agreements regarding an additional field in UL DCI or asking whether it is feasible.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates mention sending an LS to RAN1 about agreements regarding an additional field in UL DCI or asking whether it is feasible."
+  }
+ },
+ "862ab8f04d7ec7e40a279a89": {
+  "matches": [
+   "e-I4.a"
+  ],
+  "reason": "Candidate 10 adopts random backoff as the baseline for CB-PUSCH re-attempts, which aligns with TRUTH's decision that configuration flexibility is needed to control collision probability and that backoff may be network-indicated (similar to RACH).",
+  "raw": {
+   "matches": [
+    10
+   ],
+   "reason": "Candidate 10 adopts random backoff as the baseline for CB-PUSCH re-attempts, which aligns with TRUTH's decision that configuration flexibility is needed to control collision probability and that backoff may be network-indicated (similar to RACH)."
+  }
+ },
+ "55bc45e9893d6f861cde72f4": {
+  "matches": [
+   "e-I5.a"
+  ],
+  "reason": "Candidate 12 directly matches the TRUTH by stating that RAN2 should study differentiation of CB-PUSCH/CB-BSR operation according to the priority of the service/traffic triggering it, which is the same technical content and direction.",
+  "raw": {
+   "matches": [
+    12
+   ],
+   "reason": "Candidate 12 directly matches the TRUTH by stating that RAN2 should study differentiation of CB-PUSCH/CB-BSR operation according to the priority of the service/traffic triggering it, which is the same technical content and direction."
+  }
+ },
+ "25ded586768a3da72b489fcc": {
+  "matches": [
+   "e-I2.a"
+  ],
+  "reason": "TRUTH states FFS on how CB-PUSCH is configured considering current RACH/CG resources, and candidate [4] includes 'FFS detailed rules' for CB-PUSCH/SR selection which covers the configuration aspect as part of a broader statement about studying CB-PUSCH configuration when both mechanisms are available.",
+  "raw": {
+   "matches": [
+    4
+   ],
+   "reason": "TRUTH states FFS on how CB-PUSCH is configured considering current RACH/CG resources, and candidate [4] includes 'FFS detailed rules' for CB-PUSCH/SR selection which covers the configuration aspect as part of a broader statement about studying CB-PUSCH configuration when both mechanisms are available."
+  }
+ },
+ "4cdfa37dabc5d5ac06bfc15f": {
+  "matches": [
+   "e-I7.a"
+  ],
+  "reason": "Candidate 18 matches the TRUTH by stating that UE detects CB-PUSCH contention resolution failure via timer expiry and marking further handling (e.g., explicit network indication) as FFS.",
+  "raw": {
+   "matches": [
+    18
+   ],
+   "reason": "Candidate 18 matches the TRUTH by stating that UE detects CB-PUSCH contention resolution failure via timer expiry and marking further handling (e.g., explicit network indication) as FFS."
+  }
+ },
+ "33a8f2bce99bcb77dd2371f2": {
+  "matches": [
+   "e-I9.b",
+   "e-I10.a",
+   "e-I10.b",
+   "e-I10.d"
+  ],
+  "reason": "Candidates 24, 26, 27, and 29 all describe the same decision: introducing an additional field/indication in the UL grant (DCI) to enable service differentiation during LCP, with the restriction-vs-prioritization aspect left as FFS, matching TRUTH's core conclusion.",
+  "raw": {
+   "matches": [
+    24,
+    26,
+    27,
+    29
+   ],
+   "reason": "Candidates 24, 26, 27, and 29 all describe the same decision: introducing an additional field/indication in the UL grant (DCI) to enable service differentiation during LCP, with the restriction-vs-prioritization aspect left as FFS, matching TRUTH's core conclusion."
+  }
+ },
+ "4f74ff22902d048a67c5c48d": {
+  "matches": [
+   "e-I10.a"
+  ],
+  "reason": "Candidate 26 discusses a DCI field for service differentiation with bit size (1-bit or multi-bit) left to RAN1, which aligns with the TRUTH's decision that the field size (1-3 bits) will be further discussed in normative phase considering RAN1 response.",
+  "raw": {
+   "matches": [
+    26
+   ],
+   "reason": "Candidate 26 discusses a DCI field for service differentiation with bit size (1-bit or multi-bit) left to RAN1, which aligns with the TRUTH's decision that the field size (1-3 bits) will be further discussed in normative phase considering RAN1 response."
+  }
+ },
+ "9ca49f00210193b611c04019": {
+  "matches": [],
+  "reason": "None of the candidates mention sending an LS to RAN1 about agreements regarding an additional field in UL DCI or asking about its feasibility.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates mention sending an LS to RAN1 about agreements regarding an additional field in UL DCI or asking about its feasibility."
+  }
+ },
+ "3c98ab91ab32f0272bfff455": {
+  "matches": [
+   "c-I7.a",
+   "c-I13.a"
+  ],
+  "reason": "TRUTH states DL MAC control information is placed at the start of the MAC PDU for early processing; candidate 16 discusses pre-processing MAC CEs via fixed-size subheader parsing order, and candidate 30 explicitly describes enabling parallel/early processing of MAC CEs in the DL MAC PDU design — both cover the same decision that MAC CEs should be positioned/structured for early processing.",
+  "raw": {
+   "matches": [
+    16,
+    30
+   ],
+   "reason": "TRUTH states DL MAC control information is placed at the start of the MAC PDU for early processing; candidate 16 discusses pre-processing MAC CEs via fixed-size subheader parsing order, and candidate 30 explicitly describes enabling parallel/early processing of MAC CEs in the DL MAC PDU design — both cover the same decision that MAC CEs should be positioned/structured for early processing."
+  }
+ },
+ "f5849c60bd613b7d3362d822": {
+  "matches": [],
+  "reason": "None of the candidates address the placement of uplink MAC control information at the end of the MAC PDU to allow sufficient generation time.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the placement of uplink MAC control information at the end of the MAC PDU to allow sufficient generation time."
+  }
+ },
+ "cf02edbc9b6f5e51d5cbbfbe": {
+  "matches": [
+   "c-I7.a",
+   "c-I8.a"
+  ],
+  "reason": "Candidate 16 matches the fixed MAC subheader size decision for simplified processing, and candidate 18 matches the mandatory L field inclusion for MAC CEs; together they cover the TRUTH's two components (fixed subheader + mandatory L field), but individually each covers only one part.",
+  "raw": {
+   "matches": [
+    16,
+    18
+   ],
+   "reason": "Candidate 16 matches the fixed MAC subheader size decision for simplified processing, and candidate 18 matches the mandatory L field inclusion for MAC CEs; together they cover the TRUTH's two components (fixed subheader + mandatory L field), but individually each covers only one part."
+  }
+ },
+ "97948ab3b5f0308ced458def": {
+  "matches": [
+   "c-I13.b"
+  ],
+  "reason": "Candidate 31 explicitly states that the interleaved subheader-data format is kept as in NR, which matches TRUTH's decision that the MAC PDU is designed with interleaved MAC subheaders like in NR.",
+  "raw": {
+   "matches": [
+    31
+   ],
+   "reason": "Candidate 31 explicitly states that the interleaved subheader-data format is kept as in NR, which matches TRUTH's decision that the MAC PDU is designed with interleaved MAC subheaders like in NR."
+  }
+ },
+ "3dd3492251d67c0b0657ea75": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that MAC PDU format for msg3 will be considered after RAN1 response on size and related aspects; all candidates concern other topics such as CG framework, MAC subheader design, HARQ handling, or LCID extensibility.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision that MAC PDU format for msg3 will be considered after RAN1 response on size and related aspects; all candidates concern other topics such as CG framework, MAC subheader design, HARQ handling, or LCID extensibility."
+  }
+ },
+ "6a671b047398320f7d4c8b18": {
+  "matches": [
+   "c-I9.a",
+   "c-I9.b",
+   "c-I9.c"
+  ],
+  "reason": "Candidates 20, 21, and 22 all address LCID space extensibility design with the same direction as TRUTH—aiming for a forward-compatible framework that avoids wasting reserved LCIDs—through dedicated/essential LCIDs, hierarchical identification, or configurable mapping approaches.",
+  "raw": {
+   "matches": [
+    20,
+    21,
+    22
+   ],
+   "reason": "Candidates 20, 21, and 22 all address LCID space extensibility design with the same direction as TRUTH—aiming for a forward-compatible framework that avoids wasting reserved LCIDs—through dedicated/essential LCIDs, hierarchical identification, or configurable mapping approaches."
+  }
+ },
+ "6b7371136b70b7978126077f": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision about placing downlink MAC control information at the start of the MAC PDU to enable early processing; candidate [30] discusses parallel processing but does not capture the same placement-at-start decision.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision about placing downlink MAC control information at the start of the MAC PDU to enable early processing; candidate [30] discusses parallel processing but does not capture the same placement-at-start decision."
+  }
+ },
+ "a276291aacf4f79860778b2f": {
+  "matches": [],
+  "reason": "None of the candidates address the placement of uplink MAC control information at the end of the MAC PDU to allow sufficient generation time; all candidates cover different topics such as CG framework, parameter adaptation, HARQ handling, subheader design, or other unrelated decisions.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the placement of uplink MAC control information at the end of the MAC PDU to allow sufficient generation time; all candidates cover different topics such as CG framework, parameter adaptation, HARQ handling, subheader design, or other unrelated decisions."
+  }
+ },
+ "aead7f7529258173a3edcac9": {
+  "matches": [
+   "e-I7.a",
+   "e-I8.a"
+  ],
+  "reason": "Candidate 16 matches the fixed MAC subheader size decision for simplified/uniform processing, and candidate 18 matches the mandatory L field inclusion for MAC CEs; together they cover the TRUTH's combined decision on fixed-size subheaders with mandatory length fields.",
+  "raw": {
+   "matches": [
+    16,
+    18
+   ],
+   "reason": "Candidate 16 matches the fixed MAC subheader size decision for simplified/uniform processing, and candidate 18 matches the mandatory L field inclusion for MAC CEs; together they cover the TRUTH's combined decision on fixed-size subheaders with mandatory length fields."
+  }
+ },
+ "23ce0e68f0d367f8d0db9c68": {
+  "matches": [
+   "e-I13.b"
+  ],
+  "reason": "Candidate 31 states that the interleaved subheader-data format as in NR is kept, which matches TRUTH's decision that the MAC PDU is designed with interleaved MAC subheaders like in NR.",
+  "raw": {
+   "matches": [
+    31
+   ],
+   "reason": "Candidate 31 states that the interleaved subheader-data format as in NR is kept, which matches TRUTH's decision that the MAC PDU is designed with interleaved MAC subheaders like in NR."
+  }
+ },
+ "f84e1a689be55a3b505e2d34": {
+  "matches": [],
+  "reason": "None of the candidates address the MAC PDU format for msg3 being deferred pending RAN1 response on size; all candidates concern different topics such as CG framework, MAC subheader design, HARQ handling, or other unrelated subjects.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the MAC PDU format for msg3 being deferred pending RAN1 response on size; all candidates concern different topics such as CG framework, MAC subheader design, HARQ handling, or other unrelated subjects."
+  }
+ },
+ "12f914e42a5d11a15d9f05ef": {
+  "matches": [
+   "e-I9.a",
+   "e-I9.b",
+   "e-I9.c"
+  ],
+  "reason": "Candidates 20, 21, and 22 all describe LCID space extensibility designs aimed at forward compatibility and avoiding LCID exhaustion/waste, which aligns with TRUTH's decision to aim for a forward compatible LCID framework and avoid wasting reserved LCIDs.",
+  "raw": {
+   "matches": [
+    20,
+    21,
+    22
+   ],
+   "reason": "Candidates 20, 21, and 22 all describe LCID space extensibility designs aimed at forward compatibility and avoiding LCID exhaustion/waste, which aligns with TRUTH's decision to aim for a forward compatible LCID framework and avoid wasting reserved LCIDs."
+  }
  }
 }

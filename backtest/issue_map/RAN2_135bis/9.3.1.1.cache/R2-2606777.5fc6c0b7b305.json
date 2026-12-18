@@ -1,0 +1,127 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single merged window reduces protocol implementation complexity by replacing two separate window mechanisms with one.",
+   "quote": "This reduces protocol implementation complexity."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single receive-window mechanism can simultaneously support RLC reassembly/ARQ and PDCP reordering and data recovery.",
+   "quote": "A single receive-window mechanism can support both RLC reassembly/ARQ and PDCP reordering and data recovery."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Simple removal of one window without coordination may create a functionality gap for delivery, status reporting, and data recovery.",
+   "quote": "So simple removal of one window may create a functionality gap."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC state variables are more complex than PDCP state variables, so hosting the window at RLC allows PDCP variables to be derived rather than independently maintained.",
+   "quote": "RLC state variables are more complex than PDCP state variables, while PDCP state variables can be derived from the RLC state variables."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing HARQ does not inherently understand AM-like reliability, UM-like discard, QoS differentiation, or upper-layer window status.",
+   "quote": "existing HARQ primarily operates at a transport-block level and does not inherently understand AM-like reliability, UM-like low-latency discard, QoS differentiation, or the status of upper-layer windows."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Moving ARQ/re-segmentation to MAC without service awareness may increase cross-layer interaction and reduce clarity compared to NR.",
+   "quote": "If MAC is asked to provide ARQ-like reliability or re-segmentation-like behaviour without service and reliability awareness, the result may be more cross-layer interaction and less clarity than NR."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC-side reliability could be attractive for latency and protocol simplification in CU/DU split deployments if MAC gains reliability awareness.",
+   "quote": "This can be attractive for latency and protocol simplification"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "With PDCP-level split, SN gaps caused by path selection are misinterpreted as transmission loss on that path, causing unnecessary waiting or status reporting.",
+   "quote": "For the first path, the absence of SN 2 does not indicate a radio transmission failure. If this gap is still treated as data lost on that path, unnecessary waiting or status reporting may occur."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independent ARQ on each path cannot transfer failed-data recovery to another available path, leaving recovery dependent on the original path's condition.",
+   "quote": "Independent ARQ on each path may leave the recovery of previously failed data dependent on the condition of the original path."
+  }
+ ],
+ "reported": []
+}

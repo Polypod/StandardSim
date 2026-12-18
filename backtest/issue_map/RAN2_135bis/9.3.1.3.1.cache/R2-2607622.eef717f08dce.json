@@ -1,0 +1,147 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG reporting cannot distinguish data amounts for individual QoS flows within the same application, which is insufficient for XR and AI traffic",
+   "quote": "the network cannot know the amount of data or the amount of delay-critical data for the specific QoS flow in the same application, since the BSR and DSR in 5G NR reports the amount of data for all logical channels in the LCG"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity enables uplink grant scheduling based on per-QoS-flow data knowledge",
+   "quote": "the scheduling information should report the buffer status/delay information with finer granularity (e.g., for each QoS flow or for each LCH) in order to allow the uplink grant scheduling based on the knowledge of the amount of data of each QoS flow"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting pending MAC CE size prevents HOL blocking that would jeopardize delay-critical data transmission",
+   "quote": "if the UE has a pending control information to transmit, the size of corresponding MAC CE may be reported in the scheduling information in order to allow the network to allocate sufficient uplink grant for delay-critical data and MAC CE"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed additional BS tables cannot cover all future XR/immersive use cases due to increasing data rates",
+   "quote": "defining fixed additional BS table(s) does not ensure to report all the possible amount of data of traffic in various use cases of XR/immersive communication with small quantization error"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Integrating burst reporting into BSR procedure adds complexity for determining inclusion and updates",
+   "quote": "if the data burst reporting for Type 2 and Type 3 data is provided with scheduling information reporting procedure (e.g., BSR), additional complexity would be caused for scheduling information reporting procedure, in order to determine whether to include and/or update the data burst information"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst reporting has different triggering conditions, priorities, and purposes from BSR justifying separation",
+   "quote": "the data burst information for Type 2 and Type 3 data would be used as a supplementary information, with different triggering condition and reporting content"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Type 1 data is already covered by existing BSR so no new mechanism is needed",
+   "quote": "the data volume information in AS buffer would be already reported as a scheduling information (e.g., unified BSR and DSR), so there is no need to define additional mechanism is needed to report the data burst information in AS buffer using the new mechanism"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Volume thresholds reduce unnecessary signalling overhead while ensuring useful reporting",
+   "quote": "in order to reduce the number of triggering of data burst report, the UE may trigger the data burst report based on the data volume threshold, i.e., when the amount of data in non-AS buffer is larger than data volume threshold"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without appropriate triggering, burst reports may be transmitted too frequently causing overhead without benefit",
+   "quote": "it is possible that the data burst report is transmitted too frequently, which causes unnecessary signalling overhead without providing useful information"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Supporting only one pending burst report forces overwriting or aggregation preventing proper handling of multiple bursts",
+   "quote": "Supporting only one pending data-burst report would require the UE either to overwrite the previously reported information or to aggregate information for multiple data bursts into a single report. However, this may prevent the network from handling each data burst according to its respective timing and data volume characteristics."
+  }
+ ],
+ "reported": []
+}

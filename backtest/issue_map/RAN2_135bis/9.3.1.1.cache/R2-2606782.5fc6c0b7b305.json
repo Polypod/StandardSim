@@ -1,0 +1,171 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Split bearer enables aggregated throughput for a single flow by dividing data at the RAN node across two legs.",
+   "quote": "the UE can receive the data of a single application flow over both legs, which means that the throughput of the two legs can be aggregated for that flow."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Removing split bearer would lower peak throughput operators can offer compared to NR, making 6G appear degraded from 5G.",
+   "quote": "removing split bearer in 6G would lower the aggregated peak throughput that operators can offer to their customers compared with NR, where split bearer is already supported."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without split bearer, aggregated throughput depends on upper-layer mechanisms such as Multipath TCP rather than RAN-level division.",
+   "quote": "the data of a single flow cannot be divided at the aNB. Since the division then has to be done at the server side by an upper-layer mechanism such as Multipath TCP, the throughput of the two legs cannot always be simply aggregated."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate PDCP/RLC with single SN adds window-management complexity at DU due to gaps from PDCP discard.",
+   "quote": "RLC at the DU has to run its window over an SN space with gaps, for example gaps left by PDCP discard, thereby adding window-management complexity."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN adds complexity for split-bearer DC while header saving is minimal.",
+   "quote": "a single SN adds complexity for split-bearer DC, while the header saving is at most about 2 bytes and only for the first segment"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged PDCP with retransmission in MAC or below does not need per-leg radio retransmission windows, simplifying split bearer support.",
+   "quote": "the merged layer does not need to run a window for radio retransmission per leg, and split bearer can be supported by routing PDCP PDUs to the two legs."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "ARQ in CU above F1 interface adds latency to radio retransmission.",
+   "quote": "if ARQ is placed in a merged layer located in the CU, ARQ retransmission has to go over the F1 interface, which adds latency to the retransmission over the radio interface."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ARQ and mobility/data-recovery retransmissions have different triggers and timing requirements, justifying separate procedures.",
+   "quote": "Since their triggers and timing requirements differ in this way, merging them into one procedure needs further justification."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configurable reliability between AM-like and UM-like operation allows balancing lossless delivery vs. delay jitter based on transport congestion control.",
+   "quote": "the most appropriate level of reliability depends on the congestion control used at the transport layer."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's fixed AM/UM choice prevents selecting the balance between lossless and lossy transmission according to traffic characteristics.",
+   "quote": "In NR, the choice is limited to AM or UM, which means that the balance between lossless and lossy transmission cannot be selected according to the traffic."
+  }
+ ],
+ "reported": []
+}

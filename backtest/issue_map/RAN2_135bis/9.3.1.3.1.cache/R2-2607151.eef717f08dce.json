@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unifying BSR/DSR simplifies the specification and implementation compared to separate procedures with different MAC CEs.",
+   "quote": "it makes sense to simplify the procedure with unified buffer status and delay status report that can provide the gNB with configuration flexibility while reducing the signalling overhead and simplifying the specification and implementation of the corresponding features."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate BSR and DSR procedures can result in overlapping or redundant information depending on threshold configurations.",
+   "quote": "Separate BSR and DSR triggering and cancellation conditions and independent reports using different MAC CEs could result in information reported in a DSR and BSR be either partially or totally overlapping depending on the thresholds configuration and the buffer status."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Minimising discrepancies between 5G and 6G by reusing existing RAN2 agreements reduces deployment fragmentation.",
+   "quote": "In general, it would be good to minimise the discrepancies between 5G and 6G and unless proven otherwise, all Stage 2 agreements reached for BIR in 5G Release 20 should also apply to BIR in 6G."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting BIR to empty/below-threshold buffers avoids redundant reporting when the network is already scheduling based on regular BSR.",
+   "quote": "the additional report is less useful when the UE already has data buffered and the network is already scheduling the UE based on regular BSR information. In such a scenario, a BIR would only increase signalling overhead."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Buffer-based triggering prevents excessively early reporting that leads to updates and further overhead.",
+   "quote": "Otherwise, burst information may be reported long before it becomes relevant, while the UE is already scheduled, increasing the likelihood of subsequent updates, thereby further increasing signalling overhead."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Supporting multiple simultaneously active predictions significantly complicates update and cancellation procedures requiring additional identifiers.",
+   "quote": "supporting multiple simultaneously active predictions would significantly complicate update procedures, as each update or cancellation would need to be associated with the correct prediction through additional identifiers, indexes, or pointers."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Updates and cancellations are important to maintain accuracy of information at the network.",
+   "quote": "Such updates, and in particular cancellations, are important to maintain the accuracy of the information available at the network."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictive burst information can trigger preparation of radio resources (SCells, BWPs, configured grants) before data arrives, preserving latency gains.",
+   "quote": "If a required SCell, BWP, or configured grant is inactive when the burst arrives, the corresponding activation or switching delay may consume part of the latency gain provided by BIR."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UAI provides a mechanism for the UE to request re-enablement or enablement of P-BSR when traffic becomes predictable.",
+   "quote": "The remaining aspect is how the UE may request the network to (Case I) re-enable the functionality after it has been disabled, or (Case II) to enable the functionality for a specific LCG when the UE determines that the associated traffic has become predictable."
+  }
+ ],
+ "reported": []
+}

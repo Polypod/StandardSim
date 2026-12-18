@@ -1,0 +1,113 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified CG meets service latency and changing packet attributes by allowing DCI revision of Type 1-like CG.",
+   "quote": "a unified CG for CG type 1 and CG type 2 can be considered in 6G"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Certain parameters such as CS-RNTI, periodicity, and nrofHARQ-Process cannot practically be changed via DCI.",
+   "quote": "the network can not change all configuration from RRC, e.g., at least CS-RNTI cannot changed by DCI"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Changing periodicity and HARQ process count dynamically is unnecessary because the main driver is jitter and variable packet size.",
+   "quote": "So we cannot see the necessary to change CG periodicity, nrofHARQ-Process."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two-level identification avoids LCID exhaustion by grouping MAC CEs under a single LCID with sub-identifiers.",
+   "quote": "LCID (for MAC CE group) + MAC CE ID (within the MAC CE group)"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configurable LCIDs allow optional-feature MAC CEs to reuse LCID space when features are not supported.",
+   "quote": "to utilize the LCID reasonably and effectively, if an UE A is going support one feature and so support a set of associated MAC CEs, these MAC CEs could be enabled and together configured with their dedicated LCIDs"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When a UE does not support a feature, its reserved LCIDs can be used for other purposes.",
+   "quote": "if an UE B does not support the feature, then the same LCIDs can be reserved for other use"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Direct LCID extension has already been necessitated by underestimation of MAC CE types in later releases.",
+   "quote": "Underestimation on the amount of MAC CEs introduced in later releases, which in turn caused the LCID extension"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Variable-sized MAC CE formats are more extendable at later releases compared to fixed-size formats.",
+   "quote": "Variable sized MAC CE format could be extendable at later release, fix sized MAC CE is introduced Only if deemed necessary."
+  }
+ ],
+ "reported": []
+}

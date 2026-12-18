@@ -1,0 +1,175 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ARQ at PDCP enables retransmissions over different legs, ensuring reliable data transfer despite single leg failures",
+   "quote": "It allows retransmissions over different legs ensuring reliable data transfer despite single leg failures"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing ARQ at upper L2 before split enables operation with a single SN across layers",
+   "quote": "It enables the user plane stack to operate with a single SN (bringing with it the benefits raised in previous discussions)"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Avoids need for duplicate status reporting and retransmission functions at both PDCP and RLC",
+   "quote": "It avoids the need for duplicate L2 retransmission and status reporting functions at PDCP and RLC"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy ARQ is rarely triggered once FARQ exists, making separate dual retransmission mechanisms unnecessary",
+   "quote": "Legacy ARQ functionality will seldom be triggered with the introduction of FARQ and is only needed as a fail-safe mechanism."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ+FARQ already provides reliability comparable to NR HARQ+AM with much better latency",
+   "quote": "the combination of HARQ and FARQ already provides the level of reliability that can be achieved with NR's ARQ with much better latency performance"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "There is no reason for legacy ARQ to be tightly integrated into the scheduler; it can run at the top of the stack",
+   "quote": "There is no reason for it to be tightly integrated into the scheduler and instead we propose that it would run at the very top of the stack before data is split between different schedulers"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "In 5G-to-6G migration, DC-like options work fine because NR leg can use UM when 6G ARQ is at higher PDCP layer",
+   "quote": "even if a DC-like option is explored, there would be no issues as the NR leg can be configured with UM when 6G ARQ at the higher PDCP layer is used"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "A well-defined interface like Xn equivalent enables vendor interoperability for non-collocated spectrum aggregation",
+   "quote": "A well-defined interface such as the equivalent of an Xn link between aNBs is used to enable vendor interoperability for non-collocated spectrum aggregation over a non-ideal backhaul."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR reordering framework causes delays varying between one and two reordering timer periods due to untracked packets",
+   "quote": "NR's PDCP reordering framework can lead to non-deterministic reordering delays for PDUs in the receiver, which can vary between one and two reordering timer periods."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Periodic tracking of highest SN constrains reordering delay uncertainty to t_step while keeping memory reasonable",
+   "quote": "By periodically tracking the highest SN of received packets, the reordering delays at the receiver can be constrained while keeping memory requirements reasonable."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Proposed procedure limits reordering delay uncertainty compared to NR's up to full extra timer period",
+   "quote": "This would limit the uncertainty in the reordering delay to t_step"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FARQ must be per RLC entity because it uses HARQ feedback and should not go over slow backhaul",
+   "quote": "It would be an odd choice to have 'fast' ARQ go over the slow backhaul."
+  }
+ ],
+ "reported": []
+}

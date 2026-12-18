@@ -1,0 +1,125 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Legacy BSR/DSR can be reused or enhanced for Type 1 burst data, avoiding a separate mechanism",
+   "quote": "the triggering and reporting of legacy BSR/DSR may be reused or enhanced for this Type 1 burst data"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing BSR trigger based on LCH priority does not guarantee timely reporting of burst information",
+   "quote": "based on NR BSR/DSR design, it is not guaranteed that a Type 1 burst information to be reported in a timely fashion, since the triggering of the BSR depends on priority of the logical channel and/or the buffer status of each logical channel"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst arrival should unconditionally trigger BSR/DSR to ensure timely scheduling decisions",
+   "quote": "it is necessary that the burst information is included in the BSR/DSR timely. To achieve this, it is proposed that burst arrival shall trigger BSR/DSR."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "One new MAC CE suffices for both non-AS and predicted burst types since there is little difference between them",
+   "quote": "There is not much difference for reporting the two types of bursts. It is better to use one new MAC CE to report two types of bursts."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-QoS flow configuration gives network awareness of which QoS flow generated the burst information",
+   "quote": "Configuring the burst reporting on a granularity of QoS flow can have the benefit of network awareness on the burst information."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's refined table only targets XR traffic ranges; other ranges still suffer quantization errors",
+   "quote": "other ranges of buffer size data are still stick to the legacy BSR table"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A finer and more effective reporting table should be studied for 6G to minimize quantization errors across all data volumes",
+   "quote": "In 6G, RAN2 should study a more effective reporting table other than only considering refined buffer size for XR traffics, to minimize quantization errors."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The unified scheduling MAC CE is frequently transmitted so only essential information should be included to reduce overhead",
+   "quote": "the uplink scheduling information report MAC CE is a quite frequently transmitted MAC CE for timely uplink scheduling. Only very essential information is included to reduce the signalling overhead."
+  }
+ ],
+ "reported": []
+}

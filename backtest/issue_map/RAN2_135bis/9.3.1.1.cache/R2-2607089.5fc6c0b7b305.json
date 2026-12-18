@@ -1,0 +1,125 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective out-of-order delivery reduces unnecessary buffering and delivery delay by only enforcing ordering where needed.",
+   "quote": "A simplified reordering framework could reduce unnecessary buffering and delivery delay while retaining in-order delivery where required."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptive timers based on traffic/QoE characteristics improve reordering efficiency beyond static timer values.",
+   "quote": "Reordering efficiency depends not only on timer values, but also on where reordering is performed and whether all traffic requires the same ordering treatment."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Remaining-delay-based discard enables more timely decisions than fixed timer expiry alone.",
+   "quote": "Static timer expiry alone may not accurately represent whether a packet remains useful for delivery."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-QoS-flow granularity allows differentiated discard policies within the same DRB.",
+   "quote": "Considering remaining delay budget and the applicable traffic granularity can enable more timely discard decisions, provided that the adaptation remains within network-controlled configuration."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Retaining separate UM-like and AM-like modes with configurable feedback balances flexibility against simplicity.",
+   "quote": "Supporting UM-like and AM-like operation within a common design requires a balance between retransmission flexibility and protocol simplicity."
+  }
+ ],
+ "reported": []
+}

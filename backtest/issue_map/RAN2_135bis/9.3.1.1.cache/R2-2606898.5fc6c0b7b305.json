@@ -1,0 +1,147 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing IP/UPF ECN and RAN control-signalling already cover congestion signalling end-to-end, making L2 per-packet marking redundant.",
+   "quote": "The above mechanisms already cover congestion signalling and rate control end-to-end (IP/UPF layer ECN plus RAN control-signalling such as per-QoS-flow uplink rate control and discard)."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "L2 ECN-style marking duplicates existing functions and adds specification and implementation complexity without benefit.",
+   "quote": "Introducing an ECN-style per-packet marking at PDCP/RLC would duplicate existing functions and add specification/implementation complexity without benefit."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reusing the layered framework avoids conflicting markings between RAN and IP/UPF layers.",
+   "quote": "Reusing the existing layered congestion framework keeps the upper user plane lean and avoids conflicting markings between RAN and IP/UPF layers."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR baseline uses a static per-DRB discard timer that cannot handle mixed traffic within a single DRB with different QoS requirements.",
+   "quote": "the NR baseline has limitations: the discard-timer value is configured per PDCP entity and is the same for all SDUs within a DRB, i.e., a static per-DRB setting"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-SDU/per-QoS granularity allows mixed traffic within a single DRB to be handled with different discard delays.",
+   "quote": "the discard-timer value should be configurable per SDU (or per QoS requirement) rather than fixed per DRB, so that mixed-traffic within a single DRB/flow can be handled with different discard delays"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-SDU reordering indication avoids HOL blocking caused by loss of other SDUs not requiring strict in-order delivery.",
+   "quote": "This allows SDUs that do not need strict in-order delivery (e.g., packet 3 in Figure 1) to be delivered to the upper layer promptly, avoiding HOL blocking caused by the loss/late arrival of other SDUs within the same DRB."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR per-DRB configuration forces waiting until t-Reordering expires even when some SDUs do not require strict ordering.",
+   "quote": "Since the receiving PDCP entity is not aware of which SDUs require strict in-order delivery and which do not, it has to behave according to the per-DRB configuration, e.g., waiting until t-Reordering expires if any packet is lost."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC-aware early discard avoids wasting radio resources on PDUs no longer useful for recovery.",
+   "quote": "This avoids wasting radio resources on PDUs that are no longer useful for AL-FEC recovery."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-entity RLC mode configuration is unsuitable for 6G services carrying mixed QoS flows with both high-reliability and low-latency packets.",
+   "quote": "The per-entity RLC mode configuration is no longer suitable for such mixed traffic."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet retransmission indication enables AM-like and UM-like behaviours to coexist within one RLC entity based on QoS needs.",
+   "quote": "This realizes a mixed data transfer where AM-like and UM-like behaviours coexist within one RLC entity."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,87 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merging PDCP/RLC breaks the natural CU-DU functional boundary, forcing either latency-heavy ARQ across F1 or hidden re-splitting.",
+   "quote": "Merging PDCP/ RLC breaks the natural CU-DU functional boundary, resulting either in latency-heavy ARQ operation across F1 or in an implementation that effectively hides, rather than removes, the functional split."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Placing ARQ of a merged layer in CU forces every retransmission over F1-U backhaul with added latency and congestion risk.",
+   "quote": "Placing the ARQ mechanism of a merged layer in the CU forces every retransmission loop over the F1-U backhaul, introducing backhaul latency and a risk of transport congestion."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A merged layer distributed across CU/DU must internally recreate the separation, so the merge does not remove the split in practice.",
+   "quote": "the layer merge does not remove the split in practice, it merely hides it behind an implementation-specific partitioning."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merging PDCP and RLC disrupts DC deployment procedures and prevents clean decoupling of link-level resets from security state preservation during handover.",
+   "quote": "Merging PDCP/ RLC disrupts procedures based on DC deployment and prevents the clean decoupling of link-level window resets from upper-layer security state preservation during handover."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging PDCP/RLC pays significantly higher specification effort and implementation cost than Option 2 while achieving similar overhead benefits.",
+   "quote": "Merging PDCP/RLC pays a significantly higher specification effort and implementation cost than Option 2, while Option 2 can achieve the similar benefits in terms of signalling overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The test surface expands substantially with a merged layer, effectively requiring full test-suite validation of a new stack.",
+   "quote": "The test surface expands substantially; effectively a new stack requiring full test-suite validation."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining separate PDCP and RLC layers is the only viable baseline for 6G given the severe complexities of merging.",
+   "quote": "Maintaining separate PDCP and RLC protocol layers remains the only viable baseline for 6G."
+  }
+ ],
+ "reported": []
+}

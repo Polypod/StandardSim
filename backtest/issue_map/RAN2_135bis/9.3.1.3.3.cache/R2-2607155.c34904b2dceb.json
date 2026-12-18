@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified CG avoids the trade-off between low-latency initial transmission and dynamic adjustability inherent in having two separate types.",
+   "quote": "Configured grant Type 1 provides low latency for initial transmission but dynamic adjustment (e.g. due to change in channel conditions or traffic) of allocated resources is not possible."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple CG configurations with DCI-based activation can handle periodicity adaptation, removing the need for separate CG types.",
+   "quote": "For dynamic adjustment of periodicity to support different traffic types, its sufficient to have multiple CG configurations and DCI can dynamically activate/deactivate CG configuration."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including a length field for fixed-size MAC CEs creates unnecessary overhead that is especially critical during random access.",
+   "quote": "always including length field for fixed length MAC CEs is unnecessary overhead which is critical when transmitting such MAC CEs in Msg3/MsgA during random access procedure."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The original 6-bit LCID space exhaustion forced NR to adopt 8 different MAC subheader types, complicating processing.",
+   "quote": "the originally designed LCID space (6 bits) was not large enough to accommodate the number of MAC CEs introduced over various releases."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Minimizing the number of MAC subheader types eases processing in 6G.",
+   "quote": "the number of MAC subheader for MAC CE should be minimized for easy processing."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating the MAC CE ID space from the LCH ID space allows independent optimization.",
+   "quote": "ID space to identify different type of MAC CEs can be different from ID space used for LCH for RBs."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Version numbers within the MAC CE identifier support forward compatibility for enhanced versions of the same MAC CE.",
+   "quote": "Version # can be introduced to support enhanced versions of same MAC CE introduced in later releases."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing DL MAC CEs before MAC SDUs enables faster processing of control information.",
+   "quote": "This enables faster processing of MAC control and should be supported in 6G."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parallel processing of UL MAC CEs and MAC SDUs reduces UE processing latency.",
+   "quote": "This enables parallel processing of UL MAC CEs and MAC SDUs and reduces UE processing latency."
+  }
+ ],
+ "reported": []
+}

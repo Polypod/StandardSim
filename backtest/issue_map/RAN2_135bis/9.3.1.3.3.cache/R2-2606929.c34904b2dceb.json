@@ -1,0 +1,88 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-18 XR introduced multiple CG PUSCH transmission occasions to address high data rate requirements of XR service.",
+   "quote": "Rel-18 XR has introduced the configuration of multiple CG PUSCH transmission occasions within a single CG period to address the high data rate requirements of the XR service."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The existing UTO-UCI mechanism increases signalling overhead and complicates UE behaviours because UTO-UCI bits must be transmitted in each occasion even when usage state is unchanged.",
+   "quote": "once the UTO-UCI mechanism is enabled, the UTO-UCI bits must be transmitted in each CG PUSCH occasion, even if the usage state of those CG occasions remains unchanged. This approach increases the signalling overhead and complicates the UE behaviours."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "More efficient reporting mechanisms for unused CG occasions could be explored, such as L1 signalling before the corresponding transmission.",
+   "quote": "For 6GR, more efficient reporting mechanisms could be explored. For example, the UE could report the unused CG occasions via, e.g., L1 signalling, before executing the corresponding CG PUSCH transmission."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN1 is also engaged in dynamic adjustment discussions so RAN2 should wait for progress before deciding on parameter adaptation scope.",
+   "quote": "Since RAN1 is also engaged in these discussions, it is recommended that RAN2 waits for more progress in other WGs (e.g., RAN1)."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "If DCI modifies CG RRC parameters, the target gNB may not be aware of the latest CG configuration due to lack of CU-DU interaction reflecting DCI updates, creating handover issues.",
+   "quote": "the target aNB may not be aware of the latest CG configuration due to the lack of CU-DU interaction reflecting the DCI updates for CG RRC configuration parameters."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parallel processing of MAC CEs and MAC SDUs allows the UE to process each subPDU independently after reading all subheaders, enabling faster handling.",
+   "quote": "To allow the parallel processing for the MAC CEs and MAC SDUs in a downlink MAC PDU, the MAC should be able to locate each MAC subPDU while the MAC subheader. Then after reading the MAC subheaders, the UE is able to processing each MAC CE and each MAC SDU independently."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing of MAC subheaders at UL allows the UE to create L2 headers before an uplink grant arrives, reducing latency upon grant reception.",
+   "quote": "when an IP packet arrives at the L2, the UE should be able to create the corresponding L2 headers (including PDCP/RLC header and MAC subheader). As such when an uplink grant arrives, the UE can concatenate each MAC subPDUs in a MAC PDU, without extra processing of creating the MAC subheader."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Grouping secured MAC CEs together ensures continuous bit stream for encryption/integrity protection and minimizes impact on UE buffer.",
+   "quote": "To minimize the impact on the UE buffer, we think that MAC CEs requiring integrity protection and/or cyphering should be grouped together."
+  }
+ ]
+}

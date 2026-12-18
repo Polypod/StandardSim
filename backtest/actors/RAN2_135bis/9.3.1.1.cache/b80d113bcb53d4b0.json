@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, structured tone, systematically enumerating concrete technical issues and their consequences across multiple documents to build a cumulative case. Relies heavily on deployment experience with existing protocols, architectural consistency arguments, and cost-benefit reasoning (specification effort versus benefits). Frames positions as natural extensions of established baselines rather than novel proposals. Willing to acknowledge complexity on either side but yields when the weight of implementation maturity and specification burden clearly favors one approach."
+  }
+ ]
+}

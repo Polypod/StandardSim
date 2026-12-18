@@ -1,0 +1,97 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed CG patterns waste resources when traffic varies, motivating dynamic adaptation of CG parameters.",
+   "quote": "A fixed configured uplink resource occurrence pattern may result in inefficient radio-resource utilization when UE traffic activity varies over time."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Adaptation must not negate the signaling-efficiency benefit of CG by adding excessive dynamic scheduling overhead.",
+   "quote": "RAN2 should study mechanisms allowing configured or semi-static uplink resource usage for 6GR to adapt to changes in UE uplink activity while limiting additional dynamic scheduling signaling."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Adaptive CG operation introduces complexity in maintaining UE/network state alignment about which resources are currently applicable.",
+   "quote": "Adaptive configured uplink operation may require mechanisms for maintaining UE/network alignment regarding the applicable configured-resource usage state."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Uplink decoding failures can cause temporary misalignment between UE and network views of CG resource usage.",
+   "quote": "Uplink decoding failures may cause temporary inconsistency between the UE-side and network-side understanding of configured uplink resource usage."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The network cannot reliably know the UE's buffer state, so the UE needs autonomy in adapting CG usage with limited signaling.",
+   "quote": "the network may not always have explicit and reliable knowledge of the UE's instantaneous buffer state or intended use of each configured uplink opportunity"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unused CG occasions during low-activity periods waste radio resources, supporting dynamic adaptation of periodicity and number of occasions.",
+   "quote": "If the same configured resource occurrence pattern is maintained independently of the UE's actual traffic activity, a number of configured uplink opportunities may remain unused."
+  }
+ ],
+ "reported": []
+}

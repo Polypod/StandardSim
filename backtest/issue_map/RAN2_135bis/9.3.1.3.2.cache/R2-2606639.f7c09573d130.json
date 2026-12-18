@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "7",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "2-step RACH requires less standardization effort than CB-PUSCH",
+   "quote": "Demands the design and implementation of an entirely new framework from scratch."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH has large signaling overhead for many connected UEs via dedicated signaling",
+   "quote": "Can be configured via dedicated signaling, the overhead is large for a large number of connected UEs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "2-step RACH saves signaling via SI-based configuration with predefined table",
+   "quote": "Can be configured via system information with predefined table, which can save the signaling for a large number of connected UEs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH TB size optimized for BSR only, inefficient for data transmission",
+   "quote": "TB size of CB-PUSCH is optimized mainly for BSR transmission, which is usually small and thus inefficient for data PDU transmission which is usually of a long upper layer protocol header."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "2-step RACH supports both BSR and data transmission via shared MsgA-PUSCH",
+   "quote": "The aNB can configure shared MsgA-PUSCH with proper size for BSR and data transmission, if necessary."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Time-domain randomization needed because frequency-domain resources are limited relative to UE count",
+   "quote": "aNB may only configure a few CB-BSR resources (e.g., 2 or 4 per slot) for resource efficiency even there is large number of connected UEs, which means that the achievable randomization in frequency domain may not be sufficient"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DMRS randomization does not help payload collision mitigation",
+   "quote": "it does not help the collision mitigation of PUSCH-Data part as there is no orthogonality between PUSCH-Data parts of UEs"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy LCP proven effective in commercial networks",
+   "quote": "the typical 5G LCP procedure runs well for majority of services with relatively static QoS requirements such as eMBB, web surfing, and low-rate video in commercial network"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without Bj adjustment, delay-critical data may be discarded before next grant",
+   "quote": "it is possible that the UE has to discard the remaining delay-critical data of LCH 1 due to the expiry of the corresponding PDCP discard timers before the next grant is available"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Priority adaptation approach preserves flexibility vs. strict LCH restriction in grants",
+   "quote": "this method can ensure certain flexibility at UE side via LCH priority LCP framework by allowing UE to determine the LCHs to take part in the resource allocation in the grant prioritized for certain LCH(s)"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-BSR has inferior coverage so radio quality should determine SR vs CB-BSR selection",
+   "quote": "UE utilizes CB-BSR under good radio qualities and fallbacks to SR-triggering scheme when radio quality degrades"
+  }
+ ],
+ "reported": []
+}

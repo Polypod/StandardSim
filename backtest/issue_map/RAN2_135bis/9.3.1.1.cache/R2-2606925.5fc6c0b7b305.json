@@ -1,0 +1,149 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN saves significant signalling overhead (e.g. 1kbytes per data burst), improving spectrum efficiency.",
+   "quote": "The introduction of single SN in 6G can save lots of signalling overhead (e.g. 1kbytes signalling overheads can be saved in a single data burst), which improves the spectrum efficiency."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Split bearer requires extra UE implementation complexity to support multiple combinations of protocol stacks across DC scenarios.",
+   "quote": "To support split bearer in 6G-6G DC, 5G-6G DC and 6G-5G DC, the UE needs extra implementation complexity to support the following combinations of protocol stacks"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Supporting single SN for split bearer adds extra UE implementation complexity across all DC combinations.",
+   "quote": "To support single SN for split bearer in 6G-6G DC, 5G-6G DC and 6G-5G DC, the UE needs extra implementation complexities including"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single SN with split bearer creates SN gap ambiguity requiring extra/frequent signalling to distinguish splitting from packet loss.",
+   "quote": "To support single SN for split bearer, transmitting RLC and receiving RLC need to know whether an SN gap is caused by data splitting across different legs or by actual packet loss, via extra/frequent signalling overheads (e.g. SN gap control PDU)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged PDCP+RLC must support three operation modes to handle split bearer, adding specification complexity.",
+   "quote": "To support merged PDCP+RLC for split bearer, the merged PDCP+RLC entity needs to support the following 3 operation mode"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restricting split bearer to separate SN(s) forfeits the benefits of single SN overhead reduction and merged layer simplification.",
+   "quote": "If the split bearer is only supported for separate PDCP and RLC with separate SN(s), the split bearer is not able to get the benefit of single SN (i.e. signalling overhead reduction) and the benefit of the merged PDCP+RLC of simplified/unified functions (e.g. single window for reordering+reassembly)."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Non-split and split bearers should have independent protocol designs so each type gets its own benefits without mutual constraints.",
+   "quote": "the design of the non-split bearer and the split bearer should not be impacted with each other, so that different types of bearers can get the benefits of its own"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two bytes saved per IP packet by using single SN instead of two separate SNs.",
+   "quote": "If a single SN is used for both PDCP and RLC, 2-3 bytes can be saved for each PDCP SDU (i.e. IP packet)."
+  }
+ ],
+ "reported": []
+}

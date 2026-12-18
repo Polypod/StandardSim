@@ -1,0 +1,181 @@
+{
+ "links": [
+  {
+   "item": "O1-1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2-1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2-2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2-2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3-1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3-2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3-3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3-3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3-3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5-1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5-2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "New buffer size tables defined per release are not forward-compatible for 6G's wider dynamic range and diverse use cases.",
+   "quote": "definition of new buffer size table as in NR for later release is not a forward-compatible approach"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate BSR and DSR procedures cause redundant MAC signaling overhead, especially for latency-sensitive small-payload traffic like XR.",
+   "quote": "Maintaining separate BSR and DSR procedures and formats in 6G leads to redundant MAC signaling."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Consolidating BSR and DSR reduces signaling overhead and improves scheduling quality.",
+   "quote": "consolidating the two procedures into a single MAC CE provides concrete benefits by reducing signaling overhead and improving scheduling quality"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including Remaining Time opportunistically in any MAC CE gives the scheduler early visibility into delay budgets before they become critical, converting reactive delay avoidance into preventive scheduling.",
+   "quote": "the aNB gains an early, low-cost view of the remaining delay budget before it is exhausted"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A unified report format covering both predicted and real data avoids extra procedures for cancelling or updating previously reported burst information.",
+   "quote": "having a unified report format covering both predicted and existing data allows to avoid extra procedures for cancelling or updating predicted information that would be required for separate report types"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separating early reporting from BSR requires additional cancellation or update procedures when real data arrives during pending predicted reports.",
+   "quote": "if early reporting and BSR are defined separately, cancellation or update of the early reporting MAC CE will be required, which leads to additional processing efforts at the UE"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE capability information alone cannot signal per-QoS-flow prediction ability because prediction depends on the specific traffic/service type each QoS flow carries.",
+   "quote": "UE Capability Information is insufficient to signal support of early reporting for QoS flows, as prediction ability depends on the traffic/service type carried by each QoS flow"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting achievable accuracy alongside supported flows enables the network to decide whether to activate early reporting and account for estimation deviation.",
+   "quote": "UE to indicate for which traffic/QoS flows it is able to provide early reporting information together with achievable accuracy level using RRC signalling, e.g. similar to UAI"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Additional ground truth reporting is unnecessary because reception of actual UL data and legacy BSRs already give the network sufficient information to assess prediction performance.",
+   "quote": "reception of actual UL data (including padding bits) and/or legacy types of BSRs gives the network sufficient information based on which the network can determine whether the prediction performance is satisfactory"
+  }
+ ],
+ "reported": []
+}

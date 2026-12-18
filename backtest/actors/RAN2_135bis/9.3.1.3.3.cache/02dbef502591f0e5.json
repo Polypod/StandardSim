@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues with a methodical, layered structure—building from established NR design principles and deployment experience to justify its positions—and restates its framework consistently across contributions without backing down on core architectural boundaries. It cites specification consistency, node-level separation of responsibilities, and HARQ behavior constraints as recurring evidence pillars, repeating them in slightly different framings until convinced by equally rigorous counter-evidence; it yields only when the opposing side provides concrete analysis showing its position creates implementation complexity or breaks backward compatibility."
+  }
+ ]
+}

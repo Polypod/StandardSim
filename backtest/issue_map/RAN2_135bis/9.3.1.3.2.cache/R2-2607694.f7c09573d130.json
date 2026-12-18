@@ -1,0 +1,71 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy constant-rate Bj/PBR is unsuitable for bursty traffic with variable burst sizes, leading to token exhaustion mid-burst.",
+   "quote": "the available token accumulated at such averaged rate may be exhausted very quickly, hence temporarily leaving no token to use for the remaining data in a current data burst."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamically setting Bj to the burst size avoids unnecessary separation of PDUs belonging to the same PDU Set or data burst.",
+   "quote": "Bj of the LCH, if still being smaller than the burst size at the time of scheduling a PDU Set or data burst for packing into the TB, can be set to the burst size to avoid unnecessary separation of PDUs belonging to the same PDU Set or data burst when the granted UL resources are sufficient for the entire PDU Set or data burst."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current 5G LCP does not leverage PDU Set Size information or End of Burst Indication, causing unnecessary splitting of PDU Sets across grants and extra delay.",
+   "quote": "Although PDU Set Size information (i.e., the number of PDUs belonging to the PDU Set) and End of Burst Indication have been introduced in 5G by XR WI, they are not used in LCP to address the issue of unnecessary separation of PDUs belonging to a same PDU Set or data burst in the transmission."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Using PDU Set/burst information in MAC scheduling prevents deferral of remaining PDUs to another UL grant, reducing latency.",
+   "quote": "forcing the deferral of the transmission of them to another UL grant, causing extra delay."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Continuing to schedule remaining PDUs of the same PDU Set after Bj goes negative until all PDUs are packed avoids fragmentation.",
+   "quote": "such information can be further provided to the MAC layer and used by the MAC scheduler to continue to schedule the transmission of remaining PDUs belonging to the same PDU Set or data burst after Bj of the LCH becomes a negative value, until there are no resources left in the grant or all PDUs belonging to the same PDU Set or data burst have been packed into the TB for transmission."
+  }
+ ],
+ "reported": []
+}

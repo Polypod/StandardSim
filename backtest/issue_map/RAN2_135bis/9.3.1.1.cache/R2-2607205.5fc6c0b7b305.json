@@ -1,0 +1,199 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without a window the UE loses its memory bound on uplink buffer, which is set by the peer with no means to signal memory pressure.",
+   "quote": "The UE loses its memory bound on its uplink buffer that does not depend on network configuration."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The transmitter becomes significantly more complex with outstanding lists, per-PDU reliability decisions and per-PDU timers.",
+   "quote": "The transmitter becomes more complex — an outstanding list, per-PDU reliability decisions and, unless fast ARQ takes over loss detection, per-PDU timers."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "An absolute (non-windowed) SN design carries full-width sequence numbers on every PDU header, increasing overhead compared to a windowed design.",
+   "quote": "An absolute design has the opposite property: its whole width is on air by construction, on every PDU, because there is no window to make a shorter field unambiguous."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A unified mode obliges the receiver to implement acknowledgement even on voice bearers, adding unnecessary complexity for lightweight traffic.",
+   "quote": "A unified mode whose operation is not signalled obliges the receiver to implement acknowledgement, including on voice bearers."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Retaining separate UM preserves voice efficiency by avoiding unconditional SN overhead on unsegmented packets.",
+   "quote": "RLC UM today gives voice a one-octet header with no sequence number at all on an unsegmented frame, one TX state variable, and no ARQ feedback path."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A single reassembly/reordering timer cannot simultaneously serve reliable and best-effort classes within one entity without compromising either class.",
+   "quote": "A single reassembly or reordering timer must serve different reliability classes: a value short enough to release an abandoned SDU promptly risks discarding a reliable SDU still under retransmission; a value long enough to protect the reliable class makes the best-effort class wait."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Un-cleared gaps from lost best-effort SDUs permanently fragment the status report bitmap, inflating uplink control overhead.",
+   "quote": "These un-cleared gaps permanently fragment the receiver's status report bitmap, inflating uplink control overhead on every subsequent report."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-bearer mode configuration avoids the timer problem and preserves window, memory bound and acknowledgement semantics.",
+   "quote": "An acknowledged mode extended with a lossy mode of operation, in which the transmitter may abandon an RLC SDU on a configured condition and indicate the abandonment to the receiver, provides the lossy behaviour without giving up the window, the bound on memory, or the acknowledgement semantics."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A bounded window keeps the SN field short (e.g., 18 bits for a 131072-entry window) while wider counter state is maintained locally at zero header cost.",
+   "quote": "Retaining that relation bounds the field, and once the window is bounded the high-order bits of a wider counter never need to travel."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed-length Data PDU headers enable line-rate hardware parsing without consulting protocol state, avoiding cascading parsing failures from missed indications.",
+   "quote": "If header layout depended on transmitter state, a missed indication may also become a parsing failure on subsequent packets, a far worse failure mode than a lost packet."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Field data shows a material fraction of status reports are truncated and a larger fraction re-report already-sent status, wasting uplink resources.",
+   "quote": "a material fraction of such reports is truncated and a larger fraction re-report status already sent."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "On mixed bearers, HOL blocking removed from RLC reappears in PDCP reordering and requires explicit permanent-gap indication and per-treatment release.",
+   "quote": "On a mixed bearer the HOL blocking removed from RLC reappears in PDCP reordering. It should be solved by PDCP's ordering rule — a bounded window, an explicit indication of permanent gaps, and release per treatment."
+  }
+ ],
+ "reported": []
+}

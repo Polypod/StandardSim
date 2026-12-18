@@ -1,0 +1,95 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer-granularity grant targeting better handles bursty and delay-critical traffic in 6G beyond what traditional priority/token-bucket LCP can achieve.",
+   "quote": "traditional priority/token-bucket-based logical channel prioritization may not be able to fully meet the need of allocating resources for unpredictable change of traffic for specific data flows"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Adding an additional LCH selection rule does not lead to high UE complexity.",
+   "quote": "adding an additional rule among existing rules when selecting LCHs does not lead to high UE complexity"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity allows NW to provide more precise UL grants and alleviates some configuration-based restrictions per LCH.",
+   "quote": "with finer granularity indicated in each dynamic grant, the NW can provide UL grant with more precision and some configuration-based restriction for each LCHs may be alleviated"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Pure restriction can waste resources when target data is insufficient to fill the grant.",
+   "quote": "there were discussion and concern regarding possible resource waste in a case where indicated UL grant is restricted to accommodate target UL data and cannot be fully utilized if there's no enough target UL data for all UL grant"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization ensures high utilization by allowing remaining grant resources to serve non-target data.",
+   "quote": "a prioritization rule would be considered beneficial so that the service-specific dynamic grant can be used to accommodate non-target UL data if there are remaining resources"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Resource waste under restriction is mitigated when NW sizes grants based on BDSR information.",
+   "quote": "the NW should be able to schedule service-specific dynamic grant with suitable size if the NW provides the dynamic grant based on BDSR information from the UE, so the resource waste scenario could be mitigated"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Priority adaptation alone is insufficient to mitigate starvation caused by burst traffic for diverse 6G data types.",
+   "quote": "adjusting LCH priority alone may not be sufficient to mitigate starvation caused by burst traffic for various data types considered in 6G"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamically adjustable token-bucket parameters enable a more flexible LCP procedure handling data volume and QoS changes.",
+   "quote": "To support a more flexible LCP procedure to handle traffic besides delay status (e.g., data volume, QoS change), we propose to study dynamically adjusting LCP parameters (e.g., via lower layer signaling) in 6G"
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,141 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-LCH/LCG targeting may be inaccurate when network view of UE data status is stale or insufficiently granular",
+   "quote": "Per-LCH or per-LCG grant targeting can provide strong control, but it may be inefficient or inaccurate when the network view of the UE data status is not sufficiently granular or fresh."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE has most up-to-date local buffer knowledge at MAC PDU construction time, enabling better data selection than network-only explicit targeting",
+   "quote": "the UE has the most up-to-date knowledge of its local buffer status when the MAC PDU is constructed, including the actual availability of data, the remaining time of buffered data, and whether the intended data can still be served by the received grant"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Service-oriented treatment allows network to indicate scheduling intent while UE determines actual data based on current state",
+   "quote": "it may be beneficial for the network to indicate the scheduling intent or treatment associated with a dynamic grant, while allowing the UE to determine the actual data to be multiplexed based on its current local status"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RRC-configured treatment set with indication reduces per-grant signalling overhead compared to carrying full treatment description in every DCI",
+   "quote": "This reduces per-grant signalling overhead while keeping the treatment definition and applicability clear to the UE."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization improves UL resource utilization by allowing remaining resources to serve other eligible data",
+   "quote": "If the treatment is used as prioritization, the UE can first serve the candidate data and then use the remaining resources for other eligible data according to default LCP or configured residual-resource handling, improving UL resource utilization."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Strict restriction may waste grant resources when no matching data is available or candidate data is smaller than grant",
+   "quote": "This can improve service isolation, but the grant may be wasted when no matching data is available or when the amount of candidate data is smaller than the grant."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Defaulting to restriction may lead to unused grant resources; restriction should be explicitly configured",
+   "quote": "such restriction should be explicitly configured or indicated, since applying restriction by default may lead to unused grant resources"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "New treatment complements rather than replaces existing LCP, preserving baseline architecture",
+   "quote": "the new treatment complements, rather than replace, the existing LCP procedure"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current PHY-priority mechanism is limited to two classes and not designed for general service-objective differentiation",
+   "quote": "the current PHY-priority based mechanism is limited to two PHY priority classes and is not designed as a general service-objective indication for dynamic grant usage"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LCH granularity cannot distinguish different data objects within the same LCH with different urgency levels",
+   "quote": "LCH granularity alone cannot distinguish different data objects within the same LCH, e.g., data with 5 ms remaining time and data with 30 ms remaining time."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,167 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified BDSR MAC CE removes duplication of operations and overlapping information carried in two separate MAC CEs for the same buffered UL data.",
+   "quote": "A single MAC CE carrying both the buffer status and the delay status would remove this duplication."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The combined BDSR MAC CE is larger than either existing MAC CE and cannot be segmented, so it may not fit in a grant obtained after SR.",
+   "quote": "Since a MAC CE cannot be segmented, a single MAC CE carrying both the buffer status and the delay status is larger than either of the two existing MAC CEs and may not be accommodated by the UL grant requested by SR."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "NR kept BSR and DSR decoupled due to UE implementation compatibility, but such a constraint does not apply to 6G design.",
+   "quote": "For NR, the BSR and the DSR were kept decoupled, e.g. due to compatibility considerations on UE implementation; such a constraint does not apply to a 6G design."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The gNB currently lacks burst size and remaining time information for UL data, while DL data receives such information from the core network.",
+   "quote": "For UL data, the gNB is not provided with data burst information including the size of a data burst and the lowest remaining time of a data burst, whereas for DL data such information is provided to the NG-RAN by the core network."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UEAssistanceInformation reports measured averaged values updated under a prohibit timer, reflecting traffic patterns rather than current bursts and unable to reflect changes at scheduling time scale.",
+   "quote": "The traffic information reported in the UEAssistanceInformation message consists of measured, averaged values that can be updated only when the prohibit timer allows, so it cannot reflect a change of the traffic pattern at the time scale at which the scheduler allocates resources."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing UEAssistanceInformation assumes periodic bursts and cannot represent event-driven or interactive aperiodic data bursts.",
+   "quote": "The traffic information reported in the UEAssistanceInformation message assumes periodic data bursts, since the traffic periodicity has no value for aperiodic data bursts and the jitter range is defined relative to the burst arrival time and the periodicity."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combining predicted data volume with predicted arrival timing enables proper UL resource allocation and improves scheduling efficiency.",
+   "quote": "The combination of timing information and predicted data volume benefits UL resource scheduling."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predicted transmission duration enables the network to pre-configure uplink resources, reducing signalling overhead and scheduling latency.",
+   "quote": "Predicted duration of UL data transmission could be used by the network to pre-configure uplink resources to reduce signalling overhead and scheduling latency."
+  }
+ ],
+ "reported": []
+}

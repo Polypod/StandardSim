@@ -1,0 +1,41 @@
+{
+ "links": [],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization allows remaining UL resources to still serve other LCHs rather than wasting them",
+   "quote": "the one or more LCHs indicated by the field in the UL DCI are given priority during LCP, while other LCHs may still be served by the same UL grant (if there are remaining UL resources)"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restriction can serve as an additional condition in the LCH selection step of LCP",
+   "quote": "One option is to use it for LCH restriction, e.g., as an additional condition in the \"LCH selection\" step of the LCP procedure."
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "Lenovo"
+   ],
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional",
+   "quote": "One option is to use it for LCH restriction, e.g., as an additional condition in the \"LCH selection\" step of the LCP procedure."
+  },
+  {
+   "companies": [
+    "Lenovo"
+   ],
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional",
+   "quote": "The other option is to use it for LCH prioritization, e.g., the one or more LCHs indicated by the field in the UL DCI are given priority during LCP, while other LCHs may still be served by the same UL grant (if there are remaining UL resources)."
+  }
+ ]
+}

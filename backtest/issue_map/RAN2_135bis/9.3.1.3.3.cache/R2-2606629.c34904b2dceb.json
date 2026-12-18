@@ -1,0 +1,161 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Hierarchical LCID reduces parsing complexity from O(N) to O(√N)",
+   "quote": "Such a structure reduces the parsing complexity from O(N) to O(√N), by reducing one long sequential lookup to two much shorter ones."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Hierarchical LCID allows adding new MAC CEs with minimal impact on existing design",
+   "quote": "it allows new DL and UL MAC CEs to be added within an existing functionality group with minimal impact on the overall LCID space and existing parsing logic."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mandatory L field enables UE to identify boundaries of all MAC CEs/subPDUs before decoding any",
+   "quote": "if the length field is mandatory for all types of DL MAC CEs, the UE can quickly identify the boundaries of all MAC CEs and subPDUs in a TB before it needs to decode any of them."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Transparent container reduces standardization effort for non-time-critical MAC CEs",
+   "quote": "This makes it easy for MAC CEs to support different types of messages (e.g. RRC IEs, PHY-layer control messages), with much less standardization efforts."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE has better and sooner knowledge of suboptimal CG parameters than network",
+   "quote": "the UE can have its local knowledge better and sooner, sometimes it may even be able to predict it before it actually happens"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Signaling overhead for UE-initiated adaptation request is minimal",
+   "quote": "Since CG is readily available for UL transmission, the UE can use the next available CG occasion to send its request."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL skipping saves UE power by avoiding padding PDU generation and processing",
+   "quote": "It is a useful feature for UEs, because it saves UE power by not transmitting padding PDUs."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL skipping reduces uplink interference across cells",
+   "quote": "It is beneficial for network too, because it helps reduce uplink interference across cells by less UL transmissions."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-16 design fixed UCI dropping issue during skipped PUSCH",
+   "quote": "The Rel-16 design fixed this problem by mandating PUSCH transmission if there is a pending UCI overlapping with the PUSCH."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-sync events cause service interruption and radio link failure",
+   "quote": "Any mismatch between network and UE in their operating BWP/SSSG can impact their performance, cause service interruption and often results in radio link failure."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Inactivity timers are almost never configured by infra vendors in practice",
+   "quote": "these timers are optional parameters in RRC configurations and almost never configured by any infra vendors."
+  }
+ ],
+ "reported": []
+}

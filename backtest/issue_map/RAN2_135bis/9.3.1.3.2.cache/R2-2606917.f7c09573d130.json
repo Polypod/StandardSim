@@ -1,0 +1,95 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The 2-step RACH framework already provides contention-based shared PUSCH resources suitable for CB-PUSCH, avoiding need for a separate framework",
+   "quote": "We think the 2-step RACH framework can be able to fully support CB-PUSCH feature in 6G, for example if the UE have a valid TA and need to do BSR or RACH procedure, the resources(PUSCH occasion) for the data part of Msg A can be used to send BSR or Msg3."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing existing 2-step RACH configuration avoids designing a new framework from scratch",
+   "quote": "if the CB PUSCH resources can be used for Msg3 transmission, we think the R15 2-step RACH configuration framework can be used as a baseline"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Limiting CB-PUSCH to BSR only wastes resource efficiency potential; Msg3 should also be supported",
+   "quote": "To further improve the resource efficiency, we think the purpose of the CB-PUSCH should not be limited only to BSR transmission, at least the Msg3 transmission can be included."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation of CB-PUSCH usage based on load improves success rate of contention resolution",
+   "quote": "One way can be dynamic change of the usage of the CB-PUSCH resources. For example if the load is high then the CB-PUSCH resources can be only used for RACH while if the load is light then the CB-PUSCH resources can be used for RACH and BSR."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-beam adaptation handles uneven load distribution across beams",
+   "quote": "The dynamic change can also be per beam if the load is uneven between beams."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Priority-only adaptation may not significantly help latency reduction when delay-critical traffic already has higher priority",
+   "quote": "the delay critical traffic usually is configured with a higher LCP priority, when the remaining time is below a configured threshold, the increased priority may not have a significantly help in reducing latency"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PBR should also be dynamically adaptable alongside priority to better meet delay requirements",
+   "quote": "at least the LCP priority and PBR should be supported"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy NR dynamic priority alone is insufficient for some cases requiring throughput-fairness balance adjustment",
+   "quote": "as the legacy LCP is to make a balance between throughput and fairness, in some cases the increased priority may not that useful in real demand"
+  }
+ ],
+ "reported": []
+}

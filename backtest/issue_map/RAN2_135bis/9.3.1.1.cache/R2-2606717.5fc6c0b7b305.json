@@ -1,0 +1,227 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O9",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CU-DU split requires separate PDCP (CU) and RLC (DU) layers for time-sensitive vs non-time-critical functionality placement",
+   "quote": "functionalities that require timely processing should be located in the DU, while those that can be pre-processed and/or are non-time-critical can be placed in the CU"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging PDCP/RLC on one side would require separate specifications for UE and gNB, contrary to 3GPP design principles",
+   "quote": "Otherwise, separate specifications for UE and aNB would be required, which is contrary to 3GPP design principles."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN saves up to 2 bytes overhead per packet, significant for IoT small-packet scenarios",
+   "quote": "The substantial saving of 2-byte could potentially serves more users."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For complete SDUs, single SN eliminates RLC header add/remove operations, reducing latency",
+   "quote": "the RLC entity at transmitter can deliver them to the MAC layer directly without additional operation (such as adding header), and the RLC entity at receiver can deliver them to the PDCP entity directly without the operation of removing header"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RLC can parse the single SN from PDCP header by implementation without inter-layer interaction",
+   "quote": "RLC entity can parse the single SN in the PDCP PDU by implementation, and inter-layer interaction is not needed."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate SN spaces prevent control PDUs from affecting data PDU reordering and handover continuity",
+   "quote": "PDCP control PDUs will not affect the reordering of PDCP data PDUs, nor will they impact the continuity of PDCP data PDUs during handover."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Common SN space with explicit signaling introduces additional protocol complexity for RLC status report design",
+   "quote": "in addition to introducing explicit signaling between aNB and UE, the design of RLC status report will also be affected."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified RLC model can support UM-like operation by disabling retransmission and configuring unidirectional entities",
+   "quote": "feedback/retransmission can be disabled and unidirectional RLC entity can be configured for the UM-like operation."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Simple PDU format for UM-like operation can be easily designed within unified mode",
+   "quote": "A simple PDU format for the UM-like PDU can be designed easily within the unified RLC mode."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed discard timer discards packets still valid for application layer; discard should be based on actual valid duration",
+   "quote": "a fixed discardTimer can indeed drop obsolete packets, yet some packets still valid for the application layer will be discarded over the air interface."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ECN marking by gNB should account for SDU discard situation to harmonize congestion mechanisms",
+   "quote": "ECN marking by the aNB that takes the situation of SDU discard into account."
+  }
+ ],
+ "reported": []
+}

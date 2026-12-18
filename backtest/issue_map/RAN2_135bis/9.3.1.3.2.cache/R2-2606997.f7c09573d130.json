@@ -1,0 +1,155 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A separate CB-BSR framework requires defining many new aspects (resource configuration, SSB mapping, power control, identity, backoff, acknowledgment).",
+   "quote": "Contention-based periodic uplink resources for BSR requires a procedure and discussion on several aspects such as, how to configure PUSCH resources, how to map them to SSBs, power control for initial transmission and retransmission, UE identity to be used, backoff mechanism in case of collision, acknowledgment for transmission etc."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing 2-step RACH avoids defining a new mechanism since contention-based BSR via RACH already exists in NR.",
+   "quote": "simple enhancements can be considered to 2-step RACH to support contention-based BSR instead of defining a new mechanism/framework"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With dedicated preambles per UE sharing the resource, network can identify UEs after PUSCH collision without requiring retransmission on contention-based resources.",
+   "quote": "even if there is PUSCH collision (i.e. MsgA MAC PDU is not received by network), network can identify the UE based on preamble and provide UL grant in response"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate preamble assignment eliminates the need for UE to transmit its identity/C-RNTI in the PUSCH payload.",
+   "quote": "This also does not require UE to transmit UE identity/C-RNTI in the PUSCH resource if the preamble is assigned separately to UEs sharing the PUSCH resource."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Configured grants waste radio resources for applications with variable or irregular data patterns.",
+   "quote": "For applications generating variable amount of data and/or generating data at irregular intervals, configured grants are not efficient (e.g. leads to wastage of radio resources)."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Periodic UL grants for fast BSR delivery allow the network to know buffer size and provide appropriately sized grants quickly.",
+   "quote": "The advantage is that network can know the buffer size and provide the UL grant of appropriate size quickly."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-configured set index keeps DCI overhead low compared to indicating individual LCHs.",
+   "quote": "Indicating a network-configured set avoids both issues. The DCI only needs to carry a set index"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Set-based indication gives the network full flexibility to group LCHs according to its own policy and load conditions.",
+   "quote": "the network is free to decide how to group LCHs according to its own policy"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Set-based approach has minimal UE complexity as it adds only one additional condition to LCP channel selection.",
+   "quote": "can be handled as one additional condition in the LCP channel selection with minimal UE complexity"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR PHY priority index is only 1-bit and cannot flexibly differentiate among multiple service types.",
+   "quote": "PHY priority index is a 1-bit indication and supports only binary distinction and therefore cannot flexibly differentiate among multiple service types or traffic groupings"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing an LCH to belong to multiple sets lets the network serve delay-critical and reliability-critical traffic with grants targeting either set.",
+   "quote": "Allowing an LCH to be associated with multiple sets gives the network further flexibility, e.g., an LCH carrying traffic that is both delay and reliability critical can be served by grants targeting either set."
+  }
+ ],
+ "reported": []
+}

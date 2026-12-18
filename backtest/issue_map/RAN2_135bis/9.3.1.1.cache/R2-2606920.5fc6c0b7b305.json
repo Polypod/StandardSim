@@ -1,0 +1,223 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  },
+  {
+   "item": "O8",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O9",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer with single SN increases MAC complexity for window management and SN numbering",
+   "quote": "(re)-segmentation and reassembly should be performed by the MAC layer, which increases complexity in terms of window management and SN numbering for MAC."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "ARQ over inter-aNB interface adds latency for L2 retransmission",
+   "quote": "ARQ over inter-aNB interface causes additional latency for L2 retransmission."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate layers with single SN create RLC SN gap issues",
+   "quote": "For separate layers with single SN, there is RLC SN gap issue."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer cannot support 5G-6G DC split bearer",
+   "quote": "Merged layer with single SN cannot support 5G-6G DC split bearer."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Many drawbacks and complexities outweigh marginal ~2 byte header benefit",
+   "quote": "It is not justified to have huge complexity increase just in return of marginal benefit."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Mobile OS already supports AQM so UE-side benefit is unclear",
+   "quote": "The benefits of supporting AQM algorithms in UE side is not clear since mobile OS network stacks at UE side already supports AQM (e.g. FQ-CoDel)."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UE can reduce data rate directly without needing ECN marking",
+   "quote": "UE can reduce data rate directly instead of relying on ECN."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Two extra bytes for long SN cause ~5% radio efficiency loss for voice",
+   "quote": "Compared with NR, two more bytes are required to support voice service, which represents around 5% radio efficiency loss."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Complexity reduction from long SN may not be significant for UM",
+   "quote": "For RLC UM, when sufficiently long SN is used, gain of complexity / processing reduction might not be significant."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Transmitter-initiated approach better fulfils per-packet QoS requirements",
+   "quote": "transmitter-initiated approach has the benefits of better fulfilment of QoS requirements (e.g. packet delay budget) in a per packet basis, and simplified receiver design."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Transmitter-initiated approach simplifies receiver design",
+   "quote": "simplified receiver design"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation of reordering timer addresses reordering latency shortcoming",
+   "quote": "Dynamic adaptation of reordering timer can be utilized to address the identified shortcoming of reordering latency."
+  }
+ ],
+ "reported": []
+}

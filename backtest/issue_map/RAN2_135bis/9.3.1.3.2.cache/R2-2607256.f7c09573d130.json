@@ -1,0 +1,125 @@
+{
+ "links": [
+  {
+   "item": "O1-1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1-2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2-1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3-1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-bit SR eliminates the separate BSR step, reducing scheduling latency by approximately 2ms at 50% CDF compared to legacy 1-bit SR + BSR.",
+   "quote": "approximately 2ms latency reduction can be observed for the Scheme 2 (2-bit SR without prediction) at 50% CDF compared to the 1-bit SR (Scheme 1)"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictive burst information in multi-bit SR further reduces latency by enabling proactive UL grant allocation before data arrives at the AS buffer.",
+   "quote": "Scheme 3 can further reduce 3ms latency at 50%. This is because the aNB can proactively allocate uplink grants in anticipation of the upcoming arrivals rather than waiting for each packet to hit the AS buffer."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The legacy SR-BSR procedure occupies at least 2 UL slots, which severely degrades quality of experience for latency-critical services.",
+   "quote": "the uplink scheduling procedure for dynamic scheduling services relies on SR-BSR procedure, which will occupy at least 2 UL slots. For latency-critical services with stringent packet delay budgets (e.g., XR, industrial automation), such latency could severely degrade the quality of experience and user-perceived performance."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "In TDD with equal UL resource overhead, multi-bit SR achieves significantly lower latency than CB-BSR across all UE loads, with CB-BSR P95 latency reaching hundreds of times higher under high load.",
+   "quote": "under high UE loads, the P95 latency of CB-BSR can be tens to hundreds of times higher than that of multi-bit SR-BSR"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-BSR suffers from rapidly increasing collision probability as more UEs contend for limited UL resources, resulting in sharp scheduling latency increase.",
+   "quote": "CB-BSR suffers from a rapidly increasing collision probability as more UEs contend for the limited UL resources, resulting in a sharp increase in scheduling latency"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DCI-based priority indication enables dynamic per-grant LCP restriction, improving flexibility and accuracy of UL QoS scheduling compared to static RRC-configured priorities alone.",
+   "quote": "By carrying real-time priority information in DCI, the aNB can dynamically adjust the effective LCP priority rule for each uplink grant, instead of relying solely on static pre-configured priorities."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A single bit in DCI may remain sufficient for 6G service type differentiation, keeping signaling overhead low.",
+   "quote": "we expect the number of parallel services to remain manageable, and therefore 1 bit may still be sufficient to indicate the relevant service type"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCP restriction based on DCI priority index provides finer-grained UL scheduling and dynamic traffic prioritization for future networks.",
+   "quote": "To enable finer-grained uplink scheduling and dynamic traffic prioritization for future networks, LCP restriction enhanced by DCI-based priority indication can be reused in 6G."
+  }
+ ],
+ "reported": []
+}

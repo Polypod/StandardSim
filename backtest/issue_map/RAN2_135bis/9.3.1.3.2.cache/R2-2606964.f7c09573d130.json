@@ -1,0 +1,139 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR resources are dedicated and wasted if unused, so simultaneous transmission avoids losing the SR opportunity",
+   "quote": "Considering that the SR resource is dedicatedly configured for the UE and cannot be used by other UEs even if the UE has no transmission on it. So, it is beneficial not to restrict SR transmission even if CB-PUSCH transmission has been initiated."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Random backoff reduces collision probability during CB-PUSCH re-attempts in high-density scenarios",
+   "quote": "appropriate backoff of CB-PUSCH resources may reduce the collision probability at CB-PUSCH (re)attempt"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without backoff, scarce CB resources lead to cascading retransmission delays under bursty UL",
+   "quote": "the scarcity of CB resources inevitably leads to collisions and degrades the latency performance due to cascading retransmission delays"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit fallback from CB-PUSCH to SR or RACH ensures service continuity and predictable latency bounds",
+   "quote": "To guarantee system stability and enforce predictable latency bounds, explicit fallback procedures should be defined."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without fallback, continuous CB-PUSCH retransmissions cause congestion and unbounded latency",
+   "quote": "continuous CB-PUSCH retransmissions cause resource congestion and unbounded latency"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing remaining grant resources to be used by other LCHs prevents padding waste when indicated LCH lacks data",
+   "quote": "If the data volume from the allowed or prioritized LCHs is insufficient to fully utilize the allocated transport block, the UE should be permitted to relax the restriction and multiplex data from other available LCHs."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Strict restriction causes resource waste through zero-padding",
+   "quote": "strictly restricting a grant to a designated LCH can lead to resource waste through zero-padding whenever the indicated channel lacks sufficient pending data"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Using compact resource type indices rather than explicit LCID/LCG IDs minimizes DCI overhead",
+   "quote": "The dynamic grant in DCI then only needs to indicate a compact resource type index (e.g., 1 or 2 bits) rather than explicit LCID/LCG ID."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Directly signalling explicit LCH/LCG identities in DCI would severely burden PDCCH capacity",
+   "quote": "directly signalling explicit LCH/LCG identities in physical layer grants would severely burden PDCCH capacity"
+  }
+ ],
+ "reported": []
+}

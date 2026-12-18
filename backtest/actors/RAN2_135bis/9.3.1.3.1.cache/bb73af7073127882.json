@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues with a measured, engineering-grounded tone, citing practical concerns such as memory footprint and processing complexity rather than theoretical abstractions. Will concede on specific parameter choices or alternative mechanisms when the broader design direction is well-supported by other parties, provided the overall approach remains implementable."
+  }
+ ]
+}

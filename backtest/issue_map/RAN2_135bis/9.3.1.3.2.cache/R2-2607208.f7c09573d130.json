@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH feasibility is not yet verified from PHY perspective, so RAN2 should not proceed with detailed procedures.",
+   "quote": "whether CB-PUSCH is feasible require further investigation in PHY."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In low-load scenarios CG achieves similar latency reduction to CB-PUSCH, making CG a preferable alternative.",
+   "quote": "in low load scenario, Option 2 and Option 1 can achieve comparable performance regarding latency reduction."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN2 has already agreed to study adaptive CG, so prioritizing CG avoids duplicating effort.",
+   "quote": "Since RAN2 has already agreed to study the CG resource with more dynamic adaptation in 6G to improve the resource efficiency, we tend to think RAN2 can further study how CG can be improved to achieve to reduce scheduling latency, even in high load scenarios."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Suspending CB-PUSCH until RAN1 confirms PHY feasibility avoids wasted RAN2 work on an unviable mechanism.",
+   "quote": "RAN2 should wait until RAN1 makes the progress and verifies that CB PUSCH is feasible from PHY perspectives, before delving into details related to enabling mechanism or procedures of CB-PUSCH."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SR triggering conditions are tied to L2 status, making it inappropriate for RAN1 (PHY layer) to decide SR content.",
+   "quote": "SR is triggered by the MAC layer, and the triggering conditions are most likely relevant to the status of L2 (or above), so leaving such decision to RAN1 would be quite inappropriate."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy NR LCP restricts Phase-2 to the same LCH set as Phase-1, causing padding waste and delay for eligible LCHs.",
+   "quote": "the UE is only allowed to serve a same set of LCHs for both Phase-1 and Phase-2 of the LCP procedure, which can result in resource inefficiency and undesirable latency."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UE should leverage application awareness to determine optimal LCP behavior rather than being constrained by rigid restrictions.",
+   "quote": "we think this is not a good approach to mandate too many restrictions about how the UE should decide which LCH can use the resource."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing remaining grant resources for non-indicated LCHs prevents unnecessary UL resource wastage when indicated LCHs have empty buffers.",
+   "quote": "Some (or all) of the LCHs indicated by the scheduling DCI have empty buffer, and the UE cannot use this grant for other LCHs that have data (potentially delay-sensitive data). The allocated UL resource is therefore wasted unnecessarily."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restricting grants to indicated LCHs may delay data in LCHs that the UE urgently needs to prioritize.",
+   "quote": "The UE intends to prioritise certain LCHs due to the instantaneous need of Application. However, the dynamic grant assigned by the aNB cannot be used for these LCHs, and hence the data in these LCHs may thereby delayed."
+  }
+ ],
+ "reported": []
+}

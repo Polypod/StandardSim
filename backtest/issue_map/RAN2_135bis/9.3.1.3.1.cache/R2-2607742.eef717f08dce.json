@@ -1,0 +1,73 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG-level granularity cannot differentiate between QoS flows mapped to the same LCG, which is insufficient for mixed traffic with different transmission characteristics.",
+   "quote": "both the BSR and DSR provide only general information regarding all the uplink data which are available in the LCGs, without differentiating between the different QoS flows that have been mapped to one of the LCHs which belongs to the LCG."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy coarse-granular LCG-level reporting is inadequate; finer per-QoS-flow granularity would benefit scheduling.",
+   "quote": "there is no finer granularity than the coarse-granular LCG-level for uplink reporting. However, we believe that it would be beneficial to provide the base station with more comprehensive information for scheduling purposes."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without UE behavior information, proactive UL grants waste resources or arrive too early/too late.",
+   "quote": "Without information on UE behavior, proactively scheduling dynamic UL grants can lead to wasted UL resources and unmatching timing (too early or too late)."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DPI at gNB has excessive processing overhead, lacks UE behavior knowledge, and fails with end-to-end encryption.",
+   "quote": "DPI for UL scheduling has strong limitations, due to excessive processing, lack of knowledge of UE behavior and not working at all with end-to-end encryption (IPSec/VPN or QUIC)."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Knowledge of DL-to-UL volume ratio enables timely pre-allocation of UL resources for TCP/QUIC ACKs.",
+   "quote": "If an aNB MAC scheduler would be aware of the downlink-to-uplink data volume ratio for a particular UE, timely pre-allocation of UL resources for TCP/QUIC ACKs is possible."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Processing delay information helps the scheduler time UL grants precisely rather than being overly conservative.",
+   "quote": "it would be beneficial if the UE also reports to the aNB the expected processing delay between DL TCP/QUIC data arrival and UL TCP/QUIC ACK generation."
+  }
+ ],
+ "reported": []
+}

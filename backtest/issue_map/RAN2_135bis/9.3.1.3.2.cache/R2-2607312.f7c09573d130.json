@@ -1,0 +1,175 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-16 2-step RACH already provides a framework for faster access that can carry control information without legacy SR/BSR procedure",
+   "quote": "the Rel-16 2-step RACH procedure already exists as a framework for faster access and could be leveraged to carry control information, such as buffer/uplink data status, to the aNodeB without requiring the UE to go through the legacy multi-step SR/BSR procedure"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Only small enhancements needed compared to designing an entirely new CB-PUSCH mechanism with many open questions",
+   "quote": "relatively small enhancements to the existing 5G NR 2-step RACH procedure could provide a practical basis for a contention-based BSR transmission procedure for 6G"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "New CB-PUSCH design raises numerous open technical questions in configuration, power control, identity selection, contention resolution and backoff",
+   "quote": "the design of a new contention-based uplink transmission mechanism for BSR raises a number of open technical questions, including, but not limited to, configuration of the PUSCH resources, mapping of those resources to SSBs, power control aspects, selection of UE identity as well as contention resolution and backoff/acknowledgment behavior"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff reduces collision probability on re-attempts and is essential for network-controlled capacity management",
+   "quote": "using backoff of CB-PUSCH resources may reduce the collision probability at CB-PUSCH (re)attempt"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Continuing CB-PUSCH after failure risks further collisions and increases latency, defeating the purpose of CB-PUSCH",
+   "quote": "If the UE nevertheless continues to use CB-PUSCH resources to retransmit the BSR, it risks another failure, which would further increase the scheduling latency. This would run counter to the very motivation for transmitting the BSR via CB-PUSCH."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-LCH grants significantly increase DCI overhead and UE complexity from processing multiple simultaneous DCIs",
+   "quote": "Introducing UL grants at the LCH level would significantly increase both the DCI overhead and the UE complexity, as the UE could be required to receive and process multiple DCIs simultaneously."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NW needs highly accurate per-LCH buffer knowledge which is difficult to maintain due to signalling overhead",
+   "quote": "the NW scheduler would need very accurate knowledge of the buffer status of the individual LCHs, which is difficult to maintain in practice due to the increased signalling overhead and reporting frequency"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Allowing only one LCH per slot significantly reduces uplink transmission efficiency",
+   "quote": "Only allowing the transmission of data of one LCH in one transmission slot would significantly reduce the uplink transmission efficiency"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Slice-specific resource limits achievable within per-UE framework via MBR buckets or flexible LCH restrictions",
+   "quote": "also with a per-UE/MAC entity UL scheduling framework it would be possible to control the (maximum) amount of UL resources for a slice"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static PBR/BSD cannot adapt to dynamic traffic characteristics of emerging services like immersive communication and mobile AI",
+   "quote": "emerging services such as immersive communication and mobile AI exhibit highly dynamic traffic characteristics, including bursty traffic generation, rapidly varying data size and dynamically changing latency requirements"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptive token-bucket operation improves latency, buffer management and resource utilization",
+   "quote": "adaptive token-bucket operation may improve latency performance, buffer management efficiency, and uplink resource utilization while maintaining network control"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current priority tuning lacks intra-LCH packet prioritization needed for fine-grained QoS control",
+   "quote": "Priority tuning is restricted to LCH-level adjustment and does not support intra-LCH packet prioritization"
+  }
+ ],
+ "reported": []
+}

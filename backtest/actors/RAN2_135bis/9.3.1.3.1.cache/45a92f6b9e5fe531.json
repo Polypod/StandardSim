@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in measured, constructive language that frames each point as an observation or suggestion rather than a demand, relying heavily on logical reasoning about specification mechanics and consistency with existing framework design. Presents multiple numbered observations to build a cumulative case, and readily concedes on implementation details (e.g., exact field formats or timing estimates) when the broader structural argument is accepted, while gently steering discussion toward keeping the framework coherent and backward-compatible."
+  }
+ ]
+}

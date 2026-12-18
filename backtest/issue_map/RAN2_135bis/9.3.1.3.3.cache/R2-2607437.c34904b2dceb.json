@@ -1,0 +1,223 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O8",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O10",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O12",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Fixed-size subheaders simplify parsing at the receiver and construction at the transmitter.",
+   "quote": "A fixed size would also be beneficial for faster header construction on the transmitter side."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Variable-size subheaders slow down parsing because the receiver must interpret F and LCID fields to locate the next subPDU.",
+   "quote": "This slows down the parsing procedure."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The overhead savings from variable subheader sizes are negligible relative to overall MAC PDU payload.",
+   "quote": "the gain achieved by over-optimizing the size of the MAC subheader may vanish and appear neglectable compared to the additional complexity for processing the MAC subheader"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mandatory L field enables direct reading of subPDU length without interpreting other fields.",
+   "quote": "the MAC receiver cannot simply read the \"L\" field of the MAC subheader to determine the length of the MAC subPDU"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RRC provides secure and reliable delivery through HARQ/ARQ, which DCI lacks.",
+   "quote": "RRC configuration is generally suited for long-term settings and provides secure and reliable delivery through HARQ/ARQ mechanisms, whereas DCI-based indication is better suited for short-term control requiring low latency, but without HARQ/ARQ, or security protection."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CU-DU split means DCI/MAC CE commands can inadvertently misalign with RRC configuration.",
+   "quote": "RRC commands are handled by the CU, whereas DCI/MAC CE commands are handled by the DU; therefore, any misalignment between the two nodes may inadvertently affect the RRC configuration."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DCI provides fast adaptation with low signalling latency for time-critical parameters.",
+   "quote": "Provides fast adaptation with low signaling latency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "DCI introduces additional blind decoding complexity if new formats or sizes are needed.",
+   "quote": "May increase blind decoding complexity if additional DCI formats or sizes are introduced."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining HARQ state when adaptation does not invalidate ongoing processes improves resource efficiency.",
+   "quote": "There might be situations where the HARQ context can remain intact even at an adaptation (update) since that might improve resource efficiency"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Updates to TBS-related parameters cannot be applied to ongoing retransmission HARQs due to combining constraints.",
+   "quote": "Updates to TBS-related parameters, such as MCS, SLIV related, cannot be applied ongoing (retransmission) HARQs due to combining constraints."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Skip uplink reduces unnecessary transmissions and improves UE battery efficiency.",
+   "quote": "It can reduce unnecessary transmissions and improve UE battery efficiency"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent skip uplink leads to unused resources and decoding uncertainty at the network.",
+   "quote": "frequent use may also lead to unused configured resources and increased decoding uncertainty at the network receiver."
+  }
+ ],
+ "reported": []
+}

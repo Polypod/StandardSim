@@ -1,0 +1,183 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "O8",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework allows any CG to be adapted by L1/L2 regardless of initial state, removing the 5G limitation where immediately-activated CGs cannot be deactivated or adapted.",
+   "quote": "Regardless of the initial state, any CG configuration can then be activated/deactivated, suspended and adapted by L1/L2 signaling."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Different traffic types are handled by configuration rather than separate CG types, simplifying the framework.",
+   "quote": "Different traffic types are handled by the configuration rather than by different CG types"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-controlled activation introduces SR/BSR round-trip latency that defeats the purpose of CG for bursty traffic.",
+   "quote": "With network-controlled activation, the first transmission on a deactivated CG is delayed by at least one SR/BSR round trip plus the activation command, which is the latency the CG is meant to remove for bursty and event-driven traffic."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The UE has earlier knowledge of traffic patterns than the network, which should be exploited for faster CG activation.",
+   "quote": "The UE sees the arrival of the data, the start and the end of a burst, and the pattern of the application traffic (e.g., periodicity, packet size and jitter) before anything is transmitted, while the network only learns about the traffic indirectly through SR and BSR"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-assisted activation avoids the dynamic grant and BSR steps, reducing the time before the CG becomes usable.",
+   "quote": "Compared to the 5G, the dynamic grant and the BSR are not needed before the CG becomes usable, and the network activates directly the CG that fits the traffic."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Temporary suspension preserves HARQ processes and CG timers unlike deactivation/re-activation which resets them.",
+   "quote": "Since the CG remains configured and activated, the HARQ processes and the CG timers are kept during the suspension, and the UE can save the processing associated with the skipped occasions."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Suspension requires only one command with automatic resumption, versus two commands for deactivation and re-activation.",
+   "quote": "One (suspension with duration); resume is automatic"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "By constraining L1/L2 adaptation to RRC-configured candidate values, there is no conflict with RRC and the RRC entity does not need to track the current state.",
+   "quote": "In this way the applied CG parameters always stay within what RRC has configured, the RRC entity does not need to know which candidate is currently applied, and the parameters that are not in the candidate set cannot be changed at all."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In-place adaptation avoids the HARQ reset and timer stop caused by 5G re-activation-based parameter changes, which was reported as a field problem.",
+   "quote": "in 5G, a Type 2 CG can only be updated by the re-activation DCI, which resets the HARQ processes of the CG and stops configuredGrantTimer, and this was reported as a problem in the field when the CG is changed frequently."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parameters such as periodicity, number of PUSCH occasions and CG timers should be adaptable by L1/L2 within RRC-configured candidates.",
+   "quote": "The second group contains the parameters that are RRC-only in 5G but whose adaptation was proposed at RAN2#135 by several companies, e.g., the start offset, the number of PUSCH occasions or the time pattern of the CG resources, and the CG timers."
+  }
+ ],
+ "reported": []
+}

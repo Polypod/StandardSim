@@ -1,0 +1,109 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG granularity provides an effective trade-off between sufficient information and minimal overhead",
+   "quote": "the current granularity of per LCG provides an effective trade-off between sufficient information reporting and maintaining signaling overhead to a minimum"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Finer granularity leads to large signaling overhead and oversized MAC CE reports",
+   "quote": "it may lead to large signaling overhead and also increase size of the report itself (e.g., MAC CE) to a very large size"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Large reports may not fit in available resources or be transmitted timely",
+   "quote": "This may lead to further issues such as fewer resources available for actual data transmission over a TB or not being able to transmit the report itself in a timely manner if the resources available remain insufficient for such large reports."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Burst information is scheduling information similar to BSR/DSR and can reuse MAC CE format",
+   "quote": "since such information is scheduling information and is useful to the network for the purpose of UL grant allocations – it may be reported in a MAC CE, similar to that of BSR/ DSR"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prediction-based and actual arrival-based reporting should complement each other to avoid redundancy",
+   "quote": "early reporting may also lead to some signaling overhead and redundancy if the same data for which early report was triggered also triggers a BSR"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mechanisms for inaccurate estimation are particularly useful when the network has not yet scheduled the UE",
+   "quote": "some mechanisms to inform the network of an inaccurate estimation may be particularly useful if the network had not yet scheduled the UE"
+  }
+ ],
+ "reported": []
+}

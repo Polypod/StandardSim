@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, bridge-style manner by first identifying concrete limitations of existing procedures through systematic analysis, then proposing study items that leave implementation details open rather than demanding immediate normative solutions. Relies on specification-level reasoning about what current mechanisms can and cannot express, supplemented by practical observations about real-world constraints such as processing overhead and encryption. Tends to yield on specific reporting frequencies or granularities when other parties raise valid complexity concerns, preferring to mark those aspects as FFS rather than insisting on particular values."
+  }
+ ]
+}

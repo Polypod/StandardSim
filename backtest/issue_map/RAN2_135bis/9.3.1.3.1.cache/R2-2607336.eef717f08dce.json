@@ -1,0 +1,147 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing triggers fail to fire when new data arrives for same/lower priority LCG, causing stale buffer info and wasted delay budget",
+   "quote": "the regular BSR will not be triggered when more data arrive in buffer for the same LCH/LCG or for a LCG with lower or equal priority, this would be a problem especially if buffer size changed a lot"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Periodic BSR is impractical for burst arrivals unless configured with unreasonably short periodicity",
+   "quote": "Periodical BSR may not be applicable for burst data arrival unless very short periodicity is configured which does not sound reasonable."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A more flexible/adaptive granularity can better serve diverse service data rates compared to fixed tables",
+   "quote": "Take the one chance of a generation, RAN2 could consider studying a more flexible and adaptive granularity by looking into different service data rates."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unifying BSR and DSR from the start simplifies specification effort and implementation",
+   "quote": "This would simplify specification effort, reduce the signalling overhead and ultimately simplify implementation for both UE and network."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate BSR and DSR procedures create redundant overlapping information and high spec effort due to later introduction",
+   "quote": "specification effort is high due to the later introduction of DSR"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Remaining-time reporting should be optional based on configuration rather than always included",
+   "quote": "Remaining-time information may or may be included, depending on configuration"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type-2 burst size is already known at UE and beneficial to report alongside Type-1 in enhanced BSR/DSR",
+   "quote": "we think it is beneficial to report the size of the Type-2 Burst to the network when Type-1 Burst is reported in the legacy BSR/DSR report per LCG"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uncontrolled UE prediction reporting leads to radio resource wastage and is unhelpful for the scheduler",
+   "quote": "If the UE provides its predicted results once they become available, without any guidance or indication from the network scheduler, it may lead to radio resource wastage and will not be helpful for the scheduler."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictions may change over time so update/cancellation mechanisms are needed under network control",
+   "quote": "such predictions may be updated as time progresses"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy BSR already reports Type-1 burst so enhancing it avoids introducing unnecessary new MAC CEs",
+   "quote": "We think the legacy BSR already reports Type-1 Burst. Hence the main discussion is how to report Type-2 Burst and Type-3 Burst."
+  }
+ ],
+ "reported": []
+}

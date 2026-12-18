@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from protocol-level observations and simulation results, presenting measured performance gaps as evidence that existing mechanisms are insufficient; frames proposals as study items rather than prescriptive solutions, and is willing to accept incremental or phased study scopes if the core investigation is preserved."
+  },
+  {
+   "how": "Relies on traffic-characteristic analysis and deployment-relevant constraints (e.g., encryption trends, NTN scenarios) to motivate the need for study, maintaining a measured tone that acknowledges practical limitations while consistently pushing for broader scope; yields on specific procedural details when stronger counter-arguments emerge but resists narrowing the overall study mandate."
+  }
+ ]
+}

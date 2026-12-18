@@ -1,0 +1,109 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate retransmissions allow reuse of well-understood LTE/NR functions, reducing specification and implementation effort.",
+   "quote": "many LTE/NR functions and implementation which are well understood and tested can be reused. The specification efforts and implementation complexity can be reduced."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate functions can each be optimized for their specific purpose without constraints from the other.",
+   "quote": "Maintaining separate retransmission functions allows each retransmission mechanism to be optimized according to its specific purpose without introducing constraints from the other mechanism."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In CU-DU split, separate RLC retransmission avoids additional F1 latency by keeping time-sensitive ARQ local to DU.",
+   "quote": "maintaining separate RLC and PDCP retransmission functions avoids introducing additional F1 latency and enables time-sensitive retransmission procedures to remain local to the DU."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Two windows in separate architecture do not add significant complexity because they are naturally associated with different nodes.",
+   "quote": "maintaining two windows does not necessarily introduce significant additional complexity."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A single window across entities requires additional state synchronization between CU and DU, potentially negating benefits.",
+   "quote": "enforcing a single window across different protocol entities may require additional state synchronization and coordination between CU and DU, which could reduce the benefits of single-window management."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The procedure for a single L2 retransmission function is unclear and its impact on protocol design is not yet fully understood.",
+   "quote": "the impact on protocol design and implementation complexity is not yet fully understood."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Under CU-DU split with F1 congestion or latency, unified retransmissions experience additional delay.",
+   "quote": "In case of F1 congestion or increased F1 latency, the retransmissions may experience additional delay."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified status reporting avoids redundant reporting procedures and improves signaling efficiency.",
+   "quote": "Unified L2 status reporting can avoid redundant reporting procedures and improve signaling efficiency."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate PDCP and RLC status report procedures seem redundant given that both carry similar ACK/NACK information.",
+   "quote": "separate PDCP and RLC status report procedures seem redundant and would be beneficial to unify these two status reports."
+  }
+ ],
+ "reported": []
+}

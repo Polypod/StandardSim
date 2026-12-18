@@ -1,0 +1,167 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Traffic shaping alone is insufficient for QoE differentiation; both priority and PBR should be dynamically adaptable as a function of packet-level QoS.",
+   "quote": "As both priority and PBR affect the QoS treatment over RAN, both parameters can thus be part of prioritization farmwork with applicable values configured by the network."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy traffic shaping mechanisms cannot handle diverse 6G traffic characteristics such as inter-packet dependencies, latency bounds, and application-level QoS.",
+   "quote": "traffic shaping works well for best-effort data, at reasonable computational complexity at the device side. However, for more capable UEs that support more demanding and diverse traffic and service QoS requirements thesemechanisms alone do not provide a general framework for differentiating packets within a data flow according to their remaining delay budget, importance, dependencies or their relevance to the application."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiplexing indices abstract PHY scheduling strategies so UE MAC does not need explicit knowledge of the underlying physical layer properties to meet QoS.",
+   "quote": "A multiplexing index represents a mapping between a LCH and a transport block, without relying on explicit knowledge of the scheduling strategy to meet QoS requirements."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The existing NR priority index is limited to one bit and lacks sufficient granularity for effective scheduler-controlled LCP.",
+   "quote": "the priority index is limited to one bit (e.g. either high priority or low priority) and does not capture sufficient granularity to become a useful tool for the scheduler to use for LCP"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restriction via multiplexing indices allows the network scheduler to control which LCHs are considered for each grant, enforcing the scheduling strategy.",
+   "quote": "The LCP procedure then enforces such mapping by only considering LCHs configured with the abstraction index signalled part of the UL grant."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH enables expedited transmission of scheduling information and delay-sensitive data without requiring an accompanying preamble.",
+   "quote": "CB PUSCH resources shared among multiple UEs can enable expedited transmission of scheduling information and delay-sensitive control/data."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH offers advantages over 2-step RACH by avoiding PRACH/MsgA/MsgB overhead and being usable without time-alignment preambles when UL synchronized.",
+   "quote": "A CB-PUSCH may or may not need to be accompanied with a preamble, e.g. assuming that L1 DMRS is used to separate orthogonal UE transmissions and the UE is UL time synchronized."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Random backoff distributes retransmission attempts over time and reduces persistent collisions under high contention.",
+   "quote": "This helps distribute retransmission attempts over time and reduces the probability of persistent collisions under high contention."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to dedicated SR or RA provides a timely alternative path when CB-PUSCH fails, improving robustness.",
+   "quote": "Allowing the UE to fall back to available dedicated resources, such as SR or RA, if no network response is received within a configured time window can provide a timely alternative path for requesting UL resources and improve robustness."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "At higher contention, dedicated SR complements CB-PUSCH to ensure timely reporting for high-reliability traffic.",
+   "quote": "dedicated SR resources in addition to CB-PUSCH resources are beneficial to support timely reporting of data arrival for high reliability traffic."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Small delay-critical data can benefit from transmission on CB-PUSCH resources beyond just BSR/MAC CE.",
+   "quote": "In addition to BSR/DSR or combined reporting, small delay-critical data can benefit from transmission on CB-resources, assuming contention can be resolved and the data packet is not segmented."
+  }
+ ],
+ "reported": []
+}

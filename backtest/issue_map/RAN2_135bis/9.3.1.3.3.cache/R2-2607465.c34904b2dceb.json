@@ -1,0 +1,185 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I19",
+   "option": "I19.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Limiting dynamic adjustment to MCS, TBS and start time reduces the impact of a missed DCI by allowing blind decoding under either assumption.",
+   "quote": "Limiting dynamic adjustment to MCS, TBS and start time can reduce the impact of a missed adjustment DCI."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic periodicity adaptation causes persistent mismatch if DCI is missed, as UE and NW diverge on future CG occasions.",
+   "quote": "If the UE misses a DCI changing the periodicity, it continues transmitting according to the old periodicity, while the NW expects transmissions according to the new one."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple PUSCH occasions are better handled via dynamic grant enhancements rather than CG adaptation, avoiding CG reconfiguration complexity.",
+   "quote": "extending dynamic grant to efficiently allocate multiple PUSCH occasions provides greater flexibility without increasing CG configuration complexity."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple CGs/CGOs for burst variability suffer from overprovisioning overhead and unclear effectiveness for irregular traffic.",
+   "quote": "Effectiveness of multiple CGs/CG occasions to address data burst variability is not clear for irregular or non-periodic traffic, given the overprovisioning overhead and variable traffic arrival time."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "EDR indicating preferred CG configurations provides earlier indication to the network compared to UTO-UCI, reducing unnecessary provisioning.",
+   "quote": "This can be an alternative to the UTO-UCI mechanism specified in Release 18 XR by providing the network with an earlier indication of the CG resources that are preferred for the upcoming traffic, rather than only indicating CG occasions that will not be used."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Differentiated HARQ processing allows latency-sensitive traffic to avoid unnecessary retransmissions while high-reliability traffic benefits from robust handling.",
+   "quote": "latency-sensitive or low-value traffic may not benefit from additional or faster retransmissions, whereas traffic with higher reliability requirements may benefit from more robust or relaxed HARQ processing."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR HARQ was not designed to handle dynamically changing QoS requirements or heterogeneous simultaneous traffic types.",
+   "quote": "NR HARQ operation was not designed to provide differentiated HARQ processing according to dynamically changing QoS requirements or characteristics of the data associated with a HARQ process or transport block."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "One HARQ entity per cell enables cross-carrier retransmissions within multi-carrier cells and keeps soft buffer memory predictable.",
+   "quote": "This also keeps the soft buffer memory requirement at the UE in check, regardless of the cell type in the physical layer, and addresses a pain point for some UE capabilities as the implementation would not need to scale the soft buffer memory dynamically by the number of cells but can rather support a predictable number of HARQ processes configured by the network."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed-size subheaders enable efficient pipeline processing at both transmitter and receiver.",
+   "quote": "MAC (de-)multiplexing shall be designed to support efficient processing of MAC PDU at both transmitter and receiver by using fixed sized subheaders located before their respective data/control units in a MAC PDU."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate LCID spaces allow larger space for MAC CEs while SDU subheader uses smaller LCID field with remaining bits for data-specific information.",
+   "quote": "separate LCID spaces could be provided for control and data. The size of the LCID field could then be optimized independently for the two cases, e.g., by using a larger LCID space for control while using a smaller one for data and the remaining SDU-subheader bits could be used for other information associated with the corresponding MAC SDU."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The shared LCID space constrains MAC CE codepoints as the number and variety of MAC CEs has continuously increased during NR evolution.",
+   "quote": "the basic LCID space available for MAC CEs has become increasingly constrained and the eLCID has been introduced to overcome this restriction."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,41 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without a new trigger, NW cannot obtain latest buffer status in time for delay-critical or burst traffic from lower/same-priority LCHs.",
+   "quote": "This would lead to the NW unable to obtain the latest buffer status information and schedule resources in time for delay-critical or burst traffic."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NW cannot schedule precise service-specific UL grants without considering finer granularity information reported from the UE.",
+   "quote": "The NW cannot schedule precise service-specific UL grant without considering information reported from the UE."
+  }
+ ],
+ "reported": []
+}

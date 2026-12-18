@@ -1,0 +1,41 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "An indication in the UL grant/DCI allows prioritization of certain traffic types during LCP, benefiting service differentiation.",
+   "quote": "RAN2 sees a benefit in an indication in the UL grant/DCI that allows the network either to restrict which LCH(s) may be served by the UL grant or to prioritize certain traffic types/LCH(s) during the logical channel prioritization (LCP) procedure for that UL grant."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The existing 5G NR Priority indicator field is insufficient because more than 1 bit may be needed to distinguish several service/traffic types.",
+   "quote": "Some companies see a need for an indication of more than 1 bit, so that several service/traffic types can be distinguished. This would go beyond what the Priority indicator field supports in 5G NR."
+  }
+ ],
+ "reported": []
+}

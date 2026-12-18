@@ -1,0 +1,131 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Priority-independent trigger improves visibility of lower-priority traffic and reduces scheduling delay",
+   "quote": "Allowing newly available data to trigger a BSR independently of LCH priority may improve visibility of buffered lower-priority traffic and reduce scheduling delay."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy absolute-priority condition blocks BSR triggering for lower-priority LCHs",
+   "quote": "The absolute-priority condition of the legacy Regular BSR trigger may prevent buffered data on lower-priority LCHs from being reported in a timely manner."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "gNB remains unaware of lower-priority buffered data until another trigger occurs, delaying scheduling even when resources are available",
+   "quote": "This can delay scheduling for lower-priority traffic even when radio resources are available."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Last PDU arrival time enables performance monitoring of predicted data",
+   "quote": "without the arrival time of the last PDU, the network cannot carry out performance monitoring of the predicted data."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Arrival time for already-generated non-AS data is redundant with what the network already knows",
+   "quote": "An estimated arrival time for this data does not add much to what the network already knows."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For predicted data timing is essential because the network has no other means of estimating arrival",
+   "quote": "the network has nothing else to go on, and without it the report only supports blind prescheduling with conservative grants."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Aligning burst information granularity with BSR keeps the framework consistent and avoids duplicating design",
+   "quote": "Extending the same granularity to burst information reporting would be a natural evolution and would keep the reporting framework consistent."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A single MAC CE format avoids duplicating design across data types",
+   "quote": "A single format avoids duplicating the design and keeps size and timing information that belong together in the same report, so that the network can correlate them."
+  }
+ ],
+ "reported": []
+}

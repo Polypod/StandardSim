@@ -1,0 +1,97 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without service-priority differentiation, high-priority services cannot receive preferential treatment when CB-BSR resources are constrained.",
+   "quote": "Treating all CB-BSR attempts identically can prevent high-priority services from receiving differentiated treatment exactly when contention-based resources are constrained."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing bearer-level priority mechanisms (e.g., ARP) do not provide the base station with sufficient information to differentiate UEs at the time of a contention-based BSR transmission.",
+   "quote": "these mechanisms do not necessarily provide the radio base station with sufficient information to differentiate UEs at the time of a contention-based BSR transmission"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Differentiation is unnecessary when CB-BSR resources are abundant, limiting its applicability.",
+   "quote": "When sufficient CB-BSR resources are available, differentiation between UEs may not be necessary."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate resource pools per priority class allow implicit priority indication and differentiation before decoding succeeds.",
+   "quote": "This approach can avoid additional payload bits in the CB-BSR transmission and may also provide differentiation before the CB-BSR is successfully decoded, which can be beneficial in a contention-based procedure."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Network-configured mapping avoids requiring the UE to interpret service semantics autonomously.",
+   "quote": "This avoids requiring the UE to interpret service semantics and provides network control over which traffic is entitled to preferential CB-BSR treatment."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Priority should reflect the triggering traffic rather than a static UE-level assignment, since a single UE may carry multiple priority classes simultaneously.",
+   "quote": "A UE may simultaneously have uplink data associated with different services and radio bearers. Consequently, differentiation based only on UE identity may not be sufficient."
+  }
+ ],
+ "reported": []
+}

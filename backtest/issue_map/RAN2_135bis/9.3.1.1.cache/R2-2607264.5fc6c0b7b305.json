@@ -1,0 +1,241 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "O10",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O12",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O13",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O13",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-PDU reliability on a single bearer enables dynamic QoS that static per-bearer UM/AM cannot express.",
+   "quote": "one bearer supports QoS that varies per PDU within a flow (dynamic QoS) rather than a single static per-bearer treatment."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-order delivery with sliding lower edge L eliminates head-of-line blocking entirely.",
+   "quote": "Out-of-order delivery with an L that slides past gaps removes head-of-line blocking, so reliability, priority and timeliness can be set per PDU"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified RLC has lower SN overhead for data bearers (32 bits vs 36 bits).",
+   "quote": "For data, the sequence-number overhead is lower: 32 bits against the 36 an AM data bearer carries today."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Receiver is deliberately simple: no reassembly timer, no loss inference, no retransmission decisions.",
+   "quote": "the receiver delivers out-of-order and never infers loss, so there is nothing for such a timer to do: detecting and recovering a lost PDU is entirely the transmitter's job."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No new PDU format needed; existing AMD PDU fields are reused with only SN replacement and optional L field.",
+   "quote": "The unified RLC needs no new PDU format: the data header keeps today's AM fields, with the sequence number replaced by the shared non-wrapping SN and a lower edge added on polled PDUs only."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Legacy AM/UM behaviours are guaranteed as packaged settings, preventing mis-combination of independent parameters.",
+   "quote": "Each can be packaged as a single configuration parameter, so the legacy behaviours are guaranteed and cannot be mis-combined."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Full-state control information makes the system robust: lost messages cost only latency, not correctness.",
+   "quote": "every piece of control information carries a full state, not an incremental update, so lost control messages cost only latency"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Non-wrapping COUNT eliminates HFN desynchronisation entirely.",
+   "quote": "because the sequence number is the non-wrapping COUNT there is no locally-maintained HFN, so HFN desynchronisation cannot occur."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC state survives handover because it is expressed in absolute SNs and is not link-local.",
+   "quote": "at handover the state can be handed to the target and continue rather than being discarded and re-established."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Dual connectivity collapses into carrier-aggregation framework, reducing architectural complexity at UE.",
+   "quote": "MCG, SCG and split reduce to three settings of the same logical-channel restriction, and dual connectivity collapses into the carrier-aggregation framework."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Load balancing between nodes becomes a scheduling decision without reconfiguration or re-establishment.",
+   "quote": "load balancing and reacting to a degrading leg become scheduling decisions rather than reconfigurations."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate UM/AM modes cannot accommodate mixed-reliability flows on one bearer, forcing unnecessary bearer splits.",
+   "quote": "Neither UM nor AM, nor a per-bearer choice between them, can accommodate reliability that varies per PDU within one bearer when needed."
+  }
+ ],
+ "reported": []
+}

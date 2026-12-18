@@ -1,0 +1,75 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining HARQ state avoids unnecessary interruption of ongoing retransmissions when adaptation does not invalidate them.",
+   "quote": "Resetting the associated HARQ state for every CG adjustment may unnecessarily interrupt ongoing HARQ retransmissions, in particular when the adjustment does not affect the validity of the ongoing HARQ process."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Always resetting HARQ upon any CG adjustment is wasteful when the adjustment only changes transmission parameters.",
+   "quote": "If similar behaviour is applied whenever CG parameters are dynamically adapted, frequent CG adaptation may unnecessarily interrupt ongoing HARQ retransmissions."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment of scheduling-related parameters like periodicity and number of occasions enables better adaptation to traffic variations without RRC reconfiguration.",
+   "quote": "dynamic adjustment of CG parameters can be useful to adapt the configured resources without requiring frequent RRC reconfiguration."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combining dynamic adaptation within a CG configuration with multiple pre-configured CG configurations provides complementary mechanisms for different traffic conditions.",
+   "quote": "Dynamic adaptation within a CG configuration and activation/deactivation of multiple CG configurations can be complementary mechanisms for adapting CG operation to different traffic and channel conditions."
+  }
+ ],
+ "reported": []
+}

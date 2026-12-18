@@ -1,0 +1,187 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB BSR provides a purpose-built, low-complexity and scalable design with bounded receiver complexity and DMRS randomization for hundreds of UEs.",
+   "quote": "CB BSR is the most suitable baseline for scheduling latency reduction, since it provides a low-complexity and scalable design with bounded receiver complexity, purpose-built contention resolution, and DMRS randomization."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reusing CG requires substantial enhancements because legacy CG lacks restricted BSR-only access, scalable UE identification, randomized contention resolution, or bounded blind-decoding complexity.",
+   "quote": "Reusing or enhancing CG for contention-based BSR transmission requires substantial CB BSR-specific enhancements, as legacy CG does not natively support restricted BSR-only access, scalable UE identification, randomized contention resolution, or bounded blind-decoding complexity; otherwise, resource usage and/or network processing complexity may scale with the number of UEs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Two-step RACH introduces unnecessary preamble overhead and does not directly support preamble-free DMRS randomization needed for frequent connected-mode BSR.",
+   "quote": "Reusing/adapting two-step RACH for contention-based BSR transmission introduces unnecessary preamble overhead, and does not directly support preamble-free DMRS randomization."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Adapting two-step RACH for CB BSR requires high design effort to remove preamble dependency and support frequent connected-mode BSR.",
+   "quote": "High; requires adaptation to remove preamble dependency and support frequent connected-mode BSR transmission"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CG-based solutions increase resource consumption as the number of UEs grows.",
+   "quote": "As the number of UEs increases, the total amount of configured CG resources therefore also increases, leading to resource usage that scales with the number of UEs."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritizing CB-PUSCH first with SR fallback prioritizes resource efficiency while maintaining robustness through fallback.",
+   "quote": "The former option prioritizes resource efficiency, while the latter option may improve robustness at the cost of additional SR overhead, without additional specification complexity, e.g., no timer, no failure handling."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When neither CB-PUSCH nor SR is available, falling back to random access ensures the UE can still request resources.",
+   "quote": "If no valid CB-PUSCH resource is available and no valid SR resource is available, the UE triggers random access."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Collision probability is controlled by combining restricted BSR-only usage, DMRS randomization, and adaptive network-controlled resource dimensioning.",
+   "quote": "CB-PUSCH collision probability can be controlled by the network through restricted usage, DMRS randomization, and CB resource dimensioning; BSR is the primary use case, while other lightweight use cases are not precluded when the CB-PUSCH collision level remains acceptable."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A slight increase in CB resources substantially reduces collision ratio, making adaptive dimensioning an effective fine-grained mechanism.",
+   "quote": "A slight increase in the number of CB resources, such as adding additional CB allocations or increasing the number of available CB occasions, can substantially reduce the collision ratio."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Under realistic traffic the collision level stays below 10% due to restricted access and DMRS randomization.",
+   "quote": "the CB-PUSCH collision level remains below 10% because access is primarily restricted to BSR transmission and the DMRS selection is randomized for each attempt"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Other lightweight use cases such as small data or MAC CEs can be supported on CB-PUSCH if collision levels remain acceptable.",
+   "quote": "this does not preclude supporting other lightweight use cases, such as other MAC CEs, small data transmission, or light RRC signalling, provided that the resulting CB-PUSCH collision level remains below a reasonable operating level"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Including data on CB-PUSCH would require HARQ retransmission support and increase protocol complexity.",
+   "quote": "inclusion of data transmission on CB-PUSCH would require HARQ retransmission support and therefore increase the protocol complexity compared with the BSR-only baseline"
+  }
+ ],
+ "reported": []
+}

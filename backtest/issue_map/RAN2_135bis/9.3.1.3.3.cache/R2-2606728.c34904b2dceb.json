@@ -1,0 +1,141 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1-2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2-1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2-2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG Type 1 serves URLLC delay-critical and mMTC scenarios requiring immediate activation after configuration",
+   "quote": "The main application scenario for CG type1 in the legacy is URLLC with delay-critical services and mMTC."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG Type 1 resolves the missing DCI problem at CG activation/deactivation via reliable RRC mechanism",
+   "quote": "The legacy CG type1 mechanism also resolve the missing DCI issue at CG activation/deactivation."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "For mMTC, frequent scheduling requests from Type 2 approach could cause channel congestion with large number of UEs",
+   "quote": "for eMTC, the frequent scheduling request could cause channel congestion with large amount of UEs"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN1 has already started studying CG parameter adaptation so further discussion should be left to RAN1",
+   "quote": "Since RAN1 has already started the CG parameters adaptation and most of CG parameters are L1 parameters, we think discussion on the further enhancements could be left to RAN1."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Without L field, UE must maintain LCID-to-length mapping and continuously update it for new MAC CEs across releases, which is especially difficult in hardware",
+   "quote": "the UE would need to continuously update the maintained mapping relationship to add newly defined MAC CEs after each release of the spec, regardless of whether UE supports these newly defined fixed-sized MAC CEs. This is difficult to achieve, especially if the mapping relationship is maintained through hardware."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Overhead saved by omitting L field is negligible compared to complexity cost",
+   "quote": "Not including the L field in the MAC subheader for the fixed-sized MAC CE saves only a small bit of overhead but significantly increases the processing and implementation complexity."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Incremental patch-based fixes like eLCID and LX fields increased overhead and complexity without solving root scalability problem",
+   "quote": "the 5G protocol was not designed with future scalability and forward-compatibility in mind from the first release, and thus could only address future expansions through some patch-based solutions, resulting in complex formats in the spec."
+  }
+ ],
+ "reported": []
+}

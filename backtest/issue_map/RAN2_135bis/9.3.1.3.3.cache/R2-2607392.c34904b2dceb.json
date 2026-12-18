@@ -1,0 +1,127 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified CG framework avoids the artificial split into two types and enables full gNB configurability.",
+   "quote": "simply reusing the 5G NR CG types is not an optimal approach. The 6G CG design should support both functionalities within a single framework, allowing full aNB configurability to address the envisioned scenarios and requirements agreed at the previous RAN2 meeting."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Type 1 CG cannot modify resources without RRC reconfiguration, forcing selection of overly robust MCS for long-duration reliability.",
+   "quote": "once the CG resource (i.e. the configured uplink grant including time and frequency domain allocation, transmission format incl. MCS, etc.) is RRC configured, it cannot be modified without RRC reconfiguration. One drawback of this operation is that a more robust MCS is likely selected to achieve the required reliability over a long duration."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Type 2 CG lacks automatic activation upon RRC configuration and cannot be applied to certain scenarios such as CG-SDT or RACH-less HO.",
+   "quote": "(Type 2) Lack of automatic activation upon RRC configuration and relies on the explicit DCI-based activation. Moreover, it cannot be applied to certain scenarios incl. CG-SDT, RACH-less HO or RACH-less LTM cell switch."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parameter adaptation should be decoupled from activation scheme so that any CG can benefit from dynamic parameter updates regardless of how it was activated.",
+   "quote": "There is no reason why the MCS could not be modified when the unified CG framework uses Type 1-based activation."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Restricting parameter modification to only DCI-activated CGs creates an unnecessary limitation forcing networks to choose between adaptability and immediate activation.",
+   "quote": "This unnecessary limitation forces the network to choose between using Type 1 CG without parameter adaptation and using Type 2 CG, which requires an additional DCI message for activation."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The NR Type 2 modifiable parameter list is a proven starting point; expanding it adds complexity and requires RAN1 involvement.",
+   "quote": "the NR Type 2 CG modifiable parameter list a good starting point, and modification of any additional parameter requires strong justification. Furthermore, RAN1 involvement becomes necessary if the updated parameters are carried over DCI."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic modification of RRC-configured parameters like periodicity raises concerns at the DU level.",
+   "quote": "there are concerns regarding modification of RRC-configured parameters at the DU. We acknowledge this concern and do not support dynamic modification of certain parameters, such as CG periodicity."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static LCID reservation wastes overhead for UEs not supporting specific features like sidelink or NR-U.",
+   "quote": "many of the LCID or eLCID values reserved for the MAC CEs appear unnecessarily reserved for the UE not supporting or not configured with a certain feature. For instance, LCIDs reserved for the MAC CEs related to sidelink or NR-U are just wasted for the UEs not supporting or not configured with sidelink or NR-U operation."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible (e)LCID configuration allows features relevant to the UE to benefit from low-overhead LCIDs while still reserving essential ones.",
+   "quote": "the network should be able to configure an (e)LCID for the MAC CEs flexibly considering the features configured or supported for the UE, while still reserving some LCIDs for essential type of MAC CEs such as BSR/DSR, and PHR, etc. This way would allow more relevant features – that matters to the UE – to benefit from the low overhead LCID."
+  }
+ ],
+ "reported": []
+}

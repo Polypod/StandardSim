@@ -1,0 +1,197 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN3 HLS baseline with CU/DU split makes separate layers the only viable option",
+   "quote": "Since RAN3 has now agreed HLS (CU/DU split) and the NR HLS is the baseline, keeping PDCP and RLC as separate layers seems the only possible way forward."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN saves 2 bytes per packet in L2 header overhead",
+   "quote": "Single SN in L2 protocol stack (with separate RLC and PDCP layers) brings 2B reduction in the L2 header size – assuming an 18-bit SN"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Up to 4% relative overhead gain for small IP packets predominant in internet traffic",
+   "quote": "both the relative gains (~4%) and absolute gains (100s of Mbps saved on the link throughput) are substantial"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Avoids up to ~2.5K write operations per grant by eliminating per-packet RLC SN allocation",
+   "quote": "With a single SN, RLC-level per-packet processing (SN allocation and buffer write) can be avoided and is needed only for polling or segmentation."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reduces UP interruption time during HO/bearer type change without key change",
+   "quote": "With single SN, RLC retransmissions can continue during HO/bearer type change (without key change) and this reduces the UP-interruption time"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate SNs cause loss of single SN gains including overhead and complexity benefits",
+   "quote": "the other option is to support separate SN in RLC layer (same as NR), however the disadvantage of this is that the gains with single SN are lost."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Split bearer requires moving ARQ to PDCP over congested backhaul which is not ideal",
+   "quote": "this would require the ARQ functionality to run over backhaul link (between CU-UP and DU-UP) which is subject to congestion. Making such a change in the UP-protocol stack just to support split bearer in some scenarios, may not be ideal."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Supporting split bearer negatively impacts standalone performance by forcing separate SNs",
+   "quote": "This is example where supporting split bearer is negatively impacting standalone performance and this is not desirable."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "18-bit PDCP SN may limit achievable throughput at very high data rates when waiting for lower-layer recovery",
+   "quote": "For very high data rates (e.g. for FWA use cases), the PDCP SN length may limit the achievable throughput when in order delivery is needed and PDCP is waiting for recovery of the lost SDU at lower layers"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "32-bit COUNT wraps around every few tens of minutes at 6G rates causing UP interruption and signalling overhead",
+   "quote": "For very high data rates, the COUNT wrap around may happen frequently (wrap around every few tens of minutes) and this may cause UP interruption and increase the signalling overhead due to HO"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Duplication provides frequency-domain redundancy and fault-tolerance essential for high-reliability low-latency",
+   "quote": "PDU duplication function is necessary to support transmissions that require high reliability with low latency, in particular to provide frequency‑domain redundancy and fault‑tolerance."
+  }
+ ],
+ "reported": []
+}

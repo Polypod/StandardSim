@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, evidence-driven tone, building systematic lists of concrete technical issues and deployment facts to support its position; relies on specification consistency arguments and cost-benefit reasoning rather than strong assertions, and remains open to compromise wording as long as the baseline architecture is preserved."
+  },
+  {
+   "how": "Reinforces the company's line with calm, structured observations grounded in prototype results, field-trial data, and architectural analysis; frames objections as practical feasibility concerns rather than outright rejection, and signals willingness to accept incremental refinements provided the overall design direction is not altered."
+  }
+ ]
+}

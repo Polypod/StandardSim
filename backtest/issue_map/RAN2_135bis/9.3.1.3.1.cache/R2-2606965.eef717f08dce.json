@@ -1,0 +1,159 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reporting delay status for all buffered data creates excessive signalling overhead.",
+   "quote": "Reporting both buffer status and delay status for all buffered data to the network lead to high signalling overhead."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting delay status to strict-PDB services reduces overhead while retaining scheduling benefit where needed.",
+   "quote": "In order to reduce the signalling overhead, the delay status information can only be reported for services characterized by relatively strict packet delay budget (PDB) and the buffer status is reported for other services."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A single unified BSR mechanism efficiently combines both reporting types into one framework.",
+   "quote": "So, to efficient and unify buffer status reporting, a unified buffer status reporting mechanism (say Unified BSR) can be used to report both buffer size and remaining time of buffered data for service characterized by relatively strict PDB and only report buffer size for other services in the Unified BSR MAC CE."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing NR triggers are well studied and already achieve a good balance between overhead and latency.",
+   "quote": "The triggering events defined in NR are well studied and balance signalling overhead and scheduling latency very well."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG reporting balances efficiency and accuracy better than finer granularity.",
+   "quote": "Grouping logical channels with similar attributes into LCGs, and reporting the buffer and delay status per LCG strikes a good balance between reporting efficiency and reporting accuracy."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Finer granularity increases signalling overhead unnecessarily when LCG mapping suffices.",
+   "quote": "Since the buffer and delay status itself is the signalling overhead, it is preferable to make the size of the buffer and delay status as small as possible."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Finer granularity can be achieved through existing LCG-to-QF mapping configuration without new mechanisms.",
+   "quote": "Considering that multiple LCGs can be configured, network may configured one QF to one LCG mapping. Then, it can be easily realized by proper configurations."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A configurable prediction window avoids wasteful reports for data too near or too far in the future.",
+   "quote": "Setting a predictable time range avoids reporting data that arrives too soon to be scheduled or too far in the future to be reliable."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictions too far out lack reliability and practical utility for dynamic scheduling.",
+   "quote": "Upcoming data predictions extending too far into the future may suffer from reduced reliability and may have limited practical utility for dynamic network resource scheduling."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-transmission-occasion configuration of the prediction window ensures efficient use of early-report resources.",
+   "quote": "Configuring this range per transmission occasion (e.g., Type 1 CG) ensures efficient early report transmission and network resource utilization."
+  }
+ ],
+ "reported": []
+}

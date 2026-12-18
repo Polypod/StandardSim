@@ -1,0 +1,113 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH reduces latency compared to SR for delay-critical data, so selection criteria are needed to choose appropriately.",
+   "quote": "Since the primary advantage of CB-PUSCH is to reduce the latency introduced by SR, CB-PUSCH is the preferable option when there is delay-critical data."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff mechanism controls collision probability on contention-based resources after failure.",
+   "quote": "after CB-PUSCH failure, the UE shall backoff for a period of time before re-attempting CB-PUSCH transmission."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to SR/BSR after N consecutive failures ensures reliability when CB-PUSCH repeatedly fails.",
+   "quote": "after N number of consecutive CB-PSUCH failures, the UE shall fallback to the SR/BSR procedure."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing priority index provides sufficient flexibility for LCH-specific resource allocation without additional overhead.",
+   "quote": "the existing priority index indication mechanism is sufficient. It already provides the network the flexibility to allocate resources for specific LCH(s) while incurring minimal DCI signalling overhead and without modifying the two-step LCP procedure."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing priority index avoids modifying the two-step LCP procedure, reducing complexity.",
+   "quote": "without modifying the two-step LCP procedure."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Using 5G two-step LCP as baseline avoids designing from scratch while allowing targeted enhancements.",
+   "quote": "5G two-step LCP procedure can be baseline and dynamic adjustment of LCP parameters can be studied in 6G LCP procedure."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed LCP parameters risk missing PDB for bursty traffic due to insufficient tokens in the bucket.",
+   "quote": "there is a risk that the data burst cannot be transmitted within the required PDB due to insufficient tokens."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment of token addition rate or bucket size based on expected PDB meets bursty traffic requirements.",
+   "quote": "relax the bucket size restriction for bursty data traffic or adjusting the token addition rate based on the expected PDB of the data burst."
+  }
+ ],
+ "reported": []
+}

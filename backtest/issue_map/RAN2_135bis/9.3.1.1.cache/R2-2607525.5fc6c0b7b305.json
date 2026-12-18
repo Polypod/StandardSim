@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single UE RLC entity with a common PDCP/RLC SN space avoids RLC SN gaps for AM DRBs in split bearer scenarios.",
+   "quote": "a single UE RLC entity with a common PDCP/RLC SN space can avoid RLC SN gaps but requires coordination of the UE's cumulative STATUS reports between the two network-side RLC entities."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single SN adds complexity to support 6G-6G split bearer DC.",
+   "quote": "RAN2 to note that single SN requires additional complexity to support 6G-6G split bearer DC (if agreed by plenary)."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "For AM DRBs with dual UE RLC entities, a single-SN design creates SN gaps requiring complex cross-layer coordination.",
+   "quote": "For AM DRBs, a single-SN design with dual UE RLC entities requires PDCP–RLC coordination for segmentation, retransmission, reassembly and reordering to handle SN gaps."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet PDCP SN information from PDCP to RLC is needed over F1-U to support single-SN design under HLS, since current NR-UP only conveys discarded packet SNs.",
+   "quote": "The 5G NR User Plane (NR-UP) protocol currently only provides a mechanism to indicate PDCP sequence numbers of discarded packets and does not provide a mechanism to directly convey the PDCP sequence number of packets that are not discarded to RLC."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Split bearer with single SN and single UE RLC entity enables seamless reassembly across spectrum aggregation legs without SN gap issues.",
+   "quote": "For UM DRBs, a single UE RLC entity can reassemble split-bearer packets using a common PDCP/RLC SN space."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dual UE RLC entities with single SN work well for UM DRBs because no status reporting is required, eliminating SN gap problems.",
+   "quote": "Dual UE RLC entities with a single SN work well for UM DRBs, as no RLC STATUS reporting is required."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "For AM DRBs with dual UE RLC entities, handling SN gaps at the receiving PDCP layer mitigates impact but requires cross-layer coordination between PDCP and RLC.",
+   "quote": "Handling retransmission, reassembly, and reordering at the receiving PDCP layer can mitigate the impact of such SN gaps and simplify receive-window management."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-layer PDCP-RLC coordination for segmentation could facilitate single-SN design and support efficient inter-RAT DC between 5G and 6G.",
+   "quote": "Such an approach could facilitate a single-SN design and support efficient inter-RAT DC between 5G and 6G."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FARQ retransmissions can be handled locally by RLC entities even when ARQ transmissions go through F1.",
+   "quote": "This approach will require ARQ transmissions through F1 interface in case of HLS. However, FARQ retransmissions can be handled by RLC entities."
+  }
+ ],
+ "reported": []
+}

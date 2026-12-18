@@ -1,0 +1,40 @@
+{
+ "links": [
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The two CG types have distinct activation modes that serve different use cases; an initial activation state indication in RRC allows the network to choose per configuration.",
+   "quote": "allowing the network to make initial activation decisions per CG configuration"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit DCI indication replaces implicit validation mechanism, simplifying UE processing and allowing lower-layer override of RRC-configured CGs.",
+   "quote": "This would replace the implicit validation mechanism in NR and simplify UE processing."
+  }
+ ]
+}

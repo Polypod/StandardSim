@@ -1,0 +1,145 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Option 1 increases inter-layer interaction complexity for single SN in HLS context",
+   "quote": "For option 1, the main drawback is the interaction between PDCP and RLC for the single SN. It also increases the complexity particularly in the HLS."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged L2 naturally supports single SN since all SN-dependent functions reside in one layer",
+   "quote": "all functions requiring SN locate in the merged L2, single SN is supported naturally"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged L2 in CU introduces longer ARQ and reassembly delay due to F1 interface",
+   "quote": "Longer ARQ, reassembly delay."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reduces header overhead by up to ~2 bytes",
+   "quote": "Header reduction by up to ~2 bytes in the combined L2 header, as agreed in RAN2#134."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN enables a common L2 retransmission mechanism and common window",
+   "quote": "It is possible to define a common L2 retransmission mechanism."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN improves data processing latency with merged L2",
+   "quote": "Improve the data processing latency, if combine L2 layer (i.e. PDCP and RLC in merged layer)."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN makes it possible to define a unified L2 retransmission function across layers",
+   "quote": "It is possible to define a common L2 retransmission mechanism."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified status report avoids duplicated functionality in L2",
+   "quote": "it is good to study avoiding duplicated functionalities in L2. In 5G NR, one of (a kind of) duplicated functionalities is the status report in both RLC and PDCP."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Under options 1 and 2 with single SN, unified status report can only support SDU level not segment level",
+   "quote": "the unified status report could support only SDU level (i.e., not support SDU segment level) with single SN support."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "New services like XR and AI have mixed QoS that neither pure UM nor pure AM can adequately support",
+   "quote": "there are new services such as XR and AI showing mixed QoS characteristics that neither pure RLC UM nor pure RLC AM can adequately support."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "R18 XR PDU Set based discard mechanism provides adequate baseline for 6G",
+   "quote": "In 6G, the PDCP SDU discarding introduced in R18 XR can be baseline."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 congestion detection is needed beyond existing L4S/ECN which only covers end-to-end and L4S-capable flows",
+   "quote": "L2-level congestion detection and reporting should be studied as a complementary mechanism that provides congestion visibility in RAN for both L4S-capable and non-L4S QoS flows."
+  }
+ ],
+ "reported": []
+}

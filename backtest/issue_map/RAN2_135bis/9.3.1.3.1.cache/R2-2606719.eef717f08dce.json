@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Data volume threshold prevents excessive signaling overhead from frequent small-packet reports",
+   "quote": "the early reporting should not be triggered considering when the data amount is below one threshold. Otherwise, this may lead to frequent early reporting which would introduce excessive signaling overhead, especially for small packets."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without thresholds the scheduler receives numerous low-value predictions causing over-reservation of UL resources",
+   "quote": "The aNB scheduler will receive numerous low-value predictions on future data arrival, resulting in over-reservation of uplink resources and degraded uplink resource utilization."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Timing threshold enables network to manage prediction accuracy since accuracy degrades with time",
+   "quote": "a timing threshold may serve as one solution for the network to manage prediction accuracy, given that accuracy degrades with time in future."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Time threshold reduces signaling overhead by avoiding repetitive reporting",
+   "quote": "This can reduce signaling overhead by avoiding repetitive reporting."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Early reporting as optional complementary mechanism avoids impacting BSR/DSR procedures",
+   "quote": "as an optional feature, early reporting should not impact the BSR/DSR procedures."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early reporting triggers before data arrives at AS unlike BSR/DSR which reflects real-time buffer status, justifying separate procedure",
+   "quote": "Early reporting is triggered before the data has arrived at AS, which is different from the legacy BSR/DSR, which reflects the real-time AS buffer status."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Discussion of additional information should wait until other related procedures are clear",
+   "quote": "Since other related procedures are still unclear, it had better postpone the discussion this topic until other related procedures are clear or left it to work item."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "If finer-grained scheduling is supported then finer-grained BSR/DSR reporting should also be supported",
+   "quote": "If finer-grained scheduling granularity is supported (e.g., per-LCH scheduling), finer-grained BSR/DSR reporting granularity should also be supported, for instance per-LCH reporting."
+  }
+ ],
+ "reported": []
+}

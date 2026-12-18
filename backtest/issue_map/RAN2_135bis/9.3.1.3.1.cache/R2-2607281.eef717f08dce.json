@@ -1,0 +1,149 @@
+{
+ "links": [
+  {
+   "item": "1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "7",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified BDSR MAC CE reduces redundant reporting and signalling overhead",
+   "quote": "Such a unified design can reduce redundant reporting and signalling overhead, while simplifying specification and UE complexity."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified design simplifies both specification and UE implementation",
+   "quote": "Such a unified design can reduce redundant reporting and signalling overhead, while simplifying specification and UE complexity."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate BSR and DSR procedures have partially overlapping buffer-size information",
+   "quote": "BSR and DSR are specified as separate procedures with independent triggering, reporting, and cancellation rules, while the buffer-size information carried by their respective MAC CEs partially overlaps."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single MAC CE for Type 2 and Type 3 avoids redundant double-reporting of the same burst transitioning between states",
+   "quote": "Reporting Type 2 and Type 3 using the same MAC CE can avoid such redundancy."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 2 and Type 3 data serve the same purpose of requesting UL resources in advance",
+   "quote": "both types of data serve the same purpose, to request UL resources from the NW in advance."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Duration information helps the scheduler estimate the active transmission window and allocate more appropriately",
+   "quote": "burst duration time can help the network estimate the active transmission window of the burst and support more appropriate UL scheduling."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without duration info the scheduler may still need additional interactions if burst lasts longer than expected",
+   "quote": "the scheduler may allocate UL resources for the beginning of the burst, but may still need additional scheduling interactions if the burst lasts longer than expected."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prediction window limits proactive reporting to cases where early reporting provides scheduling benefit",
+   "quote": "A prediction window can help limit proactive reporting to cases where early reporting is expected to provide scheduling benefit."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Predictions too far in the future become stale; predictions too close provide insufficient advance time",
+   "quote": "If the predicted data is too far in the future, the prediction may become stale or less useful for scheduling. If the predicted data is too close to arrival, proactive BSR may not provide sufficient advance time compared with legacy BSR."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Threshold-based criteria avoid triggering for small low-impact bursts where overhead exceeds benefit",
+   "quote": "This can avoid triggering proactive BSR for very small, low-impact, or unstable predicted bursts, where the reporting overhead may be larger than the scheduling benefit."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cancellation conditions should be considered for triggered proactive BSRs analogous to legacy BSR cancellation",
+   "quote": "if proactive BSR is introduced, we think that RAN2 should further consider the cancellation conditions for triggered proactive BSRs."
+  }
+ ],
+ "reported": []
+}

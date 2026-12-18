@@ -1,0 +1,99 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit protocol-layer identification provides uniform semantics and allows double association of predicted data with multiple layers.",
+   "quote": "If instead each reported indication explicitly identifies the protocol layer to which it relates, the semantics are uniform, the double association of predicted data is expressible, and any future addition, for instance a further intermediate layer, is a new value rather than a new field."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Using fixed independent size fields requires ad hoc rules for data migration between types and makes interpretation ambiguous.",
+   "quote": "If the report is specified as three independent size fields, the specification has to define, for each field, an ad hoc rule for when data leaves it and enters the next one, and the network has no generic way of interpreting a report whose composition changes between two consecutive occasions."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Knowing only the first PDU arrival time forces the scheduler to either waste resources or reintroduce latency via request-grant cycles.",
+   "quote": "A scheduler that only knows the start of the burst must either allocate conservatively over a long window, wasting uplink resources, or allocate for a short window and force the UE back into a request-grant cycle for the tail of the burst, which reintroduces exactly the latency the early report was meant to remove."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "An interval (or second timing value) enables the UE to convey prediction uncertainty without a separate accuracy metric.",
+   "quote": "Reporting an interval rather than two independent instants also allows the UE to express the uncertainty of its own prediction: a UE confident about the timing reports a narrow interval, a UE less confident reports a wider one, without needing a separate accuracy metric, which RAN2 agreed not to introduce for short-term reporting."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Interval width implicitly conveys prediction confidence, avoiding the need for a separate accuracy indication in signalling.",
+   "quote": "the width of the reported arrival time interval can be used by the UE to convey the uncertainty of its own prediction, so that no separate accuracy indication is needed"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer per-LCH configuration allows the network to enable full reporting only where useful, saving uplink resources on unneeded information.",
+   "quote": "Full reporting may be configured for a logical channel carrying a delay-sensitive mobile AI flow, whereas a logical channel carrying background traffic may not require a report beyond the legacy buffer status. This avoids spending uplink resources on information the scheduler will not act upon"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH configuration granularity makes reduction of the report tractable under constrained uplink resources.",
+   "quote": "it is also what makes the reduction of the report tractable when resources are constrained"
+  }
+ ],
+ "reported": []
+}

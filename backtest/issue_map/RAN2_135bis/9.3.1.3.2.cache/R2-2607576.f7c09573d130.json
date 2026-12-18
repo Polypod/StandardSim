@@ -1,0 +1,93 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current LCP wastes the benefit of early reporting by allocating advance UL grants to already-available data instead of latency-critical expected future data.",
+   "quote": "If an UL grant is provided based on early-reported future data, applying the existing LCP procedure may result in the grant being allocated to data already available in the AS buffer before the expected future data becomes available."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritizing expected future data with tighter latency requirements preserves the latency benefit of early reporting.",
+   "quote": "giving higher priority to the expected future data when determining the use of the UL resource can help preserve the latency benefit of early reporting"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The current NR MAC does not maintain per-packet remaining packet delay budget, so latency urgency information for future data is not necessarily available at the UE.",
+   "quote": "the latency urgency information assumed above is not necessarily available at the UE in current NR, since the UE-side MAC does not maintain a per-packet remaining packet delay budget"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback behaviour prevents wasting UL resources when predicted future data does not arrive as expected.",
+   "quote": "RAN2 should study fallback behaviour allowing the UL resource to be used for other available data according to the normal LCP procedure when the expected future data does not become available in time."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues methodically through layered evidence—quantitative performance figures, header-size calculations, operation-count estimates, and references to real-world traffic statistics—to build a cumulative case before stating conclusions. Presents multiple numbered observations as stepping stones toward proposals, framing each suggestion as a natural consequence of the preceding analysis. When counterarguments emerge on implementation cost or specification effort, acknowledges those concerns explicitly and offers alternative options that preserve key benefits at lower complexity, positioning itself as pragmatic rather than dogmatic. Yields on specific parameter choices (e.g., exact bit-widths) when it has already secured the broader architectural principle, redirecting energy toward ensuring the core structural decision is accepted."
+  }
+ ]
+}

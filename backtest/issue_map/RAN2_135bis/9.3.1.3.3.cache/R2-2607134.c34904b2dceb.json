@@ -1,0 +1,141 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static LCID allocation causes overhead with eLCIDs and wastes space for unused features",
+   "quote": "The static allocation of LCID for all MAC CEs result in additional overhead (e.g. when using eLCID space) and/or wastage of LCID space (for unused/unsupported features)"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dedicated LCIDs for essential MAC CEs minimize overhead and processing latency",
+   "quote": "reserving fixed (and small) LCID value makes sense especially to avoid overhead/processing latency"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Variable-length container with command IDs provides a simple extensible framework avoiding permanent LCID reservation",
+   "quote": "this will provide a simple extensible framework for MAC CE signalling whilst avoiding permanent reservation of LCIDs for unsupported features"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "ASN.1-defined MAC commands are extensible and future-proof",
+   "quote": "in order to make this extensible and futureproof, the content of each MAC command can be defined using ASN.1 and the ASN.1 for these can be kept and maintained within the MAC spec"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "CG details depend largely on RAN1 progress so discussion should wait",
+   "quote": "the progress on CG configuration details depend largely on RAN1 progress"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework should retain functionality of both CG types",
+   "quote": "RAN2 should aim to design a unified framework for CG type 1 and type 2 whilst retaining the overall functionality provided by both types of CG"
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-carrier HARQ significantly improves link performance via frequency diversity",
+   "quote": "Supporting cross carrier retransmissions using HARQ will significantly improve the link performance as the HARQ retransmissions benefit from the frequency diversity"
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,133 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CBG overhead is fixed and always present even in the most common successful transmission cases, wasting bandwidth.",
+   "quote": "The high UCI/DCI overhead of CBG is fixed and is there even when there are no errors or a single CB error, i.e. the most common cases by far."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two-stage HARQ optimizes for common success cases with minimal overhead (1 bit per TB).",
+   "quote": "the most common case (90%) of successful transmission can be finalized quickly with very low overhead (1 bit per TB)"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CBG cannot scale to hundreds of CBs because overhead grows with number of groups in both UCI and DCI.",
+   "quote": "The CBG mechanism has a high overhead and cannot scale to a large number of groups, because the overhead in UCI and DCI depends on the number of groups."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Most decoding failures affect only a few CBs, making selective retransmission highly efficient versus full TB retransmission.",
+   "quote": "most TB decoding failures will be limited to a few CBs not decoded correctly"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Listing individual failed CB indices is far more efficient than bitmap-based reporting for large TBs.",
+   "quote": "if the original transmission had a maximum of 512 CBs , 9 bits can be used to represent the CB index. Thus, listing 1, 2 or 3 CBs in failure will take 9, 18 or 27 bits respectively with a high probability of only taking 9 bits."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 approach provides flexibility for cross-carrier and multi-HARQ-process reporting without complex L1 multiplexing rules.",
+   "quote": "On L2 the flexibility of having decoded fields allows us to design a report which could range all the way from a single CB in a single HARQ process to a larger report over multiple carriers and HARQ processes."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "No coverage, robustness, or delay issues since missing L2 report falls back gracefully to TB-level retransmission.",
+   "quote": "there is no issue with coverage, robustness or delay. If the L2 HARQ report is missing or delayed, the only consequence is that the transmitter will have to retransmit based on a TB (based on the L1 feedback)."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Even with maximum 8 CBGs in NR, hundreds of CBs would still waste significant bandwidth on retransmission.",
+   "quote": "with hundreds of CBs, even using 8 CBGs (maximum at NR) would still waste a lot of bandwidth for retransmission"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Increasing CBG count introduces L1 UCI coverage concerns.",
+   "quote": "More CBGs also bring concerns of L1 UCI coverage."
+  }
+ ],
+ "reported": []
+}

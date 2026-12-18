@@ -1,0 +1,85 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing DL MAC CEs at the start enables early processing so the UE can act on them within strict deadlines.",
+   "quote": "the placement of this information at the start of the MAC PDU would ensure that the UE has sufficient time to process the information as quickly as possible."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing UL MAC CEs at the end gives the UE sufficient time to generate control information whose contents depend on the uplink grant.",
+   "quote": "placing such information at the end of the MAC PDU allows the UE sufficient time to do so."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Fixed-format and fixed-size subheaders enable hardware-friendly processing of MAC PDUs.",
+   "quote": "to have simple subheaders in the MAC PDU that are of a fixed format and length, to enable hardware processing of MAC PDUs."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The NR interspersed subheader structure keeps header structures simple and valid even for 6G.",
+   "quote": "This design structure was carefully thought through during NR's discussions and remain valid even for the 6G era."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independently securing each small MAC CE significantly increases overhead due to key initialization and integrity protection signatures.",
+   "quote": "if we end up independently securing each MAC CE (i.e. a few bytes of information) the processing and transmission overheads will significantly go up due to key initialisation and the integrity protection signature respectively."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Jointly securing collocated MAC CEs as a single block is a better choice than per-CE security.",
+   "quote": "it would be a better choice to have the MAC control elements jointly secured as a single block in the MAC PDU."
+  }
+ ],
+ "reported": []
+}

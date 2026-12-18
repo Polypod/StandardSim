@@ -1,0 +1,191 @@
+{
+ "links": [
+  {
+   "item": "O1a",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1b",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1c",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1a",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1a",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1b",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2a",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2a",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2b",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2b",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3a",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3b",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3c",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged layer eliminates inter-layer SN interaction overhead and complexity, reducing processing steps and signaling overhead.",
+   "quote": "It avoids the additional operations required to notify the RLC layer of the SNs allocated by the PDCP layer, thus directly reducing the processing steps and signaling overhead of the L2 layer."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer simplifies L2 data processing flow and reduces inter-layer latency and memory overhead.",
+   "quote": "This avoids conflicts in the execution of inter-layer functions that may result in SDU discard, and reduces the inter-layer data processing latency and memory overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer improves air interface efficiency by eliminating redundant header fields.",
+   "quote": "Inter-layer merging eliminates redundant header fields in the lower layer PDUs and the upper layer PDUs, and reduces the signaling and data overhead of air interface transmission."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Relocating segmentation/reassembly to MAC enables pre-processing in the merged layer, making it more hardware-friendly.",
+   "quote": "if (re‑)segmentation and reassembly is supported at the MAC layer in 6G, the PDCP-RLC merged layer is able to enable pre-processing. Such a design is more hardware-friendly."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer is feasible for CU-DU split architecture with merged layer in CU and MAC+seg/reassembly in DU.",
+   "quote": "the single SN with PDCP-RLC merged layer is feasible for the CU-DU split architecture"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without split bearer, distributing traffic across different paths still allows DC support with merged layer.",
+   "quote": "If the architecture avoids split bearer and instead distributes traffic of different services/applications across different paths, the PDCP-RLC merged layer remains capable of supporting DC from a technical perspective."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-RB RLC mode cannot serve all data within one DRB when reliability requirements differ among multiplexed flows.",
+   "quote": "The RLC mode is a per-RB configuration that is changed by RRC reconfiguration, whereas the data carried within one DRB may have different reliability requirements that are not all known at RB establishment, so one RLC mode cannot serve all the data of the DRB."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RRC-based RLC mode changes introduce unacceptable delay and signaling overhead for dynamic reliability needs.",
+   "quote": "Changing the RLC mode of an RLC entity relies on RRC reconfiguration, and the delay of the reconfiguration and its confirmation, together with the signalling overhead of frequent reconfiguration, prevent the RLC operation from following changes in the requirements of the data."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-DRB discard timer cannot satisfy different QoS flow delay requirements mapped to the same DRB.",
+   "quote": "when several QoS flows with different delay requirements are mapped to the same DRB, a single timer threshold cannot satisfy the requirements of all data"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current discarding does not consider whether data is still useful at the application layer, causing unnecessary stalls.",
+   "quote": "Current SDU discarding is based only on the discardTimer and does not take into account whether the data is still useful to the receiving side, e.g. the data already available at the application layer on the UE side."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Timer-only discard does not account for buffer congestion or constrained transmission conditions.",
+   "quote": "Current SDU discarding does not consider the amount of buffered data nor the transmission conditions, where the buffered data may accumulate and cause congestion."
+  }
+ ],
+ "reported": []
+}

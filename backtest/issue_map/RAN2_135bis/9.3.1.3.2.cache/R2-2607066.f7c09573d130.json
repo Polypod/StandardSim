@@ -1,0 +1,63 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy per-MAC-entity LCP cannot guarantee QoS for specific service streams in 6G.",
+   "quote": "the current LCP procedure is per MAC entity. Even if the network wants to schedule one uplink resource for one specific service stream (for example, with delay problems), the resource will be used for all the selected logic channels on the UE side"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity allows network to target specific LCHs/LCGs and guarantee their QoS.",
+   "quote": "This allows the possibility for the network to guarantee the QoS requirements of some specific LCHs or LCGs."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Whether remaining resources after targeted LCH transmission can serve other LCHs needs study, implying configurability.",
+   "quote": "Whether the data of other LCHs can be transmitted if there is some resource left after transmitting the data of the specific LCHs or LCGs should be further studied."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-LCG/LCH indication requires DCI modifications impacting RAN1 work.",
+   "quote": "There will be some modifications on the DCI if per-LCG or per-LCH indication is introduced. And that will introduce some impact on the RAN1 work."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, structured tone, laying out trade-offs of each alternative with clear logical reasoning rather than relying heavily on simulation results or deployment data; frequently frames observations as what is 'expected' or 'up to network implementation,' leaving room for flexibility. Yields gracefully on specific mechanisms when the group consensus shifts, but consistently insists that the discussion remain open-ended (e.g., calling for further study or TR capture) rather than rushing to normative conclusions."
+  }
+ ]
+}

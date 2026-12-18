@@ -1,0 +1,119 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predicting data volume in type-3 reporting saves all scheduling time by acting like a predictive SR with full BSR information.",
+   "quote": "if the data volume is predictable, the data volume should be included. Such principle is applicable for type-3 reporting."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Avoiding redundant BSR reporting when type-3 already reported the data reduces overhead.",
+   "quote": "By this way, the overhead of BSR can be ideally reduced, if the data arrival on some LCG can be fully predicted."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Type-3 reporting may become invalid if data gets stuck, requiring fallback to BSR.",
+   "quote": "Otherwise, the information in type-3 reporting is not valid anymore due to data stuck, then the data needs to be considered in BSR to re-request resources."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A deadline ensures timing information is only sent when it is useful for pre-allocating radio resources.",
+   "quote": "UE should report the early reporting including time information before the time offset before the predicted data arrival time in order that aNB can allocate the radio resource for the traffic beforehand."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without sufficient lead time, timing information becomes useless and UE should omit it.",
+   "quote": "If UE can only report the type-3 reporting after the deadline for time information reporting, the predicted time information will be no useful to aNB because the aNB should schedule the UE as soon as possible same as receiving the BSR/DSR."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Including timing in type-2 reporting is ambiguous because the duration of data stuck cannot be predicted.",
+   "quote": "It is strange to indicate how long the data stuck problem would be solved when the UE just informs the NW there exists such problem and the NW has not adjusted the scheduling."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both arrival-time and burst-size thresholds are reasonable triggering conditions for type-3 reporting.",
+   "quote": "For type-3 reporting, we understand both arrival time triggered reporting and data size triggered reporting are reasonable, and NW can configure which one or both should be adopted."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type-2 reporting should be triggered when stuck data exceeds a burst-size threshold since there is no prediction involved.",
+   "quote": "Naturally, it should be triggered when the data is stuck above some level, i.e., the data volume is above a given threshold on burst size."
+  }
+ ],
+ "reported": []
+}

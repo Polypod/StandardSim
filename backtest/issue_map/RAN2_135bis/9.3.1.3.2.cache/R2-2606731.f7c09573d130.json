@@ -1,0 +1,95 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Semi-static LCP parameters fail to adapt to dynamically varying QoS service requirements in 6G.",
+   "quote": "key LCP parameters including Prioritized Bit Rate (PBR) and Bucket Size Duration (BSD) are semi-statically configured in NR, which fails to flexibly adapt to dynamically varying QoS service requirements."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment enables real-time resource balancing across multiple logical channels for concurrent multimodal services.",
+   "quote": "This enables real-time resource balancing across multiple logical channels and accommodates the concurrent service requirements of 6G multimodal hybrid services."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC-CE preserves physical control-channel resources compared to DCI-based solutions.",
+   "quote": "MAC‑CE is multiplexed onto data channels and can effectively preserve the precious physical control‑channel resources."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC-CE as Layer-2 signalling provides good transparency and standardized fault-tolerance properties.",
+   "quote": "as a Layer‑2 signalling mechanism, MAC‑CE provides good transparency and standardized fault‑tolerance properties."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.d",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "MAC-CE offers notable overall advantages from the viewpoint of real-system deployment and signalling efficiency.",
+   "quote": "From the viewpoint of real‑system deployment and signalling efficiency, the MAC‑CE‑based solution offers notable overall advantages."
+  },
+  {
+   "issue": "I13",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "DCI-based solutions add load to heavily-utilised PDCCH resources and introduce potential coverage risks.",
+   "quote": "DCI‑based solutions would add load to the already heavily‑utilised PDCCH resources, increase payload size and introduce potential coverage risks."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG-level reporting reduces uplink signalling overhead and processing complexity while achieving favorable balance between signalling efficiency and scheduling visibility.",
+   "quote": "reporting buffer and delay status per LCG, as a reasonable baseline inherited from LTE and NR, can effectively reduce uplink signalling overhead and processing complexity, while achieving a favorable balance between signalling efficiency and scheduling visibility"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCH-level reporting is necessary as supplement for extreme services like URLLC and industrial control requiring deterministic transmission.",
+   "quote": "to satisfy the stringent deterministic transmission requirements of diverse extreme services in 6G such as URLLC and industrial control, LCH-level reporting is necessary as a supplement to provide more accurate and fine-grained status information for critical logical flows."
+  }
+ ],
+ "reported": []
+}

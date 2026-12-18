@@ -1,0 +1,83 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE has better knowledge of buffer status and traffic urgency to decide between CB-PUSCH and SR after failure",
+   "quote": "Since the UE has better knowledge of buffer status, and the traffic urgency, the selection between CB-PUSCH and SR can be based on UE implementation."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prohibit timer prevents unlimited retries on congested CB-PUSCH resources and reduces collision probability for other UEs",
+   "quote": "Continuing to retry on CB-PUSCH resources may increase the collision probability for other UEs."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing data transmission on remaining CB-PUSCH resources improves resource efficiency by avoiding padding",
+   "quote": "If multiplexing of data with the BSR MAC CE on CB-PUSCH is not allowed, these remaining resources would be used only for padding, which reduces resource efficiency."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Small data sent together with BSR reduces small data transmission latency",
+   "quote": "In this way, small data can be sent together with the BSR, reducing small data transmission latency and improving CB-PUSCH resource efficiency."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without restriction on which BSRs use CB-PUSCH, low-priority BSR competes equally with high-priority BSR, increasing collision probability",
+   "quote": "This may cause low-priority, non-urgent BSR to compete equally with high-priority, urgent BSR, thereby increasing the collision probability and making it difficult to guarantee the low-latency requirement of high-priority services."
+  }
+ ],
+ "reported": []
+}

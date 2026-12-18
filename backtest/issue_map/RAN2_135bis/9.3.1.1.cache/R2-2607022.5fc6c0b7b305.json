@@ -1,0 +1,211 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-PDU reliability selection within one RLC entity increases implementation complexity.",
+   "quote": "This increases the complexity of implementation."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The benefit of per-PDU reliability selection is limited since existing bearer-level approach already handles different reliability requirements.",
+   "quote": "the benefit is limited, since traffic with different reliability requirements can already be handled by the existing bearer-level approach"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Bearer-level reliability configuration has been widely deployed and worked well for various services without major issues.",
+   "quote": "This bearer-level approach has been widely deployed and has worked well for various services, e.g., voice, video, and best-effort data, without major issues."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Receiver-side loss detection triggers retransmission earlier and more accurately than timer-based approaches.",
+   "quote": "the retransmission can be triggered earlier, and only for the PDUs that are actually lost"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP and RLC retransmissions serve fundamentally different timing characteristics (non-real-time event-triggered vs. near-real-time continuous) and should remain separate.",
+   "quote": "PDCP reestablishment/recovery is a non-real-time retransmission mechanisms whereas RLC retransmission is near-real-time retransmission mechanisms"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SN gap reporting addresses congestion-induced stalls that would otherwise increase end-to-end latency and buffer occupancy.",
+   "quote": "Without an explicit notification, the receiver reordering window remains stalled, or L2 latency will be increased up to two times of the reordering timer duration, by waiting for missing packets that will never be retransmitted."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Split bearer enables dynamic throughput boosting and load distribution across links according to instantaneous channel conditions in spectrum aggregation.",
+   "quote": "the network can dynamically boost throughput and distribute load across links according to instantaneous channel conditions"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet duplication enhances both reliability and reduces L2 latency by eliminating ARQ delay in multi-link scenarios.",
+   "quote": "the reliability tool can reduce the L2 latency by eliminating ARQ delay"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet duplication remains highly relevant for 6G due to potential link instability at higher frequency bands.",
+   "quote": "This remains highly relevant for 6G under the consideration of potential link instability in higher frequency bands."
+  }
+ ],
+ "reported": []
+}

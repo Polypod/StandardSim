@@ -1,0 +1,233 @@
+{
+ "links": [
+  {
+   "item": "O1-1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1-2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1-3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1-4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4-1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4-1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4-2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4-2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4-3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4-4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4-4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4-5",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4-5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5-1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5-2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5-3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6-1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6-2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer creates difficulties for dual connectivity data splitting and introduces cross-node latency",
+   "quote": "In DC with a 6G anchor, data splitting would occur below the merged layer and above the two MAC entities of each node. However, since RLC functions like segmentation and ARQ retransmission are integrated in the merged layer, performing these at the 6G node would introduce significant latency across the interface of different nodes."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merging PDCP/RLC is incompatible with CU-DU split architecture confirmed for 6G",
+   "quote": "In 5G, the CU-DU split is implemented between PDCP and RLC, where PDCP handles the pre-processing and RLC manages the real-time operations like segmentation and retransmission. Merging PDCP and RLC is not feasible under such HLS architecture."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer prevents independent reset of reception windows during handover",
+   "quote": "If PDCP and RLC are merged, only a unified reception window would exist, which cannot be directly reset during handover."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer eliminates diversity between RLC entities needed for data duplication benefits",
+   "quote": "combining PDCP and RLC into a single layer would eliminate such diversity between different RLC entities/logical channels. It is thus unclear how the benefits of PDCP duplication could be reaped."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Separate layers align with confirmed HLS architecture baseline from RAN3",
+   "quote": "The 6G RAN architecture shall support Higher Layer Split (HLS), including CU-DU split and CP-UP separation, with 5G HLS as the baseline."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified mode enables per-PDU reliability adaptation without bearer reconfiguration",
+   "quote": "The unified RLC mode may provide the flexibility to adapt the reliability handling per PDU without bearer reconfiguration or re-establishment."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Transmitter-advertised lower edge reduces memory footprint by enabling proactive release",
+   "quote": "The unified RLC mode may reduce the memory footprint via the transmitter-advertised lower edge."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SA2 QoS model does not require per-PDU differentiation within a QoS flow",
+   "quote": "According to SA2 discussion, there should not be different treatment for individual PDUs or PDU sets within the same QoS flow simultaneously."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Long SN required by unified mode adds permanent overhead to all traffic types",
+   "quote": "Longer SN creates constant overhead for all kinds of traffic, including the legacy UM-based traffic."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic QoS adaptation achievable with existing AM t-RxDiscard mechanism",
+   "quote": "Extending the usage of t-RxDiscard based on RLC AM can provide UM-like operation to meet the time-varying reliability requirements if needed."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unnecessary reordering increases latency for services using UDP/QUIC",
+   "quote": "Currently, RAN is not aware of whether reordering is needed for a service flow. Additional latency may be unnecessarily introduced when reordering is applied."
+  }
+ ],
+ "reported": []
+}

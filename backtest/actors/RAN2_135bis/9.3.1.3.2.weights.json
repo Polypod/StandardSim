@@ -1,0 +1,278 @@
+{
+ "_doc": "D4 weights: class base (companies.json) x (0.5 + 0.5 x min(1, Tdocs / volume_saturation_tdocs)). Edit class/weight per company or params; a rebuild keeps them.",
+ "params": {
+  "delegates_cap": 3,
+  "delegates_at_lead_tdocs": [
+   2,
+   4
+  ],
+  "volume_saturation_tdocs": 4,
+  "persona_budget_chars": 3000
+ },
+ "companies": {
+  "1Finity": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "ASUSTeK": {
+   "class": "device",
+   "weight": 0.525,
+   "lead": 1,
+   "total": 2
+  },
+  "Apple": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 1,
+   "total": 1
+  },
+  "Bell Mobility": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead": 0,
+   "total": 1
+  },
+  "CATT": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "CEWiT": {
+   "class": "research",
+   "weight": 0.3,
+   "lead": 1,
+   "total": 2
+  },
+  "Charter": {
+   "class": "other",
+   "weight": 0.312,
+   "lead": 0,
+   "total": 1
+  },
+  "China Telecom": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead": 1,
+   "total": 1
+  },
+  "ETRI": {
+   "class": "research",
+   "weight": 0.25,
+   "lead": 1,
+   "total": 1
+  },
+  "Ericsson": {
+   "class": "infra_vendor",
+   "weight": 0.75,
+   "lead": 2,
+   "total": 2
+  },
+  "Fraunhofer HHI": {
+   "class": "research",
+   "weight": 0.3,
+   "lead": 0,
+   "total": 2
+  },
+  "Fraunhofer IIS": {
+   "class": "research",
+   "weight": 0.3,
+   "lead": 2,
+   "total": 2
+  },
+  "Futurewei": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "Google": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 0,
+   "total": 1
+  },
+  "HONOR": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 1,
+   "total": 1
+  },
+  "HiSilicon": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead": 0,
+   "total": 1
+  },
+  "Huawei": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "InterDigital": {
+   "class": "ip",
+   "weight": 0.312,
+   "lead": 1,
+   "total": 1
+  },
+  "Jio Platforms": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead": 0,
+   "total": 1
+  },
+  "Kyocera": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 0,
+   "total": 1
+  },
+  "LG Electronics": {
+   "class": "device",
+   "weight": 0.612,
+   "lead": 1,
+   "total": 3
+  },
+  "Lenovo": {
+   "class": "device",
+   "weight": 0.525,
+   "lead": 2,
+   "total": 2
+  },
+  "MediaTek": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead": 0,
+   "total": 1
+  },
+  "NEC": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "NERCDTV": {
+   "class": "other",
+   "weight": 0.312,
+   "lead": 1,
+   "total": 1
+  },
+  "NTT DOCOMO": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead": 0,
+   "total": 1
+  },
+  "OPPO": {
+   "class": "device",
+   "weight": 0.525,
+   "lead": 0,
+   "total": 2
+  },
+  "Ofinno": {
+   "class": "ip",
+   "weight": 0.438,
+   "lead": 1,
+   "total": 3
+  },
+  "Panasonic": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 1,
+   "total": 1
+  },
+  "Qualcomm": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "Samsung": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "Sanechips": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead": 0,
+   "total": 1
+  },
+  "Sharp": {
+   "class": "device",
+   "weight": 0.525,
+   "lead": 1,
+   "total": 2
+  },
+  "Sony": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 0,
+   "total": 1
+  },
+  "Spreadtrum": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "T-Mobile USA": {
+   "class": "operator",
+   "weight": 0.675,
+   "lead": 1,
+   "total": 2
+  },
+  "TCL": {
+   "class": "device",
+   "weight": 0.525,
+   "lead": 2,
+   "total": 2
+  },
+  "Transsion Holdings": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 1,
+   "total": 1
+  },
+  "Turkcell": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead": 0,
+   "total": 1
+  },
+  "UNISOC": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead": 0,
+   "total": 1
+  },
+  "WILUS": {
+   "class": "ip",
+   "weight": 0.375,
+   "lead": 1,
+   "total": 2
+  },
+  "Xiaomi": {
+   "class": "device",
+   "weight": 0.525,
+   "lead": 1,
+   "total": 2
+  },
+  "ZTE": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "vivo": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 1,
+   "total": 1
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 1 data in AS buffer is already covered by existing BSR/DSR, making a separate BIR redundant for this case.",
+   "quote": "the type 1 reporting only to report the data in AS buffer which is duplicate with the basic function of the current BSR/DSR."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Using BSR/DSR for Type 1 avoids introducing additional signaling mechanisms.",
+   "quote": "the type 1 burst reporting is realized by BSR/DSR instead of BIR."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "For AS-buffer-full cases, BSR/DSR already handles the situation and no enhancement is needed.",
+   "quote": "we understand the BSR/DSR can handle the AS buffer issue perfectly, and there is no enhancement requirement of BSR/DSR for non-AS buffer issue can be foreseen."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TCP congestion cases cannot be reflected by legacy BSR/DSR, so a separate Type 2 BIR provides value that existing procedures cannot deliver.",
+   "quote": "Those data cannot be reflected by legacy BSR/DSR, and hence NW cannot provide the appropriate strategies (e.g. to provide DL assignment to accelerate the TCP control signaling exchange) to deal with such situation."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-20 XR conclusions on threshold-based triggering are workable for Type 3 without cross-layer issues.",
+   "quote": "we also think the conclusion from 5GA XR can be workable for type 3 reporting without any cross-layer issue"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Triggering conditions depend heavily on UE prediction implementation, suggesting flexibility is needed.",
+   "quote": "The triggering condition for type 3 burst reporting has a strong dependency with the traffic prediction method and the corresponding output of the prediction."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst size and first PDU arrival time are sufficient baseline content for Type 3 reporting based on Rel-20 XR conclusions.",
+   "quote": "The type 3 burst reporting at least contains the data burst size information and/or arrival time of the first PDU in this data burst."
+  }
+ ],
+ "reported": []
+}

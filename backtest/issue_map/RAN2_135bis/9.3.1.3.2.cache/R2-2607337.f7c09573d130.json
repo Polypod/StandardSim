@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH minimizes latency while maintaining good resource utilization for infrequent burst services",
+   "quote": "This minimizes latency while maintaining good resource use,"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Load control is essential to limit collisions and achieve theoretical resource efficiency",
+   "quote": "Load control is essential to achieve the theoretical resource efficiency, limit the collision"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Two-step RACH wastes PRACH resources for in-sync UEs",
+   "quote": "Consume more preamble/PRACH resource, it a waste to use it for in-sync UEs"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple attempts with long backoff contradict the short latency target for latency-sensitive services",
+   "quote": "multiple attempts with long backoff contradict to the short latency target. Backoff mechanism alone is not a good way forward for latency sensitive service."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network should restrict which services can use CB-PUSCH since only certain service types benefit",
+   "quote": "because the CB-BSR will benefit a certain type of service the most, but not all the service types, network should be able to configure which services/QoS flow/LCH/LCG is allowed to use CB-PUSCH"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptive resource addition handles temporary high load better than backoff alone",
+   "quote": "more CB-PUSCH could be temporarily added when the load is temporarily high"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Offloading collided attempts to SR or RACH provides fallback for contention resolution failure",
+   "quote": "network could offload the collided attempts to other initial scheduling request channel, e.g. SR or RACH"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Bj handling needs clarification when LCP parameter set switching occurs between two LCP instances",
+   "quote": "RAN2 should therefore specify Bj handling when PBR and/or BSD are dynamically adapted, including the case where an LCP parameter set switching is received/applied between two instances of the LCP procedure."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "MAC CE priority adjustment is a simpler starting point before full SRB design is studied",
+   "quote": "As the detail of SRB design is still to be studied, RAN2 can firstly consider the MAC CE for this flexible mechanism."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restriction wastes radio resources through padding when intended LCH does not fully use grant",
+   "quote": "when resources are not fully used by the intended LCH/LCG, other LCH/LCG data could be included, otherwise padding will be added, and radio resource will be wasted."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Only 2 bits needed in DCI for finer scheduling granularity with max 4 LCGs",
+   "quote": "If we still support maximum 4 LCG, 2bit in DCI would be enough to indicate which LCG the grant is intended for."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Finer scheduling granularity increases network responsibility and awareness requirements",
+   "quote": "this is different from LCP dynamic adaption, but may have overlap with LCP restriction"
+  }
+ ],
+ "reported": []
+}

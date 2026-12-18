@@ -1,0 +1,169 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate BSR and DSR may represent the UE buffer at different time instants, leading to an inconsistent view at the scheduler.",
+   "quote": "separately transmitted BSR and DSR may represent the UE buffer at different time instants, leading to an inconsistent view at the scheduler."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A unified procedure reduces signaling overhead and simplifies triggering, cancellation and SR interaction rules.",
+   "quote": "A unified uplink data status reporting procedure can provide the network with a consistent view of both the data volume and delay status, while reducing signaling overhead and simplifying the triggering, cancellation and SR interaction rules."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate procedures result in duplicated LCG identification, MAC subheaders, SR triggering and reporting states.",
+   "quote": "separate reporting procedures and MAC CEs may result in duplicated LCG identification, MAC subheaders, SR triggering and reporting states."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified reporting ensures the scheduler always has a complete and up-to-date picture of the UE's uplink data status.",
+   "quote": "The main motivation for such a design is to ensure that the scheduler always has access to a complete and up-to-date picture of the UE's uplink data status, enabling more accurate and efficient scheduling decisions."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Keeping early reporting separate from BSR/DSR preserves simplicity of BSR while allowing predictive information when beneficial.",
+   "quote": "Keeping early (BIR) reporting separate from the BSR/DSR reporting preserves the simplicity of BSR while allowing predictive information to be reported when beneficial."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Trigger events and content differ significantly between BIR and BSR/DSR, justifying a new MAC CE.",
+   "quote": "Since the trigger events for BIR and BSR/DSR reporting as well as the content of the reports are assumed to differ significantly, we think that a new MAC should be introduced which conveys the burst information."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reporting the same information in early reporting and actual BSR causes waste of radio resources without additional performance gain.",
+   "quote": "reporting the same information in early reporting and actual BSR can be redundant, causing waste of radio resources and signaling overhead, without any additional performance gain."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "One LCH or DRB could convey multiple QoS flows for multiple applications, making it difficult for UE to indicate prediction capability per LCH/DRB.",
+   "quote": "one LCH or DRB could be configured to convey multiple QoS flows corresponding to multiple applications, it's difficult for UE to indicate whether predicted traffic information can be provided for a LCH or DRB."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-QoS-flow prediction provides a practical and consistent basis since upper layers know the mapping between service flows and QoS flows.",
+   "quote": "per-QoS-flow prediction provides a practical and consistent basis for configuring and generating prediction information."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Defining prediction at traffic-type level requires standardized traffic classifications that accurately represent diverse services, which is challenging.",
+   "quote": "defining prediction at a traffic-type level may be challenging, since it would require standardized traffic classifications that accurately represent diverse services."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network benefits from refined estimates as predictions become more accurate closer to arrival time.",
+   "quote": "it is in our understanding beneficial for the network to receive the refined estimates, since scheduling decisions based on stale or inaccurate predictions may otherwise prove suboptimal."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including importance information allows the scheduler to optimize resource allocation and improve perceived QoE.",
+   "quote": "This would allow the scheduler to further optimize uplink resource allocation thereby optimizing the perceived Quality of Experience (QoE)."
+  }
+ ],
+ "reported": []
+}

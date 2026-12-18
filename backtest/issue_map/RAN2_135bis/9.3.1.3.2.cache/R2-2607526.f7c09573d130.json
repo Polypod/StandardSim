@@ -1,0 +1,51 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting grants to specific QoS flows via HARQ process ID mapping allows the network to guarantee latency and reliability that legacy LCP bit-rate enforcement cannot provide.",
+   "quote": "The LCP procedure focuses on bit rate enforcement. The latency demands and reliability requirements of the packets are neglected by LCP."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy LCP's bit-rate enforcement prevents allocating enough resources for the intended QoS flow in resource-scarce scenarios even when the grant is meant for it.",
+   "quote": "even if the aNB grant may be intended for a particular QoS flow, LCP stops the UE to allocate enough resources for the intended QoS flow because of the enforcement of bit rate requirements in LCP."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping QoS flows to HARQ process ID sets provides generic control over LCP restrictions beyond binary inclusion/exclusion decisions.",
+   "quote": "This allows for a generic solution for controlling LCP restrictions instead of a binary decision of inclusion or exclusion of data from specific Logical Channels."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ process ID set can also enable variable retransmission numbers per grant type to complement FARQ for reliability.",
+   "quote": "a variable number of HARQ retransmissions can be enabled for different UL Grants based on the associated HARQ process ID. This will complement the FARQ operations to ensure reliability requirements of the packets from a QoS flow."
+  }
+ ],
+ "reported": []
+}

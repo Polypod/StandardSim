@@ -1,0 +1,153 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer in CU-DU split requires internal functions to be divided again across CU and DU, negating any design advantage",
+   "quote": "applying a unified layer to a CU-DU split environment introduces unnecessary architectural complexity, as the internal functions of this layer would have to be divided again and implemented separately across the CU and DU"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer effectively becomes separate layers anyway across modules, removing real design advantages",
+   "quote": "this approach ends up functioning the same as having physically separate PDCP and RLC layers across different modules, which removes any real design advantages"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers inherit proven NR design with clear boundaries between CU and DU functions",
+   "quote": "This approach inherits the proven NR design, where the CU handles the PDCP functions and the DU manages the RLC functions with clear layer boundaries."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers maintain well-defined functional boundaries while ensuring stable and efficient split operations",
+   "quote": "the 6G system can maintain well-defined functional boundaries between network nodes while ensuring stable, simple, and efficient split network operations"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independent SNs lead to redundant overhead from assigning two numbers per packet",
+   "quote": "it also leads to redundant overhead because the same data packet is assigned two different numbers as it moves down the protocol stack"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN streamlines processing by reducing redundant overhead and simplifying the protocol stack",
+   "quote": "This approach aims to streamline data processing by operating a single SN across both the PDCP and RLC layers, thereby reducing redundant overhead and simplifying the protocol stack."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SN must be managed at PDCP for security and reordering, making PDCP the natural assignment point",
+   "quote": "This management at the PDCP layer is technically necessary because the SN serves as a fundamental input for several critical PDCP operations."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A single global PDCP SN on split bearers causes RLC window stalls, false ARQ retransmissions, and HOL blocking over non-ideal backhaul",
+   "quote": "these gaps cause serious RLC window stalls and trigger unnecessary, false ARQ retransmissions"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Leg-specific SN streams prevent window congestion and enable fast closed-loop local ARQ per leg",
+   "quote": "each serving node can perform fast, closed-loop local ARQ within its own independent SN space, protecting performance from backhaul delays"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Independent SN streams per leg prevent control packet delays on one leg from blocking data on the other",
+   "quote": "With independent SN streams per leg, control packet delays on one leg do not block data flow on the other leg, minimizing end-to-end latency."
+  }
+ ],
+ "reported": []
+}

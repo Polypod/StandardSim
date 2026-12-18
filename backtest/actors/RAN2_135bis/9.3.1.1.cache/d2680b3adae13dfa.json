@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues methodically by enumerating concrete technical issues and deployment experience to build a cumulative case, then pairs each objection with a clear alternative proposal; tone is measured and constructive, seeking agreement on baseline decisions rather than confrontation. Will yield on detailed parameter choices (e.g., field lengths) when the broader architectural principle is accepted by consensus."
+  },
+  {
+   "how": "Frames arguments around cost-benefit reasoning and consistency with existing specification baselines, citing implementation complexity and overhead trade-offs in concise bullet points; avoids inflammatory language and presents positions as logical consequences of engineering constraints. Open to compromise on mechanism details provided the high-level design direction aligns with the company's stated principles."
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A unified MAC CE combining burst and scheduling info forces UE to handle intricate branching logic for triggering decisions.",
+   "quote": "it forces the UE to handle various intricate branches to judge how/when to trigger/send this unified MAC CE, such as whether a UE supports early information report, whether there is a dynamic multiplexing of predicted burst information report and AS scheduling information report when they are both present, etc."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Buffer status and burst estimation differ fundamentally in urgency and reliability, making separate design natural.",
+   "quote": "Deterministic current buffer status and predictive future burst estimation differ fundamentally in urgency and reliability, which makes the decoupling design of early information and AS scheduling information natural."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer configuration granularity at QoS flow level avoids unnecessary burden on UE upper layers since burst awareness depends on application implementation.",
+   "quote": "whether a UE could perceive burst information of an application depends on the specific implementation of the application, interaction between application and operating system, etc. It implies that burst information awareness does not come for free."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "QoS flow granularity gives network more flexibility to enable burst reporting selectively based on policy.",
+   "quote": "finer configuration granularity also provides more flexibility to the network. For example, the network can enable the burst reporting feature only to partial QoS flows based on its policy or its preference."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple traffic-specific BSR tables with indicators create specification complexity and UE implementation burden.",
+   "quote": "defining multiple traffic- or condition-specific BSR tables alongside an explicit table indicator should be avoided due to the specification complexity and UE implementation burden."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A single common BSR table with low quantization error simplifies both specification and UE implementation.",
+   "quote": "one unified BSR table with a sufficiently low quantization error can be adopted for all traffics/cases to make both specification and UE implementation clean and simple."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Since RAN2 already assumes unified BSR/DSR framework for 6G, an aggregated BDSR MAC CE is a natural conclusion.",
+   "quote": "As RAN2 already reached the assumption that unified BSR and DSR framework should be considered for 6G, it can be easy to reach the conclusion that an aggregated report MAC CE of BSR and DSR (i.e., BDSR) should be supported."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate delay triggering adds overhead and latency without additional benefit compared to joint reporting upon data arrival.",
+   "quote": "there is additional overhead & latency of one more round of scheduling request transmission procedure in order for delay status reporting without no additional benefit."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting delay status jointly with buffer status upon data arrival allows the network more time to schedule before data becomes delay-critical.",
+   "quote": "UE thereafter reports the delay information of the targeting data to aNB, if any, before the data becomes delay-critical, and therefore aNB could be permitted with a longer time to perform UL scheduling."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Omitting delay status for non-delay-critical services reduces signaling overhead and UE processing complexity.",
+   "quote": "In cases where conventional BSR with buffer status alone is sufficient, omitting delay status reduces signaling overhead and UE processing complexity."
+  }
+ ],
+ "reported": []
+}

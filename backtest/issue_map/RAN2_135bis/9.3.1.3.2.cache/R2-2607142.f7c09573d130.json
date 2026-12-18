@@ -1,0 +1,147 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple configurations allow differentiated resource provisioning per traffic class, isolating delay-critical from delay-tolerant traffic.",
+   "quote": "Supporting multiple CB-PUSCH configurations would allow the network to provision separate resource pools with different periodicities, resource sizes, or other configuration parameters according to the expected load and latency requirements of the associated traffic."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A single shared configuration cannot be dimensioned efficiently for heterogeneous traffic patterns.",
+   "quote": "a single CB-PUSCH configuration shared by all logical channels may be difficult to dimension efficiently: provisioning it for delay-critical traffic could over-allocate resources for delay-tolerant traffic, whereas provisioning it for average traffic load could result in excessive collisions and latency for delay-critical traffic."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Mapping LCHs to CB-PUSCH configurations is a straightforward extension consistent with existing NR SR design.",
+   "quote": "Applying the same configuration principle to CB-PUSCH is therefore a straightforward extension to support diverse 6G services, while keeping configuration and resource allocation under network control."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff distributes re-attempts over time, reducing repeated collision probability.",
+   "quote": "By distributing re-attempts over time, backoff may reduce the probability of repeated collisions."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to SR or RA prevents repeated failed CB-PUSCH attempts from further increasing collision probability.",
+   "quote": "Fallback from CB-PUSCH to dedicated SR, if configured, or to the RA procedure may prevent repeated CB-PUSCH attempts from further increasing the collision probability."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Coverage-limited UEs require robust MCS that degrades resource efficiency for other UEs sharing the pool.",
+   "quote": "For a coverage-limited UE, the network may need to configure CB-PUSCH resources with a sufficiently robust MCS to ensure reliable BSR transmission under poor radio conditions."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Applying robust MCS for cell-edge UEs reduces resource efficiency for UEs with better conditions.",
+   "quote": "Applying such a configuration to all UEs sharing the same resource pool could, however, reduce resource efficiency, particularly for UEs with better radio conditions."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR LCP is designed around eMBB priorities and does not meet HRLLC/XR/immersive requirements.",
+   "quote": "The NR LCP-based resource allocation procedure is eMBB-centric and is not well suited to XR, HRLLC, and immersive communication."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Complexity and uncertainty of usefulness prevented commercialization of URLLC/XR LCP enhancements added post-NR release.",
+   "quote": "the complexity on UE implementation and uncertainty of the usefulness lead to lack of commercialization of these features."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptive/extensible LCP using different algorithms can optimize for delay-first ordering when stringent latency is required.",
+   "quote": "it can adaptively choose an LCP algorithm with delay as the first target, e.g., logical channels can be ordered by their shortest remaining time for resource allocation."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,163 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Independent SNs at PDCP and RLC were an intentional design choice in NR, not redundancy, because co-locating SN allocation with segmentation simplifies re-transmission and re-ordering.",
+   "quote": "SN allocation, when performed at the same entity as segmentation, implies simpler re-transmission and easier re-ordering at the receiver."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "When segmentation is at DU with single SN, separate numbering at RLC is still required for re-ordering and segment-level retransmission, negating the benefits of single SN.",
+   "quote": "Segmentation and re-transmissions at DU imply that a separate numbering (regardless of the number of bits) is required to enable re-ordering and segment-level re-transmission. Such a design does not provide the intended benefits of single SN."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing segmentation and ARQ at DU avoids additional F1 transport delay for the retransmission loop and enables tight coordination with HARQ and radio conditions.",
+   "quote": "When ARQ based re-transmissions are performed from the DU, additional HLS transport delay is avoided for the retransmission loop."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Placing segmentation and ARQ at CU introduces additional F1 delays for retransmitted PDUs.",
+   "quote": "Supporting segmentation and ARQ-based retransmission in aNB-CU incur additional F1 delays."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing ARQ at CU simplifies PDU re-ordering and ARQ-based retransmission mechanisms.",
+   "quote": "As a result of moving the ARQ-based re-transmission functionality to the CU, PDU re-ordering and ARQ based re-transmissions are extremely simplified"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Deciding the entity for segmentation and ARQ first is necessary before evaluating single SN benefits, making it a prerequisite step.",
+   "quote": "As a first step, RAN2 decides the entity that performs segmentation and ARQ-based re-transmission in 6GR user plane, considering 6G HLS."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A common SN space for control and data PDUs causes HOL blocking where loss or delay of a control PDU delays data PDUs at the receiver.",
+   "quote": "Supporting a common SN space for PDCP Control and Data PDUs may result in data PDUs experiencing increased delays due to HOL blocking at the receiver."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate SN spaces for control and data PDUs mitigate HOL blocking issues at the receiver.",
+   "quote": "By using separate SN space for PDCP control PDUs and PDCP data PDUs, the HOL blocking issues at the receiver are mitigated."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different types of PDCP control PDUs have different urgency levels requiring prioritization to avoid HOL issues.",
+   "quote": "Prioritization of different types of PDCP control PDUs is necessary to ensure HOL issues are avoided."
+  }
+ ],
+ "reported": []
+}

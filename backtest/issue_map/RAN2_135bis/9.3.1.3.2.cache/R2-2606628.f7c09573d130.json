@@ -1,0 +1,181 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both semi-static and dynamic service differentiation have valid use cases in 6G, supporting configurable approach.",
+   "quote": "There are use cases for both semi-static and dynamic service differentiation in LCP."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fair resource allocation across LCHs via Bj mechanism remains relevant and should be retained as baseline.",
+   "quote": "fair resource allocation across LCHs and support of minimum bandwidth for GBR flows in the first round are still relevant objectives and hence should be reused"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Second-round strict-priority scheduling is still useful for maximizing resource utilization.",
+   "quote": "the second round is still useful for maximizing resource utilization"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation of LCP parameters like priority and PBR/BSD needed for diverse 6G traffic.",
+   "quote": "logical channel priority or LCP parameters such as PBR and BSD (if they are adopted in 6G) need to be dynamically adjusted when attributes of a QoS flow change"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE flexibility beyond Bj requirements enables better handling of bursty traffic.",
+   "quote": "This flexibility can enable the UE to better adapt to more dynamic and bursty traffic in 6G."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Including identifier in payload creates significant overhead relative to small CB-PUSCH payload size.",
+   "quote": "Alt 2 creates a considerable overhead, as CB-PUSCH payload is expected to be small."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Payload-based identification avoids excessive blind decoding complexity at gNB compared to scrambling approach.",
+   "quote": "we therefore think Alt 2 would be a more acceptable option"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Backoff mechanism directly inflates latency, making it incompatible with low-latency CB-PUSCH objective.",
+   "quote": "backoff would directly inflate latency"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating delay-sensitive and delay-tolerant traffic onto different pools is more spectrally efficient than sharing.",
+   "quote": "it is more spectrally efficient to serve these two different types of traffic by different CB-PUSCH resource pools"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Mixing traffic types on shared pool either penalizes delay-sensitive UEs or forces over-allocation of resources.",
+   "quote": "Mixing UEs with delay-sensitive traffic together with UEs carrying delay-tolerant traffic on a shared CB-PUSCH pool either penalizes the delay-sensitive UEs — because their latency performance degrades in proportion to the aggregate load imposed by delay-tolerant traffic sharing the same resource — or forces the network to over-allocate CB-PUSCH resources based on the aggregate load of all UEs"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multi-bit SR with quantized buffer size does not necessarily outperform simpler alternatives due to limited value of coarse quantization.",
+   "quote": "multi-bit SR with quantized buffer size in its payload does not necessarily outperform 1-bit SR or CB-PUSCH in terms of latency, perhaps in limited scenarios"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multi-bit SR consumes more PUCCH resources and has poorer coverage, offsetting latency benefits.",
+   "quote": "multi-bit SR consumes more PUCCH resources than 1-bit SR"
+  }
+ ],
+ "reported": []
+}

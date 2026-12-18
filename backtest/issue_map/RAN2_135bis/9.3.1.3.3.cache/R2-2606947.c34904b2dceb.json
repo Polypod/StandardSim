@@ -1,0 +1,87 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uniform HARQ retransmission handling cannot match the actual number of retransmissions needed for current TB contents whose requirements change over time.",
+   "quote": "uniform or predetermined HARQ retransmission handling may not match the number of retransmissions actually needed for the current TB contents."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single TB can contain data with different remaining delay budgets and reliability requirements, making uniform HARQ processing suboptimal.",
+   "quote": "a PDU may contain data with different remaining delay budgets and reliability requirements"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Stopping retransmissions because some data is obsolete may reduce protection for remaining data that still needs reliable delivery.",
+   "quote": "Stopping retransmissions solely because some data has become obsolete may reduce protection for the remaining data; continuing retransmissions only for the remaining data may still consume resources on obsolete data."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Service differentiation via dynamic grants alone does not establish sufficient coverage of per-TB HARQ requirements, especially when prioritisation allows mixed-requirement multiplexing.",
+   "quote": "The RAN2#135 study on service differentiation and LCP does not, by itself, establish that the former is sufficient to represent the latter."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The base station generally lacks knowledge of current data requirements inside the UE MAC PDU, limiting its ability to control HARQ appropriately.",
+   "quote": "The base station knows the HARQ process state and reception results, but generally does not know the current requirements of the different data carried in the UE MAC PDU."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When FARQ is not enabled and no retransmission remains, last HARQ feedback cannot change transmitting-side behaviour and only adds overhead.",
+   "quote": "the last HARQ feedback may not change the behaviour of the transmitting side if the corresponding buffer handling is already determined, and may only add signalling and processing overhead."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sending unnecessary final feedback consumes downlink control resources and UE processing power without benefit.",
+   "quote": "sending feedback again only adds downlink control resource consumption and UE processing overhead."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, structured tone, building cases through incremental logical steps and drawing on NR precedent and existing specification baselines as anchors; proposes workable framing language that other parties can build on, and readily concedes secondary details (e.g., exact parameter values or stage-3 specifics) when the broader design direction is accepted by the group."
+  },
+  {
+   "how": "Supports the senior delegate's positions with references to prior release conclusions and cross-layer dependencies, using a collaborative tone that frames points as natural extensions of agreed NR behavior; yields quickly on implementation-level nuances but holds firm on structural principles already established in earlier releases."
+  }
+ ]
+}

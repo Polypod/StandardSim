@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate BSR and DSR reporting leads to redundant information being reported independently without coordination.",
+   "quote": "in many cases the buffer size reported by BSR and DSR can be redundant"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting multiple types of information independently is inefficient.",
+   "quote": "it can be quite inefficient if the UE reports multiple different types of information independently"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Always including delay information in every BSR MAC CE creates excessive signaling overhead when there is no urgency.",
+   "quote": "if the UE always includes delay information whenever a BSR MAC CE is transmitted even if there is no urgency, the incurred signaling overhead may be too heavy"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Conditionally including delay status avoids unnecessary overhead while still enabling delay-aware scheduling when needed.",
+   "quote": "the UE should only include delay information in the BSR when it is necessary (e.g. when the delay status becomes critical), while the buffer size is the baseline mandatory information that should always present"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Finer granularity than LCG adds UE implementation burden, processing latency, and radio resource usage.",
+   "quote": "This unnecessarily adds UE implementation burden, processing latency, and radio resource usage."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Finer granularity requires additional configuration for the UE to know whether to report per LCH or per LCG.",
+   "quote": "additional configuration is needed for the UE to know whether it should report per LCH or per LCG"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH reporting is already achievable by configuring one LCH as one LCG, so no enhancement is needed.",
+   "quote": "this is already achievable today as the gNB can anyway configure one LCH as one LCG, so we do not see a need for such enhancement"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation of BSR timers enables more timely feedback for urgent traffic, reducing delay.",
+   "quote": "parameters such as Periodic BSR timer or BSR Retransmit Timer may be shortened, which enables the UE to provide the feedback in a more timely fashion to reduce delay"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-controlled adaptation of DSR parameters can help alleviate congestion by reducing signaling overhead.",
+   "quote": "when congestion is present, the aNB could instruct the UE to dynamically reduce the remaining time threshold for DSR triggering, such that DSR can be triggered less often to decrease the signalling overhead"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With Fast ARQ and large TBs, the volume of retransmission data is highly variable and unknown to the network scheduler, making timely BSR after HARQ NACK essential.",
+   "quote": "the volume of data to be retransmitted by the UE based on HARQ feedback becomes highly variable from network scheduler point of view, and hence this is difficult for the network to assign an appropriate UL resource to accommodate the retransmissions that have been triggered"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Discussing burst information reporting details in 6G before the overall scheduling framework is mature is risky.",
+   "quote": "We think this is very risky to discuss the detailed procedures of burst information reporting in 6G with an immature understanding of other mandatory mechanisms that co-exist in the system"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Using available padding bits to carry delay information provides early delay awareness to the scheduler without wasting radio resources.",
+   "quote": "This provides an opportunity for the aNB scheduler to know the delay status in advance and hence allows it to plan for resource allocation early on, while not wasting the radio resource of padding bits."
+  }
+ ],
+ "reported": []
+}

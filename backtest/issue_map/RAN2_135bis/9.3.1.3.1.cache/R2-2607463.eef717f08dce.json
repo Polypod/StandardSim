@@ -1,0 +1,161 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity enables better scheduling based on urgency and priority rather than aggregate bytes",
+   "quote": "This would provide a finer scheduling and reporting granularity than LCH/LCG constructs, allowing the UE and the scheduler to prioritize uplink data in the buffer based on urgency and priority (e.g., remaining latency budget and importance) rather than only aggregate bytes, thereby reducing UL access delay and improving latency performance for traffic with different QoS characteristics."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Uniform treatment of all packets within a DRB reduces user experience for advanced services",
+   "quote": "Applying uniform treatment to all packets within a data flow can thus result in a noticeable reduction in user experience."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Scheduler benefits from knowing buffered data per QLCH to issue proper grants meeting QoS requirements",
+   "quote": "As each QLCH is tied to a different QoS treatment and QoS configuration, the scheduler can benefit from knowing how much data is buffered in each QLCH to issue a proper grant to meet the QoS requirement associated with the QLCH."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate BSR and DSR MAC CEs cause extra overhead and stale control information",
+   "quote": "Further, there is extra overhead associated with having two MAC CEs and two subheaders."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combined MAC CE provides simultaneous volume and timing info reducing overhead and avoiding staggered reports",
+   "quote": "A combined MAC CE on the other hand provides the scheduler at the network with both data volume and remaining time information for each reported packet simultaneously, thus reducing control overhead and avoiding inconsistent and staggered reports."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified report enables scheduler to make better decisions sooner with full visibility",
+   "quote": "This can help the scheduler make better scheduling decisions sooner, as the scheduler now has visibility of volume and urgency information together."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 2/3 data not in L2 requires separate signaling mechanism from BSR/DSR",
+   "quote": "For type 2 and 3, data is not in L2 and is rather estimated by the UE implementation. It should therefore be transmitted using a separate MAC CE from BSR/DSR."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "MAC CE design is common for both types 2 and 3 simplifying specification",
+   "quote": "The MAC CE should thus be designed commonly for both types 2 and 3."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Legacy BSR/DSR mechanism can be reused for Type 1 data already in AS buffer",
+   "quote": "For type-1, it is understood that this legacy mechanism of reporting BSR and DSR can be reused, as the data is already available for transmission in L2."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Triggering based on delay threshold limits EDR reporting to when truly useful",
+   "quote": "Further, to limit EDR reporting only to when truly useful to the scheduler, it is proposed to trigger reporting only when delay budget or delay tolerance associated with a packet within an anticipated burst is sensitive."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Handling of predicted vs actual data consistency is needed to avoid stale information",
+   "quote": "Once the predicted data becomes available or the report is no longer valid, appropriate handling is needed to avoid reporting unnecessary or stale information to the scheduler."
+  }
+ ],
+ "reported": []
+}

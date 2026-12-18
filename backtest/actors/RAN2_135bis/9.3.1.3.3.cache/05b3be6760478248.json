@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, authoritative tone, grounding each position in the practical constraints of existing specification design and deployment complexity; presents detailed technical reasoning with clear logical structure (e.g., tracing consequences of current designs) and repeats its evidence across multiple items when needed. Yields on minor parameter-level details when a strong counterargument is raised but holds firmly on architectural principles it considers well-justified by specification history."
+  }
+ ]
+}

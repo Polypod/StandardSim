@@ -1,0 +1,217 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR and CB-PUSCH have complementary characteristics: SR provides predictable controlled access while CB-PUSCH provides faster direct access.",
+   "quote": "the strength of SR is predictable and controlled access at the expense of additional procedural delay, whereas CB-PUSCH provides faster direct access at the expense of load-dependent reliability, resource efficiency, or scalability, depending on the CB-PUSCH configuration."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Neither shared-DMRS nor dedicated-DMRS CB-PUSCH can serve as a load-independent replacement for SR due to contention or scalability constraints.",
+   "quote": "neither option makes CB-PUSCH a load-independent replacement for SR."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Supporting both mechanisms allows the network to select the appropriate operating arrangement according to deployment and traffic conditions.",
+   "quote": "Supporting both mechanisms therefore allows the network to select the appropriate operating arrangement according to the deployment, traffic characteristics, and instantaneous conditions."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH conveys uplink demand and BSR in a single transmission opportunity, avoiding separate SR and grant steps.",
+   "quote": "CB-PUSCH allows the UE to convey its uplink demand and BSR in a single transmission opportunity, thereby avoiding the separate SR and grant steps and potentially reducing both latency and the overall resources used for BSR delivery."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG reporting with per-UE grant preserves the existing division of responsibility between gNB scheduling and UE-side LCP.",
+   "quote": "Option 1 is the most suitable approach because it preserves the existing division of responsibility: the aNB schedules the UE using LCG-level buffer information, while the UE applies LCP using its latest buffer state to select and multiplex eligible LCHs."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Per-UE grant avoids introducing finer-granularity buffer-status reporting and substantial standardisation effort.",
+   "quote": "avoids introducing finer-granularity buffer-status reporting and substantial standardisation effort, and limits the required LCP changes mainly to enhancements to the mapping restrictions associated with the dynamic grant."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LCH-specific grants reduce the scope for UE-side adaptation to the buffer state available when the grant is used.",
+   "quote": "This provides the finest network control but requires finer buffer-status reporting and reduces the scope for UE-side adaptation to the buffer state available when the grant is used."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The 5G NR LCP framework should be the baseline for 6G LCP as agreed by RAN2.",
+   "quote": "As agreed by RAN2, the 5G NR LCP framework should be the baseline for 6G LCP."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Grant-associated information may prioritise selected data or impose mapping restrictions without assigning the grant to a specific LCH, preserving UE flexibility.",
+   "quote": "Grant-associated information may prioritise selected data or impose mapping restrictions without assigning the grant to a specific LCH."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The gNB should retain control over dynamic adaptation of mapping restrictions, LCH priorities, and Bj flexibility, with explicit methods explored at Stage 3.",
+   "quote": "the aNB should retain some control over the dynamic adaptation of grant-associated mapping restrictions and LCH priorities, as well as over flexibility in the application of Bj."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unrestricted UE-side LCP could compromise scheduling fairness across UEs and services.",
+   "quote": "preserving UE-side LCP flexibility should not imply that the UE has unrestricted freedom to consume the granted resources."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-UE grant retains greater UE flexibility and efficient multiplexing of eligible LCHs based on latest buffer state.",
+   "quote": "Within the resulting constraints, the UE can apply LCP using its latest buffer state and efficiently multiplex the eligible LCHs."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,171 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate BSR/DSR procedures cause redundant signaling for the same LCG",
+   "quote": "a DSR MAC CE carries the buffer size of the delay-critical data, which is also part of the buffer size reported by the BSR MAC CE, and a delay-related event often triggers both a DSR and a BSR for the same LCG."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Independent cancellation leads to unnecessary retransmissions",
+   "quote": "a report that carries both the buffer size and the remaining time of an LCG can leave the other report pending, which results in an unnecessary transmission afterwards."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate procedures restrict what each report can carry",
+   "quote": "a BSR cannot carry the remaining time of an LCG with delay-critical data, and a DSR cannot carry the buffer size of an LCG without delay-critical data, even if both would be useful for the aNB at the time of reporting."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified procedure avoids overhead increase when no delay-critical data",
+   "quote": "A single buffer and delay status reporting procedure with common triggering and cancellation avoids the redundant reports and the inconsistent pending states of 5G without increasing the report size in the cases where no delay-critical data is pending."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LCG-level granularity prevents distinguishing delay-critical from other data",
+   "quote": "With the LCG-level granularity, the aNB cannot distinguish the volume of the delay-critical data from the other data within the same LCG, and the granularity decided for the buffer and delay status reporting applies to the burst information reporting as well."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity enables efficient UL resource allocation for XR and mobile AI",
+   "quote": "for 6G services such as XR and mobile AI where multiple flows with different delay budgets are carried by the same UE, the accurate knowledge of the urgent data volume is what allows the aNB to allocate the UL resources efficiently, which compensates the additional bytes of the report."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 2/3 burst info has fundamentally different nature from buffer/delay status",
+   "quote": "Burst information of Type 2 and Type 3 is an estimate of data not yet available for transmission, is triggered by different events, and is enabled by the network only for some traffic, while the buffer and delay status is exact and always needed."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging would make basic BSR depend on prediction support",
+   "quote": "Merging the burst information into the buffer and delay status reporting procedure would therefore make the triggering and the cancellation of the buffer status depend on the prediction, and it would require every UE to support the burst information reporting as part of the basic BSR functionality."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 1 duplicates buffer status and creates inconsistency",
+   "quote": "Reporting the Type 1 data again in a burst information report duplicates the buffer status and creates the same inconsistency issue as the BSR/DSR separation in 5G."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delay status does not capture importance needed for inter-UE prioritization",
+   "quote": "The delay status captures the urgency of the buffered data but not its importance, which the aNB needs to prioritize the UL resources among UEs for mobile AI and XR services."
+  }
+ ],
+ "reported": []
+}

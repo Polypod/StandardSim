@@ -1,0 +1,274 @@
+[
+ {
+  "id": "I1",
+  "title": "Unified BSR/DSR procedure for 6G",
+  "question": "Should 6G adopt a single unified buffer and delay status reporting (BDSR) procedure with a common MAC CE, replacing the separate BSR and DSR procedures?",
+  "options": [
+   {
+    "id": "I1.a",
+    "label": "Single unified BDSR MAC CE and procedure combining buffer status and delay status"
+   },
+   {
+    "id": "I1.b",
+    "label": "Keep separate BSR and DSR procedures as in NR"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I2",
+  "title": "BDSR report content and conditional inclusion of delay status",
+  "question": "When a unified BDSR MAC CE is used, should delay status be always included or only conditionally for specific LCGs?",
+  "options": [
+   {
+    "id": "I2.a",
+    "label": "Delay status included conditionally only for configured delay-critical LCGs when triggered by delay event"
+   },
+   {
+    "id": "I2.b",
+    "label": "Both buffer status and delay status always present for all LCGs regardless of trigger event"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I3",
+  "title": "Reporting granularity for scheduling information",
+  "question": "What reporting granularity should 6G use for buffer/delay status and burst information reporting?",
+  "options": [
+   {
+    "id": "I3.a",
+    "label": "Per-LCG as in legacy NR"
+   },
+   {
+    "id": "I3.b",
+    "label": "Finer granularity such as per-LCH or per-QoS flow"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I4",
+  "title": "Buffer size quantization approach",
+  "question": "How should 6G improve buffer size reporting accuracy compared to the legacy exponential-quantized table?",
+  "options": [
+   {
+    "id": "I4.a",
+    "label": "Report actual buffer size value eliminating quantization tables"
+   },
+   {
+    "id": "I4.b",
+    "label": "Flexible/configurable buffer size table(s) designed for forward compatibility"
+   },
+   {
+    "id": "I4.c",
+    "label": "Single base table with a size-multiplier to extend range"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I5",
+  "title": "Separation of early/burst reporting from BSR/DSR",
+  "question": "Should burst information reporting (Type 2 and Type 3 data) be defined as a separate procedure from the unified BSR/DSR?",
+  "options": [
+   {
+    "id": "I5.a",
+    "label": "Separate dedicated BIR MAC CE and procedure for Type 2/3 data"
+   },
+   {
+    "id": "I5.b",
+    "label": "Integrated into the unified BDSR framework"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I6",
+  "title": "Type 1 burst reporting mechanism",
+  "question": "How should Type 1 burst information (data already in AS buffer) be reported?",
+  "options": [
+   {
+    "id": "I6.a",
+    "label": "Via existing BSR/DSR procedure without additional BIR"
+   },
+   {
+    "id": "I6.b",
+    "label": "Via enhanced BSR/DSR with additional burst-specific fields"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I7",
+  "title": "Triggering conditions for burst information reporting",
+  "question": "What triggering conditions should apply for Type 2 and Type 3 burst information reporting?",
+  "options": [
+   {
+    "id": "I7.a",
+    "label": "Data volume threshold and/or arrival time threshold as configurable conditions"
+   },
+   {
+    "id": "I7.b",
+    "label": "Periodic triggering only"
+   },
+   {
+    "id": "I7.c",
+    "label": "No standardized triggering conditions; left to UE implementation"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I8",
+  "title": "Network-configured prediction window for early reporting",
+  "question": "Should the network configure a prediction time window limiting which bursts the UE may report?",
+  "options": [
+   {
+    "id": "I8.a",
+    "label": "Yes, network configures a prediction window; UE reports only bursts within it"
+   },
+   {
+    "id": "I8.b",
+    "label": "No prediction window; UE freely reports any predicted burst"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I9",
+  "title": "Configuration granularity for early/burst reporting",
+  "question": "At what granularity should early/burst information reporting be configured by the network?",
+  "options": [
+   {
+    "id": "I9.a",
+    "label": "Per logical channel (LCH)"
+   },
+   {
+    "id": "I9.b",
+    "label": "Per QoS flow"
+   },
+   {
+    "id": "I9.c",
+    "label": "FFS / not decided now"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I10",
+  "title": "Update and cancellation of previously reported burst information",
+  "question": "Should mechanisms for updating or cancelling previously reported burst information be supported?",
+  "options": [
+   {
+    "id": "I10.a",
+    "label": "Yes, support update/cancellation of previously reported bursts"
+   },
+   {
+    "id": "I10.b",
+    "label": "No, not needed now"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I11",
+  "title": "Timing information format for burst reporting",
+  "question": "What timing information should be included in burst information reports?",
+  "options": [
+   {
+    "id": "I11.a",
+    "label": "Expected arrival time of first PDU only"
+   },
+   {
+    "id": "I11.b",
+    "label": "First PDU arrival time plus last PDU arrival time (or duration)"
+   },
+   {
+    "id": "I11.c",
+    "label": "Time interval relative to the transmission time of the report"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I12",
+  "title": "Additional scheduling information beyond buffer size and remaining time",
+  "question": "Should 6G include additional information types (e.g., data importance/priority, expected pending MAC CE size, DL-to-UL ratio) in scheduling information reports?",
+  "options": [
+   {
+    "id": "I12.a",
+    "label": "Yes, study and include additional information such as importance, pending MAC CE size, or DL/UL ratio"
+   },
+   {
+    "id": "I12.b",
+    "label": "No, limit to buffer size and remaining time as baseline"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I13",
+  "title": "BSR trigger enhancement for newly available data regardless of priority",
+  "question": "Should an additional BSR trigger be introduced for newly available data regardless of its logical channel priority relative to already-reported data?",
+  "options": [
+   {
+    "id": "I13.a",
+    "label": "Yes, introduce a new trigger for newly available data independent of priority"
+   },
+   {
+    "id": "I13.b",
+    "label": "No, keep existing priority-based triggers"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I14",
+  "title": "Adaptation of BSR/DSR parameters based on traffic characteristics",
+  "question": "Should BSR/DSR parameters (e.g., periodic timer, remaining time threshold) be dynamically adaptable based on traffic characteristics?",
+  "options": [
+   {
+    "id": "I14.a",
+    "label": "Yes, via NW-configured candidate sets with MAC CE activation and/or UE-side adaptation"
+   },
+   {
+    "id": "I14.b",
+    "label": "No, keep semi-static RRC configuration only"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I15",
+  "title": "UE capability signalling for early reporting support",
+  "question": "Should the UE indicate its early reporting capabilities (supported traffic types, achievable accuracy) to the network via RRC signalling?",
+  "options": [
+   {
+    "id": "I15.a",
+    "label": "Yes, UE indicates supported traffic/QoS flows and accuracy level"
+   },
+   {
+    "id": "I15.b",
+    "label": "No, not needed now"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I16",
+  "title": "Protocol-layer identification in burst information reports",
+  "question": "Should early burst information reports explicitly identify which protocol layer(s) the reported data is associated with?",
+  "options": [
+   {
+    "id": "I16.a",
+    "label": "Yes, each report indicates the associated protocol layer(s)"
+   },
+   {
+    "id": "I16.b",
+    "label": "No, layer identity is implicit from the report type"
+   }
+  ],
+  "exclusive": true
+ }
+]

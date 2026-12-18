@@ -1,0 +1,139 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.d",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL skipping reduces interference and power consumption by avoiding unnecessary transmissions when buffer is empty.",
+   "quote": "NR uplink CG skipping mechanism has proven its effectiveness in reducing power consumption and interference."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Minimizes both inter-cell and intra-cell interference when no data is available for UL transmission.",
+   "quote": "UL skipping minimizes both inter-cell and intra-cell interference when there is no available data for uplink transmission."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Ensures periodic resources are utilized only when actual payload is present, avoiding wasted padding BSRs or empty PDUs.",
+   "quote": "it is essential to avoid sending unnecessary padding BSRs or empty PDU when a CG resource occurs but the buffer is empty."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Lower-layer signaling override enables effective adaptation to fast link and traffic variations that RRC cannot handle due to latency.",
+   "quote": "To achieve adaptation to fast link and traffic variations, dynamic parameter updates signaled by lower layers need to take precedence over the semi-static RRC configuration."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Override can be easily realized without disrupting the fundamental RRC configuration framework.",
+   "quote": "It can be easily realized without disrupting the fundamental RRC configuration framework."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Interleaved subheader-data format supports on-the-fly MAC PDU assembly, avoiding pre-calculation or buffering of entire TB before transmission.",
+   "quote": "Including separate metadata at the start of a TB prevents on-the-fly MAC PDU generation and imposes a real-time processing burden on the transmitter."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Legacy interleaved format is hardware-friendly and should be kept as a processing friendly principle in 6G.",
+   "quote": "This processing friendly principle should be kept in 6G."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's static LCID allocation with shared space between data logical channels and MAC CEs led to early exhaustion despite expanding to 6 bits.",
+   "quote": "the ID space became fully exhausted at an early stage due to the static LCID allocation and sharing the space with data logical channels, necessitating complex eLCID extensions."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "eLCID mechanisms introduced complicated MAC parsing and increased signaling overhead as a pain point of NR.",
+   "quote": "This forced 3GPP to introduce extended LCID (eLCID) mechanisms, which introduced complicated MAC parsing and increased signaling overhead."
+  }
+ ],
+ "reported": []
+}

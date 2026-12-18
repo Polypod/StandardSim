@@ -1,0 +1,153 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selection between SR and CB-PUSCH based on conditions allows an appropriate mechanism for different traffic and operating conditions.",
+   "quote": "when both mechanisms are configured, the selection can allow an appropriate UL resource request mechanism to be used for different traffic and operating conditions."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Detailed selection criteria need not be specified at this stage; only whether selection is needed should be considered first.",
+   "quote": "It is also not necessary to specify detailed selection criteria."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptable CB-PUSCH resources allow balancing collision probability against UL resources reserved for contention-based use.",
+   "quote": "This allows the network to balance the collision probability of CB-PUSCH against the UL resources reserved for contention-based transmission."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A fixed CB-PUSCH resource configuration may not be efficient under varying contention conditions.",
+   "quote": "a fixed CB-PUSCH resource configuration may not be efficient under different contention conditions."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining excessive CB resources when contention is low unnecessarily consumes UL resources that could serve scheduled transmissions.",
+   "quote": "maintaining excessive CB resources may unnecessarily consume UL resources that could otherwise be used for scheduled UL transmission."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Excessive granularity increases signaling and UE processing complexity, especially with multiple active services or LCHs.",
+   "quote": "It may also increase signaling and UE processing complexity, especially when multiple services or logical channels are simultaneously active."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Finest granularity reduces UE flexibility in performing LCP.",
+   "quote": "If the network specifies exactly which logical channel should use each UL grant, UE flexibility in performing LCP may be reduced."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization provides service differentiation while preserving UE flexibility and UL resource utilization.",
+   "quote": "This approach can provide service differentiation while preserving UE flexibility and UL resource utilization."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Strict restriction leads to inefficient resource utilization when indicated traffic cannot fully use the grant.",
+   "quote": "Strict grant-specific restriction may result in inefficient UL resource utilization when the indicated traffic cannot fully utilize the allocated grant."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment requires a clear applicability framework (value + where/when applicable) to avoid ambiguity.",
+   "quote": "Without defining its applicability, a dynamically adjusted value may create ambiguity as to whether the UE should continue using the adjusted value or return to the RRC-configured value."
+  }
+ ],
+ "reported": []
+}

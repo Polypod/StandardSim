@@ -1,0 +1,55 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prototype and field trials show 2-10x uplink rate improvement plus enhanced latency and reliability through UE aggregation.",
+   "quote": "aggregating radio resources from multiple UEs via data split and data duplication can bring significant performance gains, including 2‑10‑fold uplink rate improvement and enhancement in latency and reliability."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Multiple emerging service scenarios (UAV platooning, live broadcasting, maritime coverage) require cooperative relay capabilities that a single UE cannot provide alone.",
+   "quote": "the capability of a single UE alone cannot fully meet the service requirements. Capabilities for cooperative relay forwarding among UEs are needed, together with higher uplink throughput and transmission reliability."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing the proven NR UE aggregation architecture reduces specification effort since it is already defined in R18.",
+   "quote": "Such UE aggregation architecture defined for NR can be reused for 6G"
+  }
+ ],
+ "reported": []
+}

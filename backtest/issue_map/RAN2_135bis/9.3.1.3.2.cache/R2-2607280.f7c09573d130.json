@@ -1,0 +1,51 @@
+{
+ "links": [
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed PBR/BSD cannot accommodate highly dynamic bursty traffic whose data volume and remaining time change significantly over time.",
+   "quote": "When a large amount of data needs to be transmitted within a short time, the configured PBR/BSD may no longer be suitable for the current traffic demand, which may result in increased UL scheduling latency."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configuring large static PBR/BSD values for peak demand leads to inefficient resource utilization and negatively affects other LCHs.",
+   "quote": "configuring large PBR/BSD values to accommodate peak traffic demand may lead to inefficient resource utilization and affect other LCHs"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Adaptive PBR/BSD changes create inconsistency with previously accumulated Bj values, requiring additional rules for Bj maintenance.",
+   "quote": "If PBR or BSD is adaptively changed, the Bj accumulated based on the previous parameter values may no longer be consistent with the updated LCP configuration."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy NR LCP parameters are entirely semi-static and remain unchanged until RRC reconfiguration, which is insufficient for 6G traffic diversity.",
+   "quote": "A fundamental characteristic of this procedure is that all LCP parameters are semi-statically configured by RRC and remain unchanged until the next RRC reconfiguration."
+  }
+ ],
+ "reported": []
+}

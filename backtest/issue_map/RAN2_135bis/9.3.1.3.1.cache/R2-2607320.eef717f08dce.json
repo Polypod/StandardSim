@@ -1,0 +1,77 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH or per-QoS flow granularity provides the scheduler with more accurate information for traffic-aware and predictive scheduling compared to legacy LCG granularity.",
+   "quote": "reporting on a per-LCH or per-QoS flow basis can provide the scheduler with more accurate information for traffic-aware and predictive scheduling"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reusing the legacy LCG granularity is not optimal because burst reporting aims at traffic awareness and prediction, not merely buffer status.",
+   "quote": "reusing the legacy LCG granularity may not be optimal"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A unified MAC CE avoids maintaining separate reporting mechanisms since 6G has no backward compatibility constraints with existing BSR.",
+   "quote": "there is no strong motivation to maintain separate reporting mechanisms for different types of burst size information"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified MAC CE allows the scheduler to jointly process multiple types of burst information for more efficient resource allocation.",
+   "quote": "A unified MAC CE format allows the scheduler to jointly process one, two or three types of burst information and make more efficient resource allocation decisions."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Referencing burst arrival time to the transmission time of the report accounts for uplink transmission delay from generation to delivery.",
+   "quote": "Since there is uplink transmission delay from the burst information generation to the transmission of the burst information report to the network, the burst timing information should be associated with a reference time."
+  }
+ ],
+ "reported": []
+}

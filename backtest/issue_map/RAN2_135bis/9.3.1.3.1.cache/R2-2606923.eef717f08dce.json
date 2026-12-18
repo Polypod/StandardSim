@@ -1,0 +1,165 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting real buffer size eliminates quantization inaccuracy that causes resource waste and scheduling latency.",
+   "quote": "It results in inefficient scheduling and waste of radio resource due to inaccurate reported buffer size"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Eliminating BSR tables removes UE complexity from supporting multiple tables and formats.",
+   "quote": "It introduces additional UE complexity, as UE may need to support multiple BSR tables and BSR formats, to look up the BSR table to determine the reported buffer size level."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Simulation shows ~18% reduction in signalling, wasted resources, and data latency with real buffer size reporting.",
+   "quote": "by reporting the real buffer size, the overall buffer report signalling and wasted radio resource can be reduced around 18%, and the data latency can also be reduced around 18%"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Introducing more BSR tables is not extensible and increases UE complexity.",
+   "quote": "Introducing more BSR tables is not an extensible way. It also has the issue of increased complexity: UE needs to support more BSR format, and has to support multiple BSR tables and look up the BSR table to determine the reported buffer size level."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "BSR/DSR and Early Reporting have fundamentally different grant handling that cannot be merged into one procedure.",
+   "quote": "Early Reporting requests future resources for anticipated data, while BSR/DSR requests immediate resources for existing AS data. Their core procedures, particularly grant handling, cannot be merged."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Forcing Early Reporting into unified framework brings no benefit and complicates MAC state machine.",
+   "quote": "forcing them into a single architecture brings no practical benefit and would unnecessarily complicate the MAC state machine"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-configured prediction window prevents unnecessary signalling for far-future bursts the network cannot use.",
+   "quote": "Burst information predicted too far in the future may not be used by the network, resulting in unnecessary signalling. A network-configured prediction window limits reporting to useful bursts."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH configuration is natural since gNB controls QoS flow to LCH mapping and can manage behavior via RRC.",
+   "quote": "Since the gNB strictly controls the mapping from QoS flows to logical channels (LCHs), it can easily manage this behavior by enabling Early Reporting for specific LCHs via RRC configuration."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without update/cancellation mechanism, network wastes reserved resources on non-existent bursts.",
+   "quote": "Without an update/cancellation mechanism, the network may keep reserving resources for bursts that no longer exist."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst duration helps network dimension radio resource density appropriately.",
+   "quote": "Providing burst duration information in addition to burst start time is helpful for the network to prepare for the dimensioning of radio resource."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,81 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "UM and AM share many functions (sequence numbering, segmentation, reassembly, SDU discard), so a unified entity avoids redundant design.",
+   "quote": "Based on the highlighted function analysis, we observed that UM and AM has the similarity, such as sequence numbering, segmentation, reassembly and RLC SDU discard."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Treating UM and AM as independent modes with static per-DRB configuration is inefficient because they share parameters and functions.",
+   "quote": "Each transfer mode is operating independently while the data transfer mode is configured per DRB statically. However, there are many functions are shared between AM and UM."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Within the same traffic flow some packets need retransmission and others do not, requiring per-PDU reliability adaptation.",
+   "quote": "Within the same traffic flow, some packets need retransmission while others may not need."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A single fixed transfer mode for the entire DRB lifetime cannot meet evolving QoS requirements.",
+   "quote": "Only one data transfer mode throughout the DRB lifetime can not meet the QoS requirement."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In 5G the only way to change transmission mode is to release and re-add the DRB, which is inefficient; a unified entity allows flexible function switching instead.",
+   "quote": "In 5G RLC structure, the only way to change transmission mode for the traffic flow is to release the DRB and add a new one."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC ARQ handles errors MAC cannot correct while PDCP retransmits during handover resetting HARQ/ARQ; they serve complementary roles.",
+   "quote": "RLC layer utilizes ARQ mechanism to retransmit the error data which could not be corrected by MAC. Additionally, PDCP layer retransmits data during handover which will reset HARQ and ARQ procedures."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Combining retransmissions into a single layer makes it more complicated to handle all scenarios and burdens one layer.",
+   "quote": "If we combine them into a single layer, it will be more complicated to consider all scenarios which is a burden for one layer."
+  }
+ ],
+ "reported": []
+}

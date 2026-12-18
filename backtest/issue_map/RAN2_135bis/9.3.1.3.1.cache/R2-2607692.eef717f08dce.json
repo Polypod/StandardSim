@@ -1,0 +1,73 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-LCG reporting breaks down under dynamic L2 adaptation because a single LCH may carry PDUs with different L2 treatments, making the aggregated volume insufficient for suitable grant allocation.",
+   "quote": "a single logical channel may carry PDUs to which different L2 treatments (i.e. different sets of applied L2 parameters) are applied."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The network cannot allocate a suitable grant when it does not know which portion of the reported data is subject to which L2 treatment.",
+   "quote": "The allocated grant may therefore not be suitable for the portion of data that actually needs to be transmitted first."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer reporting granularity gives the network sufficient buffer status information to allocate suitable grants under dynamic adaptation.",
+   "quote": "one way is to study a finer reporting granularity so that the network has sufficient information on the UE's buffer status and can allocate suitable grants."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without adapting the remaining time threshold, DSR may be triggered too late or too early under dynamic QoS adaptation.",
+   "quote": "without remaining time threshold adaptation, a DSR may be triggered too late to meet the adapted QoS requirement, or too early and cause additional UL overhead."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When delay QoS becomes more stringent, a static threshold causes DSR to trigger too late for the network to schedule delay-critical data in time.",
+   "quote": "when the delay related QoS characteristic becomes more stringent, a static remaining time threshold may trigger a DSR too late."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When delay QoS becomes less stringent, a static threshold causes unnecessary uplink overhead from over-reporting.",
+   "quote": "When the delay related QoS characteristic becomes less stringent, a static remaining time threshold may trigger a DSR too early."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,375 @@
+{
+ "meeting": "RAN2#135bis",
+ "agenda_item": "9.3.1.3.3",
+ "method": "engine2.no_compromise",
+ "predictions": [
+  {
+   "id": "e-I1.a",
+   "text": "CG framework: unified vs. separate types: Single unified CG type supporting immediate activation and dynamic (de-)activation/adjustment (e.g. For CG in 6G, a unified CG should be studied in 6G to meet the service latency and changes in service packet attributes. That is, the type 1 like CG can be revised via DCI in the same way as type 2 CG)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "e-I1.b",
+   "text": "CG framework: unified vs. separate types: Retain Type 1 and Type 2 as distinct baseline CG types (e.g. CG type 1 is supported as a baseline for fulfilling the agreed requirement of immediate activation.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "e-I1.c",
+   "text": "CG framework: unified vs. separate types: Wait for RAN1 progress before deciding on unification (e.g. RAN2 should wait for the progress of the DCI design and other RAN1 related design aspects for CG type 1 and type 2 before further discussing the details of CG framework and unification)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.c"
+  },
+  {
+   "id": "e-I2.a",
+   "text": "CG parameter adaptation scope: Limit dynamic adjustment to NR Type 2 modifiable parameters (MCS, TBS, start time); additional parameters require strong justification (e.g. CG type 2 and SPS are supported as a baseline for fulfilling the agreed requirements of (de-)activation and parameter adaptation. Leave further enhancements of CG and SPS parameter adaptation to RAN1.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "e-I2.b",
+   "text": "CG parameter adaptation scope: Allow broader adaptation including scheduling-related parameters (periodicity, number of occasions) via L2 signalling (e.g. RAN2 agrees CG can be used to configure CB-PUSCH resources, so that the network can control the collision probability by adjusting CG resource using DCI or UE configured with CB-CG.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "e-I2.c",
+   "text": "CG parameter adaptation scope: Use DCI for DCI-compatible parameters and small RRC messages for other parameters (e.g., periodicity) (e.g. RAN2 to study UE-triggered and gNB-controlled adaptation of CG transmission parameters among RRC-configured CG transmission parameter sets, including the signaling mechanism for indicating the UE-sele)",
+   "p": 0.2,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.c"
+  },
+  {
+   "id": "e-I2.d",
+   "text": "CG parameter adaptation scope: Postpone parameter classification to WI phase / wait for RAN1 progress (e.g. For dynamic adaptation of CG RRC configuration parameters, RAN2 waits for further progress in RAN1 first.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.d"
+  },
+  {
+   "id": "e-I3.a",
+   "text": "CG adaptation: override RRC configuration: DCI/MAC CE shall not override RRC-activated CG; adaptation only applies to DCI-activated CGs (e.g. Consider a unified CG framework in which DCI/MAC CE-based commands, such as adaptation, do not override an RRC configuration.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "e-I3.b",
+   "text": "CG adaptation: override RRC configuration: Lower-layer signalling may override RRC-configured values regardless of initial activation state (e.g. If applicable CG transmission parameters are updated by lower-layer signaling, the updated values override the RRC-configured values.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "e-I4.a",
+   "text": "HARQ handling during CG adaptation: Always stop all running configuredGrantTimers and reset HARQ upon CG activation/adaptation (NR baseline)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "e-I4.b",
+   "text": "HARQ handling during CG adaptation: Maintain HARQ state when the adaptation does not invalidate ongoing HARQ processes (e.g. RAN2 to discuss whether the UE should always stop all running configuredGrantTimers associated with the relevant CG HARQ processes upon reception of a CG activation command, considering pending CG HAR)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "e-I5.a",
+   "text": "UE-initiated CG assistance: Support UE-assisted/requested CG adaptation, (de-)activation, and/or resource release (e.g. Support adaptation of both L1 and L3 CG parameters based on UE request. FFS which parameters and signaling mechanism.)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "e-I5.b",
+   "text": "UE-initiated CG assistance: Network-only initiated CG control; no UE-initiated mechanism needed (e.g. The following two UL CG activation/deactivation mechanisms should be supported: - Indicating the activation/deactivation state of the UL CG resource in the RRC signaling implicitly or explicitly; - Ac)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "e-I6.a",
+   "text": "UL skipping support in 6G: Yes, support UL skipping with Rel-16 design as baseline (e.g. Support UL skipping for DG and CG in 6G, with the Rel-16 design as the baseline. In addition, UL skipping does not change the UE’s DRX operation.)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "e-I6.b",
+   "text": "UL skipping support in 6G: Do not include UL skipping; address via other mechanisms",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "e-I7.a",
+   "text": "MAC subheader size: fixed vs. variable: Fixed-size MAC subheaders for uniform parsing (e.g. RAN2 should study a MAC PDU design based on a fixed-size MAC subheader, so that the UE can parse the MAC PDU with a uniform, non-branching step, pre-process MAC CEs and MAC SDUs in an order suited to )",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "e-I7.b",
+   "text": "MAC subheader size: fixed vs. variable: Retain variable-size subheaders as in NR (e.g. Considering following requirements for 6G MAC CE/MAC SDU design and identification - Strive not to extend LCID at later release, by assuming more MAC CE types and RBs than 5G NR will be supported. - V)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "e-I8.a",
+   "text": "L field in MAC subheader for fixed-size MAC CEs: Yes, include mandatory L field for all MAC CEs (e.g. Study designs that can enable more efficient processing of MAC CEs, e.g. - Use a hierarchical structure for LCID assignment; - The length field is mandatory for all DL MAC CEs.)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "e-I8.b",
+   "text": "L field in MAC subheader for fixed-size MAC CEs: No, omit L field for fixed-size MAC CEs to save overhead",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "e-I9.a",
+   "text": "LCID space extensibility design: Two-tier approach: dedicated LCIDs for essential MAC CEs + variable-length container with command IDs for others (e.g. RAN2 should study an easily extensible MAC CE format design, in order to avoid LCID exhaustion, enhance forward compatibility and reduce UE processing complexity.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "e-I9.b",
+   "text": "LCID space extensibility design: Hierarchical/two-level identification: LCID for MAC CE group + MAC CE ID within group (e.g. Study designs that can enable more efficient processing of MAC CEs, e.g. - Use a hierarchical structure for LCID assignment; - The length field is mandatory for all DL MAC CEs.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "e-I9.c",
+   "text": "LCID space extensibility design: Configurable LCID mapping for optional MAC CEs (e.g. RAN2 study MAC CE/MAC SDU identification, considering following pain points we had in 5G NR: - Underestimation on the amount of MAC CEs introduced in later releases, which in turn caused the LCID exte)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.c"
+  },
+  {
+   "id": "e-I9.d",
+   "text": "LCID space extensibility design: Simply enlarge the LCID space without structural change",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.d"
+  },
+  {
+   "id": "e-I10.a",
+   "text": "Transparent container in MAC CE payload: Yes, support transparent container with known encoding formats (e.g. For MAC CEs without critical timelines, support the use of transparent container in their payload to carry messages encoded in various known formats (e.g. ASN.1).)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "e-I10.b",
+   "text": "Transparent container in MAC CE payload: No, define all MAC CE formats natively in MAC specification",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "e-I11.a",
+   "text": "Separate MAC subheader formats for MAC CEs and MAC SDUs: Yes, define separate formats allowing independent optimization of each LCID space and subheader fields (e.g. Define separate MAC subheader formats for MAC CEs and MAC SDUs, allowing the respective LCID spaces and subheader fields to be optimized independently.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "e-I11.b",
+   "text": "Separate MAC subheader formats for MAC CEs and MAC SDUs: No, maintain a single shared subheader format as in NR (e.g. As in NR, the MAC PDU is designed with MAC subheaders that are of a fixed format and fixed size.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "e-I12.a",
+   "text": "MAC CE security support: Yes, support MAC CE security with grouped/secured MAC CEs identifiable at RX (e.g. RAN2 to study how to improve the reliability of MAC CEs.)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "e-I12.b",
+   "text": "MAC CE security support: No MAC CE security needed",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "e-I13.a",
+   "text": "DL MAC PDU structure: parallel processing vs. sequential: Design to enable parallel processing of MAC CEs and MAC SDUs (e.g., separate grouping or metadata) (e.g. RAN2 should study a MAC PDU design based on a fixed-size MAC subheader, so that the UE can parse the MAC PDU with a uniform, non-branching step, pre-process MAC CEs and MAC SDUs in an order suited to )",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "e-I13.b",
+   "text": "DL MAC PDU structure: parallel processing vs. sequential: Keep interleaved subheader-data format as in NR for hardware simplicity (e.g. For hardware-friendly design, no separate metadata in a MAC PDU is introduced, and the interleaved subheader-data (i.e., subheader-data-subheader-data) format is kept as in NR.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "e-I14.a",
+   "text": "CBG alternative for large TBs: Yes, study two-stage selective HARQ with L1 ACK/NACK and L2 CB-level report (e.g. Study alternatives to the CBG mechanism.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "e-I14.b",
+   "text": "CBG alternative for large TBs: No, retain CBG or do not study alternatives now",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.b"
+  },
+  {
+   "id": "e-I15.a",
+   "text": "Differentiated HARQ processing based on QoS: Yes, support differentiated HARQ processing per QoS/data characteristics (e.g. 6GR supports differentiated UL HARQ processing based on the QoS requirements or characteristics of the transmitted data.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.a"
+  },
+  {
+   "id": "e-I15.b",
+   "text": "Differentiated HARQ processing based on QoS: No, retain uniform HARQ processing as in NR",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.b"
+  },
+  {
+   "id": "e-I16.a",
+   "text": "Last HARQ feedback omission: Study conditions under which last HARQ feedback can be omitted (e.g. RAN2 should study the conditions at the end of transmission under which the last HARQ feedback still serves a useful purpose, and whether this feedback can be omitted without affecting HARQ buffer man)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.a"
+  },
+  {
+   "id": "e-I16.b",
+   "text": "Last HARQ feedback omission: Always send HARQ feedback; do not study omission",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.b"
+  },
+  {
+   "id": "e-I17.a",
+   "text": "Multi-PUSCH occasion CG and dynamic adaptation: Support multi-PUSCH CG with dynamic adaptation of periodicity and number of occasions (e.g. For the UL traffic with high and variable data rate (e.g., XR), RAN2 discusses whether to reuse the legacy NR mechanisms to 1) configure multiple CG PUSCH transmission occasions in a CG period, and 2))",
+   "p": 0.8,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.a"
+  },
+  {
+   "id": "e-I17.b",
+   "text": "Multi-PUSCH occasion CG and dynamic adaptation: Handle multi-occasion needs via dynamic grant enhancements rather than CG adaptation (e.g. Dynamic resource allocation of multiple PUSCH occasions is better supported by dynamic grant enhancement rather than CG adaptation.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.b"
+  },
+  {
+   "id": "e-I17.c",
+   "text": "Multi-PUSCH occasion CG and dynamic adaptation: Defer to RAN1 progress on this topic",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.c"
+  },
+  {
+   "id": "e-I18.a",
+   "text": "CG suspension mechanism: Yes, support CG suspension with indicated duration and automatic resumption (e.g. RAN2 to study mechanism to pause/suspend activated SPS/CG transmissions. During the suspension time the network can efficiently assign the resources by dynamic signalling, and the UE can save processi)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.a"
+  },
+  {
+   "id": "e-I18.b",
+   "text": "CG suspension mechanism: No, rely on existing deactivation/reactivation mechanism",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.b"
+  },
+  {
+   "id": "e-I19.a",
+   "text": "Cross-carrier HARQ entity modelling: Yes, study cross-carrier HARQ and HARQ entity modelling (e.g. Cross carrier HARQ should be studied for 6G and the modelling of the HARQ entity (per cell vs per group of cells vs per MAC etc) and how HARQ process IDs are determined shall be studied further in RAN)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I19",
+   "option": "I19.a"
+  },
+  {
+   "id": "e-I19.b",
+   "text": "Cross-carrier HARQ entity modelling: No, retain NR HARQ entity model",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I19",
+   "option": "I19.b"
+  },
+  {
+   "id": "e-I20.a",
+   "text": "Robust DCI-based switching procedures: Yes, study robustness methods for DCI-based switching (e.g. Study methods to ensure robust DCI-based switching (e.g. in procedures such as BWP adaptation), to minimize out-of-sync events between network and UEs.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I20",
+   "option": "I20.a"
+  },
+  {
+   "id": "e-I20.b",
+   "text": "Robust DCI-based switching procedures: No, not needed now",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I20",
+   "option": "I20.b"
+  }
+ ]
+}

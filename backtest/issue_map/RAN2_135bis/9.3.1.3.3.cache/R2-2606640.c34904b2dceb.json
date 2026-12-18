@@ -1,0 +1,155 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3.1)",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3.2)",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3.3)",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "CG type design depends on RAN1 L1 procedures, so RAN2 discussion should wait for RAN1 consensus.",
+   "quote": "detailed discussions in RAN2 on whether there still exist types of CG should be postponed until the prerequisite RAN1 consensus is reached"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "RAN1 has already agreed to address CG types in October meeting, providing a natural timeline for resolution.",
+   "quote": "RAN1 FL plans to address CG type issue in the October meeting, which is triggered by RAN2 LS about CG functionalities."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adapting periodicity dynamically optimizes resource utilization in response to service state changes.",
+   "quote": "Dynamically adapting traffic-dependent parameters according to service state change optimizes resource utilization."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "XR and cloud gaming services have multiple rendering refresh rates that require flexible periodicity switching.",
+   "quote": "the pose/motion tracking data in XR service or the controller or touch input data in cloud gaming has several certain rendering refresh rates (e.g., 30/60/90/120 FPS) to switch in between"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "In NR, changing periodicity via RRC reconfiguration incurs relatively long latency.",
+   "quote": "In NR, the change of periodicity can only be realized by RRC reconfiguration, which requires a relatively long latency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Adapting HARQ-related parameters risks UE-NW misalignment if handling rules are not properly specified.",
+   "quote": "the adaption of parameters that has impact on HARQ operation requires a careful investigation, due to a potential risk of UE and NW misalignment"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reducing HARQ processes when traffic becomes sparse improves resource efficiency.",
+   "quote": "when the CG is configured for UL traffic that initially arrives in a burst manner shifting into a sparse arrival, i.e., the periodicity rises, the number of HARQ process allowed in such CG configuration can be reduced accordingly"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining strict synchronization between UE and NW on HARQ process ID recalculation timing is practically challenging.",
+   "quote": "it is practically challenging to maintain a strict synchronization between UE and NW on the timing of the re-calculation on HARQ process ID is valid"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Reusing NR Type 2 framework with multiple configurations for parameter adaptation incurs huge RRC signaling overhead.",
+   "quote": "this way seems to incur huge RRC signaling overhead"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Candidate values configured via RRC within a single CG configuration and switched via DCI avoids overhead of multiple configurations.",
+   "quote": "for CG parameters that are infrequently changed but of some typical candidate values, they can be configured via RRC within a single CG configuration, and can be activated and thereafter switched via DCI"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE is most aware of its own UL traffic characteristics, making UE-initiated adaptation preferable.",
+   "quote": "from UE's perspective, it is itself that is most aware of the UL traffic, leading that UE's suggestion on parameter adaptation becomes more preferable"
+  }
+ ],
+ "reported": []
+}

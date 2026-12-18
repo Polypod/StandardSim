@@ -1,0 +1,189 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layers are unnecessarily complex from RAN3/F1-U perspective with HLS support",
+   "quote": "The solution track of merged protocol layers – even though potentially more optimal from RAN2/Uu protocol design point of view – appears unnecessarily complex from RAN3/F1-U point of view with HLS support (defining a split of a merged protocol)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Only one protocol stack should be specified for all scenarios to minimize redundant options",
+   "quote": "We strongly believe that only one protocol stack supporting all scenarios should be specified, and that is without SN reuse, and without merging PDCP/RLC layers."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ARQ parameters must be tuned per link; central ARQ would need worst-case RTTs from backhaul delay",
+   "quote": "If ARQ was in a central place, it would need to consider worst-case RTTs resulting from backhaul delay and queueing in the far-side node, and would thus be slower."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-segmentation at a central point cannot match instantaneous TBS perfectly, causing overhead",
+   "quote": "Pre-segmentation in a central point would entail overhead as it would never match instantaneous TBS perfectly."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ARQ should not operate over backhaul because it should not react to congestion loss",
+   "quote": "Furthermore, ARQ should not operate over the backhaul as it should not react on congestion loss."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-19 rx-discardTimer already enables flexible AM reliability without needing a unified mode",
+   "quote": "To reduce misalignment between RLC and PDCP receiver, Rel-19 introduced a discard timer in RLC AM receiver, essentially rendering the AM operation intentionally less reliable."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Synchronizing PDCP receiver state towards RLC receiver state entails higher complexity than Rel-19 approach",
+   "quote": "On the receiver side, one could consider synchronizing PDCP receiver/reordering state towards RLC receiver/reassembly state also based on indications, but this entails a higher complexity compared to Rel-19 solution having introduced the rx-discardTimer to achieve similar means."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NACK-triggered ARQ ensures low RTTs while avoiding redundant retransmissions",
+   "quote": "ARQ retransmissions are NACK-triggered (beside solely relying on timers), this ensures low RTTs while ensuring no redundant retransmissions."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Small TBs limit status reports to Highest ACK only without NACK information, constraining reporting",
+   "quote": "Small transport block sizes only allow inclusion of Highest ACK without NACKs, in which case it has to be ensured that no SN gaps exist below the Highest ACK, which limits the highest indicates ACK basically."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple reordering timers increase specification and implementation complexity",
+   "quote": "RAN2 should discuss the trade-off between implementation/specification complexity considering optimizing reordering in RAN (e.g. involving multiple reordering timers per DRB), versus accepting higher memory consumption and buffering latencies until out-of-order delivery when based on simpler (single timer per DRB) mechanisms."
+  }
+ ],
+ "reported": []
+}

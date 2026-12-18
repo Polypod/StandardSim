@@ -1,0 +1,139 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O8",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer with ARQ in DU requires duplicated L2 retransmission support at both CU and DU, plus unresolved issues for control PDUs without SNs.",
+   "quote": "For a merged PDCP-RLC layer design under the CU-DU split case, if the ARQ function is placed in the DU, both the CU and the DU need to support L2 retransmission for different purposes."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Placing ARQ in CU introduces extra F1-RTT latency per retransmission, degrading latency-sensitive services like XR.",
+   "quote": "For the CU-DU split case, if the ARQ function is placed in the CU, extra latency is introduced for each ARQ retransmission due to additional F1 interface transfer of status reports and packets pending retransmission."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Even with reassembly in DU, merged layer still requires Rx window management at both CU and DU, negating simplification benefits.",
+   "quote": "For a merged PDCP-RLC layer design, placing the reassembly function in the DU still leads to Rx window management at both the CU and DU."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Merged layer alters protocol distribution between CU and DU, contradicting RAN3's agreed HLS baseline approach.",
+   "quote": "A merged PDCP-RLC layer design is inconsistent with RAN3's consensus on 6G HLS design, whereby RAN3 will not consider optimizations impacting protocol distribution relative to the 5G HLS baseline."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN with separate layers requires resolving at least four significant technical issues before it can be standardized.",
+   "quote": "At least 4 technical issues need to be resolved (SN tracking across headers, PDCP control PDU handling, RLC window initialization, RLC SN gap handling) for a separate PDCP and RLC layer design with single SN."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Feasibility of single window operation across separate layers under CU-DU split remains unclear and unproven.",
+   "quote": "For a separate PDCP and RLC layer architecture with single SN, the feasibility of a single window operation remains unclear, especially under the CU-DU split architecture."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The overall cost of introducing single SN outweighs its marginal benefits of up to 2 bytes header reduction.",
+   "quote": "It appears that the cost to introduce a separate PDCP and RLC layer design with single SN outweighs its potential benefits."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Independent SN design has mature deployment track record in LTE and NR with sufficient testing already completed.",
+   "quote": "The Separate PDCP-RLC layer design with independent SNs has mature deployment and sufficient testing in both LTE and NR."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers with independent SNs provide a clear split point enabling straightforward support for HLS and DC architectures.",
+   "quote": "This design provides a clear split point to support HLS and DC architectures."
+  }
+ ],
+ "reported": []
+}

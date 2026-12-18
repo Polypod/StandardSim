@@ -1,0 +1,61 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple buffer size tables are not forward-compatible because new services may require additional tables later.",
+   "quote": "Defining multiple buffer size tables to address the issue of refined granularity may not be forward-compatible."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple tables increase memory requirements and quantization processing complexity when tables scale differently.",
+   "quote": "Defining multiple buffer size tables to address the issue of refined granularity may increase memory requirement for storing the multiple look-up tables and complexity for the quantization processing when the different tables scale differently."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A single 8-bit table minimizes memory requirements and reduces quantization processing complexity.",
+   "quote": "A single 8-bit buffer size table is defined to minimize the memory requirement and to reduce the complexity for the quantization processing."
+  }
+ ],
+ "reported": []
+}
