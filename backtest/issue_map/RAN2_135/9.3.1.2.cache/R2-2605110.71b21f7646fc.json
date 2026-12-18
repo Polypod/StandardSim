@@ -1,0 +1,189 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE autonomy for local parameters avoids unnecessary signalling overhead and improves responsiveness",
+   "quote": "Requiring the UE to request network approval or report every adaptation decision may introduce unnecessary signaling overhead and reduce the responsiveness expected from dynamic adaptation."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Standardized switching triggers for each parameter cannot reflect different UE implementations",
+   "quote": "standardized network configured switching triggers may not appropriately reflect different UE implementations"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Defining triggers per parameter unnecessarily restricts implementation flexibility",
+   "quote": "defining such triggers for each parameter and internal condition may unnecessarily restrict UE implementation flexibility"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple LCHs per DRB enable finer-granularity uplink scheduling without separate DRBs",
+   "quote": "This enables finer granularity uplink scheduling within a DRB without requiring a separate DRB for each packet characteristic."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NW-configured thresholds prevent excessive burst reporting that would cause significant signalling overhead",
+   "quote": "the UE may detect data bursts too frequently because the specific time duration and data volume are determined by the UE. This would lead to significant signalling overhead, as the UE needs to report this information to the network."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-QoS-flow association preserves the granularity at which data bursts are identified and enables QoS-aware handling",
+   "quote": "the data burst information should be associated with the corresponding QoS flow, thereby preserving the granularity at which the data burst is identified and enabling the network to handle each data burst according to the QoS characteristics of the relevant flow"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC-aware discarding of redundant packets reduces unnecessary radio resource usage",
+   "quote": "Avoiding the transmission of these redundant packets over the radio interface can significantly reduce unnecessary radio resource usage."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Differentiated source/redundant handling optimizes both resource utilization and latency",
+   "quote": "Such enhancements would allow the network to optimize resource utilization and latency by avoiding the unnecessary transmission of redundant packets once sufficient data has been delivered for successful reconstruction."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic delay components require RAN-level awareness since RAN can react more dynamically than CN",
+   "quote": "more dynamic delay-related information may need to be available at the RAN side, since the RAN can react more dynamically through scheduling, resource allocation, HARQ operation, buffer handling, or packet treatment"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CN-only compensation insufficient for dynamic NTN tethering delay components",
+   "quote": "handling all delay components only through CN-side PDB compensation may not be sufficient to support dynamic service-aware RAN operation"
+  }
+ ],
+ "reported": []
+}

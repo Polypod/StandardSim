@@ -1,0 +1,253 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2a",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2b",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2c",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9a",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9b",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9c",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate MAC CE avoids logical duplication between predicted and actual AS data and prevents triggering complexity from coordinating two different mechanisms in one format.",
+   "quote": "Reporting AS buffer data size together with non-AS/expected data burst information in the same MAC CE introduces logical duplication and triggering complexities."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Integrating burst info with legacy BSR creates highly complex protocol designs requiring constant deduplication by the network.",
+   "quote": "Mixing them requires the aNB to constantly deduplicate predicted versus actual AS data."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CE provides the agility needed for real-time dynamic burst reporting that RRC-based UAI cannot offer for non-periodic 6G services.",
+   "quote": "UAI signaling lacks the agility to capture the real-time fluctuations of non-periodic bursts."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS flow/LCH granularity gives the scheduler detailed per-flow insights enabling precise pre-scheduling priority determination for delay-critical expected data.",
+   "quote": "Compared to LCG, configuring burst information reporting at the QoS flow/LCH granularity provides the aNB with detailed information, which is more beneficial for early scheduling."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LCG-level reporting is too coarse for early awareness of burst information that has not yet reached the AS layer.",
+   "quote": "However, LCG-level reporting is too coarse for early awareness."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping one DRB to N LCHs allows differentiated data treatment per LCH while maintaining simple PDCP SN assignment and reordering at the DRB level.",
+   "quote": "The SN could be assigned for the QoS flow/DRB and it is easy to implement the reordering function in PDCP."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Option 1 resolves HOL blocking by differentiating data treatments across multiple LCHs within a single DRB.",
+   "quote": "HOL blocking issue could be resolved by option 1 to differentiate the data treatment for multiple QoS flow."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Option 2 (one QoS flow to multiple DRBs) breaks in-order delivery guarantee and requires complex SDAP-like reordering enhancement.",
+   "quote": "the SN assignment is implemented in each DRB and in-order delivery of data in the QoS flow cannot be guaranteed by current PDCP layer, otherwise SDAP-like entity requires the enhancement to the reordering mechanism for the QoS flow."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-directional correlation enables the gNB to dynamically adjust DL transmission strategy based on actual UL timing, safeguarding E2E TTFT.",
+   "quote": "Treating highly interactive AI tasks as isolated UL and DL flows restricts the RAN from optimizing the E2E TTFT."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without cross-directional task awareness, obsolete DL data causes severe HOL blocking and wastes air-interface resources when users cancel or override sessions.",
+   "quote": "Relying solely on E2E application-layer cancellation for interactive AI causes severe HOL blocking at the aNB, degrading TTFT for new queries and wasting system resources due to the continued transmission of obsolete DL data."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing QoS mechanisms cannot address packet-level urgency differences where delay-critical and non-delay-critical data share the same QoS characteristics.",
+   "quote": "The delay-critical data may also be blocked by non-delay-critical data when both data share the same QoS characteristics. Such packet-level urgency differences may not be effectively addressed by QoS mechanisms."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 timers such as t-Reordering and t-Reassembly affect peer protocol state and therefore require explicit configuration alignment between RAN and UE before adaptation.",
+   "quote": "at least the adjustment of L2 timers (e.g., t-Reordering and t-Reassembly) requires configuration alignment between RAN and UE."
+  }
+ ],
+ "reported": []
+}

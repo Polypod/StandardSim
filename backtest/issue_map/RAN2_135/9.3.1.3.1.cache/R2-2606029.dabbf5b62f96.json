@@ -1,0 +1,293 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reusing two-step RACH introduces unnecessary preamble overhead and does not support preamble-free DMRS randomization.",
+   "quote": "Reusing/adapting two-step RACH for contention-based BSR transmission introduces unnecessary preamble overhead, and does not directly support preamble-free DMRS randomization."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Randomization of DMRS selection at each attempt improves contention resolution.",
+   "quote": "Randomization of DMRS selection at each CB attempt results in a better contention resolution"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A pure dedicated DMRS solution is not scalable and introduces complexity that grows with UE count.",
+   "quote": "A pure dedicated DMRS based solution is not scalable and introduce high complexity that increases with number of UEs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting CB-PUSCH to BSR-only keeps collision rates low (below 10%).",
+   "quote": "The gains are achieved with low CB collision levels (<10%) under realistic traffic, since CB-PUSCH is restricted to BSR transmission when no dedicated UL-SCH resources are available."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Contention-based uplink should allow data from logical channels, not just BSR/SR.",
+   "quote": "Contention based uplink transmissions should not be restricted to only BSR/SR but data from logical channels should also be allowed – same as RACH baseline"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Simulation results show consistent CB-BSR outperformance over SR across realistic traffic conditions.",
+   "quote": "The simulation results show that CB BSR consistently outperforms SR-based uplink across realistic mixed MBB traffic and FTP3 traffic in both FDD and TDD."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH performance depends on unresolved physical layer assumptions making current results inconclusive.",
+   "quote": "CB-PUSCH performance over the baseline is highly dependent on the underlying physical layer assumptions. Because of that, RAN2 evaluation results are inconclusive at the moment."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network can control collisions by providing more CB-PUSCH resources or limiting UE count.",
+   "quote": "The network can control the collisions either by providing more CB-PUSCH resources or by keeping the number of UEs low"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff mechanism helps reduce latency when CB-PUSCH resources are scarce.",
+   "quote": "if there are only few CB PUSCH resources per slot, backoff mechanism can help reduce the latency"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both random backoff and more abstract resources per occasion work in favor of CB-PUSCH performance.",
+   "quote": "Random backoff mechanism and higher number of abstract resources (DMRS/PRBs) per CB-PUSCH occasion, shall both work in favor of a CB-PUSCH performance."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network flexibility to configure SR and/or CB-PUSCH allows optimal operation under varying conditions.",
+   "quote": "It is up to the network to decide whether to configured SR and/or CB-PUSCH for BSR."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-BSR provides around 2 times lower response time than SR every UL slot.",
+   "quote": "CB BSR provides around 2 times lower response time than SR every UL slot in both FDD and TDD."
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "Ericsson",
+    "MediaTek Inc.",
+    "Sharp",
+    "Kyocera",
+    "OPPO",
+    "WILUS Inc.",
+    "LG Electronics Inc.",
+    "Turkcell",
+    "Bell Mobility"
+   ],
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for",
+   "quote": "The simulation results show that CB BSR consistently outperforms SR-based uplink across realistic mixed MBB traffic and FTP3 traffic in both FDD and TDD."
+  },
+  {
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ],
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional",
+   "quote": "Key benefit of fast transmission of BSR may be achieved using CB-PUSCH only at low loads and with frequent PUSCH TOs as in FDD; Otherwise, CG-BSR/SR-BSR are more suitable scheme for fast BSR transmission."
+  },
+  {
+   "companies": [
+    "vivo"
+   ],
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for",
+   "quote": "Both CB-BSR and CG-BSR achieve considerable gains over legacy SR-BSR procedure in terms of delay reduction and resource efficiency;"
+  },
+  {
+   "companies": [
+    "Xiaomi"
+   ],
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional",
+   "quote": "If there are plenty CB PUSCH resources per slot, backoff mechanism actually increases the latency instead of reducing the latency. On the other hand, if there are only few CB PUSCH resources per slot, backoff mechanism can help reduce the latency."
+  },
+  {
+   "companies": [
+    "Samsung"
+   ],
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for",
+   "quote": "RAN2 should not pursue a new framework for CB-BSR. 2-step RACH resource configured dedicated for BSR can be considered a means to support CB-BSR concept if needed, where preamble can be skipped if the UE is UL synchronised, or can be assigned separately to the multiple UEs sharing the same RACH resource for UE identification."
+  },
+  {
+   "companies": [
+    "Ofinno"
+   ],
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for",
+   "quote": "Based on the agreed common parameter set, CB-PUSCH reduces the mean successful-BSR latency from 3.75~12.5 ms (SR-based, depending on the SR periodicity) to about 1.25 ms."
+  },
+  {
+   "companies": [
+    "MediaTek Inc."
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "Always-available contention-based uplink resources are introduced in 6G to enable early BSR transmission to reduce uplink scheduling latency."
+  },
+  {
+   "companies": [
+    "Nokia"
+   ],
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for",
+   "quote": "From RAN2 perspective, it is beneficial to support CB-PUSCH functionality alongside SR. FFS on how to specify CB-PUSCH based on RAN1 analysis."
+  },
+  {
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ],
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for",
+   "quote": "Postpone capturing CB-PUSCH results to the TR until RAN1 design progresses, and RAN2 evaluation stabilizes."
+  },
+  {
+   "companies": [
+    "InterDigital, Inc."
+   ],
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for",
+   "quote": "6GR supports contention-based PUSCH resources for transmission of UL scheduling information or small delay-constrained data."
+  },
+  {
+   "companies": [
+    "ZTE Corporation",
+    "Sanechips"
+   ],
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for",
+   "quote": "In order to ensure the performance over contention-based UL channel, network control over the level of contention on the channel (e.g. distribution of UEs over different beams, Contention resolution, backoff, retransmission control etc) is critical – RACH based mechanisms for this should be taken as baseline"
+  },
+  {
+   "companies": [
+    "ZTE Corporation",
+    "Sanechips"
+   ],
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for",
+   "quote": "Contention based uplink transmissions should not be restricted to only BSR/SR but data from logical channels should also be allowed – same as RACH baseline"
+  },
+  {
+   "companies": [
+    "CMCC"
+   ],
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for",
+   "quote": "RAN2 agrees that the superiority of SR and CB-PUSCH depends on resource configuration, traffic load, and number of UEs, where CB-PUSCH is suitable for low traffic load, while SR works better with high traffic load and more UEs."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst information enables dynamic selection of pre-configured L2 treatments, allowing faster adaptation to traffic variations",
+   "quote": "RAN2 should support the use of UL burst information as an input for dynamic selection or activation of pre-configured L2 treatments."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing BSR cannot distinguish AS-buffered data from non-AS or expected data, leading to suboptimal scheduling",
+   "quote": "the existing BSR indicates the amount of UL data currently available for transmission, but does not explicitly distinguish the current AS-buffered data size from additional data already generated outside AS or expected to become available later."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without distinguishing data sources, gNB cannot obtain complete burst information and may make inappropriate grant allocations",
+   "quote": "when a burst is delivered to the AS buffer in multiple portions, the gNB cannot obtain complete information on UL data burst based on the existing BSR and DSR. This may lead to inappropriate UL grant allocation, additional BSR reporting and UL grant allocation, increased queuing delay, and fragmented burst transmission."
+  }
+ ],
+ "reported": []
+}

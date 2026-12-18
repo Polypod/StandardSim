@@ -1,0 +1,163 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The 2-step RACH framework already exists and can be leveraged for contention-based BSR without requiring the legacy multi-step SR/BSR procedure.",
+   "quote": "the Rel-16 2-step RACH procedure already exists as a framework for faster access and could be leveraged to carry control information, such as buffer/uplink data status, to the aNodeB without requiring the UE to go through the legacy multi-step SR/BSR procedure."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Relatively small enhancements to existing 2-step RACH provide a practical basis, reducing specification effort.",
+   "quote": "we consider that relatively small enhancements to the existing 5G NR 2-step RACH procedure could provide a practical basis for a contention-based BSR transmission procedure for 6G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fast availability of uplink status information is key for latency-sensitive services.",
+   "quote": "For latency-sensitive services, fast availability of uplink status information is a key contributor to perceived user experience."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework provides a comprehensive and consistent view of UE uplink data-related status to the scheduler.",
+   "quote": "Such an approach could provide a comprehensive and consistent view of the UE's uplink data-related transmission status to the aNB scheduler."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate procedures may leave the gNB without a complete or timely view of UE uplink status.",
+   "quote": "their independence may lead to situations where the gNB does not have a complete or timely view of the UE's uplink status, as these reports are often triggered by different events or at different time instances."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified reporting ensures the scheduler always has access to a complete and up-to-date picture enabling more accurate scheduling decisions.",
+   "quote": "to ensure that the scheduler always has access to a complete and up-to-date picture of the UE's uplink data status, enabling more accurate and efficient scheduling decisions."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Importance information enables the scheduler to optimize resource allocation and QoE for services with differentiated packet importance.",
+   "quote": "it would be beneficial to also provide some application layer information, e.g. importance related information for the buffered data, within the uplink data status."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-LCH UL grants would significantly increase DCI overhead and UE complexity.",
+   "quote": "Introducing UL grants at the LCH level would significantly increase both the DCI overhead and the UE complexity, as the UE could be required to receive multiple DCIs within a single slot."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NW cannot maintain highly accurate per-LCH buffer status knowledge needed for per-LCH grants.",
+   "quote": "in order to provide UL grants tailored to specific LCHs, the NW scheduler would need very accurate knowledge of the buffer status of the individual LCHs, which is difficult to maintain in practice."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The per-UE/MAC-entity framework should be retained as the baseline for 6G.",
+   "quote": "The per-UE/MAC-entity UL scheduling framework should therefore be retained for 6G."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current priority tuning is limited to LCH-level and does not support intra-LCH prioritization; dynamic adaptation would improve resource utilization.",
+   "quote": "adapting LCP-related parameters based on predefined conditions — as also discussed in the RAN2 email discussion on L2 dynamic adaptation — would help to increase resource utilisation efficiency and, ultimately, the perceived user experience."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NW should have more dynamic control over which LCHs are eligible for a given UL grant via flexible mechanisms like HARQ-LCH association.",
+   "quote": "The NW should have more dynamic control over which LCHs are eligible for a given UL grant."
+  }
+ ],
+ "reported": []
+}

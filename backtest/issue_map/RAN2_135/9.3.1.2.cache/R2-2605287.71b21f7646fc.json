@@ -1,0 +1,38 @@
+{
+ "links": [],
+ "ledger": [
+  {
+   "issue": null,
+   "option": null,
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing 3GPP XR traffic models assume static bitrates and do not reflect real application rate adaptation to congestion, making performance assessments unrealistic.",
+   "quote": "Simulations and discussions disregarded that realistic applications will reduce their media bitrate drastically when gNB or UE drop IP packets."
+  },
+  {
+   "issue": null,
+   "option": null,
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dropping packets or PDU Sets at RAN is counterproductive because applications already adapt their rate via transport-layer congestion control.",
+   "quote": "Had congestion control been considered, RAN2 likely would have noticed that there is no need or benefit to drop a significant percentage of IP packets or entire video frames (PDU Sets) from a real-time video stream to trim its media rate to the available link."
+  },
+  {
+   "issue": null,
+   "option": null,
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Low end-to-end latency improves TCP/QUIC performance by enabling faster congestion window growth and reducing required buffer sizes.",
+   "quote": "a low RTT helps the congestion window to grow faster since the ACKs arrive earlier. Further the link's BDP is smaller and hence the congestion window does not need to grow as large as for a link with the same bottleneck rate but higher e2e RTT."
+  },
+  {
+   "issue": null,
+   "option": null,
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "FTP traffic models neglect that end-to-end RTT affects performance during the slow-start phase, not just link data rate.",
+   "quote": "the so-called FTP traffic models (see [3] and [4]) neglect that the performance not only depends on the data rate that the underlying link offers but also on the end-to-end RTT."
+  }
+ ],
+ "reported": []
+}

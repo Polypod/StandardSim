@@ -1,0 +1,153 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate architecture avoids needing to resolve merged-layer open points first",
+   "quote": "It does not need the merged-layer/single-SN open points — segmentation placement, control-PDU SN assignment — to be resolved first."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer or shared single SN is unclear across all deployment scenarios under study",
+   "quote": "It seems unclear how a merged PDCP-RLC layer, or a shared single SN across PDCP and RLC, works for all three architecture scenarios under study: no CU-DU split, CU-DU split, and split-bearer DC."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Shared SN causes window-management complexity at DU due to gaps from PDCP discard",
+   "quote": "Under a CU-DU split, an RLC entity at the DU would need to run its window over an SN space with gaps — for example, gaps left by PDCP discard. This adds window-management complexity."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single SN saves negligible overhead",
+   "quote": "RAN2#134 also observed that a single SN saves at most about 2 bytes, and only for the first segment."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Each layer manages its own state independently when layers are separate",
+   "quote": "If the layers stay separate, each layer is better off managing its own SN."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "ARQ and mobility retransmissions have different triggers and timing requirements making merging unjustified",
+   "quote": "Merging ARQ retransmission and mobility/data-recovery retransmission into one procedure needs further justification, because their triggers and timing requirements differ."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC provides independent packet decompression avoiding cascading errors from radio loss",
+   "quote": "A packet can be decompressed on its own, using a context set up in advance. So, a single radio loss does not cause decompression errors in later packets."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ROHC better compresses dynamically changing fields but suffers burst-loss vulnerability",
+   "quote": "But a burst loss can cause decompression errors until the context is refreshed or feedback arrives."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC and ROHC serve complementary header types rather than being alternatives",
+   "quote": "SCHC and ROHC therefore suit different header types: static headers for SCHC, dynamic headers for ROHC."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Excluding SCHC F/R avoids duplicating existing RLC segmentation functionality",
+   "quote": "Adopting this function would duplicate RLC's existing (re)segmentation and reassembly function."
+  }
+ ],
+ "reported": []
+}

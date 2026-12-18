@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a methodical, measured style, building cases through structured enumeration of concrete functional complications and deployment impacts across existing procedures rather than abstract principle. Relies heavily on specification-level analysis of how current layer interactions would be affected, citing specific procedural consequences to demonstrate practical difficulties. Tends to propose compromise solutions that preserve existing framework elements while acknowledging areas needing further study, often framing positions as \"keep X while supporting Y\" or \"study how to enable Z.\" Will yield on implementation details when the other side demonstrates that a concern can be addressed within the proposed structure, but resists changes that would require rethinking established protocol architecture."
+  }
+ ]
+}

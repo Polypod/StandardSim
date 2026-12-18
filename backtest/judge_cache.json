@@ -2224,5 +2224,1013 @@
    ],
    "reason": "Candidates 20, 21, and 22 all describe LCID space extensibility designs aimed at forward compatibility and avoiding LCID exhaustion/waste, which aligns with TRUTH's decision to aim for a forward compatible LCID framework and avoid wasting reserved LCIDs."
   }
+ },
+ "057927c78ff5ae446dc57ea9": {
+  "matches": [
+   "c-I7.a"
+  ],
+  "reason": "Candidate 19 retains RLC AM and UM (and TM) modes as in NR with study of enhancements, which aligns with TRUTH's decision to support both UM-like and AM-like operation while studying further efficiency improvements.",
+  "raw": {
+   "matches": [
+    19
+   ],
+   "reason": "Candidate 19 retains RLC AM and UM (and TM) modes as in NR with study of enhancements, which aligns with TRUTH's decision to support both UM-like and AM-like operation while studying further efficiency improvements."
+  }
+ },
+ "d15e3312f7be58e0d7c08cb0": {
+  "matches": [
+   "c-I9.b"
+  ],
+  "reason": "Candidate 26 explicitly states 'PDCP concatenation is not supported in 6G,' which directly matches the TRUTH decision of no concatenation in PDCP.",
+  "raw": {
+   "matches": [
+    26
+   ],
+   "reason": "Candidate 26 explicitly states 'PDCP concatenation is not supported in 6G,' which directly matches the TRUTH decision of no concatenation in PDCP."
+  }
+ },
+ "b6e898fd3b371e43ab7faf1e": {
+  "matches": [
+   "c-I10.a"
+  ],
+  "reason": "Candidate 28 states that ROHC is supported as part of the header compression framework, which directly matches TRUTH's decision that RAN2 assumes RoHC will be supported.",
+  "raw": {
+   "matches": [
+    28
+   ],
+   "reason": "Candidate 28 states that ROHC is supported as part of the header compression framework, which directly matches TRUTH's decision that RAN2 assumes RoHC will be supported."
+  }
+ },
+ "3b43bdc39c8f52ca525ff5fe": {
+  "matches": [
+   "c-I10.a"
+  ],
+  "reason": "Candidate 28 explicitly states that ROHC is supported and RAN2 will study SCHC as a complementary compression method, which directly matches the TRUTH decision recognizing RoHC limitations for small/sporadic traffic and considering SCHC as complementary.",
+  "raw": {
+   "matches": [
+    28
+   ],
+   "reason": "Candidate 28 explicitly states that ROHC is supported and RAN2 will study SCHC as a complementary compression method, which directly matches the TRUTH decision recognizing RoHC limitations for small/sporadic traffic and considering SCHC as complementary."
+  }
+ },
+ "710cc7a2cc722f952bab76f5": {
+  "matches": [],
+  "reason": "None of the candidates address sending a Liaison Statement to SA2 about agreements and RAN2's approach to 6G impacts; all candidates concern technical L2 architecture and protocol design decisions.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address sending a Liaison Statement to SA2 about agreements and RAN2's approach to 6G impacts; all candidates concern technical L2 architecture and protocol design decisions."
+  }
+ },
+ "f95cf07463a649f67f7ca819": {
+  "matches": [
+   "c-I10.b"
+  ],
+  "reason": "Candidate 29 explicitly states that UDC is supported in 6G from Day-1 by reusing the 4G/5G UDC framework, which directly matches TRUTH's decision that UDC is supported for low data rates as an option from Day1.",
+  "raw": {
+   "matches": [
+    29
+   ],
+   "reason": "Candidate 29 explicitly states that UDC is supported in 6G from Day-1 by reusing the 4G/5G UDC framework, which directly matches TRUTH's decision that UDC is supported for low data rates as an option from Day1."
+  }
+ },
+ "70d5d321752eb752dc01c4fc": {
+  "matches": [
+   "e-I7.a"
+  ],
+  "reason": "Candidate 19 states that RLC AM, UM, and TM transfer modes are supported (covering the same decision as TRUTH about supporting both UM-like and AM-like operations) and includes studying mode-specific enhancements, which aligns with TRUTH's direction of further improving efficiency while maintaining simplicity.",
+  "raw": {
+   "matches": [
+    19
+   ],
+   "reason": "Candidate 19 states that RLC AM, UM, and TM transfer modes are supported (covering the same decision as TRUTH about supporting both UM-like and AM-like operations) and includes studying mode-specific enhancements, which aligns with TRUTH's direction of further improving efficiency while maintaining simplicity."
+  }
+ },
+ "820c78ca6ac5043e2eff9e7b": {
+  "matches": [
+   "e-I9.b"
+  ],
+  "reason": "Candidate 26 explicitly states 'PDCP concatenation is not supported in 6G,' which directly matches the TRUTH decision of no concatenation in PDCP.",
+  "raw": {
+   "matches": [
+    26
+   ],
+   "reason": "Candidate 26 explicitly states 'PDCP concatenation is not supported in 6G,' which directly matches the TRUTH decision of no concatenation in PDCP."
+  }
+ },
+ "eaa08c60e86945e4da60b117": {
+  "matches": [
+   "e-I10.a"
+  ],
+  "reason": "Candidate 28 explicitly states ROHC is supported as part of the header compression framework decision, which matches TRUTH's statement that RAN2 assumes RoHC will be supported.",
+  "raw": {
+   "matches": [
+    28
+   ],
+   "reason": "Candidate 28 explicitly states ROHC is supported as part of the header compression framework decision, which matches TRUTH's statement that RAN2 assumes RoHC will be supported."
+  }
+ },
+ "d29cbbd00411f4a43a534340": {
+  "matches": [
+   "e-I10.a"
+  ],
+  "reason": "Candidate 28 states that ROHC is retained, UDC justification is needed, and RAN2 will study SCHC as a complementary mechanism, which aligns with the TRUTH decision recognizing RoHC limitations for small/sporadic traffic and considering SCHC as complementary.",
+  "raw": {
+   "matches": [
+    28
+   ],
+   "reason": "Candidate 28 states that ROHC is retained, UDC justification is needed, and RAN2 will study SCHC as a complementary mechanism, which aligns with the TRUTH decision recognizing RoHC limitations for small/sporadic traffic and considering SCHC as complementary."
+  }
+ },
+ "5317cc25f0d351fdf3e09314": {
+  "matches": [],
+  "reason": "None of the candidates address sending a Liaison Statement to SA2 copying RAN2 agreements and indicating that impacts will be looked at in WI phase only; all candidates concern L2 architecture design choices (PDCP/RLC layers, SN design, retransmission, etc.) rather than inter-RAN working group coordination decisions.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address sending a Liaison Statement to SA2 copying RAN2 agreements and indicating that impacts will be looked at in WI phase only; all candidates concern L2 architecture design choices (PDCP/RLC layers, SN design, retransmission, etc.) rather than inter-RAN working group coordination decisions."
+  }
+ },
+ "4dbc7e593d05fad988f2f720": {
+  "matches": [
+   "e-I10.b"
+  ],
+  "reason": "Candidate 29 explicitly states that UDC is supported in 6G from Day-1 by reusing the 4G/5G framework, which matches TRUTH's decision to support UDC for low data rates as an option from Day 1.",
+  "raw": {
+   "matches": [
+    29
+   ],
+   "reason": "Candidate 29 explicitly states that UDC is supported in 6G from Day-1 by reusing the 4G/5G framework, which matches TRUTH's decision to support UDC for low data rates as an option from Day 1."
+  }
+ },
+ "9428a8e41abfbd03f4058c26": {
+  "matches": [
+   "c-I2.b"
+  ],
+  "reason": "Candidate 5 states that RAN2 should study TX-side and RX-side HOL blocking mitigation through the dynamic adaptation study, which encompasses supporting NW load/congestion conditions as a study scenario for dynamic adaptation.",
+  "raw": {
+   "matches": [
+    5
+   ],
+   "reason": "Candidate 5 states that RAN2 should study TX-side and RX-side HOL blocking mitigation through the dynamic adaptation study, which encompasses supporting NW load/congestion conditions as a study scenario for dynamic adaptation."
+  }
+ },
+ "3a24396151f91cc2662f87da": {
+  "matches": [
+   "c-I11.a",
+   "c-I11.b",
+   "c-I11.c",
+   "c-I12.a",
+   "c-I12.b",
+   "c-I12.c"
+  ],
+  "reason": "Candidates 29-34 all address the core decision that specific L2 functionalities/parameters should be identified for dynamic adaptation based on radio/channel conditions, covering the same topic of which parameters are adaptable and how (autonomous vs. network-controlled), with matching direction toward identifying and studying such adaptation mechanisms.",
+  "raw": {
+   "matches": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ],
+   "reason": "Candidates 29-34 all address the core decision that specific L2 functionalities/parameters should be identified for dynamic adaptation based on radio/channel conditions, covering the same topic of which parameters are adaptable and how (autonomous vs. network-controlled), with matching direction toward identifying and studying such adaptation mechanisms."
+  }
+ },
+ "ec1b5243d41c5631ab6c6246": {
+  "matches": [
+   "c-I11.a",
+   "c-I11.b"
+  ],
+  "reason": "Candidates 29 and 30 both address the dynamic L2 parameter adaptation model where UE triggers/requests changes within network-configured constraints while ensuring network control, which aligns with TRUTH's decision to study UE internal awareness for triggering dynamic L2 adaptation with network control considerations.",
+  "raw": {
+   "matches": [
+    29,
+    30
+   ],
+   "reason": "Candidates 29 and 30 both address the dynamic L2 parameter adaptation model where UE triggers/requests changes within network-configured constraints while ensuring network control, which aligns with TRUTH's decision to study UE internal awareness for triggering dynamic L2 adaptation with network control considerations."
+  }
+ },
+ "f8743fbe0720a2b062c0bc8c": {
+  "matches": [
+   "c-I11.a",
+   "c-I11.b",
+   "c-I11.c"
+  ],
+  "reason": "The TRUTH states that dynamic adaptation is studied in all agreed study scenarios; candidates 29, 30, and 31 all describe the dynamic L2 parameter adaptation model being studied (with different specific approaches), which constitutes studying dynamic adaptation as a functionality.",
+  "raw": {
+   "matches": [
+    29,
+    30,
+    31
+   ],
+   "reason": "The TRUTH states that dynamic adaptation is studied in all agreed study scenarios; candidates 29, 30, and 31 all describe the dynamic L2 parameter adaptation model being studied (with different specific approaches), which constitutes studying dynamic adaptation as a functionality."
+  }
+ },
+ "74af3bce89c32ea1cce59cc8": {
+  "matches": [
+   "c-I3.a"
+  ],
+  "reason": "Candidate 8 mentions studying a 'general PDCP SDU discard notification scheme' which covers the TRUTH decision about discarding mechanisms (discardTimer adaptation, importance-based discarding) as part of its broader statement on Tx-side HOL blocking handling.",
+  "raw": {
+   "matches": [
+    8
+   ],
+   "reason": "Candidate 8 mentions studying a 'general PDCP SDU discard notification scheme' which covers the TRUTH decision about discarding mechanisms (discardTimer adaptation, importance-based discarding) as part of its broader statement on Tx-side HOL blocking handling."
+  }
+ },
+ "5319c2910b523b9df5c5eaa0": {
+  "matches": [
+   "c-I12.a"
+  ],
+  "reason": "Candidate 32 discusses t-Reordering as a parameter requiring UE-NW alignment for dynamic adaptation, which aligns with the TRUTH's decision to study impacts of adapting the reordering timer to ARQ/HARQ retransmissions, as both address the reordering timer's role in the context of HARQ/ARQ interactions.",
+  "raw": {
+   "matches": [
+    32
+   ],
+   "reason": "Candidate 32 discusses t-Reordering as a parameter requiring UE-NW alignment for dynamic adaptation, which aligns with the TRUTH's decision to study impacts of adapting the reordering timer to ARQ/HARQ retransmissions, as both address the reordering timer's role in the context of HARQ/ARQ interactions."
+  }
+ },
+ "89b9252974f3e33a15e7aaaa": {
+  "matches": [],
+  "reason": "None of the candidates address retransmissions with focus on ARQ-related procedures such as t-Reassembly adaptation, timely polling/retransmission, or stopping obsolete packet re-transmission.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address retransmissions with focus on ARQ-related procedures such as t-Reassembly adaptation, timely polling/retransmission, or stopping obsolete packet re-transmission."
+  }
+ },
+ "7e284305fc56ae5de0db1661": {
+  "matches": [
+   "c-I11.c",
+   "c-I12.a"
+  ],
+  "reason": "TRUTH covers LCP priority adaptation with FFS on token-bucket parameters, study granularity (FFS on configuration), waiting for SA2 on QoS flow-DRB mapping, and studying DSR/BSR parameters; Candidate 31 matches the LCP dynamic adaptation aspect (same topic/direction of studying LCP mapping restrictions dynamically) and Candidate 32 matches the parameter classification decision about which parameters require UE-NW alignment (LCP-affecting parameters needing alignment vs. autonomous adaptation).",
+  "raw": {
+   "matches": [
+    31,
+    32
+   ],
+   "reason": "TRUTH covers LCP priority adaptation with FFS on token-bucket parameters, study granularity (FFS on configuration), waiting for SA2 on QoS flow-DRB mapping, and studying DSR/BSR parameters; Candidate 31 matches the LCP dynamic adaptation aspect (same topic/direction of studying LCP mapping restrictions dynamically) and Candidate 32 matches the parameter classification decision about which parameters require UE-NW alignment (LCP-affecting parameters needing alignment vs. autonomous adaptation)."
+  }
+ },
+ "52a512a54848a97786775fcf": {
+  "matches": [
+   "c-I11.a"
+  ],
+  "reason": "Candidate 29 describes UE autonomous selection within NW-configured ranges/sets for parameters not requiring alignment, which aligns with TRUTH's statement that NW configures criteria/triggers and UE switches within configured ranges, and that for certain parameters (e.g., those only affecting UE-side behavior) the NW trigger may be unnecessary or optional.",
+  "raw": {
+   "matches": [
+    29
+   ],
+   "reason": "Candidate 29 describes UE autonomous selection within NW-configured ranges/sets for parameters not requiring alignment, which aligns with TRUTH's statement that NW configures criteria/triggers and UE switches within configured ranges, and that for certain parameters (e.g., those only affecting UE-side behavior) the NW trigger may be unnecessary or optional."
+  }
+ },
+ "cbbb8588fa3364213968d5ab": {
+  "matches": [
+   "c-I11.a",
+   "c-I11.b"
+  ],
+  "reason": "Both candidates 29 and 30 describe network-controlled activation of dynamic L2 parameter adaptation (NW-configured sets/values activated by the network), which aligns with TRUTH's statement that NW explicitly activates or dynamically activates a value or set/range.",
+  "raw": {
+   "matches": [
+    29,
+    30
+   ],
+   "reason": "Both candidates 29 and 30 describe network-controlled activation of dynamic L2 parameter adaptation (NW-configured sets/values activated by the network), which aligns with TRUTH's statement that NW explicitly activates or dynamically activates a value or set/range."
+  }
+ },
+ "1457f43c3a0f9afbb87bccaa": {
+  "matches": [
+   "c-I11.b"
+  ],
+  "reason": "Candidate 30 describes the UE requesting via MAC CE activation of a network-configured L2 parameter set/value with selection and activation remaining under network control (NW confirmation), which matches TRUTH's description of UE requesting a parameter/QoS update within configured range/sets and NW confirming the selection.",
+  "raw": {
+   "matches": [
+    30
+   ],
+   "reason": "Candidate 30 describes the UE requesting via MAC CE activation of a network-configured L2 parameter set/value with selection and activation remaining under network control (NW confirmation), which matches TRUTH's description of UE requesting a parameter/QoS update within configured range/sets and NW confirming the selection."
+  }
+ },
+ "dc8896941aecba69c0280ee2": {
+  "matches": [
+   "c-I12.c"
+  ],
+  "reason": "Candidate 34 defers per-parameter classification until specific functionality design progresses, which aligns with TRUTH's decision of FFS (for further study) on which model is applicable to each functionality/parameter.",
+  "raw": {
+   "matches": [
+    34
+   ],
+   "reason": "Candidate 34 defers per-parameter classification until specific functionality design progresses, which aligns with TRUTH's decision of FFS (for further study) on which model is applicable to each functionality/parameter."
+  }
+ },
+ "b79245fe29965d9d095aca9b": {
+  "matches": [
+   "c-I12.c"
+  ],
+  "reason": "Candidate 34 defers per-parameter classification until specific functionality design progresses, which aligns with TRUTH's decision to FFS the UE-to-NW indication for dynamic adaptation pending further progress on modelling, parameters, and granularity.",
+  "raw": {
+   "matches": [
+    34
+   ],
+   "reason": "Candidate 34 defers per-parameter classification until specific functionality design progresses, which aligns with TRUTH's decision to FFS the UE-to-NW indication for dynamic adaptation pending further progress on modelling, parameters, and granularity."
+  }
+ },
+ "cc429c7c256e179607fb548f": {
+  "matches": [],
+  "reason": "None of the candidates address the decision that RAN2 observations are not meant to change or influence the charging framework outside RAN2 scope; all candidates concern other technical topics like QoS, HOL blocking, burst reporting, etc.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the decision that RAN2 observations are not meant to change or influence the charging framework outside RAN2 scope; all candidates concern other technical topics like QoS, HOL blocking, burst reporting, etc."
+  }
+ },
+ "4414b02b52dde1ad3b45bf4d": {
+  "matches": [],
+  "reason": "None of the candidates address the specific editorial action to update wording by adding 'and any other feedback'; all candidates concern technical mechanisms unrelated to this decision.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific editorial action to update wording by adding 'and any other feedback'; all candidates concern technical mechanisms unrelated to this decision."
+  }
+ },
+ "7126eb309852e38425fa64f0": {
+  "matches": [],
+  "reason": "The TRUTH records approval of a specific LS (R2-2606039), but none of the candidates specifically state that this particular LS was approved; candidates [43] and [45] mention sending LSs to SA2 but do not reference R2-2606039 or its approval.",
+  "raw": {
+   "matches": [],
+   "reason": "The TRUTH records approval of a specific LS (R2-2606039), but none of the candidates specifically state that this particular LS was approved; candidates [43] and [45] mention sending LSs to SA2 but do not reference R2-2606039 or its approval."
+  }
+ },
+ "d9b9ec8956b481535cdecc3a": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision about potentially revising the legacy 5G QoS framework sentence regarding GBR resource types and uniform PDB/PER enforcement causing spectral inefficiency for some 6G scenarios.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision about potentially revising the legacy 5G QoS framework sentence regarding GBR resource types and uniform PDB/PER enforcement causing spectral inefficiency for some 6G scenarios."
+  }
+ },
+ "a017a6816a27688755fb959b": {
+  "matches": [],
+  "reason": "None of the candidates address the procedural decision that a specific TP will be used as baseline for the main TR and further reviewed over email discussion; all candidates concern technical mechanism decisions.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the procedural decision that a specific TP will be used as baseline for the main TR and further reviewed over email discussion; all candidates concern technical mechanism decisions."
+  }
+ },
+ "c8507702fa00516bf6f188a8": {
+  "matches": [
+   "c-I14.a"
+  ],
+  "reason": "Candidate 37 matches TRUTH by agreeing to study RAN-level compensation for dynamic non-3GPP (tethering) delay and reliability, which is the same decision as studying tethering use case and its fit in the QoS framework.",
+  "raw": {
+   "matches": [
+    37
+   ],
+   "reason": "Candidate 37 matches TRUTH by agreeing to study RAN-level compensation for dynamic non-3GPP (tethering) delay and reliability, which is the same decision as studying tethering use case and its fit in the QoS framework."
+  }
+ },
+ "ec92672cbe4329ca8fbb92ac": {
+  "matches": [
+   "c-I17.a"
+  ],
+  "reason": "Candidate 43 agrees to send a consolidated LS to SA2 covering identified open questions, which aligns with TRUTH's decision to continue offline identifying questions for SA2 and discuss what to ask.",
+  "raw": {
+   "matches": [
+    43
+   ],
+   "reason": "Candidate 43 agrees to send a consolidated LS to SA2 covering identified open questions, which aligns with TRUTH's decision to continue offline identifying questions for SA2 and discuss what to ask."
+  }
+ },
+ "04e69f9034d532d7ef144dc6": {
+  "matches": [],
+  "reason": "No candidate addresses the specific decision to continue studying service characteristics awareness (understanding available information/characteristics and their usefulness) while coordinating with SA2 and considering user privacy.",
+  "raw": {
+   "matches": [],
+   "reason": "No candidate addresses the specific decision to continue studying service characteristics awareness (understanding available information/characteristics and their usefulness) while coordinating with SA2 and considering user privacy."
+  }
+ },
+ "db96c251628f4f08738a80f2": {
+  "matches": [
+   "c-I4.c"
+  ],
+  "reason": "Candidate 12 covers the decision that burst information is useful to report to the scheduler by supporting both MAC CE and RRC-based reporting with a new independent MAC CE, which encompasses the general agreement on burst information reporting.",
+  "raw": {
+   "matches": [
+    12
+   ],
+   "reason": "Candidate 12 covers the decision that burst information is useful to report to the scheduler by supporting both MAC CE and RRC-based reporting with a new independent MAC CE, which encompasses the general agreement on burst information reporting."
+  }
+ },
+ "94848cc6146465b6f062c789": {
+  "matches": [
+   "c-I4.c"
+  ],
+  "reason": "Candidate 12 explicitly states that a new MAC CE independent from BSR/DSR is introduced for burst information reporting, which constitutes separate reporting of different types of data (burst information vs. legacy buffer status), matching the TRUTH decision to study separate reporting of the three types of data.",
+  "raw": {
+   "matches": [
+    12
+   ],
+   "reason": "Candidate 12 explicitly states that a new MAC CE independent from BSR/DSR is introduced for burst information reporting, which constitutes separate reporting of different types of data (burst information vs. legacy buffer status), matching the TRUTH decision to study separate reporting of the three types of data."
+  }
+ },
+ "07fae72699e34385b8072b02": {
+  "matches": [
+   "c-I5.a"
+  ],
+  "reason": "Candidate 13 states that the reporting granularity should be per-LCG (same as legacy BSR/DSR), which directly matches the TRUTH that the granularity of reporting should follow the same granularity as BSR.",
+  "raw": {
+   "matches": [
+    13
+   ],
+   "reason": "Candidate 13 states that the reporting granularity should be per-LCG (same as legacy BSR/DSR), which directly matches the TRUTH that the granularity of reporting should follow the same granularity as BSR."
+  }
+ },
+ "67885865c97e6f1695f1a15f": {
+  "matches": [
+   "e-I11.a",
+   "e-I11.b"
+  ],
+  "reason": "Candidates 29 and 30 describe the dynamic L2 parameter adaptation model where network-configured constraints/controls are applied (NW-configured ranges or NW-controlled activation), which encompasses supporting NW load and congestion conditions as a study scenario for dynamic adaptation.",
+  "raw": {
+   "matches": [
+    29,
+    30
+   ],
+   "reason": "Candidates 29 and 30 describe the dynamic L2 parameter adaptation model where network-configured constraints/controls are applied (NW-configured ranges or NW-controlled activation), which encompasses supporting NW load and congestion conditions as a study scenario for dynamic adaptation."
+  }
+ },
+ "abb208c68f9d33840427e843": {
+  "matches": [
+   "e-I12.a"
+  ],
+  "reason": "Candidate 32 directly addresses the identification of specific L2 parameters for dynamic adaptation by classifying which require UE-NW alignment versus autonomous adaptation, aligning with TRUTH's direction of identifying adaptable L2 functionalities/parameters based on radio/channel conditions.",
+  "raw": {
+   "matches": [
+    32
+   ],
+   "reason": "Candidate 32 directly addresses the identification of specific L2 parameters for dynamic adaptation by classifying which require UE-NW alignment versus autonomous adaptation, aligning with TRUTH's direction of identifying adaptable L2 functionalities/parameters based on radio/channel conditions."
+  }
+ },
+ "dfe9818032f1a17d8b1ca7a5": {
+  "matches": [
+   "e-I11.a"
+  ],
+  "reason": "Candidate 29 describes a dynamic L2 parameter adaptation model where UE autonomously adapts within NW-configured constraints while ensuring network control for parameters requiring alignment, which matches TRUTH's decision to study UE internal awareness triggering dynamic L2 adaptation with focus on identifying conditions, adaptable functionalities, and how to ensure network control.",
+  "raw": {
+   "matches": [
+    29
+   ],
+   "reason": "Candidate 29 describes a dynamic L2 parameter adaptation model where UE autonomously adapts within NW-configured constraints while ensuring network control for parameters requiring alignment, which matches TRUTH's decision to study UE internal awareness triggering dynamic L2 adaptation with focus on identifying conditions, adaptable functionalities, and how to ensure network control."
+  }
+ },
+ "a14c78504c3e045950247cc0": {
+  "matches": [
+   "e-I11.c"
+  ],
+  "reason": "Candidate 31 describes studying dynamic adaptation of L2 parameters (LCP mapping restrictions) as part of the dynamic L2 adaptation study, which aligns with TRUTH's statement that dynamic adaptation is studied in agreed scenarios for specified functionalities.",
+  "raw": {
+   "matches": [
+    31
+   ],
+   "reason": "Candidate 31 describes studying dynamic adaptation of L2 parameters (LCP mapping restrictions) as part of the dynamic L2 adaptation study, which aligns with TRUTH's statement that dynamic adaptation is studied in agreed scenarios for specified functionalities."
+  }
+ },
+ "cf2bb8d43e81e3c0acebaba7": {
+  "matches": [
+   "e-I3.a"
+  ],
+  "reason": "Candidate 8 mentions studying a PDCP SDU discard notification scheme and importance-aware retransmission ordering, which covers the TRUTH's decision to study discarding mechanisms including discardTimer adaptation and importance-based discarding.",
+  "raw": {
+   "matches": [
+    8
+   ],
+   "reason": "Candidate 8 mentions studying a PDCP SDU discard notification scheme and importance-aware retransmission ordering, which covers the TRUTH's decision to study discarding mechanisms including discardTimer adaptation and importance-based discarding."
+  }
+ },
+ "155aa948073e09f8ca339a0f": {
+  "matches": [
+   "e-I2.c"
+  ],
+  "reason": "Candidate 6 explicitly includes 't-Reordering adaptation' as part of the RAN2 study scope for HOL blocking, which directly covers the TRUTH's decision that the study should identify and evaluate impacts of adapting the reordering timer to ARQ/HARQ retransmissions.",
+  "raw": {
+   "matches": [
+    6
+   ],
+   "reason": "Candidate 6 explicitly includes 't-Reordering adaptation' as part of the RAN2 study scope for HOL blocking, which directly covers the TRUTH's decision that the study should identify and evaluate impacts of adapting the reordering timer to ARQ/HARQ retransmissions."
+  }
+ },
+ "af727b26c63eae3358cc3368": {
+  "matches": [],
+  "reason": "None of the candidates address retransmission procedures with focus on ARQ-related enhancements (t-Reassembly adaptation, timely polling/retransmission, stopping obsolete packet re-tx); they cover different topics such as HOL blocking, burst reporting, PDCP duplication, QoS differentiation, and dynamic L2 parameter adaptation.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address retransmission procedures with focus on ARQ-related enhancements (t-Reassembly adaptation, timely polling/retransmission, stopping obsolete packet re-tx); they cover different topics such as HOL blocking, burst reporting, PDCP duplication, QoS differentiation, and dynamic L2 parameter adaptation."
+  }
+ },
+ "bfb7fec4089860ab3ce57332": {
+  "matches": [
+   "e-I11.c"
+  ],
+  "reason": "Candidate 31 describes studying dynamic LCP mapping restriction adaptation, which covers the TRUTH's decision on LCP with initial focus on priority adaptation and token-bucket parameter adaptation as part of the broader dynamic L2 parameter adaptation study.",
+  "raw": {
+   "matches": [
+    31
+   ],
+   "reason": "Candidate 31 describes studying dynamic LCP mapping restriction adaptation, which covers the TRUTH's decision on LCP with initial focus on priority adaptation and token-bucket parameter adaptation as part of the broader dynamic L2 parameter adaptation study."
+  }
+ },
+ "a973f9c90f3c5c351c28df7a": {
+  "matches": [
+   "e-I11.a"
+  ],
+  "reason": "Candidate 29 describes the same decision as TRUTH: UE autonomously selects within NW-configured ranges/sets for parameters not requiring alignment (matching 'NW configures criteria/trigger and UE switches within range/between sets'), with FFS on whether NW configuration is needed for certain parameters, while candidates 30-34 address different aspects of the adaptation model.",
+  "raw": {
+   "matches": [
+    29
+   ],
+   "reason": "Candidate 29 describes the same decision as TRUTH: UE autonomously selects within NW-configured ranges/sets for parameters not requiring alignment (matching 'NW configures criteria/trigger and UE switches within range/between sets'), with FFS on whether NW configuration is needed for certain parameters, while candidates 30-34 address different aspects of the adaptation model."
+  }
+ },
+ "901b43138f853ad56d7fd4f5": {
+  "matches": [
+   "e-I11.b"
+  ],
+  "reason": "Candidate 30 describes NW-controlled activation of L2 parameter sets via explicit confirmation, which aligns with TRUTH's decision that the network explicitly activates dynamic adaptation or a value/set/range.",
+  "raw": {
+   "matches": [
+    30
+   ],
+   "reason": "Candidate 30 describes NW-controlled activation of L2 parameter sets via explicit confirmation, which aligns with TRUTH's decision that the network explicitly activates dynamic adaptation or a value/set/range."
+  }
+ },
+ "b45c39e806a368c8438e601f": {
+  "matches": [
+   "e-I11.b"
+  ],
+  "reason": "Candidate 30 describes the UE requesting a parameter/QoS update (via MAC CE) and applying it only after explicit NW confirmation, which matches the TRUTH's decision that the UE requests within configured ranges/sets and the NW confirms the selection.",
+  "raw": {
+   "matches": [
+    30
+   ],
+   "reason": "Candidate 30 describes the UE requesting a parameter/QoS update (via MAC CE) and applying it only after explicit NW confirmation, which matches the TRUTH's decision that the UE requests within configured ranges/sets and the NW confirms the selection."
+  }
+ },
+ "4d672420231aad07586591ff": {
+  "matches": [
+   "e-I12.c"
+  ],
+  "reason": "Candidate 34 defers per-parameter classification until specific functionality design progresses, which aligns with TRUTH's decision of 'FFS which model is applicable to each functionality/parameter' — both defer the determination of which adaptation model applies to each parameter.",
+  "raw": {
+   "matches": [
+    34
+   ],
+   "reason": "Candidate 34 defers per-parameter classification until specific functionality design progresses, which aligns with TRUTH's decision of 'FFS which model is applicable to each functionality/parameter' — both defer the determination of which adaptation model applies to each parameter."
+  }
+ },
+ "f74d4e6071e18bc504e377cc": {
+  "matches": [
+   "e-I12.c"
+  ],
+  "reason": "Candidate 34 defers per-parameter classification until specific functionality design progresses, which aligns with the TRUTH's decision to defer (FFS) whether UE-to-NW indication for dynamic adaptation is necessary until further progress on modelling, parameters, and granularity is made.",
+  "raw": {
+   "matches": [
+    34
+   ],
+   "reason": "Candidate 34 defers per-parameter classification until specific functionality design progresses, which aligns with the TRUTH's decision to defer (FFS) whether UE-to-NW indication for dynamic adaptation is necessary until further progress on modelling, parameters, and granularity is made."
+  }
+ },
+ "6f4e36a7a3468b94792b46e2": {
+  "matches": [],
+  "reason": "None of the candidates address the observation that RAN2's work is not meant to change or influence the charging framework outside its scope; all candidates focus on other technical topics such as QoS flow differentiation, HOL blocking, burst reporting, FEC awareness, or L2 parameter adaptation.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the observation that RAN2's work is not meant to change or influence the charging framework outside its scope; all candidates focus on other technical topics such as QoS flow differentiation, HOL blocking, burst reporting, FEC awareness, or L2 parameter adaptation."
+  }
+ },
+ "9efff7494e8045bcd1f72edb": {
+  "matches": [],
+  "reason": "None of the candidates relate to updating an action item with the phrase 'and any other feedback'; they all concern technical mechanisms like QoS, PDCP, burst reporting, etc.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates relate to updating an action item with the phrase 'and any other feedback'; they all concern technical mechanisms like QoS, PDCP, burst reporting, etc."
+  }
+ },
+ "cbc452392546516de34de820": {
+  "matches": [],
+  "reason": "None of the candidates specifically state that LS R2-2606039 is approved with changes; they discuss various technical topics without referencing this specific LS approval decision.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates specifically state that LS R2-2606039 is approved with changes; they discuss various technical topics without referencing this specific LS approval decision."
+  }
+ },
+ "ad2b694e56a9650081b8956b": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision about potentially revising the legacy 5G QoS framework description regarding GBR resource types and uniform PDB/PER enforcement causing spectral inefficiency for some 6G scenarios.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision about potentially revising the legacy 5G QoS framework description regarding GBR resource types and uniform PDB/PER enforcement causing spectral inefficiency for some 6G scenarios."
+  }
+ },
+ "444f64fc539a6797d5c86f47": {
+  "matches": [],
+  "reason": "None of the candidates address the procedural decision that a specific TP will serve as the rapporteur's baseline for the main TR and be further reviewed via email discussion; all candidates concern technical decisions on various RAN2 topics.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the procedural decision that a specific TP will serve as the rapporteur's baseline for the main TR and be further reviewed via email discussion; all candidates concern technical decisions on various RAN2 topics."
+  }
+ },
+ "aa43b604e75e9602c774bc97": {
+  "matches": [
+   "e-I14.a"
+  ],
+  "reason": "Candidate 37 matches TRUTH by agreeing to study RAN-level compensation for tethering (non-3GPP link delay/PER exposure), which aligns with studying the tethering use case and how it fits in the QoS framework.",
+  "raw": {
+   "matches": [
+    37
+   ],
+   "reason": "Candidate 37 matches TRUTH by agreeing to study RAN-level compensation for tethering (non-3GPP link delay/PER exposure), which aligns with studying the tethering use case and how it fits in the QoS framework."
+  }
+ },
+ "3f85c302b42c6c939be3190a": {
+  "matches": [
+   "e-I17.a"
+  ],
+  "reason": "Candidate 43 matches the TRUTH decision to send a consolidated LS to SA2 covering identified open questions, which aligns with continuing offline to identify questions and information to ask SA2.",
+  "raw": {
+   "matches": [
+    43
+   ],
+   "reason": "Candidate 43 matches the TRUTH decision to send a consolidated LS to SA2 covering identified open questions, which aligns with continuing offline to identify questions and information to ask SA2."
+  }
+ },
+ "46d39a4a0df96456592cfe2d": {
+  "matches": [],
+  "reason": "None of the candidates address the decision to continue investigating service characteristics awareness aspects, understand available information/characteristics and their usefulness, coordinate with SA2's work, and consider user privacy.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the decision to continue investigating service characteristics awareness aspects, understand available information/characteristics and their usefulness, coordinate with SA2's work, and consider user privacy."
+  }
+ },
+ "51a61be21685cd7d43a3aad3": {
+  "matches": [
+   "e-I4.a",
+   "e-I4.b",
+   "e-I4.c"
+  ],
+  "reason": "Candidates 10, 11, and 12 all address the same decision that burst information should be reported to the scheduler via signalling mechanisms (MAC CE, RRC, or both), matching TRUTH's agreement that burst information is useful to report to the scheduler for both 5G and 6G.",
+  "raw": {
+   "matches": [
+    10,
+    11,
+    12
+   ],
+   "reason": "Candidates 10, 11, and 12 all address the same decision that burst information should be reported to the scheduler via signalling mechanisms (MAC CE, RRC, or both), matching TRUTH's agreement that burst information is useful to report to the scheduler for both 5G and 6G."
+  }
+ },
+ "666b49010de6f605915da195": {
+  "matches": [
+   "e-I7.c"
+  ],
+  "reason": "Candidate 21 matches TRUTH as it supports reporting different data types (non-AS buffer size, non-generated data size) separately with distinct fields in a new MAC CE format.",
+  "raw": {
+   "matches": [
+    21
+   ],
+   "reason": "Candidate 21 matches TRUTH as it supports reporting different data types (non-AS buffer size, non-generated data size) separately with distinct fields in a new MAC CE format."
+  }
+ },
+ "efaa8a4c4c06da12376de6e2": {
+  "matches": [
+   "e-I5.a"
+  ],
+  "reason": "Candidate 13 states that burst information reporting granularity should be per-LCG (same as legacy BSR/DSR), which matches the TRUTH that reporting granularity should follow the same granularity as BSR.",
+  "raw": {
+   "matches": [
+    13
+   ],
+   "reason": "Candidate 13 states that burst information reporting granularity should be per-LCG (same as legacy BSR/DSR), which matches the TRUTH that reporting granularity should follow the same granularity as BSR."
+  }
+ },
+ "137a6a54bcf6fcbf9669767c": {
+  "matches": [
+   "c-I8.b"
+  ],
+  "reason": "Candidate 21 states that SR should be supported regardless of CB-PUSCH and that further enhancements (like multi-bit SR) should wait for RAN1 progress, which matches the TRUTH decision that SR is required from RAN2's perspective while RAN1 continues on 1-bit vs. multi-bit.",
+  "raw": {
+   "matches": [
+    21
+   ],
+   "reason": "Candidate 21 states that SR should be supported regardless of CB-PUSCH and that further enhancements (like multi-bit SR) should wait for RAN1 progress, which matches the TRUTH decision that SR is required from RAN2's perspective while RAN1 continues on 1-bit vs. multi-bit."
+  }
+ },
+ "e28c8a197fe6b5bc8df6adf0": {
+  "matches": [
+   "c-I1.a"
+  ],
+  "reason": "Candidate 1 confirms CB-PUSCH is beneficial for reducing latency and increasing UL resource efficiency, which aligns with the TRUTH's core observations that both Option 1 (shared DMRS) and Option 2 (dedicated DMRS) may reduce BSR transmission latency and improve radio resource efficiency compared to legacy SR/BSR.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 confirms CB-PUSCH is beneficial for reducing latency and increasing UL resource efficiency, which aligns with the TRUTH's core observations that both Option 1 (shared DMRS) and Option 2 (dedicated DMRS) may reduce BSR transmission latency and improve radio resource efficiency compared to legacy SR/BSR."
+  }
+ },
+ "9aaf0f078300d31dfc0f3583": {
+  "matches": [
+   "c-I14.b",
+   "c-I14.c"
+  ],
+  "reason": "The TRUTH describes studying service differentiation with dynamic grant, understanding granularity, and how it fits with LCP including dynamic adaptation and restriction; candidates 36 and 37 both describe studying UL grant enhancement with finer granularity (per-LCG or per-LCH), which covers the same technical content about granularity in the context of dynamic grant scheduling.",
+  "raw": {
+   "matches": [
+    36,
+    37
+   ],
+   "reason": "The TRUTH describes studying service differentiation with dynamic grant, understanding granularity, and how it fits with LCP including dynamic adaptation and restriction; candidates 36 and 37 both describe studying UL grant enhancement with finer granularity (per-LCG or per-LCH), which covers the same technical content about granularity in the context of dynamic grant scheduling."
+  }
+ },
+ "fbe8020abbfac084155a6972": {
+  "matches": [
+   "c-I12.a"
+  ],
+  "reason": "Candidate 30 states PHR should be kept separate from the unified BSR/DSR report, which aligns with TRUTH's decision that PHR should be supported in 6G Day-1 separate from buffer/delay status.",
+  "raw": {
+   "matches": [
+    30
+   ],
+   "reason": "Candidate 30 states PHR should be kept separate from the unified BSR/DSR report, which aligns with TRUTH's decision that PHR should be supported in 6G Day-1 separate from buffer/delay status."
+  }
+ },
+ "d8c758b4821269b0d76c5fed": {
+  "matches": [
+   "e-I8.b"
+  ],
+  "reason": "Candidate 21 states SR should be supported regardless of CB-PUSCH and that further SR enhancements (e.g., multi-bit) should wait for RAN1 progress, which matches TRUTH's position that SR is required from RAN2's view while the 1-bit vs. multi-bit discussion belongs to RAN1.",
+  "raw": {
+   "matches": [
+    21
+   ],
+   "reason": "Candidate 21 states SR should be supported regardless of CB-PUSCH and that further SR enhancements (e.g., multi-bit) should wait for RAN1 progress, which matches TRUTH's position that SR is required from RAN2's view while the 1-bit vs. multi-bit discussion belongs to RAN1."
+  }
+ },
+ "3c07e5793f225f2940583f00": {
+  "matches": [
+   "e-I1.a"
+  ],
+  "reason": "Candidate 1 captures the core observation from the simulation results that CB-PUSCH is beneficial for reducing latency and increasing UL resource efficiency, which aligns with TRUTH's findings about Option 1 (shared PUSCH/DMRS) and Option 2 both potentially reducing BSR transmission latency and improving radio resource efficiency compared to 5G SR/BSR.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 captures the core observation from the simulation results that CB-PUSCH is beneficial for reducing latency and increasing UL resource efficiency, which aligns with TRUTH's findings about Option 1 (shared PUSCH/DMRS) and Option 2 both potentially reducing BSR transmission latency and improving radio resource efficiency compared to 5G SR/BSR."
+  }
+ },
+ "25c29e163f35e4fc2ef4b7f1": {
+  "matches": [
+   "e-I14.b",
+   "e-I14.c"
+  ],
+  "reason": "The TRUTH calls for studying service differentiation with dynamic grant by understanding granularity and restriction/prioritization within LCP; candidates 36 and 37 both describe studying UL grant enhancement with finer granularity (per-LCG or per-LCH), which is the same technical direction of investigating grant granularity as part of scheduling differentiation.",
+  "raw": {
+   "matches": [
+    36,
+    37
+   ],
+   "reason": "The TRUTH calls for studying service differentiation with dynamic grant by understanding granularity and restriction/prioritization within LCP; candidates 36 and 37 both describe studying UL grant enhancement with finer granularity (per-LCG or per-LCH), which is the same technical direction of investigating grant granularity as part of scheduling differentiation."
+  }
+ },
+ "5203a41e5aa2f4819ee7088c": {
+  "matches": [
+   "e-I12.a"
+  ],
+  "reason": "Candidate 30 states that PHR should be kept separate from the unified BSR/DSR report, which aligns with TRUTH's decision that PHR should be supported in 6G Day-1 separate from buffer/delay status.",
+  "raw": {
+   "matches": [
+    30
+   ],
+   "reason": "Candidate 30 states that PHR should be kept separate from the unified BSR/DSR report, which aligns with TRUTH's decision that PHR should be supported in 6G Day-1 separate from buffer/delay status."
+  }
+ },
+ "c2fc1817914cca56da417161": {
+  "matches": [
+   "c-I3.b"
+  ],
+  "reason": "Candidate 6 matches TRUTH exactly, supporting RSRP threshold-based RACH type selection when both 2-step and 4-step RA are configured while leaving other conditions (for TN and NTN) FFS in the WI phase.",
+  "raw": {
+   "matches": [
+    6
+   ],
+   "reason": "Candidate 6 matches TRUTH exactly, supporting RSRP threshold-based RACH type selection when both 2-step and 4-step RA are configured while leaving other conditions (for TN and NTN) FFS in the WI phase."
+  }
+ },
+ "05d4815012f1eeab895ca017": {
+  "matches": [
+   "c-I4.a"
+  ],
+  "reason": "Candidate 8 matches the TRUTH decision to support UE-triggered switching from 2-step to 4-step RACH without network indication, with detailed conditions left FFS for the WI phase.",
+  "raw": {
+   "matches": [
+    8
+   ],
+   "reason": "Candidate 8 matches the TRUTH decision to support UE-triggered switching from 2-step to 4-step RACH without network indication, with detailed conditions left FFS for the WI phase."
+  }
+ },
+ "919335f6515f2df6a49b423e": {
+  "matches": [
+   "c-I1.a",
+   "c-I2.a"
+  ],
+  "reason": "TRUTH states the aim to unify 2-step and 4-step procedures for at least RAR format and RNTI; candidate [1] adopts a unified RAR/MsgB MAC PDU format and candidate [3] unifies RA-RNTI and MsgB-RNTI into a common RNTI, together covering both aspects of the TRUTH decision.",
+  "raw": {
+   "matches": [
+    1,
+    3
+   ],
+   "reason": "TRUTH states the aim to unify 2-step and 4-step procedures for at least RAR format and RNTI; candidate [1] adopts a unified RAR/MsgB MAC PDU format and candidate [3] unifies RA-RNTI and MsgB-RNTI into a common RNTI, together covering both aspects of the TRUTH decision."
+  }
+ },
+ "a4848a46c94ecc4ae8448f0e": {
+  "matches": [
+   "c-I9.a"
+  ],
+  "reason": "Candidate 20 directly matches the TRUTH decision that RA prioritization with differentiated power ramping and backoff is supported, with other details FFS in the WI phase.",
+  "raw": {
+   "matches": [
+    20
+   ],
+   "reason": "Candidate 20 directly matches the TRUTH decision that RA prioritization with differentiated power ramping and backoff is supported, with other details FFS in the WI phase."
+  }
+ },
+ "d3fc681e01f28d9504adadd7": {
+  "matches": [
+   "c-I8.c"
+  ],
+  "reason": "Candidate 19 directly addresses the decision to wait for RAN1 input before deciding whether to support RA configuration by RACH partitioning, which aligns with the TRUTH that RACH partitioning can be supported in cases where really needed (i.e., it is a conditional/deferred acceptance rather than an outright yes or no).",
+  "raw": {
+   "matches": [
+    19
+   ],
+   "reason": "Candidate 19 directly addresses the decision to wait for RAN1 input before deciding whether to support RA configuration by RACH partitioning, which aligns with the TRUTH that RACH partitioning can be supported in cases where really needed (i.e., it is a conditional/deferred acceptance rather than an outright yes or no)."
+  }
+ },
+ "eae661534898b61d3d8c1194": {
+  "matches": [
+   "c-I10.a",
+   "c-I11.a",
+   "c-I12.a"
+  ],
+  "reason": "Candidates 22, 24, and 26 each state that RAN2 will study the respective solution (additional RACH resources by RAR/DCI, beam-specific RACH resource configuration, and clustered RACH resources with common signals) for efficient RA resource usage, which aligns with TRUTH's decision to study these items after sufficient RAN1 progress.",
+  "raw": {
+   "matches": [
+    22,
+    24,
+    26
+   ],
+   "reason": "Candidates 22, 24, and 26 each state that RAN2 will study the respective solution (additional RACH resources by RAR/DCI, beam-specific RACH resource configuration, and clustered RACH resources with common signals) for efficient RA resource usage, which aligns with TRUTH's decision to study these items after sufficient RAN1 progress."
+  }
+ },
+ "1bbdf286cea16bbecf6fc4b6": {
+  "matches": [
+   "c-I19.a"
+  ],
+  "reason": "Candidate 42 covers studying dynamic CG parameter adaptation via L1/L2 signaling, which encompasses the TRUTH's decision to study adaptation of CG RRC configuration parameters as a broader statement including RRC-level parameter adjustments.",
+  "raw": {
+   "matches": [
+    42
+   ],
+   "reason": "Candidate 42 covers studying dynamic CG parameter adaptation via L1/L2 signaling, which encompasses the TRUTH's decision to study adaptation of CG RRC configuration parameters as a broader statement including RRC-level parameter adjustments."
+  }
+ },
+ "7d3fc12a36a6e8c8c4ec4277": {
+  "matches": [
+   "e-I3.a",
+   "e-I3.b"
+  ],
+  "reason": "Candidates 5 and 6 both address RACH type selection by RSRP threshold when both 2-step and 4-step RA are configured; candidate 6 explicitly matches the TRUTH's full statement including the FFS on other conditions for TN and NTN in the WI phase, while candidate 5 covers the same core decision (RSRP threshold as baseline) as a subset.",
+  "raw": {
+   "matches": [
+    5,
+    6
+   ],
+   "reason": "Candidates 5 and 6 both address RACH type selection by RSRP threshold when both 2-step and 4-step RA are configured; candidate 6 explicitly matches the TRUTH's full statement including the FFS on other conditions for TN and NTN in the WI phase, while candidate 5 covers the same core decision (RSRP threshold as baseline) as a subset."
+  }
+ },
+ "9b12f141cf1c6cb15e80834b": {
+  "matches": [
+   "e-I4.a"
+  ],
+  "reason": "Candidate 8 matches the TRUTH by supporting UE-triggered switching from 2-step to 4-step RACH without network indication, with detailed conditions left as FFS (to be studied in WI phase), which aligns with the TRUTH's support for one-way switching and deferring specific conditions.",
+  "raw": {
+   "matches": [
+    8
+   ],
+   "reason": "Candidate 8 matches the TRUTH by supporting UE-triggered switching from 2-step to 4-step RACH without network indication, with detailed conditions left as FFS (to be studied in WI phase), which aligns with the TRUTH's support for one-way switching and deferring specific conditions."
+  }
+ },
+ "b54ad69ca2e867d1b573a2cc": {
+  "matches": [
+   "e-I1.a",
+   "e-I2.a"
+  ],
+  "reason": "TRUTH states the aim to unify 2-step and 4-step procedures at least for RAR format and RNTI; candidate 1 matches on unified RAR format and candidate 3 matches on unified/common RNTI, both in the same supporting direction.",
+  "raw": {
+   "matches": [
+    1,
+    3
+   ],
+   "reason": "TRUTH states the aim to unify 2-step and 4-step procedures at least for RAR format and RNTI; candidate 1 matches on unified RAR format and candidate 3 matches on unified/common RNTI, both in the same supporting direction."
+  }
+ },
+ "a8d89b4f7b0e4e0c93a7ff85": {
+  "matches": [
+   "e-I9.a"
+  ],
+  "reason": "Candidate 20 directly states the same decision: RA prioritization with differentiated power ramping and backoff is supported, with other details FFS in the WI phase.",
+  "raw": {
+   "matches": [
+    20
+   ],
+   "reason": "Candidate 20 directly states the same decision: RA prioritization with differentiated power ramping and backoff is supported, with other details FFS in the WI phase."
+  }
+ },
+ "8944421b6dc8da2d611ba59d": {
+  "matches": [
+   "e-I8.c"
+  ],
+  "reason": "Candidate 19 explicitly defers the decision on RACH partitioning pending a RAN1 LS reply, which aligns with TRUTH's statement that RA configuration by RACH partitioning can be supported only where really needed (i.e., not committing to it now but keeping it available).",
+  "raw": {
+   "matches": [
+    19
+   ],
+   "reason": "Candidate 19 explicitly defers the decision on RACH partitioning pending a RAN1 LS reply, which aligns with TRUTH's statement that RA configuration by RACH partitioning can be supported only where really needed (i.e., not committing to it now but keeping it available)."
+  }
+ },
+ "18e228f668f44cea4b794a44": {
+  "matches": [
+   "e-I10.a",
+   "e-I11.a",
+   "e-I12.a"
+  ],
+  "reason": "Candidates 22, 24, and 26 each confirm the decision to study the respective efficient RA resource usage solutions (additional RACH resources by RAR/DCI, beam-specific RACH configuration, and clustered RACH with common signals), which together constitute the TRUTH's decision to study at least these RAN2-specific UP impacts.",
+  "raw": {
+   "matches": [
+    22,
+    24,
+    26
+   ],
+   "reason": "Candidates 22, 24, and 26 each confirm the decision to study the respective efficient RA resource usage solutions (additional RACH resources by RAR/DCI, beam-specific RACH configuration, and clustered RACH with common signals), which together constitute the TRUTH's decision to study at least these RAN2-specific UP impacts."
+  }
+ },
+ "7d715b77058e55432b2af432": {
+  "matches": [
+   "e-I19.a"
+  ],
+  "reason": "Candidate 42 explicitly states studying dynamic CG parameter adjustment via L1/L2 signaling, which directly corresponds to the TRUTH decision to study adaptation of CG RRC configuration parameters.",
+  "raw": {
+   "matches": [
+    42
+   ],
+   "reason": "Candidate 42 explicitly states studying dynamic CG parameter adjustment via L1/L2 signaling, which directly corresponds to the TRUTH decision to study adaptation of CG RRC configuration parameters."
+  }
+ },
+ "3467c50e7463582d0a166ab6": {
+  "matches": [
+   "c-I13.a"
+  ],
+  "reason": "Candidate 27 matches the TRUTH decision to send an LS to RAN1 regarding partial TB delivery and what can be reliably decoded/delivered, as it explicitly states 'pursue partial TB delivery and send LS to RAN1'.",
+  "raw": {
+   "matches": [
+    27
+   ],
+   "reason": "Candidate 27 matches the TRUTH decision to send an LS to RAN1 regarding partial TB delivery and what can be reliably decoded/delivered, as it explicitly states 'pursue partial TB delivery and send LS to RAN1'."
+  }
+ },
+ "182a4308e66c36ba1af5805d": {
+  "matches": [
+   "c-I13.b"
+  ],
+  "reason": "Candidate 28 states that lower-layer HOL blocking should not be pursued now and further work may be postponed until RAN1 progress, which directly matches the TRUTH decision to postpone lower-layer HOL blocking until understanding of RAN1 design is available.",
+  "raw": {
+   "matches": [
+    28
+   ],
+   "reason": "Candidate 28 states that lower-layer HOL blocking should not be pursued now and further work may be postponed until RAN1 progress, which directly matches the TRUTH decision to postpone lower-layer HOL blocking until understanding of RAN1 design is available."
+  }
+ },
+ "b612149336bb82b9fd64b496": {
+  "matches": [],
+  "reason": "None of the candidates address sending an LS to RAN1 asking about the unit (CB/TB) that can be reliably decoded and delivered to upper layers; candidate [27] mentions sending an LS to RAN1 but in a different context (partial TB delivery benefits).",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address sending an LS to RAN1 asking about the unit (CB/TB) that can be reliably decoded and delivered to upper layers; candidate [27] mentions sending an LS to RAN1 but in a different context (partial TB delivery benefits)."
+  }
+ },
+ "076bda6dc64c493d112ca5af": {
+  "matches": [
+   "e-I13.b"
+  ],
+  "reason": "Candidate 28 states that lower-layer HOL blocking work should not be pursued now and further work may be postponed until RAN1 progress, which matches the TRUTH decision to postpone pending understanding of RAN1 design.",
+  "raw": {
+   "matches": [
+    28
+   ],
+   "reason": "Candidate 28 states that lower-layer HOL blocking work should not be pursued now and further work may be postponed until RAN1 progress, which matches the TRUTH decision to postpone pending understanding of RAN1 design."
+  }
  }
 }

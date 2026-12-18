@@ -1,0 +1,109 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-18/19 XR UP enhancements already implement conditional L2 parameter adaptation and provide proven starting points for 6G study.",
+   "quote": "The NR Rel-18/19 XR UP enhancements — PSI-based discard, LCP priority adjustment, and RLC retransmission enhancement — are instances of L2 parameter dynamic adaptation."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS profile change and no-QoS-profile-change cases have fundamentally different signalling latency budgets (tens-of-ms to seconds vs. millisecond) and SA2 coordination requirements, requiring separate treatment.",
+   "quote": "These two cases have fundamentally different signalling latency budgets and SA2 coordination requirements, and should be studied separately."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Mixing the two cases without distinction leads to confusion about which triggers belong to which category, as seen in the email discussion listing five scenarios without classification.",
+   "quote": "The email discussion listed five trigger scenarios (S1–S5) without distinguishing which case each belongs to"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Three-category classification prevents protocol errors: local-only parameters need no indication, peer-alignment parameters avoid desynchronization, and scheduling-affecting parameters avoid stale scheduler information.",
+   "quote": "If Tx and Rx use different values, spurious retransmissions, loss misdetection, or protocol desynchronization may occur."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Classifying by synchronization requirement resolves the divergence in the email discussion about whether UE needs to inform network after switching.",
+   "quote": "A key divergence in the email discussion was whether the UE needs to inform the network after switching parameter sets/ranges. We consider that this divergence stems from not distinguishing the nature of different parameters."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-autonomous selection within ranges is natural for UL because the UE has direct visibility into buffer traffic as the transmitter.",
+   "quote": "In UL, the UE is the transmitter with direct visibility into buffer traffic, making \"UE-autonomous selection within ranges\" a natural baseline."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DL adaptation requires gNB-controlled switching because the UE as receiver cannot autonomously switch DL parameters.",
+   "quote": "the UE as receiver cannot autonomously switch DL parameters. DL adaptation is therefore more naturally based on \"gNB-controlled switching with notification to UE\"."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Keeping parameter structure and switching rules symmetric between UL and DL reduces specification complexity while allowing direction-specific control models.",
+   "quote": "parameter structure and switching rules remain symmetric"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Each Rel-19 XR enhancement maps directly to a specific L2 parameter type (PDCP discard, LCP priority, RLC behaviour), demonstrating concrete adaptability.",
+   "quote": "PSI-based discard introduces a second, shorter discard timer for low-importance packets within the same DRB, applied conditionally."
+  }
+ ],
+ "reported": []
+}

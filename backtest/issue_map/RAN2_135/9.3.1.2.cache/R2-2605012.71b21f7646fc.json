@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping services to different DRBs avoids both transmitter and receiver HOL blocking through per-DRB queuing, prioritization, and independent reordering.",
+   "quote": "HOLB in transmitter and receiver side is avoided by mapping services to different DRBs."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Previous analysis shows existing HOLB from eMBB within one DRB is not a severe limitation compared to transport delay.",
+   "quote": "jitter introduced by receiver side HOLB is typically significantly lower compared to transport network delay and transmitting queueing delay"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The DRB-based differentiation approach builds on the existing 5G framework as a natural evolution of SDAP rather than introducing new lower-layer mechanisms.",
+   "quote": "This provides a robust solution because it builds on the existing 5G framework, where RAN configures the mapping of traffic to DRBs, while allowing a natural evolution of SDAP to consider additional packet-mapping criteria."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Differentiation stays at the layer where packet-to-DRB mapping already occurs, avoiding introduction of traffic separation only in lower layers.",
+   "quote": "It also keeps the differentiation decision at the layer where packet-to-DRB mapping is already performed, rather than introducing traffic separation only in lower layers."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Selective out-of-order delivery must be under operator control to ensure in-order delivery for services with strict requirements.",
+   "quote": "To ensure operator control e.g. of performance for a certain service with a strict in-order delivery requirement, the option of selective-out-of-order must be a configurable option, i.e., under network control."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN does not need to treat all packets within the same QoS flow identically; it only needs to ensure QoS characteristics are met.",
+   "quote": "RAN do not need to provide all packets, within the same QoS flow, the same scheduling treatment. RAN only needs to ensure that the QoS characteristics of a given QFI are met."
+  }
+ ],
+ "reported": []
+}

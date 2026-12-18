@@ -1,0 +1,181 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-CB metadata becomes excessive for TBs with hundreds of CBs",
+   "quote": "A solution that introduces per-CB processing, per-CB alignment, or per-CB metadata may be manageable for a TB with few CBs but can become excessive when the TB contains hundreds of CBs."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-set level boundary alignment avoids constant overhead of additional headers while enabling early forwarding",
+   "quote": "No additional overhead due to new type of header. Minimal Padding only for one/selected CB-set(s)"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Portions near DMRS have higher decoding probability enabling selective early forwarding gains",
+   "quote": "Since these portions of the TB are close to DMRS, they have higher probability of successful decoding"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective forwarding benefits delay-sensitive subPDUs like TCP ACKs and MAC CEs",
+   "quote": "Early forwarding gain may be provided selectively whenever needed. Ex. for delay sensitive subPDUs (TCP ack, MAC CEs)"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-level solutions practically infeasible at large TB sizes",
+   "quote": "any CB-level solution may be practically infeasible, especially at large TB sizes"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single header adds latency during TB preparation since it requires all subPDUs ready first",
+   "quote": "The header can only be created after all subPDUs are ready (additional latency, potential complexity during TB preparation)"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Constant overhead on every TB regardless of whether early forwarding is beneficial",
+   "quote": "Constant overhead in every TB due to additional header"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Aligning with all CB boundaries causes excessive segmentation and padding",
+   "quote": "Excessive segmentation, Excessive padding for each and every CB"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "RAN1 has not finalized CBG support definition so RAN2 should wait",
+   "quote": "the decision on whether code block groups (CBGs) are to be supported, and if so, how they are defined for the considered 6G operation, is not yet finalized in RAN1"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC already defines CE-specific retransmission behavior making FARQ handling redundant",
+   "quote": "retransmission of the MAC CE is already well defined in the relevant MAC procedure"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Retransmitting old MAC CEs is problematic as information may be stale by time HARQ attempts exhausted",
+   "quote": "simply resending an old MAC CE based on HARQ failure may be problematic, since by the time all HARQ attempts for the associated TB have been exhausted, the information carried by the MAC CE may no longer reflect the current UE or network state"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Simultaneous FARQ and STATUS PDU triggering leads to overlapping redundant retransmissions",
+   "quote": "This simultaneous action can lead to overlapping retransmissions over the air interface, resulting in redundancy."
+  }
+ ],
+ "reported": []
+}

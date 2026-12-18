@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG-level reporting is insufficient for XR and AI traffic with diverse QoS flows within the same application",
+   "quote": "buffer status information and delay information for each LCG as defined in 5G NR is not sufficient to handle the various characteristics of XR and AI traffics"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR BSR/DSR cannot convey per-QoS-flow data amounts needed for proper scheduling",
+   "quote": "the network cannot know the amount of data or the amount of delay-critical data for the specific QoS flow in the same application, since the BSR and DSR in 5G NR reports the amount of data for all logical channels in the LCG"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting data volume per importance level assists network scheduling to meet target reliability for different importance levels",
+   "quote": "it would be beneficial to report the data volume associated with the importance level of the PDU set(s)"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-MAC-entity UL grant causes inflexibility because LCP allocates resources across all logical channels regardless of which stream the grant targets",
+   "quote": "even though the network allocates an uplink grant to serve the data of a specific stream, current LCP procedure performed per MAC entity does not ensure the transmission of the specific stream, which cause possible degradation of XR service and mobile AI application due to failure of transmission of data within the delay budget of the corresponding data"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer-granularity UL grants allow the network to control resource allocation per stream",
+   "quote": "the 6G L2 scheduling should have more flexibility to allocate an uplink grant with fine control of each stream, e.g., per-LCG UL grant or per-LCH UL grant"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NR LCP provides good balance between GBR flow QoS requirements and fairness among logical channels",
+   "quote": "LCP procedure provides a good balance between the QoS requirements of GBR flows and the fairness among the logical channels, it should be considered as a baseline in 6G as well"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR LCP lacks adaptiveness for dynamic QoS characteristics in XR and mobile AI",
+   "quote": "in order to support the new applications in 6G which is characterized by a mixed traffic and dynamic QoS characteristics, further enhancements are needed in UL scheduling mechanism on top of the LCP procedure"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic LCP parameter adjustment based on packet characteristics enables proper scheduling for varying traffic within the same bearer",
+   "quote": "the LCP related parameter (e.g., logical channel priority) should be dynamically adjusted as well. The dynamic LCP parameter adjustment may be performed based on the awareness of the packet characteristic within the same logical channel (e.g., importance)."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating UL grants for MAC CE and user data avoids HOL blocking and ensures both control and data delivery",
+   "quote": "If UL grants dedicated to MAC CE or user data are provided, this will offer a knob to schedule either urgent control signal or time-critical user data on the transport channel and the physical layer."
+  }
+ ],
+ "reported": []
+}

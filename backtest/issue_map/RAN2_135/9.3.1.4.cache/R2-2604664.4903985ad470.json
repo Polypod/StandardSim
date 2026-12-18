@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC-to-RLC mapping information is a prerequisite for HARQ-triggered RLC ARQ retransmission.",
+   "quote": "Information about RLC data/control PDU and MAC transport block relation is necessary for HARQ triggered RLC ARQ."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Updating the RLC TX window from HARQ ACK avoids throughput loss caused by waiting for status reports.",
+   "quote": "In NR, the transmission window update may suffer from delay leading to decreased data throughput."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ ACK-based window update lets the transmitter submit more RLC PDUs sooner.",
+   "quote": "the transmitter can submit more RLC data PDUs without waiting for the reception of the status report for the receiver."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NACK-to-ACK errors in DL fundamentally undermine fast ARQ reliability.",
+   "quote": "In DL, HARQ NACK to ACK error prevents RLC from performing fast ARQ."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing timers (t-Reassembly, t-StatusProhibit) add unnecessary delay to status report delivery and thus to ARQ retransmission.",
+   "quote": "These timers may lead to an increase of the delay for the transmission of the status report and then causing a delay for the ARQ retransmission at the transmitter."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Resetting status-report timers upon HARQ failure detection speeds up response time.",
+   "quote": "Response time of RLC status report can be enhanced according to a detection of HARQ failure and a SN gap, without waiting the expiry of the t-Reassembly."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different MAC CE types require different handling; uniform treatment is suboptimal.",
+   "quote": "Depending on the characteristics of MAC CEs, the necessary actions to be performed in the transmitter may be different when MAC CEs are included in MAC transport block and HARQ process fails."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Recreating status-type CEs with fresh information is more beneficial than blind retransmission.",
+   "quote": "if the MAC CE includes status type of information, it may be beneficial to recreate/retrigger a new data to reflect the newest status of the transmitter whereas if the MAC CE includes command type of information, it may not be necessary to recreate/retrigger a new data."
+  }
+ ],
+ "reported": []
+}

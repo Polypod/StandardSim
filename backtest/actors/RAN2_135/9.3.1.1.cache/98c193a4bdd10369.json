@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, constructive tone, grounding positions in the proven track record of existing frameworks and concrete performance trade-offs (e.g., complexity versus latency gains), while consistently offering workable middle-ground proposals that preserve backward compatibility. Yields on specific parameter choices or layer-split details when other parties raise valid implementation concerns, but keeps steering the discussion toward consensus agreements and cross-group coordination."
+  }
+ ]
+}

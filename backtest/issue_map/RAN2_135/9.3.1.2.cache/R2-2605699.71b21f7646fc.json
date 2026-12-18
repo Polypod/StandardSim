@@ -1,0 +1,99 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including LCG information makes the reported burst information more actionable for the scheduler by identifying which LCG the upcoming data belongs to.",
+   "quote": "if the UE reports the LCG information of the expected burst, the network can understand which LCG the upcoming data is likely to belong to. This can also make the reported burst information more actionable for the scheduler."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A prediction window limits proactive reporting to cases where early reporting provides scheduling benefit, avoiding stale or too-late predictions.",
+   "quote": "A prediction window can help limit proactive reporting to cases where early reporting is expected to provide scheduling benefit."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prediction confidence level prevents the network from acting on unreliable early information that could lead to unnecessary UL grants.",
+   "quote": "Inaccurate prediction may lead to unnecessary UL grants or inefficient resource allocation."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Threshold-based criteria avoid triggering proactive BSR for small, low-impact bursts where reporting overhead exceeds scheduling benefit.",
+   "quote": "This can avoid triggering proactive BSR for very small, low-impact, or unstable predicted bursts, where the reporting overhead may be larger than the scheduling benefit."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "For delay-tolerant traffic, legacy BSR is already sufficient and proactive BSR adds no value.",
+   "quote": "For delay-tolerant traffic, legacy BSR may already be sufficient."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cancellation conditions are needed for triggered proactive BSRs analogous to existing BSR cancellation mechanisms.",
+   "quote": "if proactive BSR is introduced, we think that RAN2 should further consider the cancellation conditions for triggered proactive BSRs."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without proper coordination between proactive and legacy BSR, redundant reporting and inefficient UL resource allocation result.",
+   "quote": "Without proper coordination, proactive BSR and legacy BSR for the same traffic may result in redundant reporting and inefficient UL resource allocation."
+  }
+ ],
+ "reported": []
+}

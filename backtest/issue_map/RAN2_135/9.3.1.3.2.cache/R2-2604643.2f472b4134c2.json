@@ -1,0 +1,49 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "It is unclear how the network can predict per-beam UE distribution, especially for idle/inactive UEs.",
+   "quote": "it is unclear how the network can predict per-beam UE distribution, especially for idle/inactive UEs."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The claimed resource-efficiency benefits came from overall reduction in RACH occasions, not from per-beam differentiation itself.",
+   "quote": "much of the claimed resource-efficiency benefits came from an overall reduction in the number of RACH occasions, not from the per-beam differentiation itself."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RAN2 should not invest further specification effort on beam-specific RACH before RAN1 confirms feasibility.",
+   "quote": "RAN2 should ask RAN1 to confirm feasibility before investing further specification effort on beam-specific RACH resource configuration for 6G."
+  }
+ ],
+ "reported": []
+}

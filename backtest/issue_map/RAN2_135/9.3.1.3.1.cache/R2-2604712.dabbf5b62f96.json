@@ -1,0 +1,169 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3.1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3.5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3.6",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different DMRS ports with FDM/OCC orthogonality achieve better decoding performance than same port with different scrambling IDs",
+   "quote": "benefiting from the inherent orthogonality introduced by FDM and OCC multiplexing across different DMRS ports, the system with multiple UEs configured with different DMRS ports achieves better performance compared to the scenario where UEs are configured with same DMRS port but different scrambling ID(s)"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic resource control balances collision probability and resource efficiency for shared CB-PUSCH resources",
+   "quote": "it is critical to efficiently control the use of CB-PUSCH resources, balancing both collision probability and resource efficiency, e.g., avoiding waste of CB-PUSCH resource while maintaining the collision rate within an acceptable range"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Random backoff distributes access attempts and reduces repeated collisions after contention failure",
+   "quote": "a backoff mechanism can be adopted by having UEs wait for a random backoff time before reattempting on the CB-PUSCH resources, which helps distribute the access attempts and reduce the probability of repeated collisions"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to RACH/SR prevents endless retransmissions and ensures UL access efficiency",
+   "quote": "the UE can fallback to other resources to ensure UL access efficiency and system performance"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy separate BSR and DSR mechanisms cause duplicated information reporting and unnecessary overhead",
+   "quote": "The legacy BSR and DSR mechanisms may lead to duplicated information reporting and unnecessary signalling overhead."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Conditional delay status reporting avoids redundant information while still providing delay awareness when needed",
+   "quote": "in a specific reporting, the data volume information is included for each LCG with buffered data, while the inclusion of delay status depends on the reporting trigger event"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "NR LCP design has worked effectively for many years as a proven baseline",
+   "quote": "The legacy LCP procedure, which incorporates legacy LCH priority and the PBR/BSD-based approach, has worked effectively for many years"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy LCP does not address transmission requirements of delay-critical data",
+   "quote": "it does not address the transmission requirements of delay-critical data"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current 5G MAC CE formats cannot carry combined buffer size and remaining time information",
+   "quote": "BSR cannot contain the remaining time information for LCG with delay-critical data, and DSR cannot contain the buffer size information for LCG without delay-critical data"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-autonomous adaptation of LCH parameters aligns scheduling with changing QoS flow attributes",
+   "quote": "when the attributes of a QoS flow change, the UE can adjust the LCH parameters (such as LCH priority, PBR, etc.) to align with the adaptive QoS requirements for data"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH extends naturally to most RACH triggers where TA is valid or pre-acquirable",
+   "quote": "the CB-PUSCH scheme can be applied to most RACH triggers where the TA is valid"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Updating BSR content during re-attempts provides latest buffer status for more accurate scheduling",
+   "quote": "it would be beneficial if the content of BSR MAC CE can be updated during each CB-PUSCH attempt"
+  }
+ ],
+ "reported": []
+}

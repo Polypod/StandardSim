@@ -1,0 +1,59 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Successfully received CB/CBG portions are wasted when full TB fails, causing unnecessary ARQ retransmissions and latency",
+   "quote": "Information contained in the successfully received portions of the MAC TB is not utilized at the receiver when HARQ gives up on further retransmissions. This leads to ARQ based retransmission of the same information leading to wireless resource wastage."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sequential demux from start of MAC PDU prevents parallel processing and increases latency for subPDUs in successfully decoded portions",
+   "quote": "MAC header fields enforce the MAC demultiplexing operation to be done sequentially from the beginning of the MAC PDU. This stops the receiver MAC to initiate parallel processing for MAC demultiplexing, causing increased latency."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Aligning LCP at CBG/CB granularity requires extra segmentation headers which may not be worth the overhead",
+   "quote": "It is questionable whether to accept such overhead on header bytes to solve the HoL problem at MAC layer."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adding offset/length fields at MAC PDU beginning enables parallel demux processing without sequential reading",
+   "quote": "This enables the parallel processing for MAC PDU demultiplexing operation, but HoL problem persists when the initial portion of the MAC PDU is failed to receive."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dedicated MAC header byte per CBG/CB avoids additional RLC segmentation headers and higher-layer reassembly processing",
+   "quote": "Since the segmentation related header is not added to each CBG/CB, higher layer header processing for reassembly also can be avoided."
+  }
+ ],
+ "reported": []
+}

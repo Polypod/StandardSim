@@ -1,0 +1,73 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE autonomous adaptation within configured domains avoids RRC reconfiguration latency incompatible with millisecond-scale traffic dynamics",
+   "quote": "To allow fast UE autonomous L2 adaptation while maintaining network control without a need for RRC reconfiguration the following aspects need to be studied and clearly defined"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static L2 parameters cannot handle millisecond-scale traffic dynamics of modern services",
+   "quote": "Static L2 parameters cannot handle millisecond-scale traffic dynamics."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Autonomous adaptation reduces signaling overhead compared to full RRC reconfiguration",
+   "quote": "Aa adaptation L2 framework with configured domains, triggers, and stability controls can improve QoS while reducing signaling."
+  }
+ ],
+ "reported": []
+}

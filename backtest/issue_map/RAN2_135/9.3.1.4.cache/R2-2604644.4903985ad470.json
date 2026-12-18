@@ -1,0 +1,133 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without higher LCP priority for ARQ-retransmitted data, the latency benefits of Fast ARQ are reduced because retransmission may not be selected on the intended grant.",
+   "quote": "If the logical channel carrying the retransmission does not have high enough priority, or if the grant does not have enough room after higher-priority logical channels are served, the retransmission may not be sent on the intended grant."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing LCP procedure provides no mechanism to prioritize ARQ-retransmitted data on the associated UL grant.",
+   "quote": "There is no existing mechanism to make sure ARQ-retransmitted data is sent on the UL grant associated with the HARQ process failure indication that triggered it."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Early CB delivery does not reduce end-to-end latency when PDCP reordering is still required due to cross-CB segmentation.",
+   "quote": "even if early reception is enabled on a per-CB(G) basis, it does not reduce the end-to-end latency, because a PDU received earlier still has to wait at the PDCP layer for other PDUs that have not yet been received."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Benefits of early CB delivery are limited to specific scenarios such as single-LCH payloads per CB without cross-CB segmentation.",
+   "quote": "A benefit is possible only in the other case. In that case, each code block corresponds to a single logical channel's payload, and there is no cross-CB segmentation of that logical channel's data."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Aligning MAC subPDUs with CB boundaries requires additional specification effort because TB size and CB segmentation are independent PHY-layer functions.",
+   "quote": "specifying a mechanism that allows the MAC layer to adapt its multiplexing to such segmentation would require additional specification work."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Aligning MAC multiplexing with CB boundaries may not always result in efficient radio resource utilization.",
+   "quote": "such alignment may not always be the most efficient use of radio resources."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "BSR becomes stale if retransmitted verbatim after HARQ failure, potentially causing scheduling based on outdated buffer information.",
+   "quote": "the BSR content may already be outdated by the time it reaches the network, which could lead to a scheduling decision based on stale buffer information."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single uniform rule for all MAC CEs is unlikely to work well given their different characteristics.",
+   "quote": "This illustrates why a single rule for all MAC CEs is unlikely to work well, and why RAN2 should consider the retransmission behavior separately for each MAC CE type."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The benefit of discarding remaining UM segments after NACK can be achieved through UE implementation without new standardization or signaling.",
+   "quote": "this specific benefit can already be obtained through UE implementation alone. Whether to send the remaining segments is an internal UE decision; the UE does not need to inform the aNB about it, and no new signaling is required."
+  }
+ ],
+ "reported": []
+}

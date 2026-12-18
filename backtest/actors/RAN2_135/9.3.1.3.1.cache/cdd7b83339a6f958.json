@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "The senior delegate argues with an insistent, evidence-heavy style, building layered technical arguments from system-level analysis and deployment-scale reasoning, citing failure modes at scale and latency tails to justify its positions; it repeats the same structural rationale across multiple contributions without softening, yielding only when a counter-proposal directly addresses the specific bottleneck it has already quantified."
+  },
+  {
+   "how": "The mid-level delegate mirrors the senior's insistence with a systematic, proposal-driven tone, marshalling detailed procedural specifications and cross-layer interaction analyses to reinforce each point; it restates its positions assertively across contributions, rarely conceding on wording unless the opposing text preserves the substantive mechanism it has argued for at length."
+  }
+ ]
+}

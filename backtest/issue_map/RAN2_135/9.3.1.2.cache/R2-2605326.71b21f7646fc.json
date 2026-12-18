@@ -1,0 +1,129 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC awareness at RAN/UE enables discarding unnecessary repair packets, improving radio capacity.",
+   "quote": "RAN and UE awareness of the AL-FEC scheme can improve the capacity over the radio interface."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without fast ARQ feedback, discard decisions are too slow and delay source packets unacceptably.",
+   "quote": "The Discard function may cause unacceptable latency of source packets when using RLC ARQ feedback"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Using Fast ARQ instead of RLC ARQ makes FEC-aware discard feasible for latency-sensitive traffic like XR.",
+   "quote": "the discarding of AL-FEC repair packets could for latency sensitive connections be based on a Fast ARQ scheme and thereby improve the latency for the source packets substantially and make it feasible for e.g. XR traffic"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current MMSID only identifies interrelated flows but does not convey their synchronization requirements to RAN.",
+   "quote": "RAN is aware of the DL streams which are interrelated by the Multimodal Service ID (MMSID), which is signalled from the core network, but RAN is not aware of the interrelated QoS requirements such as time synchronization for these streams."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Use cases demand tight cross-stream synchronization that flow-level association alone cannot address.",
+   "quote": "These use cases indicate tight synchronization requirements for some use cases including remote repairing, remote surgery as well as other immersive reality use cases."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single PDCP/RLC entity cannot distinguish in-order from out-of-order packets or determine which queue a lost SN belonged to.",
+   "quote": "A Single PDCP/RLC entity-based receiver cannot distinguish if the packet was for in-order delivery or out-of-order delivery."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating in-order and out-of-order traffic onto different logical channels or RLC entities solves the HOL problem within a single DRB.",
+   "quote": "one solution could be to map this single DRB to either different logical channels or different RLC entities e.g. RLC-AM (for in-order-delivery) and RLC-UM (out of order delivery) entity"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Leaving intra-DRB separation to UE implementation is insufficient when both QoS flows have simultaneous data.",
+   "quote": "We think some level of separation is required between in-order and out-of-order if both QoS flows have data at the same time and this cannot be left to UE implementation."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS adjustments made after bearer setup must be conveyed to the target cell during handover to avoid service disruption.",
+   "quote": "such QoS adjustments made after initial bearer setup should also be informed to the target cell during HO"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predicted request/response times enable the UE to optimize sleep patterns around application-specific inference delays.",
+   "quote": "UE provides sleep pattern information to aNB based on predicted or measured request and response time for one or multiple requests/responses"
+  }
+ ],
+ "reported": []
+}

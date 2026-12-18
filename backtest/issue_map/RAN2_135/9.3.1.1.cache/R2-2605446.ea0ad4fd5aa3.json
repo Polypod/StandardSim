@@ -1,0 +1,205 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining multiple SN spaces increases UE complexity, making a separate SN space for control PDUs impractical.",
+   "quote": "previous HOL studies have shown that maintaining multiple SN spaces increases UE complexity. Therefore, introducing a separate SN space for PDCP Control PDUs will not be considered."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Separate layers with single SN can reuse the existing 5G CU-DU split architecture, easing deployment evolution.",
+   "quote": "the separate layers with single SN hold advantages for HLS as it can reuse the 5G CU-DU split."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Splitting a merged layer across CU/DU causes massive intra-entity interactions over F1.",
+   "quote": "for a merged layer, splitting the merged layer to CU/DU, at least the real-time functions (e.g., segmentation, (re)segmentation, reassembly) resided in the DU, causes massive intra-entity interactions over the F1 interface."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging too many functions violates modular design principles and makes configuration rigid.",
+   "quote": "a merged layer integrating too many functions not only violates the modular functional design principle, but also makes procedures such as functional configuration rigid and inflexible."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A merged layer cannot efficiently support data duplication needed for HRLLC.",
+   "quote": "it would be hard for the merged layer to efficiently enable data duplication (e.g., PDCP duplication). The 6G would lose an essential mechanism required for HRRLC (Hyper Reliable and Low-Latency Communication)."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Without SN in PDCP header, heavy inter-layer interactions are introduced at both TX and RX sides.",
+   "quote": "In Option 2, there is no SN in the PDCP PDU format, but it introduces heavy inter-layer interactions about SN at both the TX and RX sides."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single L2 retransmission in PDCP creates complex status reporting for SDU segment retransmissions requiring frequent large-scale inter-layer exchange.",
+   "quote": "The single L2 retransmission function in PDCP will introduce complexity to support retransmission based on SDU segments."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single window management under unified PDCP retransmission may cause SN wrapping errors in RLC and more inter-layer interactions.",
+   "quote": "The single window management under single L2 retransmission function in PDCP may introduce SN wrapping in RLC and more inter-layer interactions."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate windows provide clear functional division between layers and avoid SN wrapping and inter-layer interaction issues.",
+   "quote": "Although dual window management introduces some complexity in terms of state variables, it avoids the SN wrapping and inter-layer interaction."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate PDCP and RLC retransmission functions are well understood and tested from 5G experience.",
+   "quote": "Well understood and tested"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified status report in RLC allows the transmitting PDCP entity to perform selective retransmissions based on lower-layer indications.",
+   "quote": "By unifying status report in RLC, the transmitting RLC entity can directly indicate the receiving status of RLC SDU to the transmitting PDCP entity. This allows the transmitting PDCP entity to perform selective retransmissions based on indications from lower layer."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Unified status report in PDCP results in frequent and large-scale inter-layer information exchange.",
+   "quote": "the unified status report in PDCP results in frequent and large-scale inter-layer information exchange."
+  }
+ ],
+ "reported": []
+}

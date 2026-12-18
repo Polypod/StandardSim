@@ -1,0 +1,163 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Using remaining TBS bits for data avoids unnecessary padding in CB-PUSCH resources.",
+   "quote": "to avoid unnecessary padding, the UE should be allowed to transmit data using the remaining bits after BSR inclusion"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Data-triggered CB-PUSCH reduces latency by one RTT for small data.",
+   "quote": "transmitting data using CB-PUSCH resources could reduce the transmission latency by one RTT, which would be beneficial for small data transmission"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Allowing data on CB-PUSCH increases resource consumption due to more frequent use of CB resources.",
+   "quote": "allowing the UE to use CB resources for data transmission would increase the frequency with which the UE uses CB resources and therefore increase resource consumption"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UEs in RRC_IDLE with valid TA can skip preamble and directly use CB-PUSCH, reducing round-trip exchanges.",
+   "quote": "if a UE in RRC_IDLE has valid TA, it may also be feasible for the UE to skip preamble transmission and directly transmit data over CB-PUSCH resources"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "CB-Msg3 is particularly beneficial for NTN deployments with large propagation delays and massive IoT connectivity.",
+   "quote": "CB-Msg3 is particularly beneficial for NTN deployments with large propagation delays and massive IoT connectivity"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Applying the same NR principle of falling back to RA when dedicated resources are exhausted ensures reliable delivery.",
+   "quote": "We think the same principle should be applied even if CB-PUSCH scheme is introduced. In other words, the UE should initiate RA procedure if dedicated SR and CB-PUSCH resources are not available."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current NR refined granularity only targets XR buffer sizes, leaving quantization errors for larger volumes unaddressed.",
+   "quote": "In NR, the refined buffer status granularity was introduced for buffer size range suitable for XR traffic. Therefore, quantization errors may still occur for large data volumes."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The unified MAC CE is frequently transmitted so only essential information should be included to limit overhead.",
+   "quote": "the uplink scheduling information report MAC CE is a quite frequently transmitted MAC CE for timely uplink scheduling. Only very essential information is included to reduce the signalling overhead"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PSI is mainly used for SDU discard in congestion and its benefit for resource allocation has not been demonstrated.",
+   "quote": "PSI is currently mainly used for SDU discard in congestion. Study is needed on how PSI is used and how it benefits resource allocation."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR LCP is eMBB-centric and not suited to delay-critical services like URLLC and XR.",
+   "quote": "It is not really friendly to delay-critical services, such as URLLC and XR."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Complexity and uncertain usefulness of NR LCP enhancements led to lack of commercialization.",
+   "quote": "the complexity on UE implementation and uncertainty of the usefulness lead to lack of commercialization of these features"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "6G industry and verticals demand HRLLC scenarios requiring adaptive service-aware resource allocation.",
+   "quote": "industry and verticals are typical HRLLC scenarios. Thus, it is critical to meet HRLLC service requirements on its reliability and stringent latency."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,187 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O8",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH is best suited only for highly bursty traffic without stringent delay requirements, not for all BSR or small data",
+   "quote": "we do not think CB-PUSCH should be the only option for sending BSR or small data in 6G"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy SR/CG mechanisms are more suitable for strict-delay and predictable traffic with lower latency and less jitter",
+   "quote": "For traffic with stricter delay requirements and more predictable arrivals, such as XR/IC, legacy mechanisms such as SR or CG may be more suitable, because they can more readily support lower latency with less jitter."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Backoff directly inflates latency making it incompatible with low-latency CB-PUSCH objectives",
+   "quote": "this mechanism is fundamentally incompatible with the low-latency performance objective of CB-PUSCH: backoff would directly inflate latency."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Spreading contention across more resources reduces collision probability without additional delay",
+   "quote": "By spreading contention across more resources, such solutions can reduce collision probability and allow contending UEs to retransmit in the next occasion without additional delay."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Over-provisioning CB-PUSCH depletes its justification for higher resource efficiency over legacy mechanisms",
+   "quote": "Provisioning more resources can reduce the likelihood of this issue. But that would deplete the original justification for CB-PUSCH, which is higher resource efficiency than legacy mechanisms."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy LCP based on weighted fair queueing is insufficient for diverse real-time traffic expected in 6G",
+   "quote": "The legacy LCP procedure may not be sufficient in supporting more diverse traffic in 6G, due to increased presence of real-time traffic such as XR and IC."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "New LCP designs integrating EDF and fair-queuing can natively support diverse traffic with distinct performance objectives",
+   "quote": "Study new LCP designs that can support diverse traffic with distinct performance objectives (e.g. maximize throughput vs guarantee delay) in one unified procedure."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "New triggers enabling timely and adaptive reporting reduce UL scheduling latency compared to legacy triggers",
+   "quote": "The new triggers should be designed to enable more timely and adaptive reporting, thereby reducing UL scheduling latency."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Inaccurate buffer size reporting from short BSR leads to conservative scheduling and unnecessary delays",
+   "quote": "Field data shows that inaccuracy in buffer size reporting may also result in delay in UL scheduling."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Giving UE autonomy avoids specifying complex triggering logic while network retains control via configuration limits",
+   "quote": "a more effective approach is to give the UE more autonomy in triggering BSRs. The specification does not need to define exactly how these factors are used to trigger BSRs; those decisions can be left to UE implementation."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Joint adaptation of SR periodicity with PDCCH search space avoids waste when traffic slows down",
+   "quote": "Otherwise, it is a waste of resources when the search space set has switched to the power saving mode but the SR periodicity is still very short."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic de-/activation of SR configurations based on burst activity improves efficiency over constant periodicity",
+   "quote": "network activates a low-latency SR configuration only when a burst from a delay sensitive flow arrives and deactivate it after the burst ends."
+  }
+ ],
+ "reported": []
+}

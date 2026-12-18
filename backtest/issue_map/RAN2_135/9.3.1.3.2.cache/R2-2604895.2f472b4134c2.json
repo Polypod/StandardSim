@@ -1,0 +1,105 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Targeted retransmission reduces UL resource waste by avoiding retransmission of already-decoded MsgA portions.",
+   "quote": "a partial fallback response carrying perSegmentBitmap and an UL grant can reduce UL resource consumption, UE energy use and access delay"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "For short payloads the overhead of bitmap and enhanced processing may exceed the benefit of full retransmission.",
+   "quote": "For a short MsgA payload, the bitmap, additional error-detection bits and enhanced processing may cost more than retransmitting the complete payload."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Finer importance-based classification increases profile, signalling and implementation complexity.",
+   "quote": "A finer number of classes may improve recovery decisions but increases profile, signalling and implementation complexity."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The mechanism is especially beneficial for SDT, IoT and bursty access scenarios with larger MsgA payloads.",
+   "quote": "The mechanism may be beneficial for SDT, IoT and other bursty access scenarios, subject to the MsgA payload supported in the corresponding 6GR procedure."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing fallbackRAR fields can be reused, limiting additional design effort.",
+   "quote": "The existing fallbackRAR already provides an UL grant and a Temporary C-RNTI. A targeted retransmission mechanism can reuse these fields and add only the information needed to identify the requested MsgA payload units and indicate whether the bitmap is authoritative or best-effort."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Partial acceptance need not rely solely on CRC-verified units, broadening applicability via implicit metrics.",
+   "quote": "The gNB may use explicit information, implicit information, or a combination of both to determine provisional partial acceptance and derive a best-effort retransmission bitmap."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "False partial acceptance risk must be evaluated when combining explicit and implicit information.",
+   "quote": "The evaluation should also account for false partial acceptance and unnecessary retransmission caused by different combinations of explicit and implicit information, metric weights and confidence thresholds."
+  }
+ ],
+ "reported": []
+}

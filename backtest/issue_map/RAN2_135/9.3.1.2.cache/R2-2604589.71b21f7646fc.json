@@ -1,0 +1,65 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective mapping of SDFs to different DRBs removes PDCP receiver HOL blocking and can address both inter-TCP-connection and intra-TCP-connection HOL blocking.",
+   "quote": "Option 2 can address both inter TCP connection HOL Blocking, and intra-TCP connection HOL Blocking."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Selective out-of-order delivery cannot work for inter-TCP-connection HOL blocking because the receiver lacks knowledge of which SNs belong to which TCP connection.",
+   "quote": "Selective out-of-order delivery cannot address inter-TCP connection HOL blocking issue."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping packets to different DRBs reduces latency by more than 50% based on simulation results.",
+   "quote": "By selectively mapping packets to different DRBs, the latency can be reduced by more than 50%."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "CN often cannot map different TCP connections to different QoS flows due to lack of AF deployment or dynamic server IP changes, making RAN-level solutions necessary.",
+   "quote": "There are cases that CN may not be able to map different TCP connections to different QoS flow, e.g. no deployment of AF, dynamic server IP address change due to load balance."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Out-of-order delivery at Tx side causes more frequent RLC status report mis-triggering.",
+   "quote": "Although the RLC specification doesn't forbit out of order delivery at Tx side, it will result in more frequent RLC status report mis-triggered."
+  }
+ ],
+ "reported": []
+}

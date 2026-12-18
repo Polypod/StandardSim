@@ -1,0 +1,229 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH has significantly higher latency than SR under low UE count and high packet rate due to large periodicity and high collision rate",
+   "quote": "under the same UL PRB utilization ratio with SR, CB PUSCH has significantly higher data burst latency than SR, due to much larger CB PUSCH periodicity and high collision rate"
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH can achieve lower latency than SR under high UE count and low packet arrival rate",
+   "quote": "with high number of UEs (e.g. 200) and low packet arriving rate (e.g. 1666ms), and under the same UL PRB utilization ratio with SR, CB PUSCH can achieve lower data burst latency than SR solution"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Backoff increases latency when there are plenty of CB-PUSCH resources per slot because re-attempt collisions are already unlikely",
+   "quote": "If there are plenty CB PUSCH resources per slot, backoff mechanism actually increases the latency instead of reducing the latency."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff reduces collision rate and improves latency when few CB-PUSCH resources exist per slot",
+   "quote": "if there are only few CB PUSCH resources per slot, backoff mechanism can help reduce the latency"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including data in CB-PUSCH payload when remaining resources are available improves resource efficiency",
+   "quote": "When BSR/DSR/BFR/TAR is carried in CB PUSCH payload, if there are remaining available resources, data can be included in the CB PUSCH payload."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parallel SR and CB-PUSCH avoids consistent failure and provides faster resource request compared to sequential fallback",
+   "quote": "RAN2 should consider triggering parallel procedures such that SR acts not only as a fallback upon CB-BSR procedure failure, but may even be used as a backup during the CB-BSR procedure itself."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Per-LCG reporting balances buffer visibility with signaling overhead and remains valid for 6G",
+   "quote": "This mechanism effectively balances the network's need for buffer visibility with the necessity to minimize uplink signaling overhead."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-LCH grants cause severe resource waste when buffer state changes between BSR and grant reception",
+   "quote": "If a grant is strictly tied to a specific LCH, but that LCH's buffer becomes empty (or a more critical packet arrives on another LCH in the meantime), the UE cannot flexibly reallocate the resources, leading to severe resource waste and degraded user experience."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Indicating specific LCHs in DCI significantly increases physical layer signaling overhead and requires cross-WG coordination",
+   "quote": "Indicating specific LCHs within Downlink Control Information (DCI) will significantly increase physical layer signaling overhead and complexity, inevitably requiring cross-WG (RAN1) coordination."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework should holistically integrate BSR, DSR, and early/predictive reports rather than patching individual MAC CEs",
+   "quote": "rather than patching individual MAC CEs for different purposes, a truly \"Unified Reporting Framework\" in 6G should be designed from the ground up to encompass all traffic states"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictive reporting alone is insufficient without robust BSR enhancement as fallback due to estimation errors",
+   "quote": "predictive reporting mechanisms are inherently prone to estimation errors (e.g., processing jitter at the application layer)"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation of BSR/DSR timers and thresholds addresses bursty traffic scheduling latency",
+   "quote": "a more adaptive mechanism taking into account the actual burst arrival dynamics is highly desired"
+  }
+ ],
+ "reported": []
+}

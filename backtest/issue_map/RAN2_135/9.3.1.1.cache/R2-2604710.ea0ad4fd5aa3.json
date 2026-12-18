@@ -1,0 +1,94 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Concatenation dramatically reduces security processing time by eliminating per-packet invocation overhead",
+   "quote": "using 5 PDCP PDU(s) can reduce the security processing time by around 85%, compared with using 100 PDCP PDU(s)"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-invocation fixed overhead dominates processing time for small packets (~80%), which concatenation eliminates",
+   "quote": "around 80% of total processing time is just fixed per-run processing time, which is mostly eliminated by concatenating multiple SDUs into a single PDU"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Wearable devices without hardware security accelerators cannot handle security processing for many small packets in real-time video bursts",
+   "quote": "It is difficult for wearable device to support encryption and integrity protection for a large number of packets (e.g. more than 500 packets) in a data burst, for real-time/ online video applications (e.g. TikTok)"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC-I length increase to 64 bits makes per-packet overhead even more critical, necessitating concatenation",
+   "quote": "ETSI STAGE suggests to change the MAC-I length from 32 bits to 64 bits, which requires the PDCP layer to consider the reduction of the MAC-I signaling"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Concatenation significantly reduces PDCP signaling overhead on the air interface",
+   "quote": "the signaling overheads can be reduced from around 40% to 80%, when the No. of the concatenated SDUs increases from 2 SDUs to 20 SDUs"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without concatenation, L2 headers create excessive overhead especially for small-packet services",
+   "quote": "For small-payload services, L2 headers across SDAP, PDCP, RLC, and MAC can constitute nearly 20% of the total transmission"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "6G must support resource-constrained wearable devices running bandwidth-heavy applications like TikTok",
+   "quote": "a smart watch without hardware accelerator (e.g. SPU (Security Process Unit)) for encryption and integrity protection also needs to support TikTok-like services (i.e. a large number of packets at a data burst)"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Bundling SDUs improves spectrum efficiency by reducing header and MAC-I overhead",
+   "quote": "By bundling multiple SDUs into a single PDCP PDU with a single MAC-I, we can improve the spectrum efficiency by reducing the overheads on PDCP headers and MAC-I(s)"
+  }
+ ]
+}

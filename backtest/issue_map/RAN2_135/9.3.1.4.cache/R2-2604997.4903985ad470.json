@@ -1,0 +1,147 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Blind retransmission of all content wastes UL radio resources; filtering avoids unnecessary retransmissions",
+   "quote": "Blind retransmission of all the content of the failed TB would waste UL radio resources."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Some RLC SDUs may already be ACKed, discarded, outside TX window, or at max retransmission threshold and thus not worth retransmitting",
+   "quote": "some RLC SDUs in the failed TB may be already acknowledged by an RLC STATUS report, discarded due to the delay budget, outside the RLC TX window, or reached the maximum retransmission threshold"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Advancing RLC TX window on HARQ ACK eliminates unnecessary latency and buffer pressure compared to waiting for STATUS PDU round-trip",
+   "quote": "the UE must wait for a STATUS PDU before advancing the RLC TX window, which introduces unnecessary latency and buffer pressure at high data rates"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CEs from a failed TB can be proactively re-triggered since UE knows of HARQ failure immediately via explicit NACK",
+   "quote": "since the UE knows of the HARQ failure immediately via the explicit NACK indication, the MAC and RLC entities can proactively re-trigger these control elements in the FARQ retransmission MAC PDU"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC control PDUs such as STATUS reports should be re-triggered upon HARQ failure in 6G with FARQ",
+   "quote": "MAC entity re-triggers MAC CEs and RLC entity re-triggers RLC control PDUs"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reliable HARQ feedback is the key enabler for DL FARQ residual error cases and depends on RAN1 design",
+   "quote": "For residual DL HARQ error cases (e.g., NACK-to-ACK or DTX-to-ACK errors), reliable HARQ feedback is the key enabler."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No additional RAN2 protocol enhancement needed for nominal DL HARQ failure case as NW can trigger ARQ retransmission by implementation",
+   "quote": "the aNB can trigger DL ARQ retransmission by network implementation, without requiring any additional RAN2 protocol enhancement"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Large 6G TB sizes make CB-level HOL blocking significantly delay delivery of already correctly decoded data",
+   "quote": "With potentially large TB sizes in 6G, CB-level HOL blocking can significantly delay delivery of already correctly decoded data, as 5G NR requires the full TB CRC to pass before any data is forwarded to MAC."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Feasibility of early CB/CBG delivery depends on RAN1 decisions and benefit versus complexity should be understood first",
+   "quote": "the benefit of the early CB/CBG delivery (e.g., the latency gain versus the complexity of the MAC subPDU parsing on a partially decoded TB) should be understood first"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static LCP priority cannot reflect real-time urgency causing time-critical packets to be HOL-blocked",
+   "quote": "static RRC-configured LCP priority values cannot reflect real-time packet urgency or approaching QoS deadlines. This causes time-critical packets to be HOL-blocked by lower-urgency data that happens to hold a higher static priority."
+  }
+ ],
+ "reported": []
+}

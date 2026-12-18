@@ -1,0 +1,163 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Dedicated per-trigger-source rules grow unboundedly and create conflicting state handling for the same data",
+   "quote": "Adding dedicated rules for each trigger source would cause the number of rules to grow with new feedback sources and may cause the same RLC SDU to be retained for retransmission under one trigger, but to be considered acknowledged or to have its retransmission cancelled under another."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Counting FARQ-triggered retransmissions equally with STATUS-triggered ones inflates RETX_COUNT and causes premature RLF",
+   "quote": "If both are counted as independent retransmissions, RETX_COUNT may increase faster because the same transmission failure first triggered a FARQ retransmission and was later reported by a STATUS PDU, rather than because the radio link experienced more independent transmission failures."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "FARQ accelerates RETX_COUNT threshold reach leading to earlier RLF determination",
+   "quote": "FARQ may trigger more RLC retransmissions within a shorter time, causing RETX_COUNT to reach its threshold and the maximum-retransmission condition to be reported to upper layers earlier, and may lead to earlier radio link failure determination."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RETX_COUNT loses its meaning as indicator of independent transmission failures when multiple triggers coexist",
+   "quote": "When multiple proactive retransmission triggers coexist, the same RETX_COUNT may no longer represent the same number of independent transmission failures, and the relationship between the existing threshold and subsequent radio link failure determination may change."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Simply excluding FARQ from counting may underestimate real persistent failure, so careful study is needed",
+   "quote": "while simply excluding one type of retransmission may underestimate a real persistent failure"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed retransmission-before-new-transmission rule allows low-urgency FARQ retransmissions to block high-urgency new data",
+   "quote": "Under a fixed retransmission-before-new-transmission rule, the additional FARQ retransmission load may allow low-urgency retransmissions to block high-urgency new transmissions, reducing the retransmission latency of one data unit while degrading the latency of other data."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Ordering should consider QoS, remaining delay, and validity of data to avoid reinforcing backlog cycles",
+   "quote": "This effect may form a reinforcing cycle: more fast retransmission triggers add more data to the retransmission backlog, the fixed retransmission priority further reduces opportunities for new transmission, and the resulting backlog of new data further increases the overall queuing delay."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Retransmitting all original TB content duplicates data already acknowledged or discarded",
+   "quote": "directly retransmitting the original content may cause duplication, while reselecting the content needs to remain consistent with the current RLC state"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Retransmission content selection must account for current acknowledgement, discard status, partial success, and RLC window state",
+   "quote": "how the current acknowledgement and discard status, successful reception of part of the TB, and the RLC window state should affect determination of the retransmission content"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "DL fast ARQ based on detected ACK risks unrecoverable data loss from NACK-to-ACK or DTX-to-ACK errors",
+   "quote": "network handling based on detected ACK may lead to unrecoverable data loss due to NACK-to-ACK or DTX-to-ACK error"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL HARQ NACK available to PDCP avoids unnecessary t-Reordering stall and buffer waste in UM",
+   "quote": "if the UL HARQ process status of NACK can be made available to the PDCP entity, unnecessary delivery window stalling and buffer waste can be avoided"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Moving RLC TX window on unreliable DL ACK may cause unrecoverable data loss",
+   "quote": "executing the aforementioned HARQ-success handling based on detected ACK may lead to data loss that cannot be recovered by the ARQ process"
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,91 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Limiting CB-PUSCH to BSR only wastes resource efficiency; Msg3 should also be supported",
+   "quote": "To further improve the resource efficiency, we think the purpose of the CB-PUSCH should not be limited only to BSR transmission, at least the Msg3 transmission can be included."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The 2-step RACH framework already provides contention-based shared PUSCH resources suitable for CB-PUSCH",
+   "quote": "We think the 2-step RACH framework can be able to fully support CB-PUSCH feature in 6G, for example if the UE have a valid TA and need to do BSR or RACH procedure, the resources(PUSCH occasion) for the data part of Msg A can be used to send BSR or Msg3."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamically changing CB-PUSCH usage based on load improves contention resolution success rate",
+   "quote": "if the load is high then the CB-PUSCH resources can be only used for RACH while if the load is light then the CB-PUSCH resources can be used for RACH and BSR."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-beam dynamic adaptation handles uneven load distribution across beams",
+   "quote": "The dynamic change can also be per beam if the load is uneven between beams."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NR LCP design with dynamic priority enhancement serves as adequate baseline for 6G",
+   "quote": "the LCP desgin in NR can be a baseline."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy LCP balancing throughput and fairness may not sufficiently help delay-critical traffic when priority is already high",
+   "quote": "when the remaining time is below a configured threshold, the increased priority may not have a significantly help in reducing latency, the other parameter such a PRB and BSD may be need to dynamic adjust to improve the delay."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,59 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictive reporting enables the scheduler to allocate resources before traffic accumulation, reducing scheduling latency.",
+   "quote": "knowledge regarding expected future traffic arrivals may enable the scheduler to perform resource allocation decisions before traffic accumulation occurs, thereby reducing scheduling latency and improving fulfillment of service requirements."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The proposed framework offers lower uplink latency, improved QoS satisfaction, reduced queue buildup, and reduced head-of-line blocking.",
+   "quote": "The proposed framework seems to have potential benefits, such as lower uplink latency, improved QoS satisfaction, reduced queue buildup, reduced head-of-line blocking, and improved support for AI-native traffic management"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictive information complements rather than replaces BSR, providing an additional dimension of awareness beyond instantaneous buffer occupancy.",
+   "quote": "predictive information (i.e., anticipated future buffer occupancy) may complement conventional BSR reporting and provide the scheduler with visibility into expected traffic evolution over a configurable future time horizon."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AI-assisted traffic prediction can forecast future traffic generation with sufficiently high confidence in 6G systems.",
+   "quote": "AI-assisted traffic prediction mechanisms may be capable of forecasting future traffic generation with a sufficiently high confidence level."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A separate P-BSR MAC CE is proposed that coexists with existing BSR formats rather than being integrated into them.",
+   "quote": "the introduction of a dedicated Predictive Buffer Status Report (P-BSR) MAC Control Element (MAC CE) that may coexist with existing BSR formats and may be transmitted either independently or jointly with conventional BSR signaling."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,133 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "MAC-layer FARQ avoids any impact on RLC operations and requires no MAC-RLC interaction",
+   "quote": "avoid any impact to the RLC operations by having the entire FARQ retx operation handled at the MAC layer, which means that the FARQ retx is neither indicated to the RLC layer nor counted as an RLC ARQ retx"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Avoids excessive signaling overhead between MAC and RLC entities during FARQ retransmission",
+   "quote": "This helps to avoid excessive signaling overhead when these MAC SDUs were originally submitted to the MAC entity and to avoid a need for further interactions between the MAC and RLC entities upon the FARQ retx."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Prioritization of retransmitted data may not be optimal without LCP re-execution",
+   "quote": "the prioritization in the FARQ retx may not be optimal"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Outdated AMD PDUs (discardTimer expired) may be unnecessarily retransmitted due to lack of MAC-RLC interaction",
+   "quote": "if any MAC SDU in the original TB that carries an AMD PDU has become outdated (e.g., the discardTimer has expired) at the time of the FARQ retx, it may be retransmitted unnecessarily."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC-layer approach enables removal of outdated PDUs/SDUs from transmission buffer before retransmission",
+   "quote": "outdated RLC PDUs/SDUs, if any, are to be removed by the associated RLC entity from its transmission buffer, as in 5G, and hence are not re-submitted to the MAC entity for FARQ retx."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC-layer approach allows more optimal prioritization through re-execution of LCP with updated priorities",
+   "quote": "The MAC entity, when preparing the TB for the FARQ retx with the new grant, performs LCP procedure again, considering possible adjustments to the LCH priority based on the discardTimer values or whether an RLC PDU was in the original TB"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No need to standardize exact format of MAC-RLC interactions as they can be implementation-specific",
+   "quote": "there is no need to standardize the exact format of such interactions between the MAC and RLC entities, as such interactions can be handled by implementations."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Removing UM PDUs and postponing AMD PDUs with insufficient resources filters retransmission data appropriately",
+   "quote": "removing any MAC SDU in the original TB that carries a UMD PDU; - postponing the retx of one or more MAC SDUs in the original TB that carry an AMD PDU, respectively, if there is insufficient UL radio resource left in the new grant"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective CE handling: removing unnecessary CEs and updating BSR/PHR with latest readings improves efficiency",
+   "quote": "removing any MAC CEs in the original TB that are no longer needed; - updating content of BSR/DSR-like or PHR-like MAC CE in the original TB, if any, based on the latest reading"
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,295 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O10",
+   "issue": "I16",
+   "option": "I16.d",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I16",
+   "option": "I16.d",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I16",
+   "option": "I16.d",
+   "stance": "for"
+  },
+  {
+   "item": "O13",
+   "issue": "I16",
+   "option": "I16.d",
+   "stance": "for"
+  },
+  {
+   "item": "O14",
+   "issue": "I16",
+   "option": "I16.d",
+   "stance": "for"
+  },
+  {
+   "item": "O15",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O16",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O17",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O18",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O19",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.d",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple CGs already enable multiple PUSCH transmissions, making multi-TB per CG period redundant",
+   "quote": "Support for multiple CGs has been agreed for study, which can already enable multiple PUSCH transmissions within a given time window."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Skip uplink improves UE battery efficiency by reducing unnecessary transmissions",
+   "quote": "It can reduce unnecessary transmissions and improve UE battery efficiency"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent skip uplink causes unused resources and decoding uncertainty at the network receiver",
+   "quote": "frequent use may also lead to unused configured resources and increased decoding uncertainty at the network receiver"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR behavior forces CG transmissions carrying only non-delay-critical control information when MAC CE is pending",
+   "quote": "This may lead to CG transmissions carrying only control information, including cases where the control information is not delay-critical."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UE-only methods lack network visibility and dynamic scheduling control for CG efficiency",
+   "quote": "CG efficiency improvement based on UE-only methods may lack network visibility and dynamic scheduling control."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-controlled solutions such as resource sharing and traffic prediction already improve CG efficiency",
+   "quote": "Network controlled solution such as resource sharing, UE traffic reporting (BSR or likely predictive BSR), and network-based traffic prediction improves CG efficiency already today."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static NR LCP cannot follow dynamic network scheduling intentions",
+   "quote": "The NR LCP resource allocation is unable to follow the dynamic scheduling intentions by the network."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static NR LCP cannot provide dynamicity needed for QoE targets while avoiding starvation in multi-flow scenarios",
+   "quote": "The static nature of the NR LCP mechanism is unable to provide the dynamicity in UL scheduling needed to reach both QoE targets and avoid starvation."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCH granting enables dynamic alignment of UE resource allocation with network scheduling intention while keeping UE-side LCP as fallback",
+   "quote": "A LCH granting solution direction enables the network to dynamically align the UE resource allocation with the network scheduling intention, while maintaining the UE-side LCP as a baseline fallback behaviour."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified preamble space provides trunking gain over partitioned approach",
+   "quote": "If both 2-step RA and 4-step RA can be supported without preamble partition, one of the benefits of unifying the procedure is the trunking gain in preamble spaces."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Additional RAR delay for 4-step UEs from PUSCH detection attempts is negligible relative to full 4-step RA duration",
+   "quote": "the additional delay due to aNB detecting/decoding potential PUSCH is relatively small compared to the delay of the complete 4-step RA procedure and therefore is not a critical issue"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Clustering ROs with other common signals creates sleeping opportunities enabling network energy savings and future coexistence",
+   "quote": "It would be beneficial to allow the network to bundle ROs such that there are empty resources spaces in between, enabling either sleeping opportunities or usage for other purposes such as NTN time sharing between cells, IoT longevity and coexistence with future 7G."
+  }
+ ],
+ "reported": []
+}

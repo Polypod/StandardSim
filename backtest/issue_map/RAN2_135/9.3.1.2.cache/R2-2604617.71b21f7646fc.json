@@ -1,0 +1,71 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC awareness improves radio resource efficiency by avoiding unnecessary transmission of redundant packets during congestion.",
+   "quote": "AL-FEC awareness in RAN can enable more efficient L2 packet handling in both DL and UL by taking the application-layer error tolerance into account, thereby improving radio resource efficiency and reducing transmission-related power consumption."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Avoiding unnecessary UL transmissions reduces UE power consumption.",
+   "quote": "For UL, avoiding unnecessary transmissions can additionally reduce UE power consumption."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Content ratio enables RAN to discard only truly redundant packets while preserving application-layer recovery.",
+   "quote": "During congestion, the content ratio and other AL-FEC recovery information can assist the RAN in avoiding unnecessary transmission of redundant packets while maintaining the application-layer recovery requirement."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN cannot derive FEC recovery information on its own, making LS coordination essential.",
+   "quote": "The AL-FEC recovery requirement is application-layer information and cannot be derived by RAN."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "LS to SA2/SA4 needed because content ratio alone may be insufficient for non-MDS schemes.",
+   "quote": "Depending on the AL-FEC scheme, additional assistance information may be needed in addition to the content ratio to support proper L2 packet handling."
+  }
+ ],
+ "reported": []
+}

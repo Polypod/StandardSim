@@ -1,0 +1,50 @@
+{
+ "meeting": "RAN2#135",
+ "agenda_item": "9.3.1.4",
+ "statements": [
+  {
+   "id": "RAN2#135/9.3.1.4/A1",
+   "agenda_item": "9.3.1.4",
+   "topic": "Lower layer HOL",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Send an LS to RAN1 to ask a general question. What is the unit (e.g. CB/TB) that can be reliably decoded that can be reliably delivered to upper layers?",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2604892",
+    "R2-2605095",
+    "R2-2605392"
+   ],
+   "line": 10552,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.4/A2",
+   "agenda_item": "9.3.1.4",
+   "topic": "Lower layer HOL",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Lower layer HOL blocking will be postponed until we have some understanding of RAN1 design",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 10556,
+   "confirmed": null,
+   "note": ""
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2604892": [
+   "Noted"
+  ],
+  "R2-2605095": [
+   "Noted"
+  ],
+  "R2-2605392": [
+   "Noted"
+  ]
+ },
+ "source": "report - Draft_RAN2_135_Meeting_Report_v3.md"
+}

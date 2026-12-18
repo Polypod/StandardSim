@@ -156,3 +156,13 @@ def test_budget_jitter_not_discussed(tmp_path):
     assert E.seed_cfg(c, 1) == E.seed_cfg(c, 1) and E.seed_cfg(c, 1)["support_level"] != E.seed_cfg(c, 2)["support_level"]
     res = E.run_issue(m, actors, m["issues"][1], c, 0, fake_llm(script), tmp_path / "I2.json", treated=False)
     assert res["outcome"] == {"decisions": [], "not_discussed": True} and len(res["events"]) == 1
+
+
+def test_judge_ignores_malformed_rows():
+    sim = E.IssueSim(M, ACTORS, ISSUE, cfg())
+    act = {"n": 1, "act": {"act": "raise_pro", "option": "I1.a", "criterion": "technical", "claim": "c", "text": "t"}}
+    bad = [{"arguments": ["n 1: reasoned"], "rebuttals": "none"}, ["x"], {"arguments": [{"n": [1], "strength": "evidence"}]}]
+    for out in bad:
+        assert E._judge(sim, [act], lambda *a, **k: out) == {"type": "judge", "strength": {}, "rebuttals": {}}
+    good = E._judge(sim, [act], lambda *a, **k: {"arguments": [{"n": 1, "strength": "evidence"}]})
+    assert good["strength"] == {"1": "evidence"}

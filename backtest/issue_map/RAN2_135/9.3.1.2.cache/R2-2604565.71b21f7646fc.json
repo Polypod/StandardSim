@@ -1,0 +1,215 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both data types share the same scheduling characteristics so differentiation provides no scheduling benefit.",
+   "quote": "from the perspective of AS scheduling, both types of data share the same key characteristics: neither is immediately available for scheduling in the AS buffer."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Differentiating non-AS buffer vs. not-yet-generated data adds signalling complexity without tangible scheduling gain.",
+   "quote": "differentiating these two data types at the AS scheduling level would introduce unnecessary signaling complexity without tangible scheduling gain."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Design simplicity favours treating both data types identically since scheduling outcome is the same.",
+   "quote": "Given that the scheduling outcome (i.e., proactive resource allocation) is the same, such differentiation is not justified from a design simplicity perspective."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RRC-based reporting via UAI is more flexible and supports more detailed burst information needed for tethered scenarios.",
+   "quote": "Burst information report via RRC, e.g. UAI is more flexible for tethered link case and more detailed burst information is required due to the packets of the burst arrival is more dispersive with tethered link."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A new MAC CE independent from BSR/DSR is natural for dedicated burst information reporting.",
+   "quote": "it is naturally to introduce a new MAC CE specifically designed for burst information reporting. This new MAC CE would be independent from the legacy BSR/DSR MAC CE."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unrestricted early reporting leads to excessive signalling overhead offsetting gains from early scheduling.",
+   "quote": "The unrestricted early reporting could lead to excessive signaling overhead, potentially offsetting the gain from early scheduling."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configurable thresholds on data volume and time window ensure high-confidence reporting and reduce unnecessary overhead.",
+   "quote": "it may only consider it necessary to enable this proactive scheduling once the data volume becomes over a certain threshold for the sake of reducing the unnecessary signalling overhead and ensuring the resource efficiency."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mobile AI traffic has similar burst/PDU-set structure as XR so existing XR service awareness framework can be reused as baseline.",
+   "quote": "Similar to XR, the mobile AI traffic is also transmitted in burst, and the information within one burst may be divided and encoded into one or multiple PDU sets depending on the application encoder either at the APP server or the APP client at the UE."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A general PDCP SDU discard notification scheme extending SN gap report avoids Rx HOL blocking when Tx terminates transmission.",
+   "quote": "a more general PDCP SDU discard notification scheme could be considered to avoid the Rx side HOL blocking issue for scenario 1."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN awareness of QoS flow sensitivity to HOL blocking enables suitable mapping configuration to mitigate inter-flow blocking.",
+   "quote": "If RAN node could be further aware of such information, it can implement suitable QoS flow mapping configuration, e.g., to separate QoS flows to independent DRBs if they are extremely sensitive to HOL blocking."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Coordination with SA2 on dynamic QoS feasibility and parameters should proceed now via LS to unblock RAN2 study.",
+   "quote": "In order to facilitate RAN2's further discussion on L2 dynamic adaptation, it is necessary to coordinate with SA2 which QoS parameters could be dynamically changed as early as possible."
+  }
+ ],
+ "reported": []
+}

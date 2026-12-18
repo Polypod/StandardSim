@@ -1,0 +1,261 @@
+{
+ "links": [
+  {
+   "item": "P2a",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2b",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RSRP-based selection ensures MsgA PUSCH has sufficient coverage to avoid wasted resources at cell edge",
+   "quote": "The NR RA type selection based on RSRP should be adopted as the baseline, given that the PUSCH payload in msgA demands better coverage."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Failed PUSCH at cell edge wastes resources when UEs select 2-step without RSRP gating",
+   "quote": "If UEs at the cell edge directly transmit the PUSCH payload, and the PUSCH transmission fails, it will result in wasted resources."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RSRP alone does not capture timing/propagation delay needed for NTN scenarios",
+   "quote": "It should also be noted that the RA type selection based on RSRP does not exclude some of the new solutions being proposed like the optionality of preamble for msgA transmission."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Switching from 2-step to 4-step increases success probability by leveraging different preamble characteristics",
+   "quote": "Support the UE to switch RACH type from 2-step to 4-step RA without network indication when certain condition is satisfied."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-attempt RSRP re-evaluation causes high power consumption and processing complexity",
+   "quote": "repeated measurements of the RSRP for each RA attempt will lead to high power consumption of the UE and introduce processing complexity"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Differentiated power ramping and backoff enables delay-sensitive services to complete faster",
+   "quote": "the RA prioritization ensures that delay-sensitive services can be quickly completed by shortening the backoff time for retransmissions and accelerating power ramping"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Introducing RACH partitioning mid-releases makes spec very complex; decision should be made in first release with forward compatibility",
+   "quote": "We should define a RACH configuration framework in the first release with forward compatibility being considered, and to avoid the case where RACH partitioning configuration was introduced in the middle of releases like in NR, which makes the spec very complex."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Simplification discussion depends on which features require RACH partitioning, so postponement is logical",
+   "quote": "Postpone the discussion on the simplification for procedure for RACH resource set selection."
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "vivo"
+   ],
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for",
+   "quote": "This mechanism is necessary at least for the TN scenario. By configuring the RSRP threshold for 2-step and 4-step RACH selection, the network can effectively control the distance of UEs adopting the 2-step RACH, ensuring that the propagation delay difference between different accessing UEs and the gNB is kept within half a CP length, thus avoiding unnecessary inter-user interference."
+  },
+  {
+   "companies": [
+    "Ericsson"
+   ],
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for",
+   "quote": "We prefer keeping the principle in NR that it should be possible for the network to configure an RSRP threshold as a condition for UEs to trigger the 2-step RA procedure if configured by the network."
+  },
+  {
+   "companies": [
+    "LG Electronics"
+   ],
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for",
+   "quote": "Agree in principle. However, it should be considered that there might be other conditions select the 2-step RA, e.g., 2-step RA may be used more popularly for NTN case."
+  },
+  {
+   "companies": [
+    "Ofinno"
+   ],
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for",
+   "quote": "However, RSRP captures power/coverage but not timing/propagation delay. In NTN, an UE may have strong RSRP yet a large residual delay after pre-compensation, so its MsgA-PUSCH falls outside the guard time and fails, while a moderate-RSRP UE with small residual delay is a good candidate."
+  },
+  {
+   "companies": [
+    "InterDigital"
+   ],
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for",
+   "quote": "while we agree that RACH type selection should be supported, it should be studied whether other conditions on top of RSRP should be supported"
+  },
+  {
+   "companies": [
+    "Huawei, HiSilicon"
+   ],
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for",
+   "quote": "In a single RA procedure, the RSRP of cell coverage does not change abruptly within a short period of time. In addition, repeated measurements of the RSRP for each RA attempt will lead to high power consumption of the UE and introduce processing complexity."
+  },
+  {
+   "companies": [
+    "Qualcomm"
+   ],
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional",
+   "quote": "We support type switching. However, we think the 5G design for type switching between 2-step and 4-step is rather rigid – for example, if the UE has a new RSRP measurement between its RACH attempts, it should be allowed to re-evaluate whether it is beneficial to switch."
+  },
+  {
+   "companies": [
+    "Apple"
+   ],
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for",
+   "quote": "We support the RA type switching during the RACH procedure. Even though NW can trigger fallback by fallbackRAR, but in case network doesnot receive preamble or PUSCH, the RA type switching during RACH procedure is needed."
+  },
+  {
+   "companies": [
+    "Nokia"
+   ],
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional",
+   "quote": "We also think that number of attempts should not be the only parameter for switching RA type, we should explore the other criteria as well."
+  },
+  {
+   "companies": [
+    "Xiaomi"
+   ],
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against",
+   "quote": "But we are not agreeing to re-check the RSRP during reattempt. It was discussed many times in NR and not agreed. We don't want to repeat the same discussion again in 6G without new motivation."
+  },
+  {
+   "companies": [
+    "MediaTek Inc."
+   ],
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against",
+   "quote": "our view is, no need to reuse 5G design again, i.e., when number of 2-step RA attempts exceeds configured threshold, we can leave it to UE implementation to choose 2-step or 4-step RA or without this feature."
+  },
+  {
+   "companies": [
+    "Huawei, HiSilicon"
+   ],
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for",
+   "quote": "In NR, the RA prioritization ensures that delay-sensitive services can be quickly completed by shortening the backoff time for retransmissions and accelerating power ramping."
+  },
+  {
+   "companies": [
+    "Huawei, HiSilicon"
+   ],
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for",
+   "quote": "We should define a RACH configuration framework in the first release with forward compatibility being considered, and to avoid the case where RACH partitioning configuration was introduced in the middle of releases like in NR, which makes the spec very complex."
+  }
+ ]
+}

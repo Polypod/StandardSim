@@ -1,0 +1,107 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Restricting FARQ to AM avoids impact to RLC UM and minimizes implementation complexity",
+   "quote": "Restricting FARQ retransmission triggering to AM mode SDUs is therefore architecturally consistent, avoids impact to RLC UM procedures, and minimizes UE/network implementation complexity."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "No quantitative evidence yet on resource savings from UM early-discard",
+   "quote": "without quantitative evidence yet available on the actual resource savings"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective re-triggering avoids transmitting stale information for CEs whose value degrades with delay",
+   "quote": "retransmitting the original content as-is may be unnecessary or even convey stale information"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fast re-triggering reduces delay for time-sensitive MAC CEs",
+   "quote": "Fast re-triggering of MAC CE(s) included in a MAC PDU associated with a failed UL HARQ process can reduce the delay for MAC CE transmission, which is beneficial for MAC CE(s) whose value depends on timely delivery."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Filtering by bearer constraints prevents wasting resources on data that no longer meets its delay budget",
+   "quote": "Data that no longer meets such constraints is not considered for retransmission."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A new FARQ-specific prioritization criterion would add complexity without clear benefit since only a subset of bearers uses FARQ constraints",
+   "quote": "introducing a new FARQ-specific prioritization criterion would add UE/network complexity without a clear performance benefit, particularly since only a subset of bearers may be configured with FARQ-relevant constraints"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reflecting FARQ in RLC state avoids redundant retransmissions when STATUS PDU arrives later",
+   "quote": "ensures that a FARQ-triggered retransmission is properly reflected in the RLC transmitting entity's state, such that a subsequently RLC STATUS PDU referring to the same RLC SN does not result in a redundant retransmission of already FARQ-retransmitted data"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Preserving legacy RLC AM as fallback maintains reliability if FARQ retransmission fails",
+   "quote": "The interaction with existing RLC AM procedures (e.g., poll triggering, t-PollRetransmit, retransmission buffer management) is taken into account so as to preserve RLC AM reliability as a fallback in case the FARQ-triggered retransmission does not succeed."
+  }
+ ],
+ "reported": []
+}

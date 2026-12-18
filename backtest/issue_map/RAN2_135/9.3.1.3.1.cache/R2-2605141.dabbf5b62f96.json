@@ -1,0 +1,129 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff and more resources both improve CB-PUSCH performance under contention.",
+   "quote": "Random backoff mechanism and higher number of abstract resources (DMRS/PRBs) per CB-PUSCH occasion, shall both work in favor of a CB-PUSCH performance."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current simulation results already provide meaningful relative comparison despite pending RAN1 clarifications.",
+   "quote": "we believe that the presented results still provide a meaningful relative comparison against SR-based access."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Waiting for full design convergence delays assessment of whether CB-PUSCH provides sufficient benefits.",
+   "quote": "the objective of the study item is to assess whether the CB-PUSCH functionality provides sufficient benefits, while any detailed design aspects can be discussed and agreed during Stage 2/3."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate BSR and DSR procedures increase specification and implementation complexity.",
+   "quote": "Separate BSR and DSR triggering and cancellation conditions and independent reports using different MAC CEs could result in information reported in a DSR and BSR be either partially or totally overlapping depending on the thresholds configuration and the buffer status."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified procedure reduces signaling overhead and simplifies features.",
+   "quote": "it makes sense to simplify the procedure with unified buffer status and delay status report that can provide the gNB with configuration flexibility while reducing the signaling overhead and simplifying the specification and implementation of the corresponding features."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PHR has independent triggers and large MAC CE overhead making combination with BSR/DSR impractical.",
+   "quote": "As PHR triggers are independent from BSR/DSR and the PHR MAC CE is quite big overhead, it makes sense that at least independent PHR reporting from BSR/DSR is supported."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "PHR details depend on CA framework and MIMO requirements not yet available.",
+   "quote": "The details on the PHR mechanism could be discussed later after the CA framework as well as the RAN1 requirement on MIMO become clearer."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Predictive reporting beyond configured window wastes resources without benefit.",
+   "quote": "reporting beyond a configured prediction window may result in inefficient resource utilization and should therefore be avoided."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Joint trigger design for predictive and regular reporting avoids duplicate and unnecessary overhead.",
+   "quote": "Appropriate triggers and conditions shall be defined for predictive reporting to avoid unnecessary overhead and limit operation to scenarios that can benefit from prediction."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictive BSR complements rather than replaces regular BSR, supporting integration within the same framework.",
+   "quote": "Since predictive BSR shall not replace, but only complement regular BSR, the need for applicability reporting framework is unclear."
+  }
+ ],
+ "reported": []
+}

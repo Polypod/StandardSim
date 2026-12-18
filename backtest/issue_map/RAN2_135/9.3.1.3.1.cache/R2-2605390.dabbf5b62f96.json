@@ -1,0 +1,265 @@
+{
+ "links": [
+  {
+   "item": "P1-1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1-2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I18",
+   "option": "I18.c",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O13",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O14",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O15",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O16",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting CB-PUSCH to BSR-only when no dedicated UL-SCH resources are available keeps collision rate low and naturally reduces contention.",
+   "quote": "The CB BSR collision rate remains low (\\<10%), as CB-PUSCH is used only for BSR transmission when the UE has no dedicated UL-SCH resources."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Allowing data on CG-based contention resources lets unnecessary data and control elements occupy the channel, increasing collisions without providing gains.",
+   "quote": "Thus, unnecessary data and control elements can occupy the channel and increase the chance collision without providing any gains."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH has a fallback mechanism to RACH in case of problems, unlike CG which has no fallback.",
+   "quote": "Yes (e.g., fallback to RACH)"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Random backoff was not needed and its absence contributed to shorter latency and better overall performance due to low activity and DMRS randomization.",
+   "quote": "the absence of backoff contributed to shorter latency, which further improved overall performance."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Randomizing DMRS selection at each CB attempt improves contention resolution outcomes.",
+   "quote": "Randomization of DMRS selection at each CB attempt results in a better contention resolution"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Limiting DMRS count and including UE identity in payload minimizes blind-decoding attempts at the base station.",
+   "quote": "Limiting the number of DMRS and including the UE identity in the payload keeps the number of blind-decoding attempts to minimum."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Two-step RACH introduces unnecessary preamble overhead and does not directly support preamble-free DMRS randomization needed for CB-BSR.",
+   "quote": "Reusing/adapting two-step RACH for contention-based BSR transmission introduces unnecessary preamble overhead, and does not directly support preamble-free DMRS randomization."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A pure dedicated DMRS approach does not scale and introduces complexity that grows with the number of UEs.",
+   "quote": "A pure dedicated DMRS based solution is not scalable and introduce high complexity that increases with number of UEs."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Comprehensive system-level simulation results across FDD, TDD, realistic MBB traffic, and FTP3 demonstrate CB-BSR superiority and should be captured in TR.",
+   "quote": "The 3GPP FTP Model 3 simulations confirm that CB BSR outperforms all SR configurations for both FDD and TDD across all load conditions."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The need is specifically for connected-mode UEs requesting fine-grained UL resources every slot, and CB BSR is designed for RRC_CONNECTED state.",
+   "quote": "There is a need for a low complexity and scalable solution where several hundreds of connected UEs are enabled to request fine grained UL resources every slot."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CG-based solutions increase resource consumption compared to CB-BSR approach.",
+   "quote": "CG based solution increases resource consumption."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multibit SR over orthogonal resources severely reduces uplink capacity because it must be frequent to effectively reduce latency, requiring large amounts of resources.",
+   "quote": "multibit SR for all UEs over orthogonal resources severely reduces the uplink capacity. This is the case because to effectively reduce the UL latency the multibit SR must be frequent thus requiring large amount of data."
+  }
+ ],
+ "reported": []
+}

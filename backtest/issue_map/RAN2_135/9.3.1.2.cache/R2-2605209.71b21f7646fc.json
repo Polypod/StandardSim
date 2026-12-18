@@ -1,0 +1,111 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCA information availability and granularity must be understood from SA2/SA4 before RAN can design AL-FEC-aware or service-aware L2 enhancements.",
+   "quote": "It would thus be useful to first understand what service characteristic relevant information can be made available to RAN and at what granularity."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A consolidated LS covering all identified open questions is needed so RAN2 can proceed with per-functionality standardization decisions.",
+   "quote": "Once the availability and granularity of such information are better understood, RAN2 can assess whether and to what extent the information itself, as well as its use for individual L2 functionalities, needs to be standardized."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Not all SCA-related decision criteria need standardization; some can be left to UE implementation reducing specification effort.",
+   "quote": "In our view, not all information or decision criteria need to be standardized. Depending on the L2 functionality and information, the detailed treatment may be standardized or left to implementation."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configuration granularity and application granularity differ per L2 functionality, requiring separate identification rather than a one-size-fits-all approach.",
+   "quote": "it may be premature to assume a common adaptation granularity or a common mechanism for all L2 functionalities."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "An explicit per-PDU indication is required for the receiver to differentiate OoO delivery behaviour; the decision criteria themselves need not be standardized.",
+   "quote": "an explicit indication would be needed if different receiver behaviour in terms of delivery to the upper layers is expected for selected packets."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Moving retransmission control to the transmitter side enables more flexible and context-aware retransmission decisions compared to legacy receiver-driven ARQ.",
+   "quote": "the underlying objective should be to provide more flexibility in determining whether and when a particular PDU should be retransmitted and when further retransmission should be stopped."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The legacy receiver-driven RLC AM framework is insufficient for 6G differentiated reliability and heterogeneous service expectations.",
+   "quote": "supporting differentiated reliability, heterogeneous service expectations, and future 6G requirements may require fundamentally different design principles."
+  }
+ ],
+ "reported": []
+}

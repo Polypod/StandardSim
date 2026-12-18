@@ -1,0 +1,181 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC delivers RLC PDUs and failure indication to RLC entity, enabling RLC-level ARQ retransmission",
+   "quote": "The MAC entity will deliver all RLC PDU bellowing to one RLC entity to the corresponding RLC entity, and also fast ARQ triggering indication when UE MAC detect HARQ process failure."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "MAC can reuse existing de-multiplexing function to identify RLC PDUs belonging to an RLC entity without decoding RLC headers",
+   "quote": "For option 2, the UE MAC will only obtain the RLC PDU and UE MAC can reuse de-multiplexing function."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TB failure after maximum HARQ retransmissions is unlikely, making NACK handling for UM unnecessary",
+   "quote": "The possibility of TB failure after 8 transmission/retransmission is lower."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Applying NACK to UM could avoid resource waste by discarding remaining untransmitted segments",
+   "quote": "if UE can discard the other RLC SDU segments of the RLC SDU in the corresponding MAC PDU based on UL HARQ process status of NACK, unnecessary resource waste can be avoided"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CEs may already be outdated by the time a failure indication arrives, making retransmission pointless",
+   "quote": "The MAC CE may be out date."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "All UL MAC CEs are network-reference information and not critical if missed once",
+   "quote": "All UL MAC CE are for network reference, no big issue if missing."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC layer already has its own control to re-trigger MAC CE transmissions",
+   "quote": "The MAC in transmitter side will trigger transmission of this kind of MAC CE again under MAC control."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Advancing TX window before RX window causes new data to fall outside reception window",
+   "quote": "if the transmission window is update earlier than reception window, the new data transmission may be considered as outside of the reception window."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "No additional benefit identified from early window update based on ACK",
+   "quote": "we cannot see more benefit to do the transmission window update earlier."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RETX_COUNT increments per HARQ failure indication to maintain consistent retransmission counting toward RLF",
+   "quote": "The RETX_COUNT will increment when retransmission is triggered by the fast ARQ triggering indication from MAC layer."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "In-order CB delivery requires no specification change and can be done via internal implementation",
+   "quote": "This could be done with internal implementation, and it will be beneficial to reduce control subPDU latency, if the front CBs is successfully received in order, and these CBs contain full MAC control subPDUs."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sub-TB per CB/CBG fully solves HOL blocking for both data and control and allows parsing regardless of order",
+   "quote": "This solution could fully solve the issue and applicable to overall data and control data transmission."
+  }
+ ],
+ "reported": []
+}

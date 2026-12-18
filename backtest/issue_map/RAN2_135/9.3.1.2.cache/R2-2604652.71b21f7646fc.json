@@ -1,0 +1,43 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictions can become obsolete due to task cancellation or traffic characteristic changes, necessitating modification/cancellation signalling.",
+   "quote": "A prediction can become obsolete before the predicted burst arrives because the underlying application task is cancelled or its traffic characteristics change."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Relying on obsolete predictions wastes resources and causes scheduling errors such as wrong grant sizes or timing.",
+   "quote": "If the network continues to rely on an obsolete prediction, proactive resource preparation may cause unused resources, an unsuitable grant size, or preparation at the wrong time."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Expiry timers alone cannot handle cases where the UE learns of a significant prediction change well before the timer expires.",
+   "quote": "Expiry alone is insufficient when the UE or other prediction source becomes aware of a material change well before the validity period ends."
+  }
+ ],
+ "reported": []
+}

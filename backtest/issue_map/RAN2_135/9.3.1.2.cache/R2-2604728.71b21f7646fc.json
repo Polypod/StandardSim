@@ -1,0 +1,57 @@
+{
+ "links": [
+  {
+   "item": "O5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Non-3GPP link delay varies dynamically and dramatically, requiring RAN-level dynamic compensation rather than static CN-side budget",
+   "quote": "the non-3GPP link delay can vary dynamically and dramatically from e.g. 10ms~50ms."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The existing PIN solution cannot timely adapt to real-time delay changes on the tethering link",
+   "quote": "5G PIN non-3GPP delay solution cannot fully utilize and timely adapt to the dynamically changed delay experienced by a packet on the non-3GPP link."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The PDU session modification procedure introduces significant signalling latency making it unsuitable for dynamic adaptation",
+   "quote": "The non-3GPP delay budget report via UE requested PDU session modification procedure can only represents the maximum delay in a time period and introduces significant signalling latency."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "E2E reliability depends on both non-3GPP and 3GPP link PER, so RAN needs non-3GPP PER information to properly set 3GPP PER",
+   "quote": "End to end reliability is determined by both non-3GPP link PER and 3GPP link PER. RAN/CN needs to know the non-3GPP link PER in order to properly set 3GPP link PER, which is not supported by 5G PIN."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2a",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2b",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RSRP threshold alone is insufficient for diverse 6G scenarios such as NTN and delay-sensitive traffic",
+   "quote": "relying solely on the RSRP threshold would be insufficient for 6G's diverse use cases"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In NTN, small signal strength difference between cell center and edge may cause massive UEs to select 2-step RA simultaneously",
+   "quote": "there may be a huge amount of UEs select 2-step RA during the same time period"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TA validation could serve as an additional condition since valid TA mitigates PUSCH transmission risk",
+   "quote": "If a UE has valid TA, the risk to transmit PUSCH transmission in the first message of RA would be mitigated."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-attempt selection allows adaptation to changing channel conditions during an ongoing RA procedure",
+   "quote": "Since the conditions (e.g., channel condition) could be changed from time to time, it would be flexible for the UE to determine whether to transmit PRACH (4-step) or PRACH + PUSCH (2-step) at an RA attempt based on real-time situation."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic per-attempt selection improves RA success rate, reduces access delay, and handles congestion more adaptively",
+   "quote": "Such a mechanism would not only improve the RA success rate but also reduce access delay. The RA congestion could be handled more adaptively."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Switching from 2-step to 4-step without network indication avoids waiting for fallback when conditions degrade",
+   "quote": "Support the UE to switch RACH type from 2-step to 4-step RA without network indication when certain condition is satisfied."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-triggered signaling can target specific UEs for additional resources, reducing collisions",
+   "quote": "This method allows the network to indicate the usage of the additional RACH resources to specific UE(s) instead of all UEs, so that the indicated UEs would not suffer the high collisions during the RA procedure."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Beam-specific allocation enables load-based resource distribution and flexibility for handling congestion",
+   "quote": "the non-uniform allocation of PRACH resources for different beams could allocate resources based on the respective load, which brings flexibility for handling congestion"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Providing both 2-step and 4-step additional resources may not optimize resource utilization efficiency",
+   "quote": "However, the efficiency for resource utilization might not be optimized, for some UEs would not perform 2-step RA."
+  }
+ ],
+ "reported": []
+}

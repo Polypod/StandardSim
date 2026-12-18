@@ -1,0 +1,143 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC can identify L2 entities via LCID/logical channel mapping and trigger ARQ retransmission at the RLC layer",
+   "quote": "upon receiving the HARQ process failure indication for UL data, the MAC layer can identify L2 entities that should trigger uplink faster ARQ retransmission"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Inspecting upper-layer headers in MAC to identify specific SDUs is a significant burden given parallel HARQ processes and multiple SCells",
+   "quote": "Considering that at least 16 HARQ processes per cell can run parallel and multiple SCells can be configured, we think that this inspection for each SDU would be a big burden to the MAC entity."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining cross-layer mapping between submitted SDUs/SNs and MAC PDUs/HARQ processes introduces significant complexity at L2",
+   "quote": "the L2 entity should maintain a cross-layer mapping between its submitted SDUs (or SNs) and the corresponding MAC PDUs (or HARQ processes), which introduces a significant complexity at the L2 layer."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ success does not guarantee successful L2 reception due to internal residual errors (~10^-6 probability)",
+   "quote": "L2 PDU may be lost due to internal residual error within L2 protocols. In other words, HARQ process success indication can indicate successful reception at the MAC layer but does not guarantee successful reception in the L2 entity due to internal residual errors."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Advancing L2 window based on unreliable HARQ ACK could cause unrecoverable protocol problems when residual errors occur",
+   "quote": "if L2 window is advanced based on HARQ process success indication but an internal residual error occurs, it may cause unrecoverable L2 protocol problems."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Mapping MAC PDU to L2 SN requires new cross-layer operation increasing UE complexity",
+   "quote": "mapping a MAC PDU to a specific L2 SN requires cross-layer operation newly, and this increases UE complexity."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Undelivered MAC CEs like BSR/PHR prevent proper NW scheduling, necessitating selective re-triggering",
+   "quote": "if BSR or PHR is not delivered to the NW, the NW cannot perform uplink scheduling properly."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Lost L2 STATUS PDU delays ARQ procedure and leads to unnecessary retransmissions",
+   "quote": "If L2 STATUS PDU is included in the failed MAC PDU, it implies that the NW does not receive the essential L2 feedback. This delays L2 ARQ procedure and leads to unnecessary L2 retransmission."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CB/CBG-aware MAC operations bring significant impacts on current MAC operation and increase implementation complexity",
+   "quote": "Introducing CB/CBG-aware LCP or MAC PDU construction, or requiring the MAC layer to perform segmentation according to CB/CBG boundaries, would bring significant impacts on the current MAC operation and MAC-PHY interaction."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Benefits of partial TB delivery are only meaningful if MAC behavior remains simple; otherwise cost outweighs benefit",
+   "quote": "We believe that the benefits of partial TB delivery are meaningful only when the MAC behaviour does not become more complex."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Aligning subPDU with CB/CBG boundaries may require additional RLC segmentation, padding, or metadata",
+   "quote": "such approaches may also require additional RLC segmentation, padding, or metadata for identifying MAC subPDU boundaries."
+  }
+ ],
+ "reported": []
+}

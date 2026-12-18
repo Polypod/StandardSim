@@ -1,0 +1,232 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged protocol layers are unnecessarily complex from RAN3/F1-U perspective with HLS support.",
+   "quote": "The solution track of merged protocol layers – even though potentially more optimal from RAN2/Uu protocol design point of view – appears unnecessarily complex from RAN3/F1-U point of view with HLS support (defining a split of a merged protocol)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Separate protocol layers align with the HLS baseline agreed at RANP.",
+   "quote": "Given RANP agreement to support HLS architecture, for SN reuse, separate protocol layer track is the baseline."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "DC split bearer architecture is incompatible with single shared SN.",
+   "quote": "the option of the DC split bearer architecture, which is not compatible with SN reuse"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Specifying two separate stacks (with and without SN reuse) creates unnecessary complexity.",
+   "quote": "we think RAN2 should carefully evaluate if benefits of introducing SN reuse in the protocol stack outweigh their associated complexity"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Only one common protocol stack supporting all scenarios should be specified.",
+   "quote": "We strongly believe that only one protocol stack supporting all scenarios should be specified."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate SN spaces for PDCP control PDUs would lead to unjustified high complexity.",
+   "quote": "RAN2#133bis discussed the possibility of separate SN spaces for the PDCP Control PDUs, which we however think would lead to unjustified high complexity e.g. would require separate state variables and window handling for only those Control PDUs"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With aligned protocol states under SN reuse, retransmission can be unified at RLC level removing need for PDCP retransmission specification.",
+   "quote": "RLC is initialized after handover with PDCP tx and rx status, and based on this can take over retransmission and status reporting functionality from PDCP. PDCP doesn't need to specify such functionality."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-19 RLC AM features enable flexible reliability-latency tuning per QoS requirements.",
+   "quote": "In such a flexible AM mode not aiming at full reliability, polling and status reporting, and rx-discarding could be configured to be quite infrequent for the purpose of advancing the lower window edge at the transmitter side, while on the other hand, feedback from HARQ, i.e. FARQ operation, could be enabled for faster retransmissions triggering."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Grouping packets for concatenation leads to delays and inefficient use of hardware accelerators optimized for typical MTU sizes.",
+   "quote": "Grouping of packets for joint pre-processing leads to delays and cannot efficiently utilize hardware accelerators optimized for typical MTU sizes."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 ECN marking avoids the delay caused by encrypted IP fields preventing AQM access post-pre-processing.",
+   "quote": "After pre-processing, AQM can no longer access the IP packets' ECN fields to set the ECN congestion experienced (ECN-CE) bit, as they are already ciphered."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SN gap indication should be integral to 6G L2 to avoid reordering latency spikes from AQM packet drops.",
+   "quote": "To avoid latency spikes caused by reordering, the transmitter-side protocol should have means to inform its receiving peer that PDUs have been dropped and that the reordering function at the receiver shall deliver subsequent packets immediately."
+  }
+ ]
+}

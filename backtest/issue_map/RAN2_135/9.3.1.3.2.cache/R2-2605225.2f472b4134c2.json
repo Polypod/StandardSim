@@ -1,0 +1,173 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "NR's fixed RAR format led to unnecessary workarounds in later releases for RA enhancements",
+   "quote": "The NR RAR format and its size were fixed in the first release (Rel-15) leading to unnecessary work arounds to account the legacy UEs for the RA procedure enhancements specified in later releases (e.g., for 2-step RA and coverage enhancements)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible RAR format length enables easier future extensions in later releases",
+   "quote": "6GR design for MAC RAR PDU could enable easier future extensions in later releases in case flexible RAR format length are specified from the beginning, e.g., by means of a Length field in at least some of the RAR formats."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "E bit unnecessarily reserves one bit from the subheader solely for indicating new RAR or padding",
+   "quote": "E field in NR is only indicating a new RAR or padding and is always reserving a 1 bit from the subheader solely for this purpose."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAR type field allows distinct types and sizes for RAR formats and enables future-proofness for later features",
+   "quote": "This could be achieved, e.g., by means of a RAR type field in the RAR subheader which would allow distinct types and sizes for the RAR formats & padding and enable future proofness when new features are introduced in the later releases."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's 40ms MsgB window unnecessarily delays RA for other UEs due to RRC response generation delay for a single UE",
+   "quote": "NR specified RAR/MsgB window length maximum of 40ms to account for the delay in generating possible NW RRC response message (e.g., RRCSetup) to be transmitted over MsgB for a single UE delaying the RA procedure for other UEs unnecessarily."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "4-step RA window lengths suffice for 2-step RA if no RRC response is carried in MsgB",
+   "quote": "The RAR window lengths as specified for 4-step RA are sufficient to 2-step RA in case no RRC response message need to be transmitted over the MsgB."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-attempt selection allows NW to better handle congestion and direct UEs to less congested resources",
+   "quote": "Enabling UE to select whether to use preamble-only transmission or also transmit the associated PUSCH for each RA re-attempt would allow the NW to better handle the congestion in parts of the RACH resources."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing per-attempt type selection handles drastic channel condition changes during ongoing RA procedure",
+   "quote": "In case the channel conditions change drastically (better or worse) during the RA procedure, it would make sense to allow the UE to determine whether to use preamble-only transmission or also transmit the associated PUSCH for each RA re-attempt."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic PRACH provisioning addresses extended access latency when semi-statically configured resources are sparsely available",
+   "quote": "on-demand or additional PRACH resources can be considered. For example, the aNB can indicate the availability of such PRACH resources in DCI, e.g. during high load conditions."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Clustering common signals including PRACH resources enables energy savings through adapted availability",
+   "quote": "One of the 6GR techniques being studied for energy savings is the grouping of common signals/channels, including PRACH resources, as well as adapting the availability of PRACH resources."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DCI-based dynamic CG adjustment alleviates need for scheduler reconfiguration or deactivation DCI to re-initialize CG",
+   "quote": "This alleviates the need for the scheduler to reconfigure the configured grant to match the data burst and/or the involved jitter or transmit a (de)-activation DCI to completely re-initialize the CG configuration."
+  }
+ ],
+ "reported": []
+}

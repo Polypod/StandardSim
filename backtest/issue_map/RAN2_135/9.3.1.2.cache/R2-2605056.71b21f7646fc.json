@@ -1,0 +1,51 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCP mapping restrictions are a parameter that must be included in dynamic adaptation because priority and token-bucket adaptation cannot compensate for LCH exclusion by restrictions",
+   "quote": "A logical channel excluded by its restriction configuration therefore cannot be assisted by adaptation of priority or token-bucket parameters."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without dynamic adaptation of LCP restrictions, data may be discarded without ever being transmitted when no suitable grant arrives within the delay budget",
+   "quote": "If no such grant arrives within the delay budget, the data is discarded without ever having been transmitted."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG-level aggregated BSR is insufficient under fine-granularity dynamic adaptation because it does not convey how buffered data is distributed across different L2 treatments",
+   "quote": "The aggregated data volume reported for the LCG does not convey how the buffered data is distributed across those treatments."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer reporting granularity enables the network to allocate suitable grants based on sufficient buffer status information",
+   "quote": "one way is to study a finer reporting granularity so that the network has sufficient information on the UE's buffer status and can allocate suitable grants."
+  }
+ ],
+ "reported": []
+}

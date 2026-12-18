@@ -1,0 +1,235 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "O13",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "O14",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst-aware classification with configurable parameters achieves up to 3x RB usage reduction compared to high-priority flow configuration",
+   "quote": "Experiment results on a real-time wireless platform with an AI-enabled application exhibiting uplink data bursts, shows up to a 3x reduction in RB usage per slot for burst data packets between a high priority flow compared to another flow configured with burst-aware scheduling."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet or per-packet-group granularity enables more lightweight and efficient differentiated treatment than per-DRB granularity",
+   "quote": "QoS handling at per-packet or per-packet-group granularity can enable more lightweight and efficient differentiated treatment compared to per-DRB granularity and enables more fine-grained and dynamic mapping of traffic to QoS treatment within a data flow."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer QoS granularity reduces resource over-provisioning by matching allocation to instantaneous traffic characteristics",
+   "quote": "Finer QoS granularity can reduce resource over-provisioning by allowing resource allocation to better match the instantaneous traffic characteristics."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR's semi-static DRB-based mapping cannot support intra-flow differentiation or handle rapidly varying traffic",
+   "quote": "NR QoS framework provides semi-static mapping of all packets in a data flow to a single QoS treatment within the RAN. As a result, all packets carried over the same DRB are subject to uniform QoS treatment within the RAN protocol stack."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Timely burst information in BSR enables up to 4x latency improvement and 1.6x resource efficiency gain",
+   "quote": "Scheduler timely knowledge of burst information for the uplink in a BSR enables up to 4x improvement in burst transmission latency, and up to 1.6x in resource usage efficiency per slot compared to best effort and high priority QoS flow respectively."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate MAC CE ensures reliability while allowing enough space to indicate volume and arrival time estimate, coexisting with BSR/DSR",
+   "quote": "Given that such reporting may need to be tightly coupled with L2 scheduling procedures and coexist with the BSR/DSR procedure, the choice of signalling mechanism should ensure reliability, while allowing enough space to indicate the data volume and arrival time estimate."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Triggering only when delay budget is below threshold limits EDR reporting to when truly useful to the scheduler",
+   "quote": "Further, to limit EDR reporting only to when truly useful to the scheduler, it is proposed to trigger reporting only when delay budget or delay tolerance associated with a packet within an anticipated burst is sensitive."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "EDR reports for delay-tolerant traffic constitute unnecessarily signalling overhead",
+   "quote": "EDR reports for such type of traffic can thus be viewed as unnecessarily signalling overhead."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cancellation upon data arrival or report transmission avoids stale information reaching the scheduler",
+   "quote": "Once the predicted data becomes available or the report is no longer valid, appropriate handling is needed to avoid reporting unnecessary or stale information to the scheduler."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Higher-layer signaling introduces latency exceeding 200ms which is insufficient for fast traffic variations",
+   "quote": "the overhead to change the DRB mapping configuration (RRC) and associated latency (>200ms) do not provide sufficient responsiveness."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static QoS configurations lead to suboptimal performance under time-varying conditions",
+   "quote": "Static QoS configurations (e.g., fixed QoS parameters per flow or DRB) may lead to suboptimal performance under time-varying conditions."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Sending consolidated LS allows smooth progress on areas dependent on SA2 input",
+   "quote": "Going forward, to allow smooth progress on areas we depend on input from other working groups, it would be good to indicate the RAN2 study agreements made so far and ask relevant questions."
+  }
+ ],
+ "reported": []
+}

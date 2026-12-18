@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, senior tone, grounding positions in detailed protocol mechanics and backward-compatibility concerns; yields on specific implementation details when the broader design rationale is well-supported by others, but flags potential issues (e.g., security or specification complexity) when those are not adequately addressed."
+  }
+ ]
+}

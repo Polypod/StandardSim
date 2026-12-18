@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues methodically through layered observations that build toward proposals, using measured caution in phrasing (\"may not be fast enough,\" \"might be beneficial\") to leave room for other companies' input; tends to frame concerns as applicability or longevity questions rather than outright rejections, and yields on specific technical details when a well-supported alternative emerges from the group consensus."
+  },
+  {
+   "how": "Employs a structured observation-then-proposal format grounded in protocol design principles and real-world deployment constraints, citing existing RAN2 agreements and established Internet architecture norms as anchors; maintains a constructive, compromise-oriented tone by consistently pairing caveats with actionable study items, and will soften positions when colleagues provide concrete latency or implementation evidence that shifts the balance."
+  }
+ ]
+}

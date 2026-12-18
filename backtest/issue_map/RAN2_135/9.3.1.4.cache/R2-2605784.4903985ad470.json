@@ -1,0 +1,179 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Parsing assistance overhead accumulates with the number of CB/CBG units and some bits may be wasted.",
+   "quote": "as the number of independently processed CB/CBG units increases, more information items need to be carried and checked, and the accumulated control overhead also increases."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Fixed-width metadata carries more bits than actually needed in some configurations.",
+   "quote": "Fixed-width parsing assistance information may carry more bits than actually needed in some configurations"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Boundary alignment increases segmentation frequency and protocol-header overhead while constraining multiplexing flexibility.",
+   "quote": "Boundary-alignment methods may increase segmentation frequency and protocol-header overhead, and constrain transmitter multiplexing flexibility; their benefits need to be assessed together with these costs."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Boundary alignment reduces receiver difficulty in recovering local structures within partial TBs.",
+   "quote": "Boundary-alignment methods can reduce the difficulty of recovering local structures at the receiver."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Partial-metadata approach balances overhead against early-delivery probability by only carrying metadata in some CB/CBGs.",
+   "quote": "a better way is that MetaData is only carried in some (but not all) CB/CBGs, but all received CB/CBGs can be demultiplexing when any one of those MetaData is decoded successful."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Larger TBs and latency-sensitive 6G services amplify the impact of HOL blocking from waiting for complete TB.",
+   "quote": "potentially larger TBs and latency-sensitive services in 6G may amplify the impact of making successfully decoded data wait for the complete TB."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Earlier PHY availability does not automatically translate into earlier delivery without addressing multiple processing stages.",
+   "quote": "If any stage remains dependent on the complete TB, the waiting time saved by an earlier stage may be reintroduced later."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Early delivery creates complex state rollback requirements if subsequently invalidated data has already triggered protocol actions.",
+   "quote": "the receiver may retain buffer, reordering, duplicate-detection, acknowledgement, or discard states formed based on invalid data, causing subsequent data processing to be inconsistent with the result of the final validity check."
+  }
+ ],
+ "reported": []
+}

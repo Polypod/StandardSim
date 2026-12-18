@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC retransmission triggered at MAC/PHY level significantly reduces recovery delay compared to relying on RLC status reporting.",
+   "quote": "Enabling RLC retransmissions triggered directly at the PHY/MAC level would significantly reduce recovery delay compared to the conventional approach, which relies on RLC status reporting to identify and request retransmission of missing PDUs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC retransmissions can be scheduled with different MCS, TBS, or carrier for more efficient recovery under poor link conditions.",
+   "quote": "Such retransmissions could be scheduled using a different MCS, different transport block size, and/or on a different carrier or cell."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Not all MAC CEs benefit from re-triggering upon HARQ failure.",
+   "quote": "not all MAC CEs may benefit from a re(triggering)"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC control PDUs in a failed TB should be re-triggered to ensure proper protocol operation.",
+   "quote": "we also think that RLC control PDUs contained in a TB for which a HARQ failure, e.g. fast RLC retransmission indication, was signalled should be (re)triggered."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Indicating last HARQ transmission enables UE to flush soft buffer, yielding greater power savings than UL where only hard bits are stored.",
+   "quote": "Since the UE stores soft bits in the HARQ RX buffer, the potential power saving may be greater than in the UL case, where the HARQ Tx buffer stores only hard bits."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current design prevents delivery of correctly decoded data when any CB in the TB fails, creating lower-layer HOL blocking.",
+   "quote": "the unsuccessful decoding of one or more code blocks within a TB can prevent delivery of correctly received MAC SDUs that reside in other CBs which were decoded successfully."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early delivery of correctly received MAC SDUs avoids unnecessary retransmissions of already-decoded data.",
+   "quote": "We see some advantages in enabling a behavior at the receiving side, where correctly received MAC SDUs can be delivered to RLC layer even also for cases when the entire TB is not successfully decoded."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CB-aligned LCP leads to more frequent RLC segmentation and additional L2 subheaders.",
+   "quote": "The first option is expected to result in more frequent RLC segmentation, which in turn introduces additional L2 subheaders."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-CB assistance information introduces its own overhead.",
+   "quote": "The second option introduces overhead through the assistance information itself."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "PHY-layer signalling of assistance info can reuse filler bits, reducing overhead compared to MAC-header-based solution.",
+   "quote": "it may be possible to reuse reserved or otherwise unused bits — e.g. filler bits — to carry the assistance information, thereby reducing the additional overhead compared to a MAC-header-based solution."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can detect NACK-to-ACK errors and report them to NW scheduler for faster recovery.",
+   "quote": "One beneficial enhancement would be to allow the UE to indicate a potential HARQ feedback error to the NW scheduler."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Receiving entity needs awareness of which PDCP SDUs can be selectively treated for out-of-order delivery based on latency or QoS flow characteristics.",
+   "quote": "when allowing that PDCP SDUs can be selectively delivered to upper layer out-of-order, e.g. based on their impact/importance or their specific needs in terms of latency or based on the out-of-order tolerance of the corresponding QoS flow/SDF, the receiving entity should be aware of such information."
+  }
+ ],
+ "reported": []
+}

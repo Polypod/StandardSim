@@ -1,0 +1,105 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Retransmitting all SDUs from an AM bearer wastes resources on non-urgent data; only window-edge or HoL-blocking SDUs need retransmission.",
+   "quote": "for the SDUs that are e.g. associated to less-urgent background traffic, we think the UE does not have to retransmit them as long as they are not causing head-of-line blocking issues."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Triggering BSR upon HARQ NACK gives the network up-to-date buffer status so it can allocate UL resources more efficiently and quickly for retransmissions.",
+   "quote": "the UE is able to provide an up-to-date buffer size information to the network scheduler quickly, which enables the network to allocate a UL-SCH resource for the triggered retransmissions in a more resource efficient and timely manner."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without immediate BSR, waiting for periodic BSR defeats the purpose of Fast ARQ due to additional delay.",
+   "quote": "If the network scheduler waits until the next BSR triggering opportunity (e.g. Periodic BSR) before allocating UL resource, the resultant delay may defeat the purpose of Fast ARQ."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With very large TBs in 6GR due to wider bandwidth, MAC-layer HoL blocking can cause undesirable performance degradation, making early delivery beneficial.",
+   "quote": "considering in 6GR we can expect to see some very large TB sizes due to much wider bandwidth, potentially the HoL blocking issue in MAC layer can indeed result in some undesirable performance."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The HoL blocking issue may not be severe for typical 5G NR TB sizes, reducing urgency.",
+   "quote": "We think this may not be a severe issue for TBs with typical sizes in 5G NR."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Splitting a PDSCH into multiple independent TBs avoids CB/CBG boundary alignment entirely and requires no MAC changes.",
+   "quote": "By splitting a TB into multiple TBs that can be processed independently, there is no need to worry CB/CBG boundary alignment issue at all."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CB/CBG-based solutions require significant MAC changes such as boundary alignment and new indication fields.",
+   "quote": "several companies in RAN2 have directly assumed that RAN1 solution should be based on CB/CBG structure, and proposed the corresponding methods in MAC for CB/CBG boundary alignment, such as CB/CBG-based data multiplexing, and start position indication field in the beginning of the CBG."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,113 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Successfully decoded subPDUs in a CBG can be delivered to upper layers without waiting for the failed CBG, eliminating lower-layer HOL blocking.",
+   "quote": "The benefit is that if the first CBG fails and the second CBG succeeds, the subPDUs in the second CBG can be easily determined and passed to higher layer without waiting for the failed CBG"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adding a subheader at CBG boundaries avoids wasted resources such as unnecessary padding bits while enabling subPDU identification.",
+   "quote": "The benefit of this approach is that MAC subPDUs are mapped sequentially across CBGs, and there are no wasted resources (i.e., no padding bits needed unnecessarily)."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A split subPDU cannot be delivered until both parts are received, adding partial delivery complexity.",
+   "quote": "the split subPDU 5 cannot passed to higher layer, it has to wait until first part in CBG 1 is successfully received"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Autonomous ARQ retransmission without Rx feedback is inefficient because blind retransmissions waste system capacity.",
+   "quote": "Autonomous ARQ retransmission, where the Tx side determines that the remaining lifetime of an SDU is very short and start retransmitting blindly without waiting feedback from Rx side is not efficient due to unnecessary retransmissions."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Relying on Rx feedback before ARQ retransmission is more efficient and avoids unnecessary retransmissions.",
+   "quote": "polling enhancements where Tx side relies on feedback from Rx side before starting ARQ retransmissions are more efficient if RX side can trigger a status report (SR) more quickly. This avoids unnecessary retransmissions."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Faster STATUS reports from the Rx side reduce the time gap between initial transmission and ARQ retransmission.",
+   "quote": "The benefit is that the time gap between the initial transmission and the re-transmission of the RLC AM mode."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Setting t-Reassembly to zero causes HARQ retransmissions to be abandoned early, degrading radio link performance and causing premature NACKs.",
+   "quote": "it is not desirable to set t-Reassembly to zero because it will cause HARQ retransmissions from the lower layers to be abandoned early, hence resulting degraded radio link performance, and premature NACKs to be reported in the status report"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Some services such as NTN and XR pose/control do not require or benefit from HARQ feedback, so DL FARQ should consider these cases.",
+   "quote": "In practice, not all the services need to have HARQ feedback (ACK/NACK) for acknowledging each transmission."
+  }
+ ],
+ "reported": []
+}

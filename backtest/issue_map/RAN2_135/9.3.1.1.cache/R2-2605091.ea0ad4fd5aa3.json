@@ -1,0 +1,169 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer requires a new TS replacing RLC and parts of PDCP, effectively a new stack with full test-suite validation.",
+   "quote": "A new TS to replace RLC and consolidate parts of PDCP; RRC for new IEs; and RAN3 6G F1AP redesign for merged-layer PDU carriage, new RAN internal architecture."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers preserve mature CU-DU decoupling, natural split point, direct interworking, and insulation between PDCP and RLC scope.",
+   "quote": "it preserves the operational asset of multi-vendor CU-DU decoupling that 5G HLS deployments already exercise; it preserves the natural CU-UP / DU split point; it preserves the direct 5G-6G interworking path that avoids a translation layer; and it preserves the two-SN framework as an insulation layer between PDCP-scope and RLC-scope future extensions."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Four unresolved design problems (SN tracking, control PDU handling, window init on HO, SN gap handling) are required for only ~0.15% overhead saving.",
+   "quote": "Their combined weight — four new designs for a ~0.15% overhead saving — is not justified by the benefit."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Single SN creates structural impacts at the CU-DU boundary including shared receive window feasibility and per-leg SN coordination that are unresolved.",
+   "quote": "Option 2 (single SN) does not clearly meet the CU-DU split and 5G interworking deployment expectations without introducing additional designs"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "5G-6G interworking under single SN concentrates cost on RLC PDU-format and interaction with 5G-source PDCP SN, creating real operational cost for MNOs.",
+   "quote": "the interworking impact is a real operational cost for MNOs — not just a specification cost"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Two distinct retransmission mechanisms are needed regardless of SN architecture, so common retransmission does not follow from single SN.",
+   "quote": "a common retransmission function does not follow from Option 2 — two L2 retransmission mechanisms are required under any option"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Concatenation reintroduces a MAC-to-PDCP feedback dependency that defeats the processing load reduction motivation and is against hardware-processing-friendly principle.",
+   "quote": "concatenation reintroduces a MAC-to-PDCP feedback dependency that defeats the very processing load reduction it is motivated by"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Concatenation amplifies loss and integrity failures by factor N, worsening goodput for latency-sensitive flows under residual BLER.",
+   "quote": "a single BLER event on a concatenated PDU discards N SDUs. Under residual BLER > 0 this strictly worsens goodput for latency-sensitive flows."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The four compression schemes use fundamentally different state models making mechanism-level unification technically infeasible without loss of function.",
+   "quote": "Mechanism unification is not technically feasible without loss of function; the administrative benefit does not justify the specification cost."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "RoHC has two decades of production deployment and no realistic migration path exists for VoNR-class services in the Rel-20 timeframe.",
+   "quote": "no alternative compression scheme replaces RoHC for these long-lived correlated flows: the deployed voice-client ecosystem is anchored on RoHC, and there is no realistic migration path to a different compression protocol for VoNR-class services in the Rel-20 timeframe or beyond."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "PDCP duplication has limited commercial deployment because few URLLC cellular use cases exist with sufficiently stringent requirements.",
+   "quote": "PDCP duplication has not been commonly implemented in the field mainly because there are not many URLLC use cases relying on cellular connectivity that have such stringent requirement in the real world."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-19 RLC-AM enhancements and 6G Fast ARQ provide more efficient reliability via on-demand retransmission rather than blind duplication.",
+   "quote": "the fast RLC-AM mechanisms conceived in both Rel-19 and 6G can be much more efficient, as additional transmission of a packet is performed in a rapid and on-demand manner (i.e. retransmission is only triggered when needed), rather than always duplicating every packet blindly."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,235 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer still requires implementing both PDCP and RLC peer entities in the base station and UE, negating simplification benefit.",
+   "quote": "the two protocol layers, PDCP and RLC, must be implemented in aNB while CU-DU split architecture is adopted, and then the peer entities in the UE should be deployed."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer with CU-DU split requires defining two separate windows (reordering in CU, reassembly in DU), adding specification complexity.",
+   "quote": "since the reordering function resides in CU while (re)segmentation is handled in DU, two windows must be defined: one for reordering in CU and the other for reassembly in DU."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN saves up to 2 bytes of overhead per packet, which is significant for small-packet IoT scenarios.",
+   "quote": "The substantial saving of 2-byte could potentially support services for more users."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For complete RLC SDUs, single SN eliminates header add/remove operations at RLC, reducing processing latency.",
+   "quote": "It simplifies the RLC operations and helps reduce the UP latency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In practice segmentation is rarely applied to small packets, so the overhead savings apply broadly.",
+   "quote": "in field data, downlink small packets are hardly ever segmented, while uplink segmentation is observed only in locations with poor channel conditions."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate PDCP and RLC retransmissions have clear logic without functional overlap and no obvious drawbacks.",
+   "quote": "The design of separate PDCP and RLC retransmissions has clear logic without functional overlap and presents no obvious drawbacks."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Hard-combining all fields from 5G PDCP and RLC status reports into one format results in a rigid structure.",
+   "quote": "This design simply hard-combines 5G PDCP status report and RLC status report into one, resulting in a very rigid structure."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Having RLC generate PDCP feedback increases inter-layer interactions and adds procedural complexity before data transmission.",
+   "quote": "increased inter-layer interactions between PDCP and RLC; and (2) for the receiving RLC entity, the RLC status report generation and transmission must be performed before data transmission, even if it was reestablished, which adds complexity."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delivering certain PDCP SDUs out of order reduces Rx memory load at DL peak throughput.",
+   "quote": "delivering them to the upper layer can decrease the Rx memory load, thereby alleviating the issue \"causes high Rx memory requirements at DL peak throughput\"."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Evolved transport protocols like QUIC and TCP RACK can handle out-of-order delivery, enabling HOL blocking avoidance.",
+   "quote": "some mechanism such as TCP RACK can handle out-of-order packets. And in the QUIC protocol, different QUIC flows can be delivered to upper layer separately."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Application-layer-triggered window advancement improves QoE by delivering buffered data when playback buffer is exhausted.",
+   "quote": "If the locally buffered segments exhausted, it would be better to deliver the successfully received PDCP SDUs stalled by a missing SDU to upper layer."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy UM can be treated as a special case of adaptive RLC retransmission, unifying the mode space.",
+   "quote": "legacy UM can be treated as a special case of adaptive RLC retransmission."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,41 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing LCP procedure with multiple DRBs cannot handle load-dependent priority changes, requiring a change to the LCP procedure.",
+   "quote": "Data from LCP#4 can even wait for the next iteration of UL grants if network cannot allocate sufficient resources. This will require a change to LCP procedure."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For single DRB with mixed traffic and limited grant size, round-robin mechanisms are insufficient because some data types (e.g., AIML/ISAC) can tolerate longer delays while other data needs priority transmission.",
+   "quote": "round robin mechanisms cannot work because e.g. AIML or ISAC data collection measurements can wait for longer time and other data needs to be transmitted with priority."
+  }
+ ],
+ "reported": []
+}

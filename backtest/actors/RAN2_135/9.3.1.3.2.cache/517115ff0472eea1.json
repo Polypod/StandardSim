@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues persistently from a combination of system-level efficiency reasoning and implementation practicality, restating its positions across multiple contribution items with firm, declarative language. Relies on logical deductions about complexity reduction, latency impact, and interference minimization rather than extensive simulation data, presenting conclusions as established observations. Does not soften its framing even when addressing contested design choices, and tends to repeat the same rationale under slightly different angles until it is accepted."
+  }
+ ]
+}

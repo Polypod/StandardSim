@@ -1,0 +1,127 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DCI transmission cannot achieve 100% reliability, so advancing the RLC TX window based on DCI ACK risks incorrect window advancement.",
+   "quote": "regardless of the DCI design adopted by RAN1, DCI transmission cannot achieve 100% reliability. Therefore, it is preferable not to update the Tx window for RLC AM logical channel based on the ACK feedback in DCI."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Standardized cross-layer interaction between MAC and RLC yields clearer UE behavior than leaving it to implementation.",
+   "quote": "the UE behaviours in Alt 2 are more clearly compared with Alt 1. Hence, Alt2 is slightly preferred."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "MAC explicitly identifying affected RLC PDUs and notifying corresponding RLC entities provides clearer specification.",
+   "quote": "The MAC layer shall determine which RLC PDUs need to be retransmitted based on the explicit indication and multiplexing information, and then notify the corresponding RLC entities accordingly."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FARQ is triggered only after HARQ retransmissions become ineffective, so MAC CE reliability remains comparable to legacy 5G.",
+   "quote": "the smart aNB will trigger FARQ only when it considers further HARQ retransmissions ineffective, for example, after a number of HARQ retransmission attempts. Consequently, in our understanding, the transmission reliability of MAC CE and RLC control PDUs remains comparable to that in legacy 5G system."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No dedicated reliability enhancement exists in 5G for MAC CEs, so there is no motivation to add one in 6G.",
+   "quote": "Since no dedicated reliability enhancement is introduced in 5G, there is no strong motivation to introduce corresponding enhancements in 6G either."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No strong motivation to introduce RLC control PDU re-triggering enhancements in 6G since none exist in 5G.",
+   "quote": "Since no dedicated reliability enhancement is introduced in 5G, there is no strong motivation to introduce corresponding enhancements in 6G either."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Discarding remaining UM segments upon NACK improves radio resource efficiency since the full SDU cannot be reassembled.",
+   "quote": "it had better discard the other segments of the same RLC SDU if they have not been transmitted because the whole RLC SDU cannot be reassembled in the Rx side. This is benefit for the improving the radio resource efficiency."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FARQ does not account for per-packet delay requirements, so timely RLC retransmission based on remaining time is still needed.",
+   "quote": "the FARQ does not take the delay requirement of each packet into account. Hence, RLC timely retransmission should also be supported from 6G DAY1."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple retransmission triggers can cause redundant retransmissions of the same data, wasting radio resources.",
+   "quote": "This will lead to redundant RLC retransmissions and waste the radio resources."
+  }
+ ],
+ "reported": []
+}

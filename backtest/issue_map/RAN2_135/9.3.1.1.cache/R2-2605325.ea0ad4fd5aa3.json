@@ -1,0 +1,107 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers allow distinct reliability and security handling per layer.",
+   "quote": "RLC and PDCP layer serves different handling of reliability and security. The RLC layer is mainly responsible for reliable transmission while PDCP is responsible for security and header compression."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layers create unresolved issues with RLC reset when security keys are unchanged.",
+   "quote": "If these two layers were combined, it leaves with the question on how to deal with the RLC reset (ARQ states) when e.g. the security keys are not changed."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Packet duplication for DC/split bearer becomes problematic with merged layers.",
+   "quote": "If PDCP and RLC were combined, we need to solve the issue of how to perform packet duplication which is very important to achieve the reliability KPI in 6G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layers increase handover interruption time and packet loss due to simultaneous security reset and retransmission.",
+   "quote": "a handover would require resetting the security and packets retransmission at the same time, which is going to increase the interruption time and packet loss."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CU-DU split within a merged layer introduces unnecessary complexity and questionable interoperability.",
+   "quote": "For a combined PDCP-RLC entity, CU-DU split may require the split somewhere in the middle of a protocol layer and it will introduce unnecessary complexity in RAN3 procedures while specifying F1 like interface."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP and RLC status reports serve different purposes so unification is not appropriate.",
+   "quote": "PDCP SR has a different purpose as compared to RLC SR e.g. for dual connectivity or handover"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Concatenation of small DL packets improves spectrum and resource utilization efficiency.",
+   "quote": "PDCP concatenation may help improving the spectrum or resource utilization."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Additional delay from concatenation is acceptable for congestion-generated small packets.",
+   "quote": "additional delay due to concatenation may not be a real problem for these packets and applications."
+  }
+ ],
+ "reported": []
+}

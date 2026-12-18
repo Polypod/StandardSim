@@ -1,0 +1,68 @@
+{
+ "rounds": 2,
+ "speakers_per_round": 6,
+ "thread_tail": 6,
+ "ledger_view": 20,
+ "min_debaters": 2,
+ "concurrency": 8,
+ "temperature": 0.7,
+ "effects": {
+  "info_spread": false,
+  "persuasion": true,
+  "anchoring": true,
+  "coalitions": false,
+  "bandwagon": false,
+  "compromise": true
+ },
+ "persuasion_rate": 0.5,
+ "merit_scale": 1.5,
+ "anchor_rate": 0.3,
+ "anchor_floor": -0.3,
+ "conviction_step": 0.05,
+ "camp_bonus": 0.3,
+ "harden_step": 0.02,
+ "offline_pairs": 3,
+ "ally_pair_share": 0.6,
+ "bandwagon_share": 0.6,
+ "bandwagon_conviction": 0.5,
+ "bandwagon_step": 0.3,
+ "support_level": 0.3,
+ "object_level": -0.4,
+ "sustained_conviction": 0.6,
+ "block_weight": 0.6,
+ "chair_merit_share": 0.5,
+ "min_support_share": 0.4,
+ "min_supporters": 3,
+ "issue_share": 0.7,
+ "rank_noise": 0.3,
+ "speaker_noise": 1.0,
+ "jitter": {
+  "support_level": 0.1,
+  "min_support_share": 0.05
+ },
+ "criteria": {
+  "technical": 1.0,
+  "complexity": 0.8,
+  "market": 0.6
+ },
+ "tilt": {
+  "operator": {
+   "market": 0.3
+  },
+  "chipset": {
+   "complexity": 0.2
+  },
+  "device": {
+   "complexity": 0.2
+  },
+  "infra_vendor": {
+   "technical": 0.1
+  }
+ },
+ "status": {
+  "raised": 0.5,
+  "accepted": 1.0,
+  "conceded": 1.0,
+  "rebutted": 0.2
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-BSR minimizes latency while maintaining good resource efficiency for infrequent burst services not covered by legacy mechanisms",
+   "quote": "This minimizes latency while maintaining good resource use"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Load control is essential to limit collisions and achieve theoretical resource efficiency",
+   "quote": "Load control is essential to achieve the theoretical resource efficiency, limit the collision"
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CG with short periodicity is not affordable for many UEs and leads to lower resource utilization",
+   "quote": "it is not affordable to configure CG with short periodicity for many UEs"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Fundamental changes to SR resources should be studied by RAN1 first; RAN2 can wait for RAN1 progress",
+   "quote": "the fundamental change on the SR resources should be studied by RAN1. RAN2 can wait for progress in RAN1, if any"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unifying BSR/DSR simplifies specification effort, reduces signalling overhead, and simplifies UE and network implementation",
+   "quote": "This would simplify specification effort, reduce the signalling overhead and ultimately simplify implementation for both UE and network."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Many companies agree that unification should be pursued from the very beginning of 6G",
+   "quote": "For 6G, many companies agree that RAN2 shall aim for a unified BSR/DSR from the very beginning."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified MAC CE based on DSR baseline enables full buffer size reporting with optional remaining-time reporting per LCG",
+   "quote": "A unified MAC CE enabling full buffer size reporting and optional remaining-time reporting (5G DSR MAC CE could serve as baseline)"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "More flexible and adaptive granularity considering different service data rates should be studied beyond current two-table approach",
+   "quote": "RAN2 could consider studying a more flexible and adaptive granularity by looking into different service data rates."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment of MAC CE priority in LCP provides more freedom for control plane traffic compared to always prioritizing it statically",
+   "quote": "in LCP, it maynot be necessary to always prioritize control plane traffic. When it is reflected in LCP, RAN2 can consider to dynamically adjust the priority value of MAC control traffic."
+  }
+ ],
+ "reported": []
+}

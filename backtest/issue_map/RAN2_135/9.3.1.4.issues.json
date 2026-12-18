@@ -1,0 +1,290 @@
+[
+ {
+  "id": "I1",
+  "title": "FARQ retransmission layer and cross-layer procedure",
+  "question": "At which layer is FARQ-triggered retransmission performed, and how does the MAC entity interact with RLC upon HARQ failure?",
+  "options": [
+   {
+    "id": "I1.a",
+    "label": "RLC layer: MAC notifies RLC entities of failed PDUs; RLC triggers ARQ retransmission per existing procedures"
+   },
+   {
+    "id": "I1.b",
+    "label": "MAC layer: MAC buffers and handles retransmission without RLC interaction"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I2",
+  "title": "Identification of affected data in failed TB",
+  "question": "How does the UE identify which RLC entities and RLC SDUs/segments are affected by a HARQ process failure indication?",
+  "options": [
+   {
+    "id": "I2.a",
+    "label": "Left to UE implementation (no standardization needed)"
+   },
+   {
+    "id": "I2.b",
+    "label": "Standardized mechanism: MAC explicitly identifies and notifies corresponding RLC entities of failed RLC PDU(s)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I3",
+  "title": "Applicability to RLC UM mode",
+  "question": "Should HARQ failure indication also be applied to RLC UM mode?",
+  "options": [
+   {
+    "id": "I3.a",
+    "label": "Apply to RLC UM (e.g., discard remaining untransmitted UM segments upon NACK)"
+   },
+   {
+    "id": "I3.b",
+    "label": "Not applicable to RLC UM (AM only)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I4",
+  "title": "Filtering of data for FARQ retransmission",
+  "question": "What criteria determine which data from a failed TB is considered for FARQ retransmission?",
+  "options": [
+   {
+    "id": "I4.a",
+    "label": "Retransmit all AM data from the failed TB without filtering"
+   },
+   {
+    "id": "I4.b",
+    "label": "Filter by bearer configuration and delay budget: only retransmit data still valid (not discarded, not yet ACKed, within delay budget)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I5",
+  "title": "Handling of MAC CEs upon HARQ failure",
+  "question": "How should MAC CEs included in a TB with HARQ process failure be handled?",
+  "options": [
+   {
+    "id": "I5.a",
+    "label": "Re-trigger/retransmit all MAC CEs uniformly"
+   },
+   {
+    "id": "I5.b",
+    "label": "Selective handling by CE type: time-sensitive CEs re-triggered, stale-prone CEs (e.g., BSR) regenerated with up-to-date information, some CEs (e.g., those with legacy retransmission mechanisms) not re-triggered"
+   },
+   {
+    "id": "I5.c",
+    "label": "No enhancement for MAC CEs (existing retransmission mechanisms sufficient)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I6",
+  "title": "Handling of RLC control PDUs upon HARQ failure",
+  "question": "Should RLC control PDUs (e.g., status reports) be re-triggered or reconstructed upon receiving HARQ failure indication?",
+  "options": [
+   {
+    "id": "I6.a",
+    "label": "Yes, re-trigger/reconstruct RLC control PDUs upon HARQ failure"
+   },
+   {
+    "id": "I6.b",
+    "label": "No, do not re-trigger RLC control PDUs"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I7",
+  "title": "Coordination between FARQ and RLC Status Report ARQ",
+  "question": "How should redundant retransmissions triggered by both FARQ and RLC Status Report be avoided when both mechanisms co-exist?",
+  "options": [
+   {
+    "id": "I7.a",
+    "label": "FARQ ACK implicitly acknowledges data for RLC (update RLC state variables based on HARQ feedback)"
+   },
+   {
+    "id": "I7.b",
+    "label": "Keep RLC status reporting independent; suppress duplicate retransmissions through other coordination (e.g., skip already-triggered retransmissions)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I8",
+  "title": "RLC polling trigger based on HARQ feedback",
+  "question": "Should HARQ process failure indication serve as an additional trigger for RLC polling or status report generation?",
+  "options": [
+   {
+    "id": "I8.a",
+    "label": "Yes, HARQ failure indication triggers polling (similar to t-PollRetransmit expiry) and/or status report re-triggering"
+   },
+   {
+    "id": "I8.b",
+    "label": "No, retain existing polling triggers only"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I9",
+  "title": "RLC TX window advancement based on HARQ ACK",
+  "question": "Should a received UL HARQ ACK allow the RLC TX window to advance before waiting for the RLC Status Report?",
+  "options": [
+   {
+    "id": "I9.a",
+    "label": "Yes, advance RLC TX window based on HARQ ACK"
+   },
+   {
+    "id": "I9.b",
+    "label": "No, do not support RLC window update based on HARQ ACK"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I10",
+  "title": "RETAX_COUNT increment for FARQ-triggered retransmissions",
+  "question": "How should RETX_COUNT be incremented when retransmissions are triggered by HARQ failure indication, to avoid premature RLF?",
+  "options": [
+   {
+    "id": "I10.a",
+    "label": "Increment RETX_COUNT once per RLC SDU regardless of number of HARQ failure indications (consistent with current behavior for multiple segment NACKs)"
+   },
+   {
+    "id": "I10.b",
+    "label": "Increment RETX_COUNT per HARQ failure indication"
+   },
+   {
+    "id": "I10.c",
+    "label": "Do not increment RETX_COUNT for FARQ-triggered retransmissions"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I11",
+  "title": "LCP prioritization for FARQ retransmission data",
+  "question": "Should data subject to FARQ retransmission receive higher priority in the LCP procedure?",
+  "options": [
+   {
+    "id": "I11.a",
+    "label": "Yes, give higher LCP priority to logical channels carrying ARQ-retransmitted data for the associated UL grant"
+   },
+   {
+    "id": "I11.b",
+    "label": "No additional FARQ-specific prioritization beyond existing LCP rules"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I12",
+  "title": "HARQ success ACK indication usage",
+  "question": "If a HARQ success ACK indication is introduced, what should it be used for?",
+  "options": [
+   {
+    "id": "I12.a",
+    "label": "Used for HARQ buffer clearing only (not for L2 window advancement)"
+   },
+   {
+    "id": "I12.b",
+    "label": "Used for both HARQ buffer clearing and L2 window advancement"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I13",
+  "title": "Lower-layer HOL blocking: pursue partial TB delivery",
+  "question": "Should RAN2 pursue enabling delivery of successfully decoded CB/CBG portions of a TB to MAC before full TB CRC passes?",
+  "options": [
+   {
+    "id": "I13.a",
+    "label": "Yes, pursue partial TB delivery and send LS to RAN1"
+   },
+   {
+    "id": "I13.b",
+    "label": "No, do not pursue now (benefits not proven / wait for RAN1 progress)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I14",
+  "title": "Lower-layer HOL blocking: MAC subPDU identification approach",
+  "question": "For partial TB delivery, how should the MAC layer identify independently processable subPDUs within delivered CB/CBG units?",
+  "options": [
+   {
+    "id": "I14.a",
+    "label": "Best-effort in-order processing of consecutive CBs preceding first error CB (no new overhead)"
+   },
+   {
+    "id": "I14.b",
+    "label": "Boundary alignment: align MAC subPDU boundaries with CB/CBG boundaries"
+   },
+   {
+    "id": "I14.c",
+    "label": "Metadata/parsing assistance: add offset or length fields to indicate subPDU positions within each CB/CBG"
+   },
+   {
+    "id": "I14.d",
+    "label": "Multiple small TBs instead of one large TB (avoid CB-level issue entirely)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I15",
+  "title": "DL FARQ timing relative to RAN1",
+  "question": "Should RAN2 proceed with DL FARQ specification or wait for RAN1 progress on HARQ feedback reliability (NACK-to-ACK / DTX-to-ACK error rates)?",
+  "options": [
+   {
+    "id": "I15.a",
+    "label": "Wait for RAN1 progress on HARQ feedback error rate requirements before DL FARQ discussion"
+   },
+   {
+    "id": "I15.b",
+    "label": "Proceed with DL FARQ discussion now (network can implement fast DL ARQ retransmission based on existing UL HARQ feedback)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I16",
+  "title": "Relaxation of RLC status reporting with FARQ",
+  "question": "When FARQ is deployed, should triggers for RLC polling and status report generation be relaxed?",
+  "options": [
+   {
+    "id": "I16.a",
+    "label": "Yes, relax polling/status triggers since HARQ feedback provides more frequent delivery confirmation; retain status reports for residual cases"
+   },
+   {
+    "id": "I16.b",
+    "label": "No, retain existing RLC status reporting mechanisms unchanged alongside FARQ"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I17",
+  "title": "UL delay budget separate from PDCP discard timer",
+  "question": "Should the network configure a UL delay budget for QoS flows that is separate from the PDCP discard timer, for use in Layer-2 retransmission decisions?",
+  "options": [
+   {
+    "id": "I17.a",
+    "label": "Yes, introduce separate configurable UL delay budget for L2 procedures"
+   },
+   {
+    "id": "I17.b",
+    "label": "No, rely on existing PDCP discard timer only"
+   }
+  ],
+  "exclusive": true
+ }
+]

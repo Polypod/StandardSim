@@ -1,0 +1,114 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Traditional DEFLATE-based UDC does not deliver optimal compression efficiency compared to AI-based alternatives.",
+   "quote": "Traditional DEFLATE does not deliver optimal compression efficiency, and traditional AI compressor(s) provide a better compression ratio with the cost of a high computing resource requirement."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UDC compression efficiency collapses to zero on any packet loss or checksum failure due to forced buffer reset.",
+   "quote": "any packet loss or checksum failure triggers a forced hard buffer reset that instantly collapses compression efficiency to zero"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UDC performance drops sharply when context reset occurs or historical dictionary data is evicted.",
+   "quote": "compression efficiency drops sharply whenever a context reset occurs or when critical historical dictionary data is prematurely evicted from the context buffer by incoming data streams"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Expanding UDC DRB support offers limited practical benefit for real-world traffic according to most companies.",
+   "quote": "Most companies considered that expanding UDC DRB support offers limited practical benefit for real-world traffic"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Combining ROHC and UDC yields no significant improvement because remaining overhead is already minimal.",
+   "quote": "the resulting compression gain remains strictly marginal because the remaining packet overhead is already minimal, whereas the associated increase in UE processing and implementation complexity is substantial"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Increasing UDC buffer size creates substantial memory burden for the base station managing hundreds of devices.",
+   "quote": "it creates a substantial memory burden for the base station (e.g., gNB/eNB), which must simultaneously manage context buffers for hundreds of active devices"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Lightweight AI compressor L3TC achieves 43% reduction in transmitted bits compared to gzip/DEFLATE.",
+   "quote": "L3TC achieves a significant improvement, delivering a 43% reduction in transmitted bits compared to gzip"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AI-based compressor can achieve compression ratio of up to 8.04% vs UDC's best of 50.04% for FTP traffic.",
+   "quote": "an AI-based compressor—as illustrated in Table 1 below—can achieve a compression ratio of up to 8.04% when compressing text"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L3TC avoids falling back to uncompressed transmission after context reset by using pre-trained weights.",
+   "quote": "When a context reset is triggered by severe packet loss or a handover, L3TC avoids falling back to raw, uncompressed transmission; instead, it immediately utilizes its pre-trained/previous weights to sustain a robust baseline level of compression"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L3TC requires only ~1.5 KB per UE context memory, less than UDC's 2-8 KB buffer range.",
+   "quote": "the memory footprint required at the base station to support a large volume of simultaneous UEs would be less than UDC whose buffer range from 2KB to 8KB"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Training AI compressor specifically for structured 3GPP messages reduces computing resource by more than 90%.",
+   "quote": "By training the AI compressor specifically for a well-structure 3GPP message data set (e.g. json), the computing resource can be further reduced by more than 90%"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L3TC lightweight model can be implemented on both UE and base station with feasible resources.",
+   "quote": "The lightweight AI-based text compressor (L3TC-50K/100K/200K) achieves a high compression ratio (18.48%) while requiring a lower computing resource, and can be implemented in both UE and aNB"
+  }
+ ]
+}

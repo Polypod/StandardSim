@@ -1,0 +1,229 @@
+{
+ "links": [
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "against"
+  },
+  {
+   "item": "O8",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O9",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID lacks data-unit-level temporal association and relative timing information needed for synchronization-aware handling",
+   "quote": "The MMSID alone is not sufficient to support synchronization-aware handling of related data units carried over multiple QoS flows, since it does not provide data-unit-level temporal association or the applicable relative timing requirement."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer-than-flow granularity enables coordinated L2 handling to mitigate RAN-induced timing skew across multi-modal components",
+   "quote": "whether temporal association information finer than the QoS-flow level, e.g. at the PDU Set, PDU, or another suitable granularity, is needed"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Local silent adaptation within network-configured constraints preserves responsiveness without per-adjustment signalling overhead",
+   "quote": "For parameters or functionalities that do not require UE–network alignment, the UE or aNB may therefore apply a locally selected value or behaviour within the network-configured ranges, sets or constraints, without per-adjustment signalling."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Autonomous UL LCP parameter switching creates mismatch between UE multiplexing behaviour and gNB scheduling assumptions",
+   "quote": "Autonomous switching of UL L2 parameters that affect LCP or buffer treatment may create a mismatch between the UE's actual multiplexing behaviour and the assumptions used by the gNB for UL scheduling."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-request/network-confirmation model combines local traffic awareness with cell-wide resource information under network control",
+   "quote": "The UE-request and network-confirmation model combines the UE's local traffic awareness with the gNB's cell-wide resource information, while supporting fast AS-level adaptation under network control."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Per-parameter assessment avoids unnecessary standardization while identifying where autonomy is genuinely needed",
+   "quote": "The need for UE autonomy should be assessed on a per-parameter basis, considering the information available at the UE, the required adaptation latency, and the potential impact on network and peer protocol operation."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating no-QoS-profile-change adaptation allows faster response to millisecond-scale conditions without CN involvement",
+   "quote": "Since S4 and S5 may vary at a millisecond or burst-level timescale, involving the CN or performing an explicit reconfiguration procedure for every adjustment would limit the responsiveness of L2 adaptation."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Differentiated discarding based on FEC packet importance or dependency can improve radio-resource efficiency",
+   "quote": "If the corresponding packet importance or dependency information is made available to the RAN, differentiated discarding, transmission or retransmission treatment may improve radio-resource efficiency."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC-aware DL discarding after SN assignment creates PDCP SN gaps requiring assessment of existing gap reporting mechanisms",
+   "quote": "If the SDU is actively discarded after SN assignment, the receiving PDCP entity may observe a gap and buffer subsequent PDCP SDUs until the gap is resolved or t-Reordering expires."
+  }
+ ],
+ "reported": []
+}

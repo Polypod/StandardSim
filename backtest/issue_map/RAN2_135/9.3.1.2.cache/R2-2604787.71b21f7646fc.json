@@ -1,0 +1,63 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating QoS profile change enables RAN to upgrade without CN round-trip, reducing latency.",
+   "quote": "delaying the transmission of current QoS Flow at the RAN while RAN decides QoS profile upgrade, could lead to increased latency."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Requiring N2 signalling before QoS upgrade adds latency that defeats the purpose of dynamic adaptation.",
+   "quote": "Dynamic QoS profile upgrade at the RAN requires additional N2 signalling message from RAN to CN, which could negatively impact the latency requirements of current QoS flow due to context modification request before RAN performs QoS upgrade."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Autonomous RAN-level upgrade avoids CN involvement enabling faster service delivery for XR/AI applications.",
+   "quote": "RAN should be able to initiate the QoS upgrade based on needs in a self-contained manner."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A consolidated LS to SA2 covering QoS framework questions is needed since multiple proposals require coordination with SA2.",
+   "quote": "Discuss with SA2 on a possible framework for QoS profile upgrade without (or with postponed) explicit N2 signalling back to SMF during an active QoS flow."
+  }
+ ],
+ "reported": []
+}

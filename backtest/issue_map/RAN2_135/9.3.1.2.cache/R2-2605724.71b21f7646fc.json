@@ -1,0 +1,55 @@
+{
+ "links": [
+  {
+   "item": "C1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "C1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "C2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "C3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective reordering using per-queue delivery indication avoids HoL blocking across services multiplexed on the same DRB.",
+   "quote": "Any missing packet at the head of the queue will cause all the other packets to wait irrespective of the services they belong to."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The proposed approach reduces memory requirements and latency by enabling dynamic selective reordering within a single SN space.",
+   "quote": "During high DL throughput, this increases memory requirements for the reordering buffer and the latency in packet delivery."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate SN spaces per queue are unnecessary; selective reordering works with a single SN space using delta sequence numbers.",
+   "quote": "Here we are not considering separate SN spaces for these queues. It is possible to do selective re-ordering and delivery even if we consider the single SN space across all queues."
+  }
+ ],
+ "reported": []
+}

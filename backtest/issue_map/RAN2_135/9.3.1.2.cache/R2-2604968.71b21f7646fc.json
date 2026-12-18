@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective duplication avoids wasting radio resources on PDU Sets that do not need it, unlike legacy uniform duplication.",
+   "quote": "the radio resources are overly provisioned when transmitting PDU Sets carrying an MDU that uses inter-frame compression and motion compensation"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single RLC bearer cannot achieve the stringent PER needed for critical I-frames but PDCP duplication can.",
+   "quote": "which target PER may not be easily achievable with a single RLC bearer but would be achievable with PDCP duplication, as demonstrated in URLLC"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate CGOs on secondary bearers match arrival patterns of high-priority PDU Sets without wasting resources on others.",
+   "quote": "without wasting the radio resources on PDU Sets that do not need PDU duplication, where the pattern of the CGOs on the secondary RLC bearer(s) can be configured to match the arrival patterns of PDU Sets that meet the duplication criteria"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy 5G PDCP duplication is not adaptive enough for dynamic PER/PSER changes within a QoS flow.",
+   "quote": "5G PDCP duplication was not sufficiently adaptive to the dynamic change of PER/PSER requirements for RAN handling that is a result of switching between different types of PDU Sets (with significant difference in PDU Set Size) within a same QoS flow"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Blindly duplicating all PDUs wastes resources because PDU Sets with different importance levels receive identical treatment.",
+   "quote": "PDCP duplication is blindly applied to all PDUs without differentiating between PDU Sets carrying different types of MDUs"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can proactively inform gNB about I-frame intervals via UAI signaling to enable efficient CG configuration for selective duplication.",
+   "quote": "Through interactions with its application layer(s), the UE can obtain and indicate, to the gNB, the interval and time-offset of the PDU Sets that meet the duplication criteria, e.g., using UAI-based signaling mechanism"
+  }
+ ],
+ "reported": []
+}

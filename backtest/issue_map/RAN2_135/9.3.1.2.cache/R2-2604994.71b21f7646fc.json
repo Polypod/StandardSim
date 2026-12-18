@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A separate MAC CE avoids double-reporting of AS-buffer data that BSR already covers.",
+   "quote": "If data already in the AS buffer is also reported by a new mechanism and this is mixed up with burst data size in non-AS buffer, the same bytes would be reported twice, by the BSR and by the new report, and the network would have to reconcile the two reports before it can size a grant."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Extending BSR to include non-AS and not-yet-generated data changes its meaning and complicates network interpretation.",
+   "quote": "Adding volumes, that are available in non-AS buffer and/or are not yet generated, would change what a BSR means, and this may make the network interpret the BSR complicated which is not appropriate way to report scheduling information."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate MAC CE keeps existing BSR scheduling loop untouched and allows independent trigger definition.",
+   "quote": "A separate MAC CE keeps the BSR and the existing scheduling loop untouched and allows the trigger conditions for burst reporting to be defined independently of the BSR triggers."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combining both categories into one volume keeps the MAC CE compact without losing scheduler-relevant information.",
+   "quote": "The origin of the data does not change what the network does with the report, so reporting the two categories as a single data volume keeps the MAC CE compact without withholding anything the scheduler acts on."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Neither category admits reliable arrival time so separate timing fields add no value.",
+   "quote": "Neither type admits a reliable arrival time, and it is not desirable to report two separate unreliable time information."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Discarding repair PDUs in congestion releases resources and reduces HOL blocking for subsequent source packets.",
+   "quote": "keep transmitting repair packets may delay or drop subsequent source packets which is worse for the application than discarding redundancy the application has itself declared to be dispensable"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Transmitting unnecessary repair packets wastes radio resources, HARQ processes, UE power and contributes to buffer bloat.",
+   "quote": "Transmitting them consumes radio resources, HARQ processes and UE power for no benefit, and it occupies transmission buffers, contributing to buffer bloat and head-of-line blocking for the data that follows."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "LS should go to both SA2 and SA4 because asking only one risks an incomplete answer.",
+   "quote": "Asking only one of the two risks an answer that is correct in its own scope but incomplete for RAN2's purpose."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MMSID alone does not convey synchronization thresholds needed for meaningful scheduler coordination.",
+   "quote": "the MMSID (Multi-modal Service ID) provides a coarse indication of flow grouping, but does not convey the specific synchronization thresholds required for meaningful scheduler coordination"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Per-LCG granularity aligns with existing scheduling basis and avoids multiplying MAC CE size.",
+   "quote": "per-LCG granularity could be considered first. The network prioritizes and allocates on the basis of logical channel groups, so a burst volume expressed per LCG can be used directly"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-LCH granularity multiplies MAC CE size and adds overhead when channels share QoS treatment.",
+   "quote": "Per logical channel granularity, in contrast, would multiply the size of a MAC CE that may have to be sent, and where logical channels with similar QoS or traffic characteristics are configured in the same LCG, it would add overhead for indicating several logical channels that the scheduler treats alike."
+  }
+ ],
+ "reported": []
+}

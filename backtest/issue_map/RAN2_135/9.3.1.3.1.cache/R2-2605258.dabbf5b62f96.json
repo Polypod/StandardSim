@@ -1,0 +1,129 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NR LCP as baseline can be enhanced with dynamic QoS-aware adaptation rather than replaced entirely.",
+   "quote": "We think the two-phase LCP procedure and legacy LCP parameters can be retained."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed LCP parameters like PBR cannot adapt to current buffer data requirements in NR Rel-19 XR.",
+   "quote": "However, other LCP parameters, e.g. PBR, are fixed which is not able to adaptive to the requirements of the data currently in the buffer."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-configured correspondence between QoS requirements and LCP parameter sets enables appropriate selection when mixed QoS data is buffered.",
+   "quote": "the network configures the correspondence between multiple QoS requirements and multiple LCP parameter sets"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Additional LCP restrictions can isolate transmission of service data with different QoS requirements for finer scheduling granularity.",
+   "quote": "additional LCP restriction can be considered to isolate the transmission of service data of different QoS requirements"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Explicit per-LCH indication in DCI maximizes control signalling overhead.",
+   "quote": "The former is most flexible but control singling overhead is maximized."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Multiple HARQ modes balance comprehensive scheduling information against control signalling overhead.",
+   "quote": "The latter can balance the tradeoff between comprehensive scheduling information and control signalling overhead."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG reporting granularity is insufficient for fine-grained 6G scheduling needs.",
+   "quote": "such granularity of reporting may not sufficient to support finer scheduling granularly in 6G"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH or per-QoS flow reporting is particularly suitable for new services like XR and AI with mixed QoS characteristics.",
+   "quote": "The per-LCH or per-QoS flow reporting is much more suitable for new service such as XR and AI which exhibit mixed QoS characteristics."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Finer granularity reporting introduces additional signaling overhead compared to per-LCG approach.",
+   "quote": "One issue related with scheduling information reporting with finer granularity is the signaling overhead."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For traditional services like eMBB and URLLC, per-LCG granularity remains sufficient.",
+   "quote": "For traditional services, e.g. eMBB or URLLC, the per-LCG granularity for scheduling information reporting is sufficient."
+  }
+ ],
+ "reported": []
+}

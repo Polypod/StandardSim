@@ -1,0 +1,85 @@
+{
+ "links": [
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current direction-specific burst reporting cannot represent the association between a UL request and a subsequent DL response within the same interaction.",
+   "quote": "The currently agreed burst size and timing information is direction-specific and does not explicitly represent an association between a UL traffic component and a subsequent DL traffic component."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL buffer status alone is insufficient to characterize the resource demand of a complete request-response interaction.",
+   "quote": "Therefore, the UL buffer status or UL burst size alone does not characterize the expected resource demand of the complete interaction."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Traffic volumes in opposite directions of a request-response interaction can differ substantially, making cross-direction awareness valuable for scheduling.",
+   "quote": "A relatively small request can trigger a substantially larger DL response. Conversely, a large UL media upload can lead to a comparatively small DL result."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The UE can provide advance knowledge of an expected DL response before it reaches the network, enabling proactive scheduling.",
+   "quote": "the UE can know that a coupled DL traffic component is expected before the corresponding DL data is available in the network, although the timing and volume may be estimates"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Cross-direction dependency should be handled within the existing service-awareness framework rather than creating a new AI-specific framework, reducing specification complexity.",
+   "quote": "Cross-direction dependency can be studied within the Rel-20 service-awareness and early-reporting scope; a separate AI or AI-specific phase-awareness framework is not required."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Avoiding application-specific semantics keeps the RAN solution generic and less complex.",
+   "quote": "Any solution for cross-direction burst dependency should avoid application-specific AI-phase or token semantics, reuse the 6G service-awareness and early-reporting framework where possible, and support network control and robust fallback when the information is unavailable or inaccurate."
+  }
+ ],
+ "reported": []
+}

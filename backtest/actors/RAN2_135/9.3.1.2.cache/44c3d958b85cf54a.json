@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a methodical, evidence-stacked style, building long numbered lists of observations that each expose a specific gap or limitation in the current specification before arriving at proposals; tone is matter-of-fact and persistent, repeating the same structural argument across multiple documents until consensus is reached. Yields only when the working group formally agrees on a study item scope and moves to text-level discussion."
+  },
+  {
+   "how": "Mirrors the first delegate's insistence with a similarly structured approach—laying out sequential observations that identify problems with existing procedures before proposing study directions; relies heavily on logical reasoning about protocol behavior under edge cases rather than simulation data. Holds its line firmly across contributions, restating earlier positions in new documents, and concedes on secondary details (e.g., coexistence case enumeration) once the core study objective is accepted."
+  }
+ ]
+}

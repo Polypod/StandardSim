@@ -1,0 +1,65 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UM and AM share core functions (sequence numbering, segmentation, reassembly, discard), making a unified entity feasible.",
+   "quote": "UM and AM has the similarity, which could be design a unified framework in 6G."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Differences between AM and UM can be handled through configurable settings of a single entity rather than separate entities.",
+   "quote": "the difference between AM and UM could be eliminated by a configurable setting of a unified RLC entity"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate retransmissions complement each other: RLC handles Uu errors via ARQ while PDCP handles handover-triggered retransmission.",
+   "quote": "RLC layer utilizes ARQ mechanism to retransmit the error data which could not be corrected by MAC. Additionally, PDCP layer retransmits data during handover which will reset HARQ and ARQ procedures."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Combining retransmission into a single layer makes it harder to address all scenarios and burdens that one layer.",
+   "quote": "If we combine them into a single layer, it will be more complicated to consider all scenarios which is a burden for one layer."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The only claimed benefit of unification is single window management, which does not justify added complexity.",
+   "quote": "The only benifit is the single window management."
+  }
+ ],
+ "reported": []
+}

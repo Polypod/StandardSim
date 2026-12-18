@@ -1,0 +1,117 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FARQ is needed for DL applications requiring high throughput or low/medium latency to meet QoS requirements.",
+   "quote": "For DL applications requiring high throughput or low/medium latency, FARQ is needed to meet QoS requirements."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current N2A/D2A error rates may be insufficient and need careful evaluation against 6G reliability requirements before proceeding with DL FARQ.",
+   "quote": "The current RAN4 targets for N2A/D2A need to be carefully evaluated against the reliability requirement of each downlink traffic use-case"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reducing N2A error by adjusting thresholds or adding CRC increases A2N error, causing unnecessary RLC retransmissions that hurt DL throughput.",
+   "quote": "Methods such as adjusting ACK/NACK detection threshold or attaching CRC to PUCCH helps reduce N2A error but increases A2N error thus resulting in increased RLC retransmissions and hurting DL throughput."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "DL FARQ is not necessary for use-cases where reliability matters more than throughput and latency, such as OTA firmware updates.",
+   "quote": "For use-cases with high reliability requirement but high throughput and low latency not so important, such as OTA firmware updates, DL FARQ doesn’t seem to be necessary."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When HARQ feedback is the primary tool for RLC window management, existing polling and status report triggers become redundant.",
+   "quote": "When FARQ is being deployed, since HARQ feedback is the primary tool for RLC window management, the triggers for polling by Tx RLC entity and the RLC status feedback by Rx RLC entity appear to be mostly redundant and can be relaxed."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Tx RLC entity can update state variables and manage buffers using more frequent HARQ feedback, reducing the need for frequent status reports.",
+   "quote": "the triggers for Tx RLC entity to including poll in the AMD PDU and the Rx RLC entity to send RLC status report should be relaxed as the Tx RLC entity can update its state variables and manage buffers using the more frequent HARQ feedback"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC status reporting must still be retained for cases where some CBs in a failed TB were decoded successfully, to avoid unnecessary retransmissions.",
+   "quote": "RLC status report will be needed when Tx RLC polls for it and also for failed TBs with few CBs decoded to avoid undesired RLC retransmission."
+  }
+ ],
+ "reported": []
+}

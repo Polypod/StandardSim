@@ -1,0 +1,22 @@
+{
+ "links": [],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merging SN for RLC and PDCP reduces redundancy in L2/L3 headers, saving wireless resources",
+   "quote": "Merging the sequence number for RLC and PDCP reduced the redundancy within the L2 and L3 headers."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "High-throughput applications predominantly use unsegmented packets of same size, supporting an atomic/unsegmented mode",
+   "quote": "For high throughput applications, unsegmented user plane packets of same size are a major contributor to the total number of MAC sub-PDUs."
+  }
+ ],
+ "reported": []
+}

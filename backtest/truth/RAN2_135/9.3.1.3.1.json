@@ -1,0 +1,123 @@
+{
+ "meeting": "RAN2#135",
+ "agenda_item": "9.3.1.3.1",
+ "statements": [
+  {
+   "id": "RAN2#135/9.3.1.3.1/A1",
+   "agenda_item": "9.3.1.3.1",
+   "topic": "SR",
+   "status": "agreed",
+   "ffs": false,
+   "text": "From RAN2 point of view, SR is required and should be supported. RAN1 can continue discussion on 1bit vs. multibit",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2605115",
+    "R2-2605340",
+    "R2-2604566",
+    "R2-2605502"
+   ],
+   "line": 9979,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.3.1/A2",
+   "agenda_item": "9.3.1.3.1",
+   "topic": "SR",
+   "status": "agreed",
+   "ffs": false,
+   "text": "RAN2 agrees the following observations from the simulations results:",
+   "subitems": [
+    "For Option 1 shared PUSCH with shared DMRS, based on the simulation assumptions (e.g. the same amount of resource is allocated for SR and CB-PUSCH), RAN2 have the following observations:",
+    "Compared with 5G SR/BSR, CB-PUSCH for BSR may reduce the BSR transmission latency when the collision probability is below a certain level.",
+    "Compared with 5G SR/BSR (i.e. PUCCH for SR + PUSCH for BSR), CB-PUSCH for BSR (i.e. only PUSCH for BSR) may improve the radio resource efficiency (i.e. overall PRBs for the transmission of BSR) when the collision probability is below a certain level",
+    "The collision probability of CB-PUSCH depends on the load versus the number of available CB resources. The load is determined by e.g. the number of UEs, the number of initial BSR(s) sent over CB-PUSCH and traffic pattern, and the number of CB resources include DMRS ports/sequences and PRBs.",
+    "In some simulation results, using backoff of CB-PUSCH resources may reduce the collision probability at CB-PUSCH (re)attempt.",
+    "Note: It can be discussed further whether Option 1 can be modelled as 2-step RACH or a separate contention-based procedure.",
+    "For Option 2 shared PUSCH with dedicated DMRS (i.e. no collision on DMRS), RAN2 have the following observations:",
+    "Compared with 5G SR/BSR, PUSCH for BSR may reduce the BSR transmission latency.",
+    "Compared with 5G SR/BSR (i.e. PUCCH for SR + PUSCH for BSR), PUSCH for BSR (i.e. only PUSCH for BSR) may improve the radio resource efficiency (i.e. overall PRBs for the transmission of BSR),",
+    "Compared with Option 1, in high load scenario, the resource efficiency (i.e. PUSCH) decreases. The load is determined by the number of UEs, and traffic pattern.",
+    "Option 2 has scalability issue when the number of UE increases.",
+    "Compared with Option 1, in low load scenario, Option 2 and Option 1 can achieve comparable performance regarding latency reduction."
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2606029"
+   ],
+   "line": 10000,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.3.1/A3",
+   "agenda_item": "9.3.1.3.1",
+   "topic": "Grant specific prioritization",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study service differentiation with dynamic grant. Further understand granularity and whether the indication is used for restriction or prioritization. Understand how it fits with the overall LCP, including dynamic adaption and LCP restriction. Keep in mind UE complexity.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2605093",
+    "R2-2605413",
+    "R2-2604712",
+    "R2-2604566",
+    "R2-2605391",
+    "R2-2604536",
+    "R2-2604920"
+   ],
+   "line": 10178,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.3.1/A4",
+   "agenda_item": "9.3.1.3.1",
+   "topic": "PHR",
+   "status": "agreed",
+   "ffs": false,
+   "text": "PHR should be supported in 6G Day-1, separate from buffer/delay status",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2604566",
+    "R2-2605224"
+   ],
+   "line": 10204,
+   "confirmed": null,
+   "note": ""
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2605115": [
+   "Noted"
+  ],
+  "R2-2605340": [
+   "Noted"
+  ],
+  "R2-2604566": [
+   "Noted"
+  ],
+  "R2-2605502": [
+   "Noted"
+  ],
+  "R2-2604712": [
+   "Noted"
+  ],
+  "R2-2605391": [
+   "Noted"
+  ],
+  "R2-2604536": [
+   "Noted"
+  ],
+  "R2-2604920": [
+   "Noted"
+  ],
+  "R2-2605224": [
+   "Noted"
+  ]
+ },
+ "source": "report - Draft_RAN2_135_Meeting_Report_v3.md"
+}

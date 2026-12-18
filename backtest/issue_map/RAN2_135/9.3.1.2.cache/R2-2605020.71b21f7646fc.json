@@ -1,0 +1,201 @@
+{
+ "links": [
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O9",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rx-side HOL blocking can be mitigated by carrying service characteristics information in the PDCP header for differentiated reordering treatment.",
+   "quote": "This requires the indication of the relevant service characteristics information to be carried in the PDCP header."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Transport layer solutions like QUIC cannot resolve L2-level HOL blocking because the blocking occurs below the transport layer.",
+   "quote": "a transport layer solution like QUIC cannot resolve this blocking, since the blocking occurs in the L2 buffer below the transport layer"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In-flow prioritization and selective discard within a single flow/DRB avoids proliferating DRB cardinality while mitigating Tx-side HOL blocking.",
+   "quote": "This is achievable within a single flow/DRB, avoiding the overhead of separating every priority level into its own bearer and proliferating DRB cardinality."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without intra-flow differentiation the scheduler has no basis to reorder or discard stale data within a flow.",
+   "quote": "Since the current framework treats all data within a QoS flow as equal, the scheduler has no basis to reorder data within the flow, or to discard stale data at the head."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "HOL blocking arises from lack of intra-flow differentiation and is not resolved by transport-layer mechanisms above the RAN.",
+   "quote": "HOL blocking arises from both the Tx and the Rx sides due to lack of intra-flow differentiation in the current QoS framework, and neither is resolved by transport layer mechanisms such as QUIC, which operate above the RAN."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single set of service characteristics indications consumed by multiple L2 layers enables intra-flow differentiation beyond per-flow granularity.",
+   "quote": "a single set of service characteristics indications can be consumed differently by multiple L2 layers both at the Tx and the Rx sides, to achieve 'intra-flow' differentiation, extending the existing 'per-flow' differentiation capability of the 5G QoS framework"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Differentiation below QoS-flow level can be achieved without proliferating DRBs.",
+   "quote": "this information should enable packet differentiation at a more granular level than the existing QoS-flow level, without proliferating DRBs"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting at sub-flow/burst-level granularity is needed for intra-flow differentiation beyond existing flow-level mechanisms.",
+   "quote": "reporting can be at flow-level (existing mechanism), or at finer sub-flow and/or burst-level needed for intra-flow differentiation"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early predictive reporting allows RAN to prepare resources proactively rather than reactively for bursty traffic.",
+   "quote": "advance knowledge of an upcoming burst or phase transition allows RAN to prepare radio resources proactively rather than reacting after data has been queued"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Distinguishing between AS-buffer, non-AS-buffer, and not-yet-generated data enables appropriate scheduling strategies.",
+   "quote": "There is a desire to indicate to the network that data is there but in non-AS buffer due to being stuck, etc."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from a systematic decomposition of existing protocol limitations, presenting each constraint as an unavoidable consequence of prior design choices; tone is matter-of-fact and cumulative, building a chain of evidence across contributions rather than appealing to authority, and yields only when a counter-proposal demonstrably resolves every limitation it has catalogued."
+  },
+  {
+   "how": "Reiterates the same structural arguments with supporting references to specification history and deployment constraints, reinforcing the senior delegate's position through repeated emphasis on practical feasibility; tone is firm and persistent, rarely softening unless a compromise explicitly addresses the gaps identified in earlier releases."
+  }
+ ]
+}

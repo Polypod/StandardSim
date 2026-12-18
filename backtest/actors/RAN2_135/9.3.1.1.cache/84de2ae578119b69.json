@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from concrete protocol behaviour and its downstream consequences on efficiency, framing problems in terms of wasted resources and latency impact; uses a measured, problem-first tone rather than strong demands. Will yield on specific solution details when the working group demonstrates that an alternative approach adequately addresses the stated concern, though it tends to reiterate the underlying problem if a compromise text fails to resolve it."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RSRP alone does not capture propagation-delay effects relevant for NTN, so an additional delay-related condition is needed.",
+   "quote": "Several companies already pointed out in the email discussion that RSRP alone does not capture propagation-delay-related effects that are especially relevant for NTN."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "6G targets a unified TN/NTN design, so selection criteria must not be finalized purely from a TN perspective.",
+   "quote": "we would like to highlight that 6G is targeting a unified TN/NTN design, and the RACH type selection criterion should not be finalized purely from a TN perspective"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Clarifying switching as UE-triggered based on network-configured conditions resolves ambiguity between two distinct flavours of switching.",
+   "quote": "We propose to resolve this ambiguity by clarifying that RACH type switching is UE-triggered based on network-configured condition(s)"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Switching conditions should be designed to work equally for TN and NTN rather than deferring NTN aspects entirely.",
+   "quote": "we propose that the switching condition(s) be designed so that they are equally applicable to TN and NTN, and that NTN-specific aspects (e.g., handling of long round-trip time when evaluating whether a switching condition is met) be considered rather than deferred entirely, since NTN is one of the primary use cases motivating 2-step RA"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RACH partitioning introduces complexity growth observed across 5G NR releases and should only be introduced when nearly necessary.",
+   "quote": "RACH partitioning should be introduced only when nearly necessary, in order to avoid repeating the complexity growth observed across 5G NR releases"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The root cause of NR's resource set selection complexity is excessive Msg1-level indications, not the number of partitions.",
+   "quote": "the root cause of NR's complexity is the excessive number of Msg1-level indications rather than the number of partitions"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A unified subheader with response-type field allows common parsing logic instead of type-specific logic.",
+   "quote": "so that UE and aNB can process all response types with one common parsing logic instead of type-specific logic"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TLV-based structure includes only fields actually needed for a given RA type, reducing overhead.",
+   "quote": "so that only the fields actually needed for a given RA type are included"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mixed multiplexing within one PDU reduces per-PDU overhead when responses can be piggybacked without exceeding latency budget.",
+   "quote": "to reduce per-PDU overhead"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "6G is not constrained by NR backward compatibility, enabling a fully unified format from the outset.",
+   "quote": "since 6G is not constrained by NR backward compatibility, RAN2 should explicitly decide whether a fully unified format is targeted from the outset, rather than retrofitting a legacy-compatible subset"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different anchor points and substantially different configurable ranges make it impractical to assume a single common anchor point for unification.",
+   "quote": "A unified RA mechanism would therefore need to account for this difference in window starting reference between the two RA types, rather than assuming a single common anchor point."
+  }
+ ],
+ "reported": []
+}

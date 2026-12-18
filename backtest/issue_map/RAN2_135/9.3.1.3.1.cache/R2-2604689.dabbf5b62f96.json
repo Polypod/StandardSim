@@ -1,0 +1,187 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I18",
+   "option": "I18.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I18",
+   "option": "I18.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I18",
+   "option": "I18.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic SR/RACH-based BSR delivery introduces too much latency for sensitive applications.",
+   "quote": "Both these procedures are not efficient for latency sensitive applications."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Standard CGs waste resources when data volume is variable or irregular.",
+   "quote": "For applications generating variable amount of data and/or generating data at irregular intervals, configured grants are not efficient (e.g. leads to wastage of radio resources)."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Periodic UL grants enable fast BSR transmission so the network can quickly provide appropriately sized data grants.",
+   "quote": "Triggered BSR can be quickly transmitted in the earliest available UL grant based on this configuration."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-BSR has limited practical benefit under light load because legacy methods already achieve low latency.",
+   "quote": "the operating condition in which CB-BSR performs better than SR is also the condition in which conventional SR- or CG-based schemes can already achieve low latency."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-BSR suffers unbounded latency under heavy load due to collisions and decoding failures.",
+   "quote": "CB-BSR suffers unbounded latency due to increased collision probability and decoding failures, making it difficult for the network to provide predictable latency and QoS enforcement."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Contention-based resources must be configured per SSB/beam, causing significant overhead.",
+   "quote": "contention-based uplink resources are needed for all transmitted SSBs leading to significant resource overhead."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UE identity transmission alongside BSR in contention-based resources adds further overhead.",
+   "quote": "C-RNTI needs additional resource and hence causes more resource overhead."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing 2-step RACH avoids defining a new framework with many unresolved aspects.",
+   "quote": "simple enhancements can be considered to 2-step RACH to support contention-based BSR instead of defining a new mechanism/framework"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer buffer size granularity improves alignment between grant size and actual buffer, reducing waste and latency.",
+   "quote": "achieving higher granularity in buffer size reporting becomes more crucial."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate SR configurations for each MAC CE type are inefficient given periodic nature and multi-UE deployment.",
+   "quote": "It is not efficient to configure separate SR configuration/resources for control information as they may be periodic in nature and needs to be configured for several UEs in connected state."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multi-entry DSR imposes excessive complexity on UE implementation and specification development without clear benefit.",
+   "quote": "this feature overwhelmingly complicates the buffer size calculation procedure of DSR, and also sacrificing the legibility of the specification."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Associating SR with buffer/delay info allows network to allocate grants that accommodate both BSR/DSR and latency-sensitive data immediately.",
+   "quote": "network can allocate a grant which not only accommodates the BSR/DSR but can also include latency sensitive data."
+  }
+ ],
+ "reported": []
+}

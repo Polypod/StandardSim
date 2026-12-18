@@ -1,0 +1,111 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet-level synchronization across QoS flows is essential for multi-modal QoE, which 5G lacks at AS layer.",
+   "quote": "what is the most important to guarantee Quality of Experience is packet level synchronization across QoS flows of multi-modality"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Immersive communication use cases in 6G require multi-modal synchronization support.",
+   "quote": "In Immersive Communication of 6G, the some Use cases where synchronization is needed are proposed in TR 22.870"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Flow-level synchronization by CN alone cannot achieve the packet-level sync needed for good user experience.",
+   "quote": "Even if the application level synchronized transmission can be applied, it can only work well based on the achieved packet level synchronized transmission in AS layer."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictive SR without volume still reduces latency when volume is unpredictable, so omitting volume is acceptable.",
+   "quote": "This kind of early reporting is also useful for the aNB as it can be regarded as a predictive SR which can reduce the latency of data transmission."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NW-configured deadline ensures time information is reported early enough for gNB to pre-allocate UL grants matched to predicted traffic.",
+   "quote": "The time offset can be equal to or larger than RTT so that the aNB can have enough time to allocate the UL grant matched the predicted traffic."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Time information past the deadline is useless and should not be sent, avoiding misleading predictions.",
+   "quote": "the predicted time information will be no useful to aNB because the aNB should schedule the UE as soon as possible same as receiving the BSR/DSR"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Immersive communication has similar or higher QoS requirements than XR, so existing XR features are directly applicable as baseline.",
+   "quote": "The Immersive Communication service has a similar or higher QoS requirements than XR in NR"
+  }
+ ],
+ "reported": []
+}

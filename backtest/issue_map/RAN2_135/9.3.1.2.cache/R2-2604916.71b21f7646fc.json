@@ -1,0 +1,87 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer-grained cross-flow coordination requires per-PDU visibility at the scheduler, which MMSID flow-level association alone cannot provide.",
+   "quote": "the gNB scheduler does not have the visibility of the per-PDU association across DRBs of the same service and thus, coordinated PDU scheduling across DRBs is not feasible."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common identifier in PDCP header enables RAN to identify component flows of a multi-modal service for coordinated scheduling.",
+   "quote": "Include a common identifier in PDCP header to identify the component flows of a multi-modal service. This will help in identifying the component flows of a service within the RAN."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Providing associated PDU sequence numbers across component DRBs supports a common render deadline across multiple DRBs.",
+   "quote": "to support a common render deadline across multiple DRBs, mechanisms for associating PDUs across DRBs in the order of reception/delivery should be supported."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID groups flows by data network anchor rather than by shared render deadline or synchronization requirement, making it insufficient for cross-flow coordination.",
+   "quote": "A PDU session groups flows that share the same data network anchor (UPF) and not flows that share a common render deadline or perceptual synchronization requirement."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Sending an LS to SA2 ensures the core design accounts for RAN needs on cross-flow PDU association.",
+   "quote": "RAN2 sends an LS to SA2 to consider Proposal 2 in their design."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Relative importance of PDUs within a set prevents discarding the entire set when important PDUs are received, enabling graceful degradation under scarce resources.",
+   "quote": "Adding a mechanism to provide the relative importance of the PDUs within a set prevents the entire set being discarded if the important PDUs within the PDU set are received."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-PDU importance is especially relevant during bad channel conditions or resource scarcity.",
+   "quote": "This is very relevant especially during bad channel conditions or when resources are scarce, providing a graceful QoS degradation mechanism."
+  }
+ ],
+ "reported": []
+}

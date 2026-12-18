@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Creating separate RLC entities for each QoS requirement leads to entity expansion and increased MAC scheduling/LCP complexity",
+   "quote": "It will lead to RLC entity expansion if we create different RLC entities to solve Type 2 (Intra/Inter-SDF intra-DRB HOL blocking at RLC Tx side) HOL blocking."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC entity expansion increases MAC header overhead due to larger LCID space",
+   "quote": "And consequently it increase the MAC header overhead due to bigger LCID space."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Shared RLC entity limits total number of RLC entities per UE while supporting similar QoS from multiple DRBs",
+   "quote": "To limit the total number of RLC entity for each UE, we think shared RLC entity can be considered to support data traffic with similar QoS requirement from different DRBs."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed retransmission priority allows low-urgency retransmissions to block high-urgency new transmissions, degrading tail latency",
+   "quote": "Under a fixed retransmission-before-new-transmission rule, additional retransmission load, including that introduced by FARQ, may allow low-urgency retransmissions to block high-urgency new transmissions, reducing the retransmission latency of one data unit while degrading the latency of other data."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FARQ creates a reinforcing cycle where more proactive retransmission triggers worsen overall queuing delay",
+   "quote": "This effect may form a reinforcing cycle: more proactive retransmission triggers add more data to the retransmission backlog, the fixed retransmission priority further reduces opportunities for new transmission, and the resulting backlog of new data further increases the overall queuing delay."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID flow association alone cannot guarantee packet-level synchronization or inform the scheduler which data units need coordination",
+   "quote": "Existing single-flow latency and scheduling mechanisms cannot ensure that correlated data units maintain the required relative timing, and flow association alone does not tell the transmitter which data units need to be coordinated for the current transmission."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independent per-flow scheduling can gradually separate correlated data even when each flow meets its own PDB",
+   "quote": "If the network schedules each flow independently, correlated data may gradually become separated on the air-interface transmission side because of different queuing, grant timing, or retransmission, even when each flow individually meets its PDB."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Symmetric synchronization thresholds cannot express asymmetric service tolerances for different modality orderings",
+   "quote": "A single symmetric synchronization threshold may be unable to express different service tolerances when flow A leads flow B and when flow B leads flow A, causing the synchronization assessment to be mismatched with the service requirement."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet-level monitoring identifies specific pairs about to lose synchronization but requires more state tracking",
+   "quote": "Packet-level synchronization provides higher accuracy but may incur higher overhead, whereas flow-level synchronization has lower overhead but may hide synchronization failures of individual data units."
+  }
+ ],
+ "reported": []
+}

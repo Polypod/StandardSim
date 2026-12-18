@@ -1,0 +1,109 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Procedures for dynamic L2 adaptation may be similar regardless of triggering condition, so studying generic procedures first avoids unnecessary complexity.",
+   "quote": "The procedures to dynamically adjust L2 parameter settings in order to meet QoS requirements may be similar regardless of the triggering condition."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE autonomy enables faster reaction times needed for close-to-real-time parameter adaptation.",
+   "quote": "Autonomous UE-driven parameter adaptation is expected to provide the most responsive behaviour, as it avoids the additional latency associated with network signalling."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Full network confirmation for every parameter update introduces latency that may be too slow for real-time QoS adaptation.",
+   "quote": "Full network control/confirmation for every parameter update may not be fast enough in such cases."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Application and context awareness (e.g., AL-FEC) enables proactive discarding of redundant packets, improving efficiency and reducing radio resource usage.",
+   "quote": "Facilitating application and context awareness can significantly improve efficiency of handling of data packets and radio resources."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without AL-FEC awareness, RAN unnecessarily retransmits all packets even when sufficient data has been received, wasting precious uplink resources.",
+   "quote": "RAN and UE continue to (re-)transmit all data packets irrespective of application context, even if already sufficient data packets may have already been transmitted, resulting in an unnecessary and inefficient occupation of radio resources."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID alone cannot ensure synchronization requirements between media components are met because it lacks finer-granularity inter-dependency information.",
+   "quote": "we do not think that the MMSID alone can help ensure that the synchronization requirements between the different media components of a multi-modal service can be met."
+  }
+ ],
+ "reported": []
+}

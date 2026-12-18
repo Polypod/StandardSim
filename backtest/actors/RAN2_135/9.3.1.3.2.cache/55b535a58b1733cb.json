@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, analytical style, grounding positions in careful examination of existing specification structures and reuse opportunities rather than deployment data or simulations. Presents observations as logical extensions of current procedures and explicitly acknowledges dependencies on parameters like payload size and overhead before drawing conclusions. Concedes gracefully when the weight of standardization effort or cross-layer coordination requirements make its preferred approach impractical, shifting emphasis from specific implementation details toward study items and configurability."
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single SN reduces window handling overheads from two windows to one, simplifying implementation.",
+   "quote": "The primary advantage of having a single SN is that window handling overheads can be reduced from two windows to single window."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR's separate independent windows at PDCP and RLC double the bookkeeping cost and require proprietary optimisations to be implementable.",
+   "quote": "This cost is doubled in NR as separate and independent 18-bit SN-based windows are maintained at PDCP and RLC."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single window suffices for all agreed 6G L2 functions (reassembly, retransmission, discard, reordering).",
+   "quote": "A single window is sufficient to serve all L2 functionality agreed for 6G."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With CU-DU split, the same single window can be maintained with very loose synchronisation, avoiding extra network cost.",
+   "quote": "In case of CU-DU operation with HLS, the same window can be maintained at both two nodes with very loose synchronisation between them."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Synchronisation between CU and DU for single window is delay-tolerant with no adverse effects even if slow.",
+   "quote": "the sync mechanism is delay-tolerant, i.e. even if the synchronisation between the nodes is slow, no adverse effects will be seen compared to maintaining separate windows"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's reordering framework causes non-deterministic delays varying between one and two reordering timer periods.",
+   "quote": "NR's PDCP reordering framework can lead to non-deterministic reordering delays for PDUs in the receiver, which can vary between one and two reordering timer periods."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Periodically tracking highest SN constrains reordering delay uncertainty to t_step while keeping memory reasonable.",
+   "quote": "By periodically tracking the highest SN of received packets, the reordering delays at the receiver can be constrained while keeping memory requirements reasonable."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Concatenation leads to variable-sized headers with varying bit positions unsuitable for hardware processing.",
+   "quote": "Data concatenation can lead to variable-sized headers with varying bit positions that are not hardware-processing friendly."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Concatenation increases segmentation leading to larger buffers and additional reassembly delays.",
+   "quote": "Data concatenation can lead to increased segment handling and reassembly delays"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "LTE concatenation history shows it was unsuitable for hardware-friendly operations, supporting retention of per-packet granularity.",
+   "quote": "Concatenation existed in the RLC layer of the LTE stack, and it resulted in a variable sized RLC header structure with varying bit positions, that was unsuitable for hardware-friendly operations."
+  }
+ ],
+ "reported": []
+}

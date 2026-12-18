@@ -1,0 +1,189 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CE provides lower latency and supports event-triggered updates compared to RRC-based reporting",
+   "quote": "MAC CE-based reporting may be a suitable solution due to its lower latency and support for event-triggered updates."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing RRC-based mechanisms cannot accurately reflect real-time burst dynamics, limiting scheduler efficiency",
+   "quote": "existing RRC-based reporting mechanisms can only provide semi-static traffic characteristics and cannot accurately reflect real-time burst dynamics."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Event-triggered reporting balances scheduling benefits and signaling overhead",
+   "quote": "To balance scheduling benefits and signaling overhead, reporting may be triggered when a new burst is generated, the buffered burst size changes beyond a configured threshold, delay-related information is updated, a new burst prediction becomes available, or predicted burst characteristics change beyond a configured threshold."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current LCH-level priority elevation treats all packets indiscriminately even when individual packets are non-delay-critical",
+   "quote": "Once an LCH priority is elevated, all packets carried on this LCH are prioritized indiscriminately, even if individual packets are non-delay-critical."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fine-grained intra-LCH packet prioritization would boost radio resource utilization and QoS compliance",
+   "quote": "Real-time adaptation of Logical Channel Prioritization (LCP) schemes can significantly boost radio resource utilization and improve Quality of Service (QoS) compliance by dynamically accommodating variations in traffic demand, packet transmission urgency, and wireless channel conditions."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static token-bucket configuration fails to deliver optimal resource control performance for variable burst sizes",
+   "quote": "static token-bucket configuration fails to deliver optimal resource control performance."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic activation/deactivation of OOD addresses the limitation of semi-static RRC reconfiguration latency",
+   "quote": "the latency associated with RRC reconfiguration may not be sufficient to support timely adaptation to rapidly changing traffic conditions."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet-level OOD indication enables selective treatment based on application awareness such as TCP ACK protection",
+   "quote": "Packet-level OOD indication, enabling selective in-order delivery for specific packets based on application awareness (e.g., TCP ACK packets), potentially supported by UE and/or CN-provided packet characteristics."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer-grained multi-modal awareness assists RAN nodes in optimizing scheduling beyond what MMSID flow-level association provides",
+   "quote": "finer-grained multi-modal service awareness and dependent transmission (e.g. synchronization transmission requirements awareness, packet or PDU set based dependence) can assist RAN nodes in optimizing scheduling."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC-aware discard provides better trade-off between resource utilization and application performance than indiscriminate dropping",
+   "quote": "Compared with indiscriminate packet dropping, AL-FEC-aware discard mechanisms may provide a more favorable trade-off between radio resource utilization and application performance."
+  }
+ ],
+ "reported": []
+}

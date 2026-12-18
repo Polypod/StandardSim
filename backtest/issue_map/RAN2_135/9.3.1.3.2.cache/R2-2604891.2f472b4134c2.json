@@ -1,0 +1,127 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different RAR window start times are needed for TN/NTN, msg1 repetition, and 2-step vs 4-step RA to shorten PDCCH monitoring duration and save UE power.",
+   "quote": "Differentiating the RAR window start time is primarily designed to shorten the PDCCH monitoring duration, thereby facilitating user equipment (UE) power saving."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A single fixed unified RAR window start time cannot accommodate all scenarios including TN, NTN, repetition, and different RA types.",
+   "quote": "a fixed unified RAR window start time cannot accommodate all scenarios. It is inevitable to design the RAR window start time case by case."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Msg2 and MsgB formats share significant commonalities making a unified format feasible.",
+   "quote": "Based on the above observations, it is feasible to design common Msg2/MsgB format."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The 4-step RAR payload format is already identical to the 2-step fallbackRAR format.",
+   "quote": "the format of 4-step RAR is same as the 2-step fallbackRAR."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Once Msg2/MsgB formats are unified, separate RNTIs become unnecessary simplifying the design.",
+   "quote": "Since proposed in section 2.1.2, the MsgB and Msg2 MAC subPDU format are unified, it is unnecessary to use different RNTI for 2-step RA and 4-step RA."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When UE is in bad channel condition after failed 2-step attempts, it should not re-attempt 2-step RA but switch to 4-step.",
+   "quote": "In case of UE in bad channel condition, it had better prohibit to re-attempt using 2-step RA. Hence, it is suggested that UE checks whether 2-step RA or 4-step RA should be used for each RA attempt."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-attempt evaluation allows UE to avoid repeated failures on 2-step RA when channel conditions are poor.",
+   "quote": "it is suggested that UE checks whether 2-step RA or 4-step RA should be used for each RA attempt."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN1 has not yet reached final agreements on these topics so RAN2 should wait.",
+   "quote": "these topics were also discussed in section 4.4, but no final agreements were reached"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RACH adaptation can balance power saving and RA load which benefits system performance, but depends on RAN1 progress.",
+   "quote": "RACH adaptation can make balance between power saving and RA load, which is good for the system performance."
+  }
+ ],
+ "reported": []
+}

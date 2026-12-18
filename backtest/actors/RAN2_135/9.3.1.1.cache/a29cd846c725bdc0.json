@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues persistently by building structured, multi-point rationale chains that trace logical consequences of design choices through to operational outcomes such as interface congestion or handover complexity. Relies on analytical reasoning about protocol interactions rather than simulation data, and restates its conclusions with confidence even when challenged. Yields only when a counter-argument convincingly demonstrates that a predicted negative consequence does not actually materialize."
+  }
+ ]
+}

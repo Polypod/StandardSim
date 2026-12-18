@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "This senior delegate argues in a measured, evidence-driven manner, building its case through structured observations that reference existing specification design and hardware implementation constraints. It repeats the same points across multiple items to reinforce consistency, relying on practical deployment considerations such as processing overheads and synchronisation feasibility rather than speculative claims. It yields only when a counter-proposal demonstrably addresses the concrete operational or implementation burdens it has laid out."
+  }
+ ]
+}

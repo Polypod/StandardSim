@@ -1,0 +1,159 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate PDCP/RLC layers require less standardization effort for CU-DU split than merged layer.",
+   "quote": "the CU-DU split won't require much standardization effort, compared with merged layer"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate SN spaces avoid HOL blocking of data PDUs caused by control PDU loss.",
+   "quote": "If a common SN space is used, the loss of PDCP control PDU may block the delivery of PDCP data PDU, which is not acceptable."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Control PDU transmission is sparse and infrequent, so no receiving window is needed beyond data PDU window.",
+   "quote": "the transmission of PDCP control PDU is sparse and infrequent. Meanwhile, PDCP control PDU do not require reordering."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining two similar window management procedures at RLC and PDCP separately is not hardware friendly.",
+   "quote": "it is not hardware friendly to maintain two similar procedures at RLC and PDCP layer separately"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Asynchronization of RLC and PDCP windows leads to inefficient radio resource usage.",
+   "quote": "the asynchronization of RLC window and PDCP window makes inefficient radio resource usage"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static NR SDU discard mechanism is not efficient for mixed-QoS 6G service data.",
+   "quote": "the static SDU discard mechanism in NR is not efficient for service data transmission in 6G"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-DRB in-order delivery forces unnecessary waiting when some packets within the DRB do not need in-order delivery.",
+   "quote": "the loss of packet 2 would block the delivery of packet 3. However, packet 3 does not require in-order delivery."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC enables discarding remaining redundant packets once enough are received successfully.",
+   "quote": "If the percentage of successfully transmitted packets exceeds a threshold value, then the Tx RLC entity may discard the remaining packets which are unsent or sent but not confirmed to have been successfully received."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-entity RLC mode cannot accommodate mixed QoS requirements within a single DRB.",
+   "quote": "all data packets within a DRB are treated according to the configured RLC mode. Such mechanism is not suitable to 6G Mobile AI and XR service anymore."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet treatment allows retransmission decisions tailored to individual packet QoS needs.",
+   "quote": "We think RLC should be designed to support per-packet or per-packet set treatment, based on the requirement of each data packet or each packet set."
+  }
+ ],
+ "reported": []
+}

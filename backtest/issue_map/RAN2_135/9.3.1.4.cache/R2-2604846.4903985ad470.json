@@ -1,0 +1,124 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC notifies RLC of failed SDUs/segments to enable fast ARQ retransmission at RLC layer",
+   "quote": "For ARQ retransmission, MAC entity then derives the RLC SDU/segment information for the indicated TB/MAC PDU, and indicates to corresponding RLC entity(ies) about the failure and the SDU/segment information."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The association between HARQ process and RLC SDUs can be maintained through UE implementation without heavy standardization burden",
+   "quote": "This can be accomplished by UE implementation."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Using UL HARQ ACK to advance RLC TX window addresses HOL blocking at the transmitter side",
+   "quote": "the RLC Tx window may advance without receiving status report from peer AM RLC entity. This may address the head-of-line blocking issue at RLC Tx side to some extent."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Partial CB/CBG delivery enables timely processing of successfully received data instead of waiting for full TB retransmission",
+   "quote": "To allow delivery of MAC SDUs to upper layer and to process MAC CE(s) timely, several issues need to be addressed."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Option 1 is simplest and introduces no additional overhead compared to other approaches",
+   "quote": "Option 1 is simplest and introduces no overhead."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Option 1 has small impact on existing specifications",
+   "quote": "It also has small impact on standard and solves the lower layer HOL blocking issue to quite some extent"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Option 1 is especially beneficial for DL since MAC CEs are placed at the beginning and can be processed early",
+   "quote": "This option is especially beneficial for downlink transmission, since MAC CE(s) are put at the beginning of a MAC PDU, so UE may process MAC CE(s) more timely with this option."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Aligning subPDU boundaries with CB/CBG boundaries introduces segmentation or padding overhead",
+   "quote": "This approach may introduce more segmentation and lead to higher overhead."
+  }
+ ]
+}

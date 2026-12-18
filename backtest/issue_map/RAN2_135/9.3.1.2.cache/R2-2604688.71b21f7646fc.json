@@ -1,0 +1,247 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both non-AS buffer data and not-yet-generated data require prediction from AS perspective, so no distinction is needed.",
+   "quote": "Since in both cases the UE reports a predicted size and arrival time for data not yet in the AS buffer, there is no need to distinguish between the two types of data when the UE reports the uplink early scheduling information."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixing expected time to '0' for non-AS buffer data is technically incorrect because TCP ACK timing determines actual arrival.",
+   "quote": "fixing the expected arrival time to \"0\" for data in the non-AS buffer is technically incorrect"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A separate MAC CE simplifies UE implementation by avoiding combined current and early reporting logic.",
+   "quote": "With a separate MAC CE, the UE would not need to consider both current and early UL scheduling information for every report."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity helps network manage per-LCH/QoS-flow resources while LCG-level suffices when resources are abundant.",
+   "quote": "in some cases, the finer granularity of the reporting is helpful for network in managing the UL resource for each logical channel or QoS flow, from the network capacity/QoS enforcement point of view. Also in some cases, network has interest only for the total amount of data across all the LCGs for proper UL scheduling when the UL resource is abundant."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early reporting eliminates SR/BSR round-trip latency for every burst.",
+   "quote": "waiting for data arrival before requesting resources adds at least an SR/BSR round-trip to the latency of every burst"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Misprediction handling prevents resource waste from unused proactive grants.",
+   "quote": "misprediction handling for early reporting to mitigate resource inefficiency"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective out-of-order delivery directly mitigates RX-side HOL blocking in N:1 mapping scenarios.",
+   "quote": "This directly mitigates RX-side HOL blocking in N:1 mapping scenarios."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Suppressing stale retransmissions prevents blocking of new urgent data.",
+   "quote": "Suppress or deprioritize retransmissions of data that can no longer meet its delay budget, thus preventing blocking of new, urgent data."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Importance/deadline-aware discard prevents expired PDUs from blocking more urgent data.",
+   "quote": "Discard expired or low-importance PDUs before transmission to prevent them from blocking more urgent data, leveraging the per-PDU information discussed in section 2.1."
+  }
+ ],
+ "reported": []
+}

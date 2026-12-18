@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a structured, evidence-driven manner by first establishing logical dependencies and design rationale before presenting proposals, often referencing existing NR design principles and delay/complexity trade-offs to justify its position. Maintains a firm tone when repeating that certain architectural choices have unavoidable consequences, and builds numbered proposals as a sequenced decision tree rather than yielding on individual points unless the full logical chain is addressed."
+  }
+ ]
+}

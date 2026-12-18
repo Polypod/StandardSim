@@ -1,0 +1,79 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common RAR MAC PDU can carry legacy RAR, successRAR and fallbackRAR in a unified format since 6G supports both RA types from day-1.",
+   "quote": "In 6G, since we support both 4-step and 2-step RACH from day-1, we think it is feasible to have common RA-RNTI and common RAR MAC PDU for 4-step and 2-step RACH."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Common RNTI calculation simplifies the design because legacy UE constraints do not apply in 6G where both RA types are supported from day-1.",
+   "quote": "In NR, the RA-RNTI formular for 2-step RACH and the RA-RNTI formular for 4-step RACH are different. Meanwhile, responses for 2-step RACH and responses for 4-step RACH are not multiplexed in the same MAC PDU."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified window length must accommodate longer PUSCH processing delay to ensure network has enough time to decode MsgA payload.",
+   "quote": "To allow the network having enough time to process the PUSCH, the maximum value of the window length should be set to the maximum time duration required for PUSCH decoding."
+  }
+ ],
+ "reported": []
+}

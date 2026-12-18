@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, methodical tone, grounding each position in detailed analysis of existing specification gaps and implementation constraints rather than deployment data or simulations. Holds its line firmly by systematically enumerating conditions under which a feature delivers real benefit versus one that adds complexity without payoff, repeating the same evidence-based reasoning across multiple items. Yields on narrow points where it explicitly states that an outcome can be achieved through existing mechanisms or UE implementation alone, but does not retreat from positions supported by concrete specification-level observations."
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "R18/R19 XR enhancements for power saving and scheduling are not coupled with the QoS framework and can serve as 6G baseline",
+   "quote": "Although the 6G QoS framework has not been confirmed, for the aspects not strictly related to QoS, such as power saving and scheduling latency reduction, we believe that the enhancements that have been agreed in 5G could serve as the baseline in 6G."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FEC-ratio based discard alleviates congestion while maintaining service continuity",
+   "quote": "FEC-ratio based discard is beneficial for alleviating congestion, while at the same time maintaining the continuity of the immersive communication service."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Discarding packets under FEC conditions during congestion improves system efficiency for both UL and DL",
+   "quote": "discarding packets under specific FEC conditions during congestion has demonstrated clear benefits for both UL and DL in improving system efficiency, particularly during congestion."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL HARQ status indication enables transmitter to know PDU transmission success within a PDU Set for AL-FEC operations",
+   "quote": "with this HARQ status indication of transmission failure/success, for either RLC AM/UM, the transmission side could know, for a certain PDU within the PDU Set, whether the transmission was successful."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC AM is no longer lossless due to Rx-side discard, so assumption that FEC is unnecessary with RLC AM is incorrect",
+   "quote": "This is not completely correct because we have introduced Rx side discard in R19 and RLC AM is no longer guaranteed to be lossless."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified MAC CE covering both BSR and early reporting functionality consolidates signalling",
+   "quote": "RAN2 considers to support a new MAC CE format for the reporting of AS buffer size, non-AS buffer size, non-generated data size and burst arrival time, covering the functionality of both the legacy BSR and early reporting."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-bit SR provides additional latency reduction compared to MAC CE-based approaches by utilizing under-used PUCCH payload",
+   "quote": "multi-bit SR allows for extra latency reduction under certain scenarios."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-bit SR with prediction achieves approximately 3ms further latency reduction at 50% CDF compared to multi-bit SR without prediction",
+   "quote": "comparing with Scheme 2, Scheme 3 can further reduce 3ms latency at 50%."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early reporting enables proactive scheduling strategies that minimize interference between traffic bursts and guarantee reliable delivery",
+   "quote": "the aNB can proactively determine its scheduling strategies based on predicted traffic information, e. g., burst arrival time and burst size."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting 'no predicted UL data' avoids unnecessary pre-scheduling that wastes UE power through padding bits and inactivity-timer extension",
+   "quote": "\"No predicted UL data\" can be reported to avoid the unnecessary UL pre-scheduling."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate reporting of AS buffer, non-AS buffer, and non-generated data sizes enables network to differentiate scheduling strategies",
+   "quote": "RAN2 considers to support a new MAC CE format for the reporting of AS buffer size, non-AS buffer size, non-generated data size and burst arrival time"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Early reporting MAC CE may be triggered much more frequently than legacy BSR requiring avoidance mechanisms",
+   "quote": "Comparing to the legacy BSR, the early reporting MAC CE may be triggered much more frequently."
+  }
+ ],
+ "reported": []
+}

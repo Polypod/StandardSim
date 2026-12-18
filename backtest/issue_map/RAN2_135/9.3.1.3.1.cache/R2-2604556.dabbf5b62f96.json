@@ -1,0 +1,154 @@
+{
+ "links": [
+  {
+   "item": "O1-1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1-2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3-1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3-2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5-1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5-2",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-bit SR reduces scheduling latency by approximately 5ms at 50% CDF compared to legacy 1-bit SR + BSR",
+   "quote": "approximately 5ms latency reduction can be observed for the 2-bit SR at 50% CDF compared to the 1-bit SR baseline"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-bit SR allows network to estimate required resources more accurately upon first SR detection, bypassing separate BSR step",
+   "quote": "the network can estimate the required resources more accurately upon the first SR detection. Consequently, the network can schedule an uplink grant sufficient for the actual data transmission immediately, bypassing the need for a separate BSR step"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Consolidating BSR and DSR into single MAC CE reduces signaling overhead and improves scheduling quality",
+   "quote": "consolidating the two procedures into a single MAC CE provides concrete benefits by reducing signaling overhead and improving scheduling quality"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate BSR and DSR procedures lead to redundant MAC signaling with unnecessary overhead for latency-sensitive small-payload traffic",
+   "quote": "Maintaining separate BSR and DSR procedures and formats in 6G leads to redundant MAC signaling"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified procedure enables proactive inclusion of Remaining Time for delay-aware LCGs converting reactive mechanism into preventive one",
+   "quote": "This allows the scheduler to proactively allocate UL resources for the delay-aware LCG in advance of the threshold being crossed, effectively converting a purely reactive delay-avoidance mechanism into a preventive one"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "6G has no backward compatibility constraints that forced separate BSR/DSR procedures in 5G",
+   "quote": "these constraints no longer apply to 6G, where immersive communication/XR is expected to be a native service from the outset"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including Remaining Time conditionally in BSR MAC CE gives scheduler early visibility into delay budget before exhaustion",
+   "quote": "the aNB gains an early, low-cost view of the remaining delay budget before it is exhausted"
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG-BSR outperforms CB-BSR in latency as user count increases due to CB collision probability rising",
+   "quote": "as the user count increases (>12 and >23 UEs with 2 and 4 RBs/UL slot respectively), the collision probability of CB-BSR rises resulting in more re-transmission attempts of CB-BSR, and giving CG-BSR a clear advantage"
+  },
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH incurs significantly higher collision rates in TDD than FDD for same number of occasions per UL slot",
+   "quote": "for the same number of CB PUSCH occasions configured per UL slot, the collision rates in TDD are significantly higher than those in FDD, e.g., one order of magnitude"
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH only achieves fast BSR benefit at low loads with frequent PUSCH TOs; otherwise CG/SR-BSR are more suitable",
+   "quote": "Key benefit of fast transmission of BSR may be achieved using CB-PUSCH only at low loads and with frequent PUSCH TOs as in FDD; Otherwise, CG-BSR/SR-BSR are more suitable scheme for fast BSR transmission"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DCI-based priority indication enables dynamic LCP restriction improving flexibility and accuracy of UL QoS scheduling",
+   "quote": "By carrying real-time priority information in DCI, the aNB can dynamically adjust the effective LCP priority rule for each uplink grant, instead of relying solely on static pre-configured priorities"
+  }
+ ]
+}

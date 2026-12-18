@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, compromise-seeking tone, building proposals incrementally from existing specification logic and deployment realities; frequently flags open issues as FFS or defers to other working groups when consensus is not yet reachable, while offering concrete structural alternatives (e.g., Option A vs. Option B) to keep discussions moving forward. Yields on secondary details—such as leaving MAC CE handling to stage 3 or pending higher-layer progress—when the broader direction has agreement, but persists in framing solutions around established protocol boundaries rather than adopting entirely novel constructs."
+  }
+ ]
+}

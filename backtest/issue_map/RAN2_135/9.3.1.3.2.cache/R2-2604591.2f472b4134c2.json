@@ -1,0 +1,141 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH and 2-step RACH share PUSCH resource configuration, power control, contention resolution, backoff, and fallback mechanisms, enabling unification for improved resource efficiency.",
+   "quote": "the PUSCH resource configuration of CB-PUSCH is quite similar as that of 2-step RACH and can be shared to improve the resource efficiency"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Many commonalities exist between CB-PUSCH and 2-step CBRA across seven aspects, reducing the need for separate designs.",
+   "quote": "There are many commonalities between the two features as listed below."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FallbackRAR has identical content and format as 4-step RAR, so a unified MsgB-based design can carry both without additional overhead.",
+   "quote": "FallbackRAR has completely the same content and format as the RAR of 4-step RACH. In this case, the RAR for 4-step RACH can be carried by MsgB fallbackRAR."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MsgB subheaders with T1/T2 fields are needed anyway for successRAR support, making them a natural basis for the unified format.",
+   "quote": "in order to support the successRAR for 2-step RACH, the MAC subheaders of MsgB should be utilized, i.e., both T1 and T2 should be supported"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unified RAR/MsgB multiplexing is infeasible if RA-RNTI and MsgB-RNTI remain separate, ROs are not shared, response window sizes differ, or PDCCH search spaces are separate.",
+   "quote": "if the RNTI for 4-step RACH and 2-step RACH still use separate space as in NR, it is not possible to multiplex the RAR for 4-step RACH and MsgB for 2-step RACH in the same MAC PDU, thus not making sense to unify the RAR/MsgB format"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Starting with enhanced CG Type 1 (adding DCI activation/deactivation to RRC-based config) and keeping CG Type 2 is the simplest approach to meet 6G requirements.",
+   "quote": "The simplest option would be to just introduce a DCI based activation/deactivation mechanism of the RRC based configuration, in an improved CG Type 1 version, and keep CG Type 2 for DCI based resource allocation."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Allowing both RRC and DCI based resource allocation for the same CG configuration introduces unnecessary complexity.",
+   "quote": "Whether to allow RRC and DCI based resource allocation for the same CG configuration would need more justifications, given the expected complexity."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL CG skipping reduces UE power consumption and interferences, benefits already demonstrated in LTE and NR.",
+   "quote": "we believe the benefits highlighted in LTE and NR are still there (lower power consumption / reduced interferences), and hence 6G CG should also support UL skipping for CG (under NW control)"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Padding transmission vs skipping does not meaningfully affect CG resource efficiency when evaluated by whether useful data is transmitted.",
+   "quote": "Transmitting padding vs skipping the transmission does not affect the CG efficiency."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "No use case exists where periodic traffic changes its periodicity dynamically, so dynamic periodicity adjustment is unnecessary.",
+   "quote": "Because there is no use case that an application's periodicity changes dynamically."
+  }
+ ],
+ "reported": []
+}

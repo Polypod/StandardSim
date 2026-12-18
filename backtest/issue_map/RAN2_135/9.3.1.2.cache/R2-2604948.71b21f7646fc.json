@@ -1,0 +1,77 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without a common understanding of adaptation triggers, dynamic QoS mechanisms may result in inconsistent behavior or unnecessary complexity",
+   "quote": "Without a common understanding of the adaptation triggers, dynamic QoS mechanisms may result in inconsistent behavior, excessive adaptation actions, or unnecessary implementation complexity."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different burst information categories have different reliability levels that should be communicated to the network for proper scheduling decisions",
+   "quote": "Different types of burst information may have different levels of reliability depending on whether the burst data is already available in the AS buffer, available in a non-AS buffer, or only expected/predicted but not yet generated."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Treating predicted burst information same as confirmed data wastes resources; ignoring it loses optimization opportunities",
+   "quote": "If the network treats predicted burst information in the same way as already available data, it may lead to unnecessary resource preparation or UE activity."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst sequence correlation between UL and DL enables proactive resource preparation and power saving for interactive services",
+   "quote": "the network may prepare resources, adjust scheduling behavior, or optimize UE power saving based on the expected follow-up burst"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Understanding traffic multiplexing level helps determine when HOL blocking mitigation is actually needed before enabling mechanisms",
+   "quote": "before selecting or enabling RX-side HOL mitigation mechanisms, it may be useful to understand how traffic multiplexing level affects the severity and applicability of receiver-side HOL blocking mitigation."
+  }
+ ],
+ "reported": []
+}

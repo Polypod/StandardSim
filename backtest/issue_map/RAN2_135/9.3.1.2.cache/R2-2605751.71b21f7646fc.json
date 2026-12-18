@@ -1,0 +1,73 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation can reduce delay and jitter for XR traffic compared to static timer configurations.",
+   "quote": "Delay and jitter for XR traffic is slightly reduced or lower than that observed with static timer configurations."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation reduces operator burden of manually tuning parameters per service type.",
+   "quote": "Dynamic adaptation may support service-specific optimization without requiring operators to manually tune parameters for each individual service."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE local observation enables faster adaptation than centralized network-side optimization under rapidly changing conditions.",
+   "quote": "the UE may observe local traffic bursts, radio conditions, and application behavior faster than centralized network-side optimization."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unbounded UE autonomy risks significant cell-level performance degradation when many UEs simultaneously select aggressive parameter values.",
+   "quote": "if a large number of UEs in a cell select values that increase retransmissions or scheduling demand, the cell-level performance impact may become significant even if each individual UE improves its own short-term performance."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Without visibility into UE-selected adaptation state, troubleshooting and root-cause analysis become significantly harder.",
+   "quote": "Without sufficient historical information on the UE-selected adaptation state, dynamic adaptation may make customer-complaint investigation, root-cause analysis, and reproduction testing significantly more difficult."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Excessive continuous reporting of UE adaptation decisions increases signalling overhead and operational complexity.",
+   "quote": "Excessive reporting may increase signalling overhead and operation complexity."
+  }
+ ],
+ "reported": []
+}

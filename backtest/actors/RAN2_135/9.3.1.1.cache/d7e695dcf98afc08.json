@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, evidence-heavy manner, systematically enumerating technical issues and architectural gaps one by one to build a cumulative case that alternatives are insufficient or premature; relies on deployment maturity and existing specification precedent as anchors. Tone is firm but factual — it repeats its issue lists across contributions without softening, returning to the same unresolved points until acknowledged. Yields only when the working group formally adopts a baseline position, at which point it shifts to defending that adopted design against further challenges rather than reopening debate."
+  }
+ ]
+}

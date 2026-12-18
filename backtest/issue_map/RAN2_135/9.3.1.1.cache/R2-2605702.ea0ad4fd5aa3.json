@@ -1,0 +1,123 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN removes redundant numbering and duplicated window management between PDCP and RLC",
+   "quote": "The motivation for a single SN is to remove redundant numbering and reduce duplicated window management between PDCP and RLC."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Simply removing one of the two separate windows creates functionality gaps for delivery, status reporting, and data recovery",
+   "quote": "So simple removal of one window may create a functionality gap."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged window simplifies packet processing compared to separate layers",
+   "quote": "Depending on layering and header design, packet processing may also be simplified if we have a merged window operation."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate PDCP and RLC layers require increased inter-layer interaction",
+   "quote": "For separate PDCP and RLC, some increased inter-layer interaction is expected."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MAC-side ARQ or re-segmentation without service/reliability awareness leads to more cross-layer interaction and less clarity than NR",
+   "quote": "If MAC is asked to provide ARQ-like reliability or re-segmentation-like behaviour without service and reliability awareness, the result may be more cross-layer interaction and less clarity than NR."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Moving ARQ and re-segmentation to MAC can be attractive for latency and protocol simplification in CU/DU split deployment",
+   "quote": "This can be attractive for latency and protocol simplification"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "SN-based mechanism at MAC makes things more complicated than hosting re-segmentation in RLC",
+   "quote": "To support MAC-side re-segmentation, we don't think SN-based mechanism is feasible because it makes things more complicated then hosting re-segmentation functionality in RLC layer."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing HARQ does not inherently understand AM-like reliability, UM-like low-latency discard, QoS differentiation, or upper-layer window status",
+   "quote": "existing HARQ primarily operates at a transport-block level and does not inherently understand AM-like reliability, UM-like low-latency discard, QoS differentiation, or the status of upper-layer windows."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN adds complexity for 6G-6G split bearer DC scenarios",
+   "quote": "RAN2 to note that single SN requires additional complexity to support 6G-6G split bearer DC (if agreed by plenary)."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reduces overhead by up to ~2 bytes in combined L2 header for first segment",
+   "quote": "Header reduction by up to ~2 bytes in the combined L2 header (for the first segment of the PDU)."
+  }
+ ],
+ "reported": []
+}

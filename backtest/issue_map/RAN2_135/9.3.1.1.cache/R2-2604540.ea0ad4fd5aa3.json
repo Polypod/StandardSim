@@ -1,0 +1,301 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "O9",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "against"
+  },
+  {
+   "item": "O10",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "against"
+  },
+  {
+   "item": "O11",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "against"
+  },
+  {
+   "item": "O12",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "against"
+  },
+  {
+   "item": "O13",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O14",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "O15",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O16",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "against"
+  },
+  {
+   "item": "O17",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC UM achieves low latency and low overhead with minimal UE resource consumption for voice and real-time services.",
+   "quote": "RLC UM achieves low latency and low overhead at very low memory, power and processing cost at the UE."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "An AM mode emulating UM still requires retransmission buffers, window management, and feedback resources, negating simplicity benefits.",
+   "quote": "an RLC AM configuration designed to emulate UM would still require retransmission, window-management, and feedback resources"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic switching between AM and UM is already achievable through existing 5G mechanisms, making a unified mode unnecessary.",
+   "quote": "Dynamic switching between AM and UM operation can already be achieved through DRB reconfiguration or DRB remapping in 5G."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DU-colocated ARQ avoids F1 RTT in every transmission and status report cycle, achieving lowest possible L2 latency.",
+   "quote": "An ARQ placement in the DU achieves the lowest latency possible, since the RLC RTT does not need to account for the F1 (CU-DU) RTT in latency for every transmission, status report generation, etc."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CU-ARQ placement mandates high t-reassembly values for backhaul RTT, negatively impacting latency and UE memory.",
+   "quote": "A CU-ARQ architecture would mandate that t-reassembly (or equivalent) be set to a high value to account for backhaul RTT latency, which would negatively impact latency and UE memory used to support high throughput."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "There is no point in unifying PDCP recovery and RLC retransmission because PDCP recovery only happens for mobility when RLC must be re-established.",
+   "quote": "We also do not see the point in unifying PDCP recovery and RLC retransmission mechanisms, since PDCP recovery only happens for mobility when RLC must be re-established."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Concatenation introduces large variable headers requiring sequential processing that is incompatible with hardware-friendly design principles.",
+   "quote": "Concatenation introduces large and variable headers per-PDU, requiring sequential processing, which is not hardware-processing friendly."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Concatenated PDUs are frequently segmented, increasing RLC operations, header segmentation likelihood, and implementation complexity.",
+   "quote": "PDCP concatenation increases RLC segmentation and reassembly operations, raising implementation complexity and the likelihood of header segmentation."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Interleaving of ciphered SDUs with unciphered SDAP headers/control makes ciphering/deciphering very complex.",
+   "quote": "PDCP concatenation complicates ciphering/deciphering due to interleaving of ciphered payloads and unciphered SDAP header/control."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Practical gains from concatenation are negligible due to PDU size limits and Ethernet frame constraints, with overhead savings under 1%.",
+   "quote": "PDU-size limits (9000 bytes) and common Ethernet frame sizes (1500 bytes) constrain practical gains from IP concatenation, while packet-overhead savings remain small."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "ROHC faces decompression computation challenges in higher-throughput applications causing data stalls.",
+   "quote": "Supporting ROHC in higher-throughput applications is challenging due to decompression-computation requirements."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Congestion management is inherently per-flow and RAN has dedicated control signaling available, so per-packet ECN marking adds unnecessary overhead.",
+   "quote": "Unlike IP routers, RAN entities have access to dedicated control signaling and therefore do not require per-packet congestion markings."
+  }
+ ],
+ "reported": []
+}

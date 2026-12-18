@@ -1,0 +1,77 @@
+{
+ "links": [
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC segmentation creates processing bottlenecks at both transmitter and receiver, blocking pre-processing and reassembly.",
+   "quote": "RLC segmentation creates a bottleneck of processing both at transmitter and receiver. The transmitter cannot apply pre-processing. The receiver gets blocked at reassembly."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "At high data rates transport blocks already carry hundreds of full IP packets so segmentation adds no benefit.",
+   "quote": "RLC segmentation does not add any benefit at high data rates as TBs can already carry hundreds of IP packets in one piece."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Segmentation is detrimental when operating at multi-Gbps rates despite being needed at low rates.",
+   "quote": "While RLC segmentation is totally needed if a UE can only achieve 10 Mbps, it is detrimental if a UE is operating at 10 Gbps."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "6G transport blocks are large enough to deliver many full-sized Internet-MTU packets without needing to split them.",
+   "quote": "6G can deliver many fully sized packets (of Internet MTU size) at once, in one piece."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Disabling segmentation avoids the need for fractional packet delivery just to fill transport block sizes.",
+   "quote": "Does it need to also deliver the small fractions of packets to match the TB size?"
+  }
+ ],
+ "reported": []
+}

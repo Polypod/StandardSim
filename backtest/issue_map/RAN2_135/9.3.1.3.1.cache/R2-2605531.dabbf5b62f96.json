@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Autonomous re-attempt after undecodable CB-PUSCH payload wastes delay budget for critical traffic and may reproduce the same failure.",
+   "quote": "For delay-critical traffic (e.g., URLLC, XR, interactive AI, industrial control), the additional round trip(s) can exceed the remaining delay budget, and the re-attempt may reproduce the same failure mode under sustained load."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A decoupled UE-identification signal enables targeted network recovery without waiting for UE autonomous re-attempt.",
+   "quote": "A UE-identification signal that is decoupled from the CB-PUSCH payload decode allows the aNB to identify the transmitting UE — and, if the signal is associated per logical channel group (LCG) / DRB, the specific LCG/DRB — independent of whether the payload decodes."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG/DRB association of the identification signal scopes recovery to the specific failed data stream.",
+   "quote": "associating the signal per LCG/DRB additionally conveys which LCG/DRB's data failed, enabling a scoped recovery"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static per-UE short-periodicity SR does not scale because dedicated resources are idle most of the time.",
+   "quote": "Per-UE (semi-)static short-periodicity SR does not scale with UE count because dedicated resources sit unused while UEs are idle; increasing SR periodicity to reduce cost reintroduces first-burst access latency."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Temporal pooling of SR resources across UEs with disjoint activity periods serves many UEs with far fewer dedicated resources.",
+   "quote": "Since UE active periods are largely disjoint, dedicated short-periodicity SR resources can be temporally pooled across UEs by switching each UE's active SR configuration based on observed activity, serving N UEs with M < N dedicated resources."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH provides fast bootstrap from idle SR state avoiding first-burst latency, with idle SR as contention-free fallback.",
+   "quote": "CB-PUSCH provides a fast bootstrap path from the idle SR state (avoiding first-burst latency), with the shared long-periodicity idle SR serving as a contention-free fallback on repeated CB-PUSCH failure."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,211 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O9",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A separate RAN classification mechanism is unnecessary because SA2 can handle these use cases at the SDF level.",
+   "quote": "it is unclear to us why RAN may need a separate classification mechanism, i.e., why SA2 cannot incorporate any of the use cases of interest into their QoS flow framework."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Sub-QoS-flow configurations mandate complex tracking of all packets and interdependencies.",
+   "quote": "this should not be arbitrarily extended to allow configurations that need complicated per-packet-group/per-PDU-set maintenance where configuration mandates complex tracking of all packets in the buffer and their interdependencies to tailor RAN behavior."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single-DRB/multi-LCH avoids signaling overhead and preserves in-order delivery.",
+   "quote": "It preserves in-order delivery at the PDCP layer and avoids the reordering complexity that arises in the option with single-QoS flow/multiple-DRB, when packets from the same flow are spread across different DRBs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Steering PDUs to different LCHs is simpler for UE implementation than dynamic per-PDU parameter adjustment.",
+   "quote": "Steering PDUs requiring different handlings to different LCHs is simpler for UE to implement."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing implementation flexibility in NR already avoids HOL blocking at PDCP Tx without new standardization.",
+   "quote": "As long as the specification leaves enough implementation flexibility (as it does in NR) in allocating PDCP COUNT to arriving PDCP SDUs, there would not be a HOL blocking issue at PDCP Tx."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-centric selective out-of-order processing benefits short-lived flows where network information arrives too late.",
+   "quote": "RAN may not receive information about their requirements from the AF in time due to their short lifetime."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Rx forwarding decisions are a local optimization independent of CN QoS mechanisms, simplifying the solution scope.",
+   "quote": "forwarding one packet out-of-order does not impact any other packet from any other QoS flow and has no impact on network resources that are allocated to UEs/flows based on CN/RAN QoS configuration."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamically adjusting PER via NAS is impractical due to the order-of-magnitude mismatch between measurement time and signaling latency.",
+   "quote": "this one order of magnitude difference does not justify any proposal for dynamically adjusting a QoS flow's end-to-end PER based on measured PER on the tethering link."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Periodic delay reports are ineffective because tethering delays are highly random with weak correlations.",
+   "quote": "Delays on tethering links often are random and have weak correlations across packets, due to unlicensed access on tethering links."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-19 PIN baseline with UE-implementation-based per-PDU offset is sufficient and more efficient.",
+   "quote": "The Rel-19 Personal IoT Network is sufficient as the baseline for 6G tethering use cases."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-associated L2 parameter sets switching with QoS profile avoids RRC reconfiguration latency.",
+   "quote": "Performing RRC reconfiguration of L2 parameters every time QoS profiles are switched would add latency and overhead that work against the responsiveness dynamic QoS is meant to provide."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prediction accuracy improves as arrival approaches, so updates to previously reported burst info should be supported.",
+   "quote": "The accuracy of UE's prediction on burst information typically improves as the burst's expected arrival time approaches. It is beneficial for network to be informed of such updates."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues through structured, item-by-item analysis of specification dependencies and protocol-state impacts, systematically categorising each element by whether it requires network synchronisation to build a case; repeats its analytical framework across contributions until the working group accepts the per-parameter reasoning. Maintains a measured but firm tone grounded in specification design logic rather than deployment data, yielding only when the group converges on a clear categorisation that aligns with its stated criteria."
+  }
+ ]
+}

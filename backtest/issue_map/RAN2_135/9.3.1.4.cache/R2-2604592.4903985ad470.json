@@ -1,0 +1,175 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network already has fast DL ARQ retransmission via UL HARQ feedback, making RLC status report re-triggering unnecessary.",
+   "quote": "the RLC status report is for DL RLC data, as network can already perform fast DL ARQ retransmission based on UL HARQ feedback, there is no need for early triggering retransmission of UL RLC status report."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Real-time MAC CEs should be retriggered while non-real-time ones should be retransmitted for appropriate handling.",
+   "quote": "Real time MAC CE may better be retriggered, while non real time ones are better to be retransmitted."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UM enhancements like discarding remaining segments or triggering PDCP SN gap report are not useful after HARQ failure.",
+   "quote": "those enhancements may not be that useful. For example, it might be very rare that after long time of HARQ retransmissions for a UM SDU segment, there are still other segments of this UM SDU never submitted to the lower layers."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN2 should wait for RAN1 to finalize NACK-to-ACK reliability requirements before proceeding with DL FARQ.",
+   "quote": "RAN2 can wait for RAN1 progress before studying further on this aspect."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-CB/CBG LCP significantly increases UE processing time and RLC segmentation, causing increased latency.",
+   "quote": "this solution requires UE to perform LCP per CB/CBG, which hugely increase UE LCP processing time, resulting in increased latency. Besides, this solution also increases RLC segmentation."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Indicating position of first subheader in CB has less UE processing impact compared to per-CB LCP.",
+   "quote": "Indicating the position of the first subheader in the CB has less UE processing impact, but may require MAC PDU format change or have RAN1 impact."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple small TBs cause DCI payload bloating, reduced coverage, higher complexity, tighter timing, and more HARQ processes.",
+   "quote": "DCI payload bloating, resulting in reduced PDCCH coverage and PDCCH capacity"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Processing multi-TBs is considerably more complex than single TB with multiple CBs.",
+   "quote": "The processing complexity of multi-TBs(each has 1 CB) is considerably higher than processing single TB (each has N CBs)"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Residual errors from successfully decoded CBs can be handled by PDCP integrity protection, making partial delivery feasible.",
+   "quote": "this residual error, if not negligible, can easily be handled by PDCP integrity protection."
+  }
+ ],
+ "reported": []
+}

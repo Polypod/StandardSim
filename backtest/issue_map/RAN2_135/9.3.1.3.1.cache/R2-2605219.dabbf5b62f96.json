@@ -1,0 +1,93 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy LCP cannot handle diverse 6G traffic with different transmission characteristics, requiring entirely new designs",
+   "quote": "The legacy LCP procedure is not able to efficiently handle this new data traffic."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Rel-19 delay-critical enhancement only fixes one limitation and does not solve the general mixed-traffic problem",
+   "quote": "this enhancement is a solution to fix the limitations of the LCP procedure only for delay-critical data and does not solve the more general problem"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Intra-LCH scheduling based on metadata inherently solves head-of-line blocking in uplink transmissions",
+   "quote": "an additional benefit of the intra-LCH scheduler is to inherently solve the issue of head-of-line (HOL) blocking in uplink transmissions"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Application-aware metadata enables grouping multi-modal SDUs together to maintain synchronization",
+   "quote": "the intra-LCH scheduler is able to schedule all the SDUs belonging to the multi-modal service directly in the first round of the proposed LCP procedure to ensure that the data packets remain grouped and do not lose synchronization"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Network perspective is unchanged from legacy LCP, minimizing network-side complexity",
+   "quote": "we believe that there is no difference between the legacy LCP procedure and the proposed one"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LCG-level granularity is too coarse for mixed traffic with different transmission characteristics",
+   "quote": "The LCG-level granularity of the legacy uplink reporting procedures (i.e., BSR/DSR) may not be sufficient to handle mixed data traffic with different transmission characteristics."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer per-QoS-flow granularity provides base station with better understanding of UE buffer for scheduling",
+   "quote": "it would be beneficial to provide the base station with more comprehensive information for scheduling purposes"
+  }
+ ],
+ "reported": []
+}

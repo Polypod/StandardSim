@@ -1,0 +1,89 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network control of burst prediction window prevents radio resource wastage and improves scheduler usefulness",
+   "quote": "If the UE provides its predicted results once they become available, without any guidance or indication from the network scheduler, it may lead to radio resource wastage and will not be helpful for the scheduler."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Tx-side AL-FEC-aware discarding saves valuable radio resources by limiting retransmissions to only necessary PDUs",
+   "quote": "This mechanism restricts retransmissions to merely a subset of the missing SDUs/PDUs, which effectively saves valuable radio resources."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Receiver cannot perform AL-FEC-aware discarding because PDU Set information is not available over Uu",
+   "quote": "the receiver has no visibility into such information and thus cannot determine whether a PDU Set can be successfully decoded based on AL-FEC information"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Per-LCH OoO configuration simplifies the solution since transmitter does not need to indicate which SNs to deliver out-of-order",
+   "quote": "This simplifies the overall solution as the transmitting side does not need to indicate the receiving side which packets (SNs) shall be delivered without reordering."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Granularity and time scale of QoS changes determine whether semi-static or dynamic L2 mechanisms are needed",
+   "quote": "they help determine whether a semi-static mechanism (e.g., control-plane based) or a dynamic mechanism (e.g., user-plane based) is required."
+  }
+ ],
+ "reported": []
+}

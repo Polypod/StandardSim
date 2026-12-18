@@ -1,0 +1,149 @@
+{
+ "meeting": "RAN2#135",
+ "agenda_item": "9.3.1.3.2",
+ "statements": [
+  {
+   "id": "RAN2#135/9.3.1.3.2/A1",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Random Access",
+   "status": "agreed",
+   "ffs": true,
+   "text": "Support RACH type selection by RSRP threshold when both 2-step and 4-step RA are configured. FFS other conditions for 2-step RACH type selection for TN and NTN in the WI phase.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2604558"
+   ],
+   "line": 10319,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.3.2/A2",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Random Access",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Support the UE to switch from 2-step to 4-step RACH without explicit network indication. Conditions for this RACH type switching (e.g., switching by RACH attempts exceeding a threshold) will be studied in the WI phase. Baseline is that the UE switches once, but can discuss in WI phase if there is a real motivation to switch in both directions.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2604558"
+   ],
+   "line": 10320,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.3.2/A3",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Random Access",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Aim to unify 2-step and 4-step procedure, at least RAR format and RNTI for PDCCH monitoring. Details left to WI phase",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2604558"
+   ],
+   "line": 10321,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.3.2/A4",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Random Access",
+   "status": "agreed",
+   "ffs": true,
+   "text": "RA prioritization with differentiated power ramping and backoff is supported. FFS other details in the WI phase (e.g., high priority RA triggers for which RA prioritization is applicable).",
+   "subitems": [
+    "RA configuration and procedure"
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2604558"
+   ],
+   "line": 10322,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.3.2/A5",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Random Access",
+   "status": "agreed",
+   "ffs": false,
+   "text": "RA configuration by RACH partitioning can be supported in cases where really needed.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2604558"
+   ],
+   "line": 10324,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.3.2/A6",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Random Access",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study at least the RAN2 specific UP impacts that RAN1 is studying after there is sufficient RAN1 for the following solutions for efficient RA resource usage:",
+   "subitems": [
+    "Provision of additional RACH resource by RAR or DCI",
+    "Beam-specific RACH resource configuration",
+    "Clustered RACH resource with other common signals (If RAN1 agrees)",
+    "No contributions on these topics expected next meeting. We will revisit after RAN1 progress"
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2604558"
+   ],
+   "line": 10325,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.3.2/A7",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Configured Grant",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study *adaptation of CG RRC configuration parameters*",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2604674",
+    "R2-2604921",
+    "R2-2605391",
+    "R2-2605448",
+    "R2-2604537",
+    "R2-2605310",
+    "R2-2604933"
+   ],
+   "line": 10432,
+   "confirmed": null,
+   "note": ""
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2604558": [
+   "Noted"
+  ],
+  "R2-2605310": [
+   "Noted"
+  ],
+  "R2-2604674": [
+   "Noted"
+  ],
+  "R2-2604933": [
+   "Noted"
+  ],
+  "R2-2605391": [
+   "Noted"
+  ]
+ },
+ "source": "report - Draft_RAN2_135_Meeting_Report_v3.md"
+}

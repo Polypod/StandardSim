@@ -1,0 +1,119 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different bearer types have different delivery requirements so retransmission decisions must be configuration-based",
+   "quote": "The HARQ buffer for which FARQ is triggered holds control information such as MAC CEs as well as data from different bearers with differing requirements. It is therefore only appropriate that they are treated as per their requirements."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SRB data needs guaranteed delivery and no higher-layer fallback exists to recover it",
+   "quote": "data from AM-like bearers should always be considered for retransmission as SRB data need to reach the receiver and there are no higher layer mechanisms (such as TCP) to ensure this"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UM bearers lack delivery guarantees so retransmitting them wastes resources",
+   "quote": "data from UM-like bearers do not need to be considered for retransmission as they do not have associated guaranteed delivery requirements"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Intermediate-bearer data should only be retransmitted if constraints like delay budget are still met",
+   "quote": "upon FARQ trigger, data from such bearers would have to be considered for retransmission if the corresponding constraints are met"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Retransmitting stale CE content (e.g., old power headroom) is worse than regenerating fresh information",
+   "quote": "it would be appropriate to provide new power headroom (PH) information in the PHR instead of retransmitting stale PH information"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "FARQ retransmission data can reuse existing LCP mechanism without adding special prioritisation rules",
+   "quote": "it should follow regular data handling procedure such as the logical channel prioritisation mechanism that will be defined for 6G"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Designing RAN2 solutions for HOL blocking is pointless if TB-level CRC verification remains mandatory",
+   "quote": "it would be pointless for RAN2 to design header structures to solve lower layer HoL blocking issues that cannot work, given that the entire TB would need to be successfully received for TB-CRC verification"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "If RAN1 provides an alternative reliably-decoded unit, RAN2 can optimise MAC header structures to reduce HOL blocking",
+   "quote": "if RAN1 indicate that TB-CRC verification is no longer necessary and provide us a unit of data that is considered to be reliably decoded from RAN1's perspective, RAN2 can explore how to optimise MAC header structures for fast data processing and to alleviate HoL blocking"
+  }
+ ],
+ "reported": []
+}

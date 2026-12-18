@@ -1,0 +1,141 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1a",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1a",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1b",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1c",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Applying Fast ARQ to CEs with retransmission timers conflicts with legacy mechanisms and requires timer adjustments.",
+   "quote": "it is proposed that Fast ARQ is not applied as it may conflict with the legacy retransmission mechanism and introduce timer adjustment."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CEs like BSR and PHR already have periodic/retransmission timers providing similar functionality, making Fast ARQ unnecessary for them.",
+   "quote": "Regular BSR and Periodic BSR have retransmission timers and periodic timers, respectively, which can provide similar functionality to retransmission."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC control PDUs should be retransmitted via Fast ARQ to ensure latest information and avoid window rollback issues.",
+   "quote": "Fast ARQ should be applied. However, it should be ensured that the reported information is up-to-date to avoid potential window rollback issues."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Additional complexity of applying Fast ARQ to UM/TMD data is not justified given their lower importance.",
+   "quote": "Additional complexity may not be justified for less importance data."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sub-TB delivery reduces average per-CBG delay from 2 slots to 0.5 slots by avoiding waiting for erroneous CBG retransmissions.",
+   "quote": "the average latency can be reduced to 0.5 slots."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sub-TB delivery enables timely delivery of high-priority MAC CEs and data without being blocked by erroneous low-priority data in the same TB.",
+   "quote": "This feature can facilitate the timely delivery of MAC CEs and high-priority data by avoiding unnecessary waiting of high-priority data and signalling caused by the retransmission of erroneous low-priority or non-signalling data."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "CBG-based multiplexing with padding has low implementation complexity since each CBG segment is treated as an independent MAC PDU.",
+   "quote": "This approach has low implementation complexity, as the MAC entity only needs to treat the MAC PDU segment corresponding to each CBG as an independent MAC PDU for multiplexing."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CBG-based multiplexing with padding introduces additional overhead when complete subPDUs cannot fit within a CBG boundary.",
+   "quote": "this approach may introduce additional padding overhead."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Auxiliary header approach provides predictable overhead lower than padding-based approach.",
+   "quote": "introduces predictable overhead that is lower than the padding overhead of the previous option."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Auxiliary header approach slightly increases the complexity of MAC PDU multiplexing.",
+   "quote": "This approach slightly increases the complexity of MAC PDU multiplexing"
+  }
+ ],
+ "reported": []
+}

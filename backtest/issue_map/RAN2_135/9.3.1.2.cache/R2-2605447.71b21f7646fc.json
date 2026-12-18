@@ -1,0 +1,119 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG granularity balances signaling overhead and scheduling efficiency, consistent with legacy BSR design.",
+   "quote": "reporting at the LCG granularity is a balance between signaling overhead and scheduling efficiency."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting multiple burst sizes per time period enables relatively precise network scheduling.",
+   "quote": "Reporting multiple burst sizes to the network side primarily allows the network to perform relatively precise scheduling."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single total burst size assists the network in preparing coarse resources such as SCell activation/deactivation.",
+   "quote": "reporting a single burst size to the network side primarily aims to assist the network in preparing resources, such as SCell activation and deactivation."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Knowing the last packet time prevents too early or too late resource allocation by defining the burst end boundary.",
+   "quote": "including the expected time of the last packet can help the receiver to determine the burst's end boundary, thereby preventing too early or too late resource allocation."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "An indication field is needed because the content of each burst report may vary (size only, time only, or both).",
+   "quote": "the content of each burst report may vary, and an indication field needs to be introduced in the MAC CE to indicate what information is included in the burst information of the reporting granularity"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Assuming higher-layer indications represent the latest information avoids complex stale-prediction handling.",
+   "quote": "it can at least be assumed that each burst indication from the higher layer represents the latest current burst information."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reusing BSR-like triggering conditions for burst reporting provides a proven baseline for controlling reporting frequency.",
+   "quote": "For burst information reporting, the above triggering conditions can be taken as a baseline for study."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic QoS changes in bit rate requirements necessitate PBR/BSD adjustment in LCP.",
+   "quote": "These new requirements will change the required bit rate. Therefore, RAN2 needs to study how to adjust the PBR under dynamic QoS scenarios."
+  }
+ ],
+ "reported": []
+}

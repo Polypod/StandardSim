@@ -1,0 +1,93 @@
+{
+ "links": [
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID lacks inter-flow dependency, synchronization thresholds, per-flow role/weight, and task-level deadline needed for L2 coordination",
+   "quote": "The MMSID provides only flow-level identification and lacks the task-level information required for L2 coordination, i.e., inter-flow dependency, synchronization thresholds, per-flow role/weight, and task-level deadline."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID cannot drive task-level prioritization, preemption, differentiated discard or retransmission decisions",
+   "quote": "the MMSID does not indicate the role of flow for the task accomplishment, nor its relative importance. Hence it cannot drive task-level prioritization, preemption, differentiated discard or retransmission decisions"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID cannot provide a unified task-level timing reference for discard, retransmission and scheduling",
+   "quote": "the MMSID does not carry a task-level delay budget or deadline. As a result, the L2 cannot use a unified task-level timing reference (e.g., task remaining deadline) for discard, retransmission and scheduling decisions of the associated flows"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID is scoped within a single PDU session and cannot associate flows across PDU sessions",
+   "quote": "the MMSID operates at the QoS flow level and does not cover intra-flow differentiation (PDU/PDU set level) or task association across PDU sessions"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Task-level coordination across DRBs of different PDU sessions is required for AI tasks spanning multiple sessions",
+   "quote": "Since a DRB is bound to a single PDU session, these flows cannot be mapped to the same DRB; the task-level objective (safe and timely control decisions) therefore requires RAN-side coordination across the DRBs of different PDU sessions"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Task-level parameters enable coordinated scheduling, discarding, retransmission, and synchronized delivery of associated flows",
+   "quote": "task-level QoS parameters (e.g., task-level delay budget, per-flow role/weight, inter-flow dependency) is needed for RAN-side coordination (scheduling, discarding, retransmission, synchronized delivery) of the associated flows"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current per-DRB/LCH L2 design does not support cross-flow/cross-PDU-session coordination that task-level view requires",
+   "quote": "L2 design — where packet discarding, reordering, retransmission and LCP are handled per DRB/LCH and scoped within a single PDU session — does not support the cross-flow/PDU session coordination that a task-level view requires."
+  }
+ ],
+ "reported": []
+}

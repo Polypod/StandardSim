@@ -1,0 +1,115 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RSRP threshold ensures 2-step RACH payload can be reliably decoded at the network side",
+   "quote": "An RSRP based threshold is needed to ensure that the 2step-RACH payload can be decoded in a reliable way at the network side."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "If preamble performance is the same for both types, fallback mechanism suffices and switching adds unnecessary complexity",
+   "quote": "If the preamble reception performance is same then, the fallback procedure is enough and switching is not needed since fallback will allow the UE to retransmit the preamble."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Switching between RACH types is a corner case scenario that may not even be needed",
+   "quote": "Thus, switching is considered to be a corner case scenario (if at all needed)."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Switching should be kept simple and one-way to avoid excessive procedural complexity",
+   "quote": "it should be simple and one-way, i.e., in general, the UE shall not be required to switch back and forth between RACH types within the same RACH procedure"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MsgB contents are similar to RAR contents so a unified response format is natural",
+   "quote": "the contents of MSGB more or less contain the same contents of RAR even in case of NR, with the exception of the successRAR and fallback indication which is only applicable to 2-step RACH UEs"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate RAR formats are unnecessary when both RA types exist from day 1",
+   "quote": "Given that both 2-step RACH and 4-step RACH are introduced from day 1, there is no need to have separate RAR formats for 2-step and 4-step RACH."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network should use the same RNTI for addressing responses to both RA types",
+   "quote": "The network should be allowed to use same RNTI to address the response to both 2-step and 4-step RA."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network efficiency improved by addressing both UE types in one message",
+   "quote": "Given the similarities, the network should be allowed to address both the UEs in the same message."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Window start tied to end of UL transmission is proven behavior from NR that works correctly",
+   "quote": "This principle can be retained also in 6G."
+  }
+ ],
+ "reported": []
+}

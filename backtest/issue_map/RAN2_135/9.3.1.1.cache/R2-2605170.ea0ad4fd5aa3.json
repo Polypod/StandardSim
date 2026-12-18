@@ -1,0 +1,187 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN with separate layers introduces considerable complexity that cannot be justified by the small header reduction benefit",
+   "quote": "Single SN with separate PDCP/RLC layers may introduce considerable complexity, while the benefit is header reduction by up to ~2 bytes in the combined L2 header (for the first segment of the PDU). But this benefit cannot justify the complexity it incurs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged layer avoids complexity of separate SN management including control PDU issues, window initialization, and SN gaps",
+   "quote": "For merged layer, there may be no issues related to segmentation and ARQ for PDCP control PDUs, no need for a new RLC window initialization procedure, and no SN gap issue, which would otherwise arise with separate layers."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer removes duplication of similar functionality such as transmission window and SN maintenance across layers",
+   "quote": "the motivation of merged layer is to remove duplication of similar functionality such as transmission window and SN maintenance across layers"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CU-DU split can be supported with merged layer by separating into lower and higher functional parts transparently to UE",
+   "quote": "From the UE perspective, the CU-DU split is anyway transparent to the UE, so the specification does not need to differentiate higher part and lower part of the merged layer."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both ARQ in DU and ARQ in CU are feasible; ARQ in CU preferred since security functions already reside there avoiding additional interactions",
+   "quote": "Among the two options, we prefer placing ARQ in the CU, given that security functions are already located in the CU and no additional interaction with security processing would be required."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Additional latency from CU-DU interface for ARQ in CU is small compared to L2 ARQ RTT target",
+   "quote": "While an additional latency may be introduced by the CU-DU network interface, it is expected to be relatively small compared to the RTT targeted by L2 ARQ."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Integrating retransmission into PDCP avoids complex DU-CU-UP interactions during handover because PDCP handles security key updates natively",
+   "quote": "the PDCP can do it without any interactions between RLC and PDCP if all L2 retransmission are integrated into the PDCP as in the option 2"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Integrating retransmission into RLC requires complex tight DU-CU-UP interactions during handover for security re-keying of retransmitted SDUs",
+   "quote": "if L2 retransmission is integrated into RLC, complex and tight interactions between DU and CU-UP should be required and many issues are expected"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fast ARQ gains are preserved even with PDCP-integrated retransmission because F1 latency is small relative to RLC status reporting or ARQ RTT",
+   "quote": "fast ARQ is still expected to be beneficial under the option 2"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed per-DRB delivery mode causes HOL blocking for mixed traffic where delay-sensitive packets are blocked by delay-tolerant ones",
+   "quote": "delay-sensitive packets (e.g., TCP ACKs) may experience HOL blocking caused by delay-tolerant packets (e.g., TCP data packets) within the same flow"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 buffer queuing delay of 20-50 ms is significant for low-latency services and active discarding before overflow is needed beyond tail drop",
+   "quote": "The queueing delay of 20-50 ms at a single link is not small compared to the end-to-end latency requirements of low latency services (e.g., < 200 ms)."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet transmission mode enables a single DRB to serve both lossless and lossy packets supporting mixed XR/AI traffic flows",
+   "quote": "With this per-packet transmission mode, there is no need to differentiate between DRB types, i.e. AM DRB or UM DRB. A single DRB can serve both lossless and lossy transmission per packet basis."
+  }
+ ],
+ "reported": []
+}

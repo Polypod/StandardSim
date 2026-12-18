@@ -1,0 +1,104 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate layers introduce complexity for CU-DU split and handover when single SN is used.",
+   "quote": "particularly complexity for CU-DU split/handover versus residual overhead"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer leaves segmentation/reassembly handling unresolved, adding specification complexity.",
+   "quote": "handling of (re)segmentation and reassembly remains FFS"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "5G cascaded reordering causes high memory requirements and latency at peak throughput.",
+   "quote": "5G PDCP reordering causes high Rx memory requirements at DL peak throughput, latency, and lacks ability to adapt to QoE"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective out-of-order delivery reduces unnecessary ordering delays by only enforcing ordering where needed.",
+   "quote": "only enforce ordering for packets that need it"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Simple adaptive reordering mechanisms reduce both latency and memory footprint compared to 5G approach.",
+   "quote": "Simple, adaptive reordering mechanisms can reduce latency and memory footprint"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static discard timers cause missed deadlines for urgent packets or premature discarding of less urgent ones.",
+   "quote": "Static discard timers cause missed deadlines for urgent packets or premature discarding"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptive discard based on remaining delay budget improves QoS fulfillment for diverse traffic.",
+   "quote": "Adaptive discard based on remaining delay budget and QoS flow granularity can improve QoS fulfillment"
+  }
+ ]
+}

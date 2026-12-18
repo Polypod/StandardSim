@@ -1,0 +1,80 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different MAC CE types have different retriggering characteristics, so uniform treatment is inappropriate",
+   "quote": "There are currently different types of MAC CEs, which contain e.g. simple confirmation of configured grant or reporting of buffer status, power headroom etc, and some of these have their own timers for retriggering"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Not all MAC CEs need to be retransmitted upon HARQ failure",
+   "quote": "But not all MAC CEs or RLC SDUs need to be retransmitted."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Failed TB data may still be more urgent than later-arriving data",
+   "quote": "the RLC SDUs included in the MAC PDU of the corresponding HARQ process may and may not be more urgent data for transmission than RLC SDUs arrived later"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FARQ alone can suffer from NACK-ACK errors that hinder normal operation",
+   "quote": "Faster HARQ assisted ARQ can be susceptible to NACK-ACK errors although the probability of occurrence is low, such errors can hinder normal operation"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy ARQ provides proven error recovery capability that FARQ does not replace",
+   "quote": "legacy ARQ is a proven technology that allows for error recovery through RLC status report between the transmitting and receiving entities"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Running both FARQ and ARQ requires cross-layer interaction complexity",
+   "quote": "it entails drawbacks such as increased L1 signaling overhead and the need for interaction between the MAC layer and upper layers"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Flexible configuration depending on deployment conditions is needed",
+   "quote": "It may be necessary to configure these functions flexibly depending on wireless channel conditions, traffic characteristics, and L1/L2 signaling loads within the wireless network."
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, authoritative tone grounded in implementation complexity and deployment feasibility, repeatedly citing the practical burden of transmitter-side state tracking and the cohesive interaction of existing Layer-2 procedures as evidence against new mechanisms. Holds its line firmly across multiple topics—deferring to SA2 where appropriate, invoking existing baseline features as sufficient, and pointing to implementation flexibility or local optimization as adequate alternatives—without wavering even when other positions are raised."
+  }
+ ]
+}

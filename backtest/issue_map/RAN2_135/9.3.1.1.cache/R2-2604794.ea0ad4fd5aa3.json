@@ -1,0 +1,200 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Keeping separate PDCP/RLC with single SN forces RLC to read PDCP headers or receive inter-layer SN fields, adding complexity.",
+   "quote": "RLC will read the PDCP header or receive SN field to obtain the SN for both transmitter RLC and receiver RLC."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "With single SN in separate layers, segmentation applies to PDCP SDU+MAC-I rather than full PDU, changing segmentation granularity.",
+   "quote": "the segment will be applied to \"PDCP SDU and MAC-I\", not PDCP DPU anymore."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP control PDUs without an associated SN cannot be segmented or ARQ-retransmitted by RLC under single SN.",
+   "quote": "PDCP control PDU does not associate with a PDCP SN, so the RLC cannot perform segment and retransmission for this PDCP control PDU in RLC layer due to single SN if no new solution introduced."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC SN gaps can occur due to PDCP timer-based discard under single SN.",
+   "quote": "the RLC SN gap may happen due to PDCP SDU discarding based on timer expires for single SN if no new solution introduced."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged L2 eliminates inter-layer SN interaction and reduces to a single header per PDU.",
+   "quote": "there is no SN interaction with other layer and there will be only one header for each PDU."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged L2 simplifies CA duplication implementation compared to NR.",
+   "quote": "the high layer duplication can be supported when PDCP and RLC combined into one new L2 layer and it is easier to implement than NR for CA based duplication."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged L2 enables a unified status report that simplifies specification and functions.",
+   "quote": "a unified status report can be designed to simplify the spec and functions."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing segmentation in DU eliminates scheduling delay caused by segmentation compared to 5G.",
+   "quote": "There will be no scheduling delay due to segment compared with 5G;"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two-layer redefinition allows pre-processing to reduce F1-related scheduling latency.",
+   "quote": "For the scheduling delay due to transmission opportunity notification and PDU obtaining via F1 interface, and the pre-processing can reduce the latency and impact'"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Segment-level status reporting and ARQ-based segment retransmission are not supported when segmentation and ARQ are split across layers.",
+   "quote": "The status report for segment cannot be support and segment retransmission cannot be supported via ARQ;"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate SN space for control PDUs would require re-assigning COUNT values and repeating pre-processing, which is computationally infeasible",
+   "quote": "prioritizing the PDCP control PDU by re-assigning COUNT values and repeating the PDCP pe-processing for the PDCP data PDUs already in the queue may not be computation-wise feasible"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Assigning common COUNT values to control PDUs enables segmentation and ARQ support for them",
+   "quote": "the PDCP SN is used for supporting segmentation and ARQ on the PDCP control PDUs"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate SN space without prioritization mechanism causes HOL blocking of control PDUs behind queued data PDUs",
+   "quote": "there may have been one or more PDCP data PDUs that have arrived earlier, have been assigned with a COUNT value, and have started the PDCP pre-processing with the assigned COUNT value, but are still in the queue for a transmission"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Using common SN space requires specification change so that control PDU reception does not trigger t-Reassembly prematurely",
+   "quote": "Such premature start of t-Reassembly may result in premature expiry of t-Reassembly and hence premature RLC Status Report and ARQ retransmission being sent"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RLC reading PDCP D/C field violates protocol layer boundary",
+   "quote": "even if this violates the protocol layer boundary"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Implementation impact of RLC reading PDCP D/C field is manageable since it is the first bit",
+   "quote": "Given the D/C field is the first bit in the PDCP header, this should not be too difficult for implementations"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritization must be bounded to avoid HFN overflow errors at receiver",
+   "quote": "a PDCP control PDU cannot be prioritized over more than (Window_Size-1) number of PDCP data PDUs already in the queue, for otherwise the HFN part of the COUNT value derived for the PDCP control PDU by using RX_DELIV and the PDCP SN in the PDCP control PDU may be in error"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Control PDUs can be prioritized without COUNT reassignment, avoiding processing overhead",
+   "quote": "PDCP control PDUs should be allowed to be prioritized for transmission over the PDCP data PDUs already in the queue without re-assigning COUNT values"
+  }
+ ],
+ "reported": []
+}

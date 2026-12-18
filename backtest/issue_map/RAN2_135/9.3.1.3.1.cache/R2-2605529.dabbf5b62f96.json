@@ -1,0 +1,111 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dedicated sub-pool provides collision-free identification independent of payload decode for critical traffic.",
+   "quote": "provides collision-free, payload-decode-independent identification for critical traffic while leaving baseline behaviour unchanged for non-critical traffic."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Channel-correlation-aware pairing within the dedicated sub-pool improves MU-MIMO decode reliability.",
+   "quote": "improves MU-MIMO decode reliability within the dedicated sub-pool"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sub-pool scales with critical-LCG load rather than total connected-UE count.",
+   "quote": "binding the allocation to critical-LCG DRB lifecycle scales the sub-pool with critical-LCG load rather than connected-UE count."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MU-MIMO separation fails under correlated channels when relying on shared DMRS without preamble.",
+   "quote": "separation of differing-DMRS UEs by MU-MIMO further fails when concurrently transmitting UEs have correlated channels (cell-edge, similar angular position, co-location), which contention cannot control."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Baseline timer-based re-contention latency dominates BSR-delivery tail and can recur.",
+   "quote": "whose cumulative latency dominates the BSR-delivery tail and can recur when the same UEs re-collide."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Random backoff introduces latency variance that predictive steering avoids.",
+   "quote": "steer the colliding UEs there with no dedicated UL grant and no random-backoff variance"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Contention-RNTI group grant resolves collisions in one shot as network-controlled escalation.",
+   "quote": "a contention-RNTI group grant resolves delay-critical or small candidate sets (including same-DMRS collisions) in one shot, with graceful fallback to the baseline."
+  }
+ ],
+ "reported": []
+}

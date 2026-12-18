@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Anchors arguments in concrete examples of limitations observed in existing specifications and their downstream consequences, restating those limitations persistently until acknowledged; maintains a measured but firm tone, citing prior-release design decisions as evidence that current approaches are insufficient. Repeats its observations across multiple items to reinforce the pattern rather than escalating rhetorically, and yields on specific implementation details when the broader direction is accepted by consensus."
+  }
+ ]
+}

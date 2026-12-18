@@ -383,9 +383,13 @@ def _judge(sim: IssueSim, acts: List[dict], llm: Callable) -> dict:
                          f"{a['act'].get('claim')} Evidence: {a['act'].get('evidence') or a['act']['text']}")
         idx[i] = a
     out = llm([{"role": "system", "content": JUDGE_PROMPT}, {"role": "user", "content": "\n".join(lines)}], temperature=0.0)
-    strength = {str(idx[r["n"]]["n"]): r.get("strength") for r in out.get("arguments", []) if r.get("n") in idx}
-    rebuttals = {idx[r["n"]]["act"]["entry"]: bool(r.get("holds")) for r in out.get("rebuttals", [])
-                 if r.get("n") in idx and idx[r["n"]]["act"]["act"] == "rebut"}
+    def rows(key):  # model output: keep well-formed rows only (seen: "arguments" as a list of strings)
+        got = out.get(key) if isinstance(out, dict) else None
+        return [r for r in got if isinstance(r, dict) and isinstance(r.get("n"), int) and r["n"] in idx] \
+            if isinstance(got, list) else []
+    strength = {str(idx[r["n"]]["n"]): r["strength"] for r in rows("arguments") if isinstance(r.get("strength"), str)}
+    rebuttals = {idx[r["n"]]["act"]["entry"]: r.get("holds") is True for r in rows("rebuttals")
+                 if idx[r["n"]]["act"]["act"] == "rebut"}
     return {"type": "judge", "strength": strength, "rebuttals": rebuttals}
 
 

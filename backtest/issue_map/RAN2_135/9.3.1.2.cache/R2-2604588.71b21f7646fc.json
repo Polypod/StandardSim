@@ -1,0 +1,155 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID alone cannot support synchronization when the inter-flow threshold is smaller than the latency KPI.",
+   "quote": "If the inter-flow synchronization threshold is smaller than latency KPI of the application (as showcased in TS 22.261 below), MMSID alone cannot work well."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Immersive XR multi-modality requires inter-modal synchronization as defined in SA1 requirements, motivating finer-than-MMSID study.",
+   "quote": "Inter-modal synchronization is essential and is already defined in SA1 requirements TS 22.261."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC awareness in RAN reduces latency by discarding redundant packets once enough are received and eases congestion.",
+   "quote": "AL-FEC support in RAN is helpful to ease congestion problem as well as to reduce latency."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Application-layer concerns about RAN discarding can be mitigated through configurable AL-FEC support rather than avoiding the feature entirely.",
+   "quote": "Concerns regarding the impact on application layer due to discarding in RAN can be addressed by configurable AL-FEC support in RAN to cater for requirements from application layer."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Stopping transmission of redundant AL-FEC packets once sufficient reception is achieved allows subsequent packets to be transmitted sooner, reducing latency.",
+   "quote": "there is no need to further transmit the remaining redundant packets, therefore subsequent packets can be transmitted to achieve reduced latency"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG granularity aligns burst reporting with existing scheduler information used by BSR/DSR, simplifying integration.",
+   "quote": "the granularity should be the same as scheduler information of BSR / DSR, which is reported with LCG granularity in NR"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDU set level is the finest useful granularity for service awareness in DL, building on the proven 5G XR baseline.",
+   "quote": "Finest granularity of service awareness in RAN is PDU set level at least for DL, with PDU level awareness as a special case."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CE enables fast processing and reduced latency compared to RRC signalling for aperiodic burst information.",
+   "quote": "it is beneficial to be sent in MAC CE to allow fast processing and reduced latency compared with RRC signalling (e.g. UAI)"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RRC signalling (UAI) is appropriate for periodic UL traffic while MAC CE suits aperiodic/burst traffic, supporting both approaches.",
+   "quote": "For UL periodic traffic, RRC signalling (e.g. UAI) is used to carry the following XR-like assistant information to aNB: burst arrival time, burst periodicity, jitter information."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate reporting of non-AS buffer data and not-yet-generated data allows the scheduler to dimension resources properly for each type.",
+   "quote": "Burst timing information for expected data not yet in AS or non-AS buffer should also be reported so that scheduler can prepare / dimension radio resource properly."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst duration information helps the network determine how dense radio resources should be provisioned beyond just knowing burst start time.",
+   "quote": "Providing burst duration information in addition to burst start time is helpful for the network to prepare for the dimensioning of radio resource."
+  }
+ ],
+ "reported": []
+}

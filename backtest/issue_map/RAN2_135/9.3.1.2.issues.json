@@ -1,0 +1,362 @@
+[
+ {
+  "id": "I1",
+  "title": "Intra-QoS-flow packet differentiation mechanism",
+  "question": "What mechanism should RAN2 study to enable differentiated L2 treatment of packets within a single QoS flow (e.g., different PDU Sets, TCP ACK vs. data)?",
+  "options": [
+   {
+    "id": "I1.a",
+    "label": "One DRB mapped to multiple LCHs with per-LCH differentiated LCP treatment"
+   },
+   {
+    "id": "I1.b",
+    "label": "RAN-based packet classification function with configurable parameters for intra-flow per-packet classification and dynamic mapping to QoS configurations"
+   },
+   {
+    "id": "I1.c",
+    "label": "Wait for SA2 to conclude whether sub-QoS-flow granularity is needed before standardizing"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I2",
+  "title": "Selective out-of-order delivery at PDCP Rx",
+  "question": "Should RAN2 study selective out-of-order delivery at the PDCP receiver, and if so, what solution approach?",
+  "options": [
+   {
+    "id": "I2.a",
+    "label": "Per-PDU delivery indication in PDCP header (e.g., one bit or SDF_ID) enabling bypass of reordering"
+   },
+   {
+    "id": "I2.b",
+    "label": "Parallel logical reordering sets within a single PDCP SN space"
+   },
+   {
+    "id": "I2.c",
+    "label": "DRB-to-multiple-LCH mapping with per-LCH out-of-order configuration, delivering from OoO-configured LCHs without reordering"
+   },
+   {
+    "id": "I2.d",
+    "label": "No new mechanism; rely on 1:N DRB mapping or existing traffic differentiation to avoid HOL blocking"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I3",
+  "title": "Tx-side HOL blocking handling",
+  "question": "How should RAN2 address transmitter-side HOL blocking (e.g., stale retransmissions blocking urgent new data, control PDUs blocked by data)?",
+  "options": [
+   {
+    "id": "I3.a",
+    "label": "Study standardized mechanisms (e.g., separate sub-queues per TrafficCategory, priority-based scheduling overriding FIFO, importance-aware retransmission ordering)"
+   },
+   {
+    "id": "I3.b",
+    "label": "Leave to UE implementation flexibility without additional standardization"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I4",
+  "title": "Burst information reporting signalling format",
+  "question": "How should burst information be reported from UE to network — as a standalone procedure or integrated with legacy BSR/DSR?",
+  "options": [
+   {
+    "id": "I4.a",
+    "label": "Separate MAC CE independent from BSR/DSR for burst information reporting"
+   },
+   {
+    "id": "I4.b",
+    "label": "Integrated into a unified status report covering both BSR/DSR and burst/prediction information"
+   },
+   {
+    "id": "I4.c",
+    "label": "Support both MAC CE and RRC-based reporting depending on scenario (e.g., tethering requires more detail via RRC)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I5",
+  "title": "Burst information reporting granularity",
+  "question": "At what granularity should burst information be reported?",
+  "options": [
+   {
+    "id": "I5.a",
+    "label": "Per-LCG (same as legacy BSR/DSR)"
+   },
+   {
+    "id": "I5.b",
+    "label": "Per-QoS-flow or per-LCH for finer-grained early scheduling"
+   },
+   {
+    "id": "I5.c",
+    "label": "Both LCG-level and finer granularity supported, configurable by network"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I6",
+  "title": "Early reporting trigger conditions",
+  "question": "Under what conditions should the UE trigger early (predictive) burst information reporting?",
+  "options": [
+   {
+    "id": "I6.a",
+    "label": "Event-triggered based on predicted arrival time/volume meeting configured thresholds within a network-configured window"
+   },
+   {
+    "id": "I6.b",
+    "label": "Periodic reporting at configured intervals"
+   },
+   {
+    "id": "I6.c",
+    "label": "Both event-triggered and periodic options supported, configurable by network"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I7",
+  "title": "Treatment of non-AS buffer data vs. not-yet-generated data in burst reporting",
+  "question": "Should the UE distinguish between data already generated but stuck in non-AS buffer and expected data not yet generated in burst reports?",
+  "options": [
+   {
+    "id": "I7.a",
+    "label": "No distinction; report combined volume and timing regardless of source"
+   },
+   {
+    "id": "I7.b",
+    "label": "Report separately with different indicators for each type"
+   },
+   {
+    "id": "I7.c",
+    "label": "Network should be able to differentiate the cases (e.g., via indication field) for different scheduling strategies"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I8",
+  "title": "Misprediction handling for early reporting",
+  "question": "Should RAN2 study mechanisms for handling obsolete or inaccurate burst predictions?",
+  "options": [
+   {
+    "id": "I8.a",
+    "label": "Yes, study modification/cancellation signalling and expiry mechanisms"
+   },
+   {
+    "id": "I8.b",
+    "label": "Not needed now; leave to WI phase"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I9",
+  "title": "AL-FEC awareness in RAN",
+  "question": "Should RAN2 study AL-FEC-aware packet handling (e.g., discarding redundant PDUs during congestion based on content ratio), and coordinate with SA2/SA4?",
+  "options": [
+   {
+    "id": "I9.a",
+    "label": "Yes, study AL-FEC-aware L2 enhancements for DL and UL and send LS to SA2/SA4 on availability of FEC information"
+   },
+   {
+    "id": "I9.b",
+    "label": "Do not study now; wait for SA2 to conclude AL-FEC framework first"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I10",
+  "title": "Multi-modal synchronization support in RAN",
+  "question": "What level of multi-modal service coordination should RAN2 study beyond the existing MMSID-based flow association?",
+  "options": [
+   {
+    "id": "I10.a",
+    "label": "Study packet/PDU-set-level synchronization across QoS flows (finer than MMSID flow-level)"
+   },
+   {
+    "id": "I10.b",
+    "label": "Use MMSID-based QoS flow-level association as sufficient baseline"
+   },
+   {
+    "id": "I10.c",
+    "label": "Study task-level identification (TaskID) and task-level QoS coordination beyond MMSID"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I11",
+  "title": "Dynamic L2 parameter adaptation model",
+  "question": "What adaptation model should RAN2 adopt for dynamically adjusting L2 parameters within network-configured bounds?",
+  "options": [
+   {
+    "id": "I11.a",
+    "label": "UE autonomously selects within NW-configured ranges/sets for parameters not requiring UE-NW alignment; NW-controlled switching for parameters requiring alignment"
+   },
+   {
+    "id": "I11.b",
+    "label": "UE requests via MAC CE and applies only after explicit NW confirmation (fully network-controlled)"
+   },
+   {
+    "id": "I11.c",
+    "label": "Full UE autonomy within NW-configured domains with triggers, without prior NW indication"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I12",
+  "title": "Parameters requiring UE-NW alignment for dynamic adaptation",
+  "question": "Which L2 parameters require explicit UE-network alignment/synchronization before adaptation can be applied?",
+  "options": [
+   {
+    "id": "I12.a",
+    "label": "Only parameters affecting peer protocol state (e.g., t-Reordering, LCP-affecting parameters); all others adapted autonomously by UE"
+   },
+   {
+    "id": "I12.b",
+    "label": "Classify into three categories: local-only (autonomous), peer-alignment required (NW indication), and scheduling-affecting (NW indication + notification)"
+   },
+   {
+    "id": "I12.c",
+    "label": "Defer per-parameter classification until specific functionality design progresses"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I13",
+  "title": "QoS profile change triggering L2 adaptation",
+  "question": "Should RAN2 separate dynamic L2 adaptation into 'QoS profile change' (with CN coordination) and 'no QoS profile change' (local RAN adaptation) scenarios?",
+  "options": [
+   {
+    "id": "I13.a",
+    "label": "Yes, separate the two cases with different signalling and adaptation scope per case"
+   },
+   {
+    "id": "I13.b",
+    "label": "No, study generic adaptation procedures independent of triggering condition first"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I14",
+  "title": "Tethering delay/reliability compensation for end-to-end QoS",
+  "question": "Should RAN2 study service-awareness solutions for compensating non-3GPP link characteristics (delay, PER) in tethering scenarios?",
+  "options": [
+   {
+    "id": "I14.a",
+    "label": "Yes, study RAN-level compensation for dynamic non-3GPP delay and provide non-3GPP link PER to RAN"
+   },
+   {
+    "id": "I14.b",
+    "label": "Relay on Rel-19 PIN baseline with CN-side static compensation; leave dynamic adaptation to UE implementation"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I15",
+  "title": "Cross-direction burst dependency reporting",
+  "question": "Should RAN2 study cross-direction (UL-DL) burst correlation for request-response services (e.g., AI agent UL triggering DL response)?",
+  "options": [
+   {
+    "id": "I15.a",
+    "label": "Yes, study how to represent cross-direction dependency within the existing service-awareness/early-reporting framework"
+   },
+   {
+    "id": "I15.b",
+    "label": "Not needed; direction-specific burst reporting is sufficient"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I16",
+  "title": "Selective PDCP duplication based on PDU Set criteria",
+  "question": "Should RAN2 support selective PDCP duplication where only PDUs belonging to PDU Sets meeting specific criteria (e.g., high PSI) are duplicated?",
+  "options": [
+   {
+    "id": "I16.a",
+    "label": "Yes, study selective PDCP duplication per PDU based on PDU Set information with 1 DRB to N LCH mapping"
+   },
+   {
+    "id": "I16.b",
+    "label": "No; keep legacy PDCP duplication applying uniformly to all PDUs"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I17",
+  "title": "LS to SA2 on dynamic QoS framework questions",
+  "question": "Should RAN2 send an LS to SA2 regarding dynamic QoS framework aspects (granularity/timescale of QoS changes, sub-flow QoS, multi-modality, AL-FEC information provision)?",
+  "options": [
+   {
+    "id": "I17.a",
+    "label": "Yes, send consolidated LS covering all identified open questions"
+   },
+   {
+    "id": "I17.b",
+    "label": "Wait for individual company LS drafts and send separately"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I18",
+  "title": "XR/Rel-18/19 enhancements as 6G Day 1 baseline",
+  "question": "Should RAN2 adopt Rel-18/19 XR UP enhancements (PDU Set handling, PSI-based discard, enhanced LCP, DSR with multiple remaining times) as the baseline for 6G study?",
+  "options": [
+   {
+    "id": "I18.a",
+    "label": "Yes, adopt as 6G Day 1 features/baseline"
+   },
+   {
+    "id": "I18.b",
+    "label": "Use as reference but do not commit to Day 1 inclusion"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I19",
+  "title": "Reflective QoS in 6G",
+  "question": "Should reflective QoS be retained in the 6G user plane architecture?",
+  "options": [
+   {
+    "id": "I19.a",
+    "label": "Remove reflective QoS and study alternative mechanisms for dynamic QoS flow–DRB remapping"
+   },
+   {
+    "id": "I19.b",
+    "label": "Retain reflective QoS as baseline"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I20",
+  "title": "Shared RLC entity for multiple DRBs",
+  "question": "Should RAN2 study a shared RLC entity serving multiple DRBs with similar QoS requirements to reduce RLC entity overhead?",
+  "options": [
+   {
+    "id": "I20.a",
+    "label": "Yes, study shared RLC entity supporting data traffic from multiple DRBs"
+   },
+   {
+    "id": "I20.b",
+    "label": "No; maintain one-to-one DRB-to-RLC mapping"
+   }
+  ],
+  "exclusive": true
+ }
+]

@@ -1,0 +1,193 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged RLC/PDCP layers are not backwards compatible with the NR HLS architecture",
+   "quote": "a merged RLC/PDCP UP architecture will cause deviations from the NR based HLS"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layers make F1 data unit architecturally ambiguous and ARQ over F1 backhaul worsens congestion",
+   "quote": "Merging makes the F1 data unit an internal artifact of one layer — architecturally ambiguous. Also, RLC ARQ over F1 backhaul would retransmit over a potentially congested link, worsening congestion"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging RLC into PDCP does not yield protocol efficiencies but makes PDCP spec unnecessarily complex",
+   "quote": "such merge of functionality is unnecessary and does not result in any protocol efficiencies, whilst making the PDCP spec unnecessarily complex"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN works well especially for standalone operation compared to NR separate SNs",
+   "quote": "Compared to NR, the single SN works well especially for standalone operation"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate SN without split bearer makes RLC SN redundant and penalizes standalone mode unnecessarily",
+   "quote": "Such option should not become the default mode of operation as this penalizes standalone mode unnecessarily"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Copying only N LSB bits of PDCP SN into RLC header has lower overhead than copying full PDCP SN",
+   "quote": "option 2 clearly has lower overhead and matches the RLC operation in 5G where it is possible to have a smaller RLC SN than the PDCP SN"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP concatenation significantly reduces CPU usage even with hardware accelerators",
+   "quote": "Significant reduction in CPU usage can be achieved by introducing PDCP concatenation even if encryption/integrity protection is performed in hardware accelerators"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP concatenation enables zero-copy processing with scatter-gather I/O hardware accelerators",
+   "quote": "encryption/integrity protection and PDCP concatenation can be completed in one processing/function call. No additional memory copies are required to perform PDCP concatenation"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP concatenation reduces MAC SDU count lowering MAC PDU construction overhead and latency",
+   "quote": "PDCP concatenation reduces the number of MAC SDUs multiplexed within a MAC PDU, lowering the processing overhead and latency incurred for MAC PDU construction"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "PDCP concatenation is very useful for video streaming and FWA use cases",
+   "quote": "PDCP concatenation is very useful for applications such as video streaming and for FWA use cases"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP concatenation reduces signalling overhead for integrity protection",
+   "quote": "In addition to the reduction in complexity, PDCP concatenation also helps in reducing the signalling overhead for integrity protection"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDU duplication is necessary for high-reliability low-latency transmissions providing frequency-domain redundancy and fault-tolerance",
+   "quote": "PDU duplication function is necessary to support transmissions that require high reliability with low latency, in particular to provide frequency‑domain redundancy and fault‑tolerance"
+  }
+ ],
+ "reported": []
+}

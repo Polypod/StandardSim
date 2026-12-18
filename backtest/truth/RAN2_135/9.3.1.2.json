@@ -1,0 +1,466 @@
+{
+ "meeting": "RAN2#135",
+ "agenda_item": "9.3.1.2",
+ "statements": [
+  {
+   "id": "RAN2#135/9.3.1.2/A1",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Support the NW load and congestion conditions as a study scenario for the dynamic adaptation.",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9338,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A2",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Companies should identify specific L2 functionalities/parameters that can be dynamically adapted based on radio/channel conditions providing end-to-end latency/reliability benefits without duplicating/interfering functionality of L1 link adaptation.",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9339,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A3",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study UE internal awareness to trigger dynamic L2 adaptation initially focusing on identifying L2 relevant conditions (e.g. buffer occupancy), related adaptable functionalities/parameters, and how to ensure network control. Dynamic UE capability framework needs to be accounted with the intention not to duplicate the discussions.",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9340,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A4",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Dynamic adaptation is studied in all the agreed study scenarios at least for the following functionalities:",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9341,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A5",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Discarding (e.g., discardTimer adaptation, importance-based discarding, etc.);",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9344,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A6",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Reordering and delivery to upper layers – study should identify and evaluate the impacts of adaptating reordering timer to ARQ/HARQ retransmissions;",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9345,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A7",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Retransmissions with focus on ARQ related procedures (e.g., t-Reassembly adaptation, timely polling/retransmission, stopping obsolete packet re-tx, etc.);",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9346,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A8",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": true,
+   "text": "LCP with initial focus on priority adaptation/adjustment; FFS on token-bucket parameter adaptation (e.g., PBR, BSD, etc.).",
+   "subitems": [
+    "NOTE: the exact parameters will depend on final 6G design/parameters.",
+    "5. Study granularity to apply the dynamic adaptation in L2 for each functionality, with a (e.g. PDU packet group/burst level within a QoS flow or DRB/LCH as the smallest granularity. FFS on the configuration granularity (e.g., DRB, QoS flow, packet/packet group, etc.) for the adaptable parameter(s) for each functionality.",
+    "6 RAN2 will wait further information from SA2 wrt. 6G QoS framework before studying dynamic adaptation of QoS flow to DRB mapping functionality. Send an LS to SA2 with questions about QoS framework (discuss offline questions we may have).",
+    "7 Study dynamic L2 parameter adaptation for DSR and BSR related parameters along with the study/design of these procedures.",
+    "8 When NW configures allowed parameter sets/ranges for a functionality, study the at least following options/behaviours for the various agreed functions:"
+   ],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9347,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A9",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": true,
+   "text": "NW additionally configures criteria/trigger and UE switches within the range/between different sets when the criteria/trigger is met. FFS whether for certain functionality/parameter (e.g., parameter affecting only UE-side behavior) the NW configured criteria/trigger is not needed or the criteria/trigger configuration can be optional.",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9355,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A10",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "NW explicitly activates the dynamic adaptation or dynamically activates a value or set/range.",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9356,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A11",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "UE requests a parameter/QoS update within the configured range/sets and the NW confirms the selection.",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9357,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A12",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": true,
+   "text": "FFS which model is applicable to each functionality/parameter.",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9358,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A13",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": true,
+   "text": "FFS whether and for which functionalities UE-to-NW indication for dynamic adaptation is necessary after further progress is made on modelling, parameters, and granularity.",
+   "subitems": [],
+   "header": "Agreements on dynamic adaptation following the RAN2#134 agreements (adaptation of L2 parameters based on set of pre-configuration ranges/values)",
+   "context_tdocs": [
+    "R2-2605222",
+    "R2-2605839"
+   ],
+   "line": 9359,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A14",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Observation for RAN2: This is not meant to change or influence charging framework that is outside of RAN2 scope",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2606035"
+   ],
+   "line": 9379,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A15",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Update action to add “and any other feedback”",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9381,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A16",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "The LS is approved in R2-2606039 with the change above",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9383,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A17",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "We can think how and if we change the following sentence in the future: The legacy 5G QoS framework based on GBR resource types and uniform PDB/PER enforcement was optimized for deterministic services, and may, for some 6G service scenarios, result in significant spectral inefficiency and resource over-provisioning.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2606039",
+    "R2-2606036"
+   ],
+   "line": 9391,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A18",
+   "agenda_item": "9.3.1.2",
+   "topic": "Dynamic adaptation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "The TP will be used by rapporteur as baseline for the main TR and will be further reviewd over email discussion",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9393,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A19",
+   "agenda_item": "9.3.1.2",
+   "topic": "Discussion",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study tethering use case and how it fits in the QoS framework.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2604728"
+   ],
+   "line": 9423,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A20",
+   "agenda_item": "9.3.1.2",
+   "topic": "Intra-flow differentiation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Continue offline to identify questions to SA2 including information to ask. Also discuss DT papers before concluding what to ask SA2. Also see if there is something from HOL blocking to include in SA2 LS.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2604617",
+    "R2-2604535",
+    "R2-2605110",
+    "R2-2605012"
+   ],
+   "line": 9549,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A21",
+   "agenda_item": "9.3.1.2",
+   "topic": "Service awareness, other",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Continue looking into these aspects of service characterictis awareness to understand what information/characteristics available and how it is useful while also understanding what SA2 is doing. User privacy should be considered.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2604589",
+    "R2-2604688",
+    "R2-2605412",
+    "R2-2604711",
+    "R2-2605799"
+   ],
+   "line": 9643,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A22",
+   "agenda_item": "9.3.1.2",
+   "topic": "Reporting Content",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Burst information useful to report to scheduler (applicable for both 5G and 6G discussion)",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2605092",
+    "R2-2605477"
+   ],
+   "line": 9679,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A23",
+   "agenda_item": "9.3.1.2",
+   "topic": "Granularity of reporting",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study the separate reporting of the three types of data.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2605211",
+    "R2-2605353",
+    "R2-2604714",
+    "R2-2604554",
+    "R2-2605093",
+    "R2-2605717",
+    "R2-2605595"
+   ],
+   "line": 9809,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.2/A24",
+   "agenda_item": "9.3.1.2",
+   "topic": "Granularity of reporting",
+   "status": "agreed",
+   "ffs": false,
+   "text": "The granularity of reporting should follow the same granularity as BSR.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2605211",
+    "R2-2605353",
+    "R2-2604714",
+    "R2-2604554",
+    "R2-2605093",
+    "R2-2605717",
+    "R2-2605595"
+   ],
+   "line": 9811,
+   "confirmed": null,
+   "note": ""
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2605839": [
+   "Noted"
+  ],
+  "R2-2606039": [
+   "Approved"
+  ],
+  "R2-2604728": [
+   "Noted"
+  ],
+  "R2-2604617": [
+   "Noted"
+  ],
+  "R2-2604535": [
+   "Noted"
+  ],
+  "R2-2605110": [
+   "Noted"
+  ],
+  "R2-2605012": [
+   "Noted"
+  ],
+  "R2-2605799": [
+   "Noted"
+  ],
+  "R2-2605211": [
+   "Noted"
+  ],
+  "R2-2605353": [
+   "Noted"
+  ],
+  "R2-2604714": [
+   "Noted"
+  ],
+  "R2-2605717": [
+   "Noted"
+  ],
+  "R2-2605595": [
+   "Noted"
+  ]
+ },
+ "source": "report - Draft_RAN2_135_Meeting_Report_v3.md"
+}

@@ -1,0 +1,165 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "",
+   "option": "",
+   "stance": ""
+  },
+  {
+   "item": "O4",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "",
+   "option": "",
+   "stance": ""
+  },
+  {
+   "item": "P4",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common RNTI reduces RNTI space utilization, PDCCH monitoring complexity, and power consumption",
+   "quote": "The common RNTI can reduce both RNTI space utilization, the UE PDCCH monitoring complexity, and UE power consumption."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common RAR format allows network to combine responses for various UEs into a single MAC PDU regardless of RA type",
+   "quote": "the network can combine responses for various UEs into a single MAC PDU regardless of their RA type."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Common RNTI and common RAR format reduce both NW complexity and UE processing",
+   "quote": "Common RNTI and common RAR format reduce both NW complexity and UE processing."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate RNTIs limited gNB flexibility to multiplex different RA responses in a single DL control message or data unit",
+   "quote": "it limited the gNB's flexibility to multiplex different RA responses within a single DL control message or data unit."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Window start relative to end of respective UL transmission avoids unnecessary latency and window overlap",
+   "quote": "Forcing a preamble-based start time creates unnecessary response latency for 4-step RA or causes window overlap during MsgA PUSCH transmission for 2-step RA."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Forcing an absolute preamble-referenced start time creates latency or overlap issues",
+   "quote": "the unification of the RAR window should focus on applying an identical window duration and common signaling format, rather than forcing an absolute preamble-referenced start time."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL skipping minimizes inter-cell and intra-cell interference when no data is available",
+   "quote": "UL skipping minimizes both inter-cell and intra-cell interference when there is no available data for uplink transmission."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Making UL skipping baseline ensures periodic resources are utilized only when actual payload is present",
+   "quote": "It will ensure that periodic resources are utilized only when actual payload is present."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic CG parameter adaptation improves resource efficiency and transmission reliability",
+   "quote": "Dynamic CG parameter adaptation can improve resource efficiency and transmission reliability."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RRC reconfiguration may not provide sufficient responsiveness for short-term channel variations",
+   "quote": "RRC reconfiguration may not provide sufficient responsiveness for such adaptations."
+  }
+ ],
+ "reported": []
+}

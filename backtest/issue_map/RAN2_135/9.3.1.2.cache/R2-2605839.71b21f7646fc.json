@@ -1,0 +1,250 @@
+{
+ "links": [
+  {
+   "item": "O6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P9",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P10",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P10",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P10",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P10",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Baseline model with NW-configured parameter sets and UE selection under NW control is confirmed as the agreed approach.",
+   "quote": "The agreed baseline model where multiple parameter sets/ranges are configured, with UE selection under NW control, is confirmed."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "UE autonomous adaptation outside NW-configured control is not appropriate as a main focus for Phase 1 study.",
+   "quote": "UE autonomous adaptation outside NW-configured control is not the main focus in Phase 1."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NW load and congestion conditions should be studied as a scenario for dynamic L2 adaptation to maintain service quality under constrained resources.",
+   "quote": "the objective is to adapt the L2 data treatment (e.g., discarding, retransmission behavior, reordering, prioritization, etc. as discussed below) in response to the prevailing network conditions so as to maintain, to the extent possible, the service quality or QoS objectives for the affected traffic."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L1 link adaptation cannot adjust L2-specific protocol behavior, so L2 adaptation provides distinct benefits for latency optimization.",
+   "quote": "Number of companies think that L1 link adaptation serves as the main functionality for adapting to variying real-time radio/channel conditions, however, it was also noted that the link adaptation is not perfect and cannot adjust L2-specific protocol behavior."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Study should identify L2 parameters providing end-to-end latency/reliability benefits without duplicating L1 link adaptation functionality.",
+   "quote": "Companies should identify specific L2 functionalities/parameters that can be dynamically adapted based on radio/channel conditions providing end-to-end latency/reliability benefits without duplicating/interfering functionality of L1 link adaptation."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Potential overlap with dynamic UE capability framework needs clarification before studying UE internal condition triggers.",
+   "quote": "many companies highlight the potential overlap with dynamic UE capability framework. Furthermore, impact to standards and how to ensure NW control need to be clarified."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separation into QoS profile change and no QoS profile change cases enables different signalling and coordination scope per case.",
+   "quote": "RAN2 studies dynamic adaptation of L2 parameters changed based on set of pre-configured ranges/values in case of no QoS profile change and of QoS profile change. For the case of QoS profile change coordination with SA2 will be required."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS flow to DRB mapping adaptation depends on SA2's 6G QoS framework definition and should wait for that input.",
+   "quote": "Many companies highlight dependency on the SA2 progress and the defined 6G QoS framework wrt. dynamically adapting QoS flow to DRB mapping."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "An LS to SA2 should be sent with questions about the QoS framework to unblock RAN2 study of dynamic QoS flow-DRB mapping adaptation.",
+   "quote": "Send an LS to SA2 with questions about QoS framework."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For certain parameters affecting only UE-side behavior, NW-configured criteria/triggers may not be needed, enabling more autonomous UE adaptation.",
+   "quote": "FFS whether for certain functionality/parameter (e.g., parameter affecting only UE-side behavior) the NW configured criteria/trigger is not needed or the criteria/trigger configuration can be optional."
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "Panasonic"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "In Rel-18/Rel-19, PSI-based discarding was already supported to alleviate congestion condition based on dynamic adaptation of pre-configured discardTimer value. Hence, it would be useful to support such adaptation in 6G as well."
+  },
+  {
+   "companies": [
+    "Huawei, HiSilicon"
+   ],
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for",
+   "quote": "As RAN2#134 has agreed \"the dynamic adaptation of L2 parameters changed based on set of pre-configured ranges/values in case of no QoS profile change and of QoS profile change.\" Network condition variation (include S4 and S5) is a case."
+  },
+  {
+   "companies": [
+    "Ericsson"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against",
+   "quote": "The adaptation of L2 parameters was agreed to be studied only in the context of catering to the varying characteristics of the traffic itself and that is already covered by S1-S3."
+  },
+  {
+   "companies": [
+    "Qualcomm"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "Some of the L2 parameters can benefit from adaptation when the channel conditions and network load change since these contribute directly to the packet latency and error rate."
+  },
+  {
+   "companies": [
+    "Ofinno"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "Link adaptation acts at the physical layer on the transport format (e.g., MCS, TBS) and does not adjust these L2 timers or delivery/discard behaviour, so it does not cover S5. Adapting L2 behaviour to real-time conditions is therefore a distinct and beneficial 6G capability."
+  },
+  {
+   "companies": [
+    "Docomo"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against",
+   "quote": "L2 parameter adaptation does not really address congestion itself. When the cell is congested, throughput degradation is fundamentally a resource-availability issue that cannot be resolved by re-tuning L2 parameters."
+  },
+  {
+   "companies": [
+    "Apple"
+   ],
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for",
+   "quote": "This is beneficial for the UE to adapt its radio configuration if it has instantaneous knowledge about the network load/congestion and channel conditions."
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "The dynamic adaptation of L2 in our view should be developed as a toolbox which can be used for any of the above reasons. Once the general framework is in place, any of these tools can be used for any valid reason, including S4 and S5, which are valid reasons for L2 adaptation in our view."
+  },
+  {
+   "companies": [
+    "Nokia"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "During congestion, static L2 behavior may no longer be optimal, as different services have different latency, reliability, etc. Having a possibility of adapting L2 behaviour based on the congestion level would provide good operational value to the network."
+  },
+  {
+   "companies": [
+    "InterDigital"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "Dynamic L2 adaptation can improve overall resource efficiency under network load, congestion, or changing radio conditions by preventing resource waste and traffic starvation while addressing the limited responsiveness of legacy QoS frameworks."
+  }
+ ]
+}

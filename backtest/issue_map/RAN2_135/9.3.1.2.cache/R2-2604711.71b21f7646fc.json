@@ -1,0 +1,177 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Rel-18 XR already has UE implementation for packet identification, so 6G can reuse it with minimal effort.",
+   "quote": "The 6G system can use this packet identification and differentiation solution without much effort."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NW-only control may not be timely because the NW cannot know instantaneous UL traffic status.",
+   "quote": "relying solely on the NW control to adjust L2 parameters may not always be timely and appropriate."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A lightweight PDCP header field enables selective out-of-order delivery based on traffic type.",
+   "quote": "With this indication, the PDCP receiver can identify the traffic type and perform selective out-of-order delivery (e.g., for TCP ACKs or delay-critical services)."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parallel logical reordering sets decouple receive operations within a single SN space.",
+   "quote": "Maintaining multiple logical reordering sets within a single PDCP entity (independent state variables RX_DELIV and RX_REORD) per flow within a single SN space to decouple receive operations."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "1:N DRB mapping adds unnecessary complexity when in-DRB solutions exist.",
+   "quote": "Given that solutions 1 and 2 can already solve HOL blocking issue within a single DRB, the complexity of 1:N DRB mapping is not necessary."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple DRBs per QoS flow increase configuration overhead.",
+   "quote": "Solution 3 requires configuring multiple DRBs to serve a single QoS flow will inevitably cause more configured DRBs."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate sub-queues prevent high-priority data from being blocked by low-priority data.",
+   "quote": "ensuring that high-priority data (whether new or retransmitted) would not be blocked by low-priority data."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet lossy discarding mitigates window stalling caused by unacknowledged packets.",
+   "quote": "For packets marked as \"lossy\" (e.g., P/B-frames or AI inference tokens), the transmitter can immediately discard the packet causing the blockage instead of triggering ARQ."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "MMSID was chosen in Rel-19 to limit UE complexity in identifying synchronized packets.",
+   "quote": "Considering the UE complexity in identifying synchronized packets, only the MMSID mechanism was introduced."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "QoS flow-level coordination alone cannot guarantee accurate synchronization due to current LCP design.",
+   "quote": "accurate synchronization transmission would not be guaranteed, as the packets with correlation ship may not be transmitted within the required synchronization threshold under the current LCP design."
+  }
+ ],
+ "reported": []
+}

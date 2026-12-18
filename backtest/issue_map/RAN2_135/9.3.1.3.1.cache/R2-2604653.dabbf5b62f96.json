@@ -1,0 +1,113 @@
+{
+ "links": [
+  {
+   "item": "Observation 1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "Observation 2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "Proposal 1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "Proposal 1",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "Proposal 1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "Proposal 2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "Proposal 3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer-granularity scheduling improves latency and resource efficiency for heterogeneous traffic",
+   "quote": "Finer-granularity UL scheduling can improve latency and resource efficiency by allowing urgent, fresh, or dependency-critical data to be scheduled separately from large or delay-tolerant data, and by avoiding transmission of obsolete updates where applicable."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing buffer information alone does not represent scheduling urgency or usefulness of heterogeneous 6G traffic",
+   "quote": "Existing buffer information alone indicates the amount of queued data but does not fully represent the scheduling urgency or usefulness of heterogeneous 6G traffic."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Scheduling-relevant information beyond buffer status (delay, arrival, freshness, dependency, urgency) should be studied",
+   "quote": "RAN2 should study a generalized mechanism for the UE to provide scheduling-relevant information in addition to buffer status, including delay status and, where needed, traffic arrival, freshness/replacement, dependency, or urgency information."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Applicable reporting information should depend on service characteristics and configured policy rather than being fixed",
+   "quote": "The applicable information can depend on service characteristics, configured reporting policy, and scheduler needs."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Relative importance of different data categories should be considered as scheduling information",
+   "quote": "relative importance of control, state, sensory, and background information"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Reporting all attributes always would create unnecessary overhead; gNB may not need every attribute",
+   "quote": "The gNB may not require every attribute for every traffic type."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Generalized attributes avoid application-specific protocol procedures while enabling flexible scheduling",
+   "quote": "A generalized set of scheduling attributes could allow the gNB to select resources and multiplex UL data according to the current traffic state while avoiding application-specific protocol behavior."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Treating all buffered data identically causes urgent updates to wait behind large transfers or allocates excessive resources to stale data",
+   "quote": "Treating all buffered data of an application identically can cause urgent updates to wait behind large background transfers or can allocate excessive resources to data that has already become stale."
+  }
+ ],
+ "reported": []
+}

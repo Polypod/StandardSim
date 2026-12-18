@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified format reduces protocol divergence between 2-step and 4-step RA",
+   "quote": "A unified Random Access Response format can reduce unnecessary protocol divergence between 2-step and 4-step RA"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MsgB already carries all info needed for legacy RAR so it can serve as common baseline",
+   "quote": "the MsgB response structure can already carry the information needed for the legacy RAR and can therefore serve as a baseline common response format"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Maintaining two separate formats provides no functional benefit since MsgB is a superset of RAR",
+   "quote": "maintaining two separate response formats for 2-step and 4-step RA does not appear to provide any functional benefit"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unification would require additional RACH partitioning or create ambiguity in resource association",
+   "quote": "Unifying CB-PUSCH with 2-step RA under the RACH framework would either require additional RACH partitioning, thereby increasing RA load, or would create ambiguity in resource association and response interpretation."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Partitioning needed for unification conflicts with objective to minimize PRACH partitioning",
+   "quote": "This is not aligned with the RAN2 objective to minimize PRACH partitioning and enable efficient use of resources for RA load management."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH and 2-step RA have different traffic models requiring different periodicities by an order of magnitude",
+   "quote": "These distinct traffic characteristics require occasion periodicities that differ by approximately an order of magnitude (CB-PUSCH shall be available in every UL slot while 2 step RACH shall not)."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reducing PRACH period to meet CB-PUSCH latency causes stranded resources and false alarms",
+   "quote": "Reducing the PRACH configuration period is not a viable route to low-latency access, because of the costs of increasing the RO density such as stranded uplink resource, false-alarm rate, correlator load and Type1-CSS occupancy scale linearly with occasion density."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RSRP-only criterion is incomplete; NTN delay and coverage differences also needed",
+   "quote": "NTN residual delay, propagation delay, and coverage target differences requiring RAN1 inputs are all raised as necessary complements to, or replacements for, a pure RSRP threshold."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "4-step CBRA is unconditionally viable across full coverage/delay range due to closed-loop TA in RAR",
+   "quote": "MSG3 (4-step) success is not [conditional on coverage/propagation-delay], because MSG3 is scheduled with RAR-provided closed-loop TA and MsgA-PUSCH is not"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RAR-based provisioning cannot reach all UEs in cell; SSB-to-RO mapping must remain consistent for non-transmitting UEs",
+   "quote": "RAR is only sent to the specific UEs that are already listening for it on the RO they used - it can not reach every UE in the cell."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Beam-specific RACH configuration overhead grows with number of beams and is non-negligible",
+   "quote": "Giving each beam its own RACH configuration means broadcasting a separate set of settings for every beam instead of one shared configuration for the whole cell - and that overhead grows with the number of beams, and this overhead is non-negligible and should not be ignored"
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static LCID reservation wastes space for UEs not configured with certain features like sidelink or NR-U",
+   "quote": "LCIDs reserved for the MAC CEs related to sidelink or NR-U are just wasted for the UEs not supporting or not configured with sidelink or NR-U operation."
+  }
+ ],
+ "reported": []
+}

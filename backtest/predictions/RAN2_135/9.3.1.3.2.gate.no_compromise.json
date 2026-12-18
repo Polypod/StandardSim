@@ -1,0 +1,367 @@
+{
+ "meeting": "RAN2#135",
+ "agenda_item": "9.3.1.3.2",
+ "method": "gate.no_compromise",
+ "predictions": [
+  {
+   "id": "e-I1.a",
+   "text": "Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR (e.g. RAN2 agrees the following unified design for 2-step and 4-step MAC RAR format. - A unified MAC subheader with Backoff Indicator only - A unified MAC subheader and payload for 4-step RAR and 2-step fal)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "e-I1.b",
+   "text": "Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: No, keep separate RAR formats for 2-step and 4-step RA (e.g. Support separate RNTI (i.e. RA-RNTI and MsgB-RNTI) and separate RAR MAC PDU format for 2 step RA and 4 step RA in 6G.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "e-I2.a",
+   "text": "Common RNTI for RA response reception: Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI (e.g. Common RNTI for RAR reception can be considered for 2-step RA and 4-step RA.)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "e-I2.b",
+   "text": "Common RNTI for RA response reception: No, maintain separate RA-RNTI and MsgB-RNTI (e.g. Support separate RNTI (i.e. RA-RNTI and MsgB-RNTI) and separate RAR MAC PDU format for 2 step RA and 4 step RA in 6G.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "e-I3.a",
+   "text": "RACH type selection mechanism: RSRP threshold only as the baseline selection criterion (e.g. When both 2-step and 4-step RACH are is configured, UE selects 2-step RACH based on RSRP of DL pathloss reference (same as NR))",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "e-I3.b",
+   "text": "RACH type selection mechanism: RSRP threshold plus additional scenario-specific conditions (e.g., NTN propagation delay) (e.g. Support RACH type selection by RSRP threshold when both 2-step and 4-step RA are configured. FFS other conditions for 2-step RACH type selection for TN and NTN in the WI phase.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "e-I3.c",
+   "text": "RACH type selection mechanism: Per-attempt re-selection: UE dynamically selects RA type for each attempt based on latest conditions (e.g. During a RACH procedure, the UE (re)selects the RACH type at each RACH (re)attempt.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.c"
+  },
+  {
+   "id": "e-I4.a",
+   "text": "RACH type switching from 2-step to 4-step: Yes, support one-way UE-triggered switching (2-step to 4-step) based on configured conditions (e.g., failed attempt threshold); detailed conditions FFS (e.g. * Support the UE to switch RACH type from 2-step to 4-step RA without network indication when certain condition is satisfied.)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "e-I4.b",
+   "text": "RACH type switching from 2-step to 4-step: No, rely solely on fallback mechanism; do not support intra-procedure type switching",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "e-I5.a",
+   "text": "RAR window start time reference for unified design: Window starts relative to end of respective UL transmission (after PRACH preamble for 4-step, after MsgA PUSCH for 2-step) (e.g. The unified RAR window duration is applied relative to the end of the respective uplink transmission phase (i.e., after PRACH preamble for 4-step RA, and after MsgA PUSCH for 2-step RA).)",
+   "p": 0.6,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "e-I5.b",
+   "text": "RAR window start time reference for unified design: Window starts at a common reference point (e.g., after preamble transmission) regardless of RA type (e.g. RAN2 to study a unified Random-Access response MAC PDU supporting 2-step RACH and 4-step RACH types for contention-based RA procedure, e.g., 2-step and 4-step RA UEs within the same RA occasion starts)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "e-I5.c",
+   "text": "RAR window start time reference for unified design: Defer: discuss case-by-case; one fixed unified start time is infeasible (e.g. RAN2 needs to take the 2/4 step RACH, MSG1 repetition, NR-U, NTN into account when design a unification solution for RACH. For unification of 2/4 step RACH, RAR window starting position can be differe)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.c"
+  },
+  {
+   "id": "e-I6.a",
+   "text": "Unified RAR window duration: Yes, same maximum window length for both RA types (set to accommodate longer PUSCH decoding time) (e.g. The unified RAR window duration is applied relative to the end of the respective uplink transmission phase (i.e., after PRACH preamble for 4-step RA, and after MsgA PUSCH for 2-step RA).)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "e-I6.b",
+   "text": "Unified RAR window duration: No, different window lengths per RA type reflecting their different processing timelines",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "e-I7.a",
+   "text": "CB-PUSCH framework integration: Yes, study commonalities and unify CB-PUSCH with 2-step CBRA under the RACH framework (e.g. RAN2 to discuss and find commonalities between 2-step CBRA and CB-PUSCH, aim to unify these two features considering the following aspects. - PUSCH resource configuration and UL beam selection - PUSCH)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "e-I7.b",
+   "text": "CB-PUSCH framework integration: No, keep CB-PUSCH as a separate MAC procedure with independently configured resources (e.g. RAN2 to keep CB-PUSCH as a separate MAC procedure with independently configured CB-PUSCH resources and a response mechanism designed for CB-PUSCH-specific contention handling, if agreed.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "e-I8.a",
+   "text": "Shared RO/preamble configuration for 2-step and 4-step RA: Yes, enable shared/common RO and preamble configuration (no partitioning) (e.g. In the unified RA procedure with no preamble or RO partitioning,)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "e-I8.b",
+   "text": "Shared RO/preamble configuration for 2-step and 4-step RA: No, maintain separate PRACH resource configurations (partitioning) for 2-step and 4-step RA",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "e-I8.c",
+   "text": "Shared RO/preamble configuration for 2-step and 4-step RA: Defer pending RAN1 LS reply on feasibility of non-partitioned design (e.g. Wait for RAN1 reply LS and then decide whether to support RA configuration by RACH partitioning.)",
+   "p": 0.8,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.c"
+  },
+  {
+   "id": "e-I9.a",
+   "text": "RA prioritization via differentiated power ramping and backoff: Yes, support differentiated power ramping and backoff for high-priority RA triggers (applicable triggers FFS) (e.g. RA prioritization with differentiated power ramping and backoff is supported. FFS other details in the WI phase (e.g., high priority RA triggers for which RA prioritization is applicable).)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "e-I9.b",
+   "text": "RA prioritization via differentiated power ramping and backoff: Do not support RA prioritization differentiation now",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "e-I10.a",
+   "text": "Provision of additional RACH resources by RAR or DCI: Yes, study provision of additional RACH resources by RAR or DCI for fast load management (e.g. RAN2 to study the following solutions for efficient RA resource usage based on companies’ contributions: - Provision of additional RACH resource by RAR or DCI [13 companies] - Beam-specific RACH resou)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "e-I10.b",
+   "text": "Provision of additional RACH resources by RAR or DCI: Postpone until RAN1 reaches conclusions on additional RACH design (e.g. Defer the discussion on signalling and activation mechanisms for additional RACH until RAN1 reaches further conclusions on additional RACH design.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "e-I11.a",
+   "text": "Beam-specific RACH resource configuration: Yes, study beam-specific RACH resource configuration adapting to per-beam load distribution (e.g. RAN2 to study the following solutions for efficient RA resource usage based on companies’ contributions: - Provision of additional RACH resource by RAR or DCI [13 companies] - Beam-specific RACH resou)",
+   "p": 0.8,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "e-I11.b",
+   "text": "Beam-specific RACH resource configuration: Postpone until RAN1 provides input on spatial-domain PRACH adaptation feasibility (e.g. RAN2 to ask RAN1, e.g. via LS, to confirm the feasibility of the assumption of non-uniform, beam-specific UE distribution as a basis for allocating RACH resources.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "e-I12.a",
+   "text": "Clustering of RACH resources with other common signals: Yes, study clustered RACH resources with other common signals to create long inactivity gaps for network deep sleep (e.g. RAN2 to study the following solutions for efficient RA resource usage based on companies’ contributions: - Provision of additional RACH resource by RAR or DCI [13 companies] - Beam-specific RACH resou)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "e-I12.b",
+   "text": "Clustering of RACH resources with other common signals: Do not study clustering now (e.g. For detailed RACH adaptation mechanisms, e.g., provision of additional RACH resource by RAR or DCI, beam-specific RACH resource configuration and clustered RACH resource, RAN2 can wait for more RAN1 p)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "e-I13.a",
+   "text": "Multi-carrier/multi-cell random access: Yes, study multi-carrier/multi-cell random access (e.g. RAN2 to study the following solutions for efficient RA resource usage based on companies’ contributions: - Provision of additional RACH resource by RAR or DCI [13 companies] - Beam-specific RACH resou)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "e-I13.b",
+   "text": "Multi-carrier/multi-cell random access: Do not study multi-carrier/multi-cell RA now",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "e-I14.a",
+   "text": "Simplification of RACH resource set selection procedure: Postpone until the set of features requiring RACH partitioning is known (e.g. Postpone the discussion on the simplification for procedure for RACH resource set selection.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "e-I14.b",
+   "text": "Simplification of RACH resource set selection procedure: Discuss simplification now (e.g. For efficient utilization of resources configured by multiple random access resource sets, when the UE initiates random access procedure, UE can first indicate the random access resource set UE is goi)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.b"
+  },
+  {
+   "id": "e-I15.a",
+   "text": "Partial acceptance and targeted retransmission of MsgA payload: Yes, study partial acceptance with targeted retransmission based on explicit/implicit information (e.g. RAN2 should study support for partial acceptance and targeted retransmission of MsgA payload units based on explicit information, implicit information, or a combination of both in the 2-step RA proced)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.a"
+  },
+  {
+   "id": "e-I15.b",
+   "text": "Partial acceptance and targeted retransmission of MsgA payload: Do not study now",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.b"
+  },
+  {
+   "id": "e-I16.a",
+   "text": "6G CG type design: Type 1 and Type 2 CG as baseline (e.g. Support Type 1 CG and Type 2 CG as baseline in 6GR.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.a"
+  },
+  {
+   "id": "e-I16.b",
+   "text": "6G CG type design: Enhanced Type 1 with DCI activation/deactivation plus Type 2 (e.g. 6G CG supports CG Type 2 and enhanced CG Type 1 with DCI (de)activation)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.b"
+  },
+  {
+   "id": "e-I16.c",
+   "text": "6G CG type design: Three types: immediate-activation Type 1, DCI-controlled Type 2, and hybrid Type 3 with both RRC and DCI control (e.g. 6G supports the following three types of CG resources: 1) CG resources that are activated immediately after RRC configuration (i.e., CG type 1), 2) CG resources activated or deactivated via DCI (i.e.,)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.c"
+  },
+  {
+   "id": "e-I16.d",
+   "text": "6G CG type design: Unified CG framework with RRC configuring initial state and DCI for dynamic parameter modification (e.g. For CG in 6G, a unified CG should be studied in 6G to meet the service latency and changes in service packet attributes. That is, the type 1 like CG can be revised via DCI in the same way as type 2 CG)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.d"
+  },
+  {
+   "id": "e-I17.a",
+   "text": "Dynamic CG periodicity adjustment: Yes, study dynamic adjustment of CG periodicity and number of transmission occasions (e.g. RAN2 to study dynamic adjustment of CG periodicity, number of CG PUSCH transmission occasions or time pattern of the resource of a CG configuration.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.a"
+  },
+  {
+   "id": "e-I17.b",
+   "text": "Dynamic CG periodicity adjustment: No, CG does not support dynamic periodicity change (e.g. 6G CG does not support dynamic periodicity change.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.b"
+  },
+  {
+   "id": "e-I18.a",
+   "text": "UL CG skipping mechanism: Yes, support UL CG skipping as a baseline feature (e.g. 6G CG supports UL skipping mechanism, similar to NR)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.a"
+  },
+  {
+   "id": "e-I18.b",
+   "text": "UL CG skipping mechanism: Discuss further considering trade-offs (power saving vs. receiver ambiguity) before deciding (e.g. RAN2 to discuss whether CG skip uplink, including potential enhancements, is needed for 6G, considering UE power saving, resource efficiency, receiver ambiguity, and unnecessary CG transmissions cause)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.b"
+  },
+  {
+   "id": "e-I19.a",
+   "text": "Dynamic CG parameter adaptation via L1/L2 signaling: Yes, study dynamic CG parameter adjustment via L1/L2 signaling (e.g. RAN2 studies CG parameters(e.g. MCS, TBS) adjustment by L1/L2 signaling.)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I19",
+   "option": "I19.a"
+  },
+  {
+   "id": "e-I19.b",
+   "text": "Dynamic CG parameter adaptation via L1/L2 signaling: Postpone until RAN1 makes related progress (e.g. RAN2 can study further dynamic CG activation/deactivation and dynamic CG resource adjustment after some related progresses are made by RAN1.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I19",
+   "option": "I19.b"
+  },
+  {
+   "id": "e-I20.a",
+   "text": "MAC CE format enhancements for 6G: Yes, study a unified and simplified MAC CE format addressing LCID space consumption, scalability, and parsing complexity (e.g. For MAC CEs, RAN2 should aim at reducing inefficiency and overhead caused by the static reservation of LCID/eLCID values.)",
+   "p": 0.6,
+   "status": "agreed",
+   "issue": "I20",
+   "option": "I20.a"
+  },
+  {
+   "id": "e-I20.b",
+   "text": "MAC CE format enhancements for 6G: Do not pursue MAC CE format redesign now",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I20",
+   "option": "I20.b"
+  }
+ ]
+}

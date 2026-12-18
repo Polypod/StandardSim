@@ -1,0 +1,135 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Using 2-step RACH for CB-PUSCH requires complicated beam association mapping between SSBs and MsgA resources",
+   "quote": "For the CONNECTED UE, the TCI-state for CB-PUSCH can be indicated by the aNB. 2-step RACH procedure would require a complicated mapping between multiple SSBs and MsgA (including PRACH+PUSCH) resources."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Using 2-step RACH framework for CB-PUSCH wastes PRACH resources since CB-PUSCH does not need pre-configured PRACH",
+   "quote": "CB-PUSCH does not require pre-configured PRACH resources. 2-step RACH requires the reserved resources of both PRACH and PUSCH for MsgA."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Placing CB-PUSCH under same RACH framework simplifies UE implementation with a single procedure to select among RACH types",
+   "quote": "the CB-PUSCH procedure can be discussed under the same RACH framework so that the UE can have a single procedure to select between CB-PUSCH and other RACH types (e.g. 2-step/4-step) for many use cases, e.g. handover and RACH-based BSR."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR fixed threshold prevents UE from changing RACH type based on latest radio conditions at each reattempt",
+   "quote": "For each MsgA reattempt, the UE is not allowed to change its RACH type, even though the latest RSRP is low."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "It is difficult to configure a proper fixed switching threshold due to varying UE radio conditions",
+   "quote": "It is difficult to configure a proper/fixed threshold for all UE(s) to switch from 2-step RACH to 4-step RACH, as the radio condition of each UE is quite different."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-attempt RACH type selection allows UEs to use latest radio conditions and improves success rate",
+   "quote": "Each UE can take its latest radio condition into account, to determine whether to send preamble or PUSCH. As such, the RACH successful rate can also be improved."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate DL responses reduce scheduling flexibility and multiplexing efficiency",
+   "quote": "It requires the NW to schedule sperate PDCCH/PDSCH transmission for RAR and MsgB which reduces scheduling flexibility and multiplexing efficiency."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Distinct RNTIs for different RA response types consume limited RNTI resource space",
+   "quote": "Distinct RNTIs (i.e., RA-RNTI for 4-step RACH and MsgB-RNTI for 2-step RACH) are needed to differentiate the PDCCH scheduling different RA responses which consumes the limited RNTI resource space."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single MAC PDU format simplifies implementation for both UE and network",
+   "quote": "To simplify the implementation from both the UE and the network, we think that a single MAC PDU format of RAR should be designed for all RACH types."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NR CG mechanism lacks ability to activate/deactivate through both RRC and DCI simultaneously",
+   "quote": "NR CG mechanism does not allow activation/deactivation through both RRC and DCI signalling."
+  }
+ ],
+ "reported": []
+}

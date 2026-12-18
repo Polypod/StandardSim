@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early delivery of DL MAC CEs improves transmission performance and energy saving.",
+   "quote": "Delivering DL MAC CE(s) from the PHY layer to the MAC layer prior to TB CRC verification provides benefits in transmission performance improvement and energy saving."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early delivery of UL MAC CEs enables fast resource allocation needed for latency-critical services.",
+   "quote": "Early delivery of UL MAC CE(s) is beneficial for the aNB to perform fast and effective resource allocation, and is therefore necessary for latency-critical services."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early delivery of MAC SDUs from successfully decoded CBs reduces user-plane latency by eliminating HOL blocking.",
+   "quote": "Early delivery of the MAC SDUs contained in the successfully decoded CB(s)/CBG(s) ensures that latency-sensitive service data is not blocked by other SDUs, thereby reducing user-plane latency."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A single CB error in a massive TB delays all data in the entire TB, motivating partial TB delivery.",
+   "quote": "Under the 5G CB/CBG mechanism, a single CB error in a massive TB delays the delivery of all data in the entire TB to the MAC layer."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Adding MAC sub-headers per CB requires additional specification work in RAN2.",
+   "quote": "It is obviously that adding MAC sub-headers should be considered in RAN2."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Best-effort in-order processing alone cannot handle UL cases where subheader is trapped in a failed CB.",
+   "quote": "a failed first CB prevents the receiver from parsing and delivering MAC subPDUs in subsequent successfully decoded CBs/CBGs to MAC layer because the starting point (MAC subheader) is trapped in the failed CB"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "RAN1 has no motivation to pursue partial TB delivery under current Channel Coding discussions.",
+   "quote": "RAN1 has no motivation to consider the enhancement of partial TB delivery as part of the Channel Coding discussions."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Cross-WG collaboration via LS is needed to make progress on partial TB delivery.",
+   "quote": "To facilitate the progress, the collaboration between RAN1 and RAN2 is required."
+  }
+ ],
+ "reported": []
+}

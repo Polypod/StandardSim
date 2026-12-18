@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured but persistent manner, grounding its positions in logical reasoning about protocol behavior and practical implementation considerations rather than extensive simulations. It states its points clearly and returns to the same evidence if challenged, particularly emphasizing that solutions should avoid unnecessary complexity or cross-layer impact. It yields on specific wording or scope details when a strong alternative is presented, but does not abandon its core framing of what constitutes a well-engineered solution."
+  }
+ ]
+}

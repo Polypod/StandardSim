@@ -1,0 +1,145 @@
+{
+ "links": [
+  {
+   "item": "O2-1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3.1-2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3.1-5",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "against"
+  },
+  {
+   "item": "O3.1-6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3.1-7",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Retransmission should only target data requiring reliable delivery and not yet expired for application use, not all TB contents blindly.",
+   "quote": "The re-transmissions should be triggered only for data that requires reliable delivery and that is not already too late to be delivered for the application to use."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Blindly retransmitting entire TB contents wastes resources when UM data or already-received data is included.",
+   "quote": "the whole TB contents should not be re-transmitted in case of HARQ failure indication when the TB includes data associated with UM data transfer"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FARQ provides previously unavailable feedback for L2 control information, enabling targeted re-triggering per CE type.",
+   "quote": "such information should be exploited in re-triggering/re-transmitting the given control information to enhance the system operation"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The exact handling (re-trigger vs. re-transmit) should be decided per CE type on a case-by-case basis rather than uniformly.",
+   "quote": "The eventual design on whether to re-trigger the control information reporting or directly re-transmit the same contents depends on the actual control information on a per case-by-case basis"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delivering successfully decoded packets immediately optimizes system performance by avoiding unnecessary retransmissions.",
+   "quote": "Generally, it is beneficial to deliver packets to upper L2 processing as soon as they are successfully received/decoded to optimize system performance without the need to re-transmit already received data."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Partial TB delivery is particularly important for large TB sizes envisioned for 6G that carry many PDUs.",
+   "quote": "This may become a problem with very large TB sizes that may carry many upper layer PDUs that are envisioned to be supported for 6GR."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-CB multiplexing would cause excessive segmentation and header overhead making it infeasible.",
+   "quote": "Multiplexing data on a per CB basis would potentially result to extensive segmentation and header overhead of upper layer data and is, hence, not feasible approach."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Encoding should be based on finite CB groups with individual HARQ feedback to align boundaries properly.",
+   "quote": "The encoding of upper layer data should be on basis of a finite number of CB groups of a large TB for which the HARQ feedback could be individually provided."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without increased HARQ feedback granularity, partial TB delivery would trigger unnecessary ARQ retransmissions of already-decoded data.",
+   "quote": "With CB based data decoding, the fast ARQ procedure could not be supported without unnecessary re-transmissions of already decoded data in case the HARQ feedback granularity is not increased."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,217 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "against"
+  },
+  {
+   "item": "O9",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Common L2 retransmission with separate layers causes large latency and substantial cross-layer interactions between PDCP and RLC.",
+   "quote": "For single SN with separate layers, common L2 retransmissions causes large latency and substantial cross layer interactions between PDCP and RLC layer, and consequently frequent interactions between CU and DU in disaggregated network architecture."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Keeping retransmissions in respective layers minimizes latency and avoids CU-DU interaction overhead.",
+   "quote": "To minimize latency and CU-DU interaction, it is preferred that retransmissions to deal with data losses over the Uu (as in NR RLC retransmissions) should be performed in DU, i.e. we still have retransmissions in CU (for mobility) and DU (to deal with Uu data losses)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged layer from UE perspective simplifies state variables, windows, timers and reduces complexity compared to fully separate layers.",
+   "quote": "one compromise between merged layer and separate layers is to consider merged layer from UE or integrated aNB's perspective, and separate layers when CU and DU are split"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate layers with single SN have additional header overhead due to byte alignment constraint in each layer and cannot be optimized.",
+   "quote": "Cannot be optimized due to byte alignment constraint in each layer"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Placing RLC functions in DU for CU-DU split avoids F1 interface impacts and requires no change from NR.",
+   "quote": "For CU-DU split, NR PDCP functionalities are mainly located in CU while NR RLC functionalities are mainly located in DU."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "AQM benefits at UE side are unclear because mobile OS already supports AQM algorithms like FQ-CoDel.",
+   "quote": "The benefits of supporting AQM algorithms in UE side is not clear since mobile OS network stacks at UE side already supports AQM (e.g. FQ-CoDel)."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-packet congestion notification in L2 header has unclear usage scenarios; existing mechanisms suffice for both DL and UL congestion.",
+   "quote": "However it is not clear about the usage scenarios of such congestion notification in L2 header."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate UM mode provides less overhead for low data rate services like voice and enables efficient window operation.",
+   "quote": "Keeping separate UM mode has the benefits of less overhead especially for low data rate services like voice, as well as efficient window operation."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unifying AM and UM modes would force longer SN sizes than needed for low-rate services like voice.",
+   "quote": "Unification of RLC modes will result in longer SN size than NR RLC UM."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "UDC has no strong motivation given widespread encryption (>99% Android Chrome traffic) and HTTP/2+HTTP/3 header compression covering 70% of Internet traffic.",
+   "quote": "With the wide usage of encryption and header/content compression of Internet traffic, there seems no strong motivation to use UDC for Internet traffic."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RTP compound payloads already achieve similar overhead reduction as PDCP concatenation for voice, making PDCP concatenation unnecessary.",
+   "quote": "Concatenation of multiple speech frames of 20 ms periodicity was available in RTP protocol via compound payloads, which can achieve similar overhead reduction benefit as PDCP concatenation."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP concatenation increases processing, latency, and probability of segmentation without significant complexity reduction gain.",
+   "quote": "The drawbacks of PDCP concatenation are increased processing, increased latency and increased probability of segmentation."
+  }
+ ],
+ "reported": []
+}

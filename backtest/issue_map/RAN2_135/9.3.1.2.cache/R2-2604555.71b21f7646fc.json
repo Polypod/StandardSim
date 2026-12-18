@@ -1,0 +1,77 @@
+{
+ "links": [
+  {
+   "item": "O2-1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy DSR mechanism based on discardTimer is unsuitable for delay-sensitive AI traffic because expired data still has utility, requiring a new remaining-time reporting method.",
+   "quote": "Given these characteristics, the discardTimer-based remaining time reporting mechanism cannot be directly applied to delay-sensitive AI traffic."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The legacy DSR/discardTimer approach is well-justified only for delay-critical data where expired packets lose utility and can be discarded.",
+   "quote": "While the legacy approach by DSR and PDCP discard timer is well-justified for delay-critical data, as data with expired PDCP discardTimer typically lose their utility at the receiving application and can therefore be discarded directly."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DL remaining time information is essential for reducing latency in mobile AI service but its determination requires SA2 coordination.",
+   "quote": "Remaining time information for data burst is important for the latency reduction in the DL for mobile AI service. Send an LS to SA2 for how to determine the remaining time of DL traffic."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN2 should focus on Case 1 (time-separated variable requirements) under dynamic QoS and defer Case 2 (simultaneous multi-modality) until SA2 concludes on QoS differentiation.",
+   "quote": "it is suggested that RAN2 focuses on the enhancement of Case 1, and discuss Case 2 when there is progress in SA2 that there is need to enforce QoS differentiation."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic QoS mechanisms already provide a framework for adjusting discardTimer and t-reordering timers to match varying delay requirements.",
+   "quote": "For delay-critical data, the discardTimer and t-reordering timer can be adjusted according to the varied delay requirement, which has been discussed in dynamic QoS."
+  }
+ ],
+ "reported": []
+}

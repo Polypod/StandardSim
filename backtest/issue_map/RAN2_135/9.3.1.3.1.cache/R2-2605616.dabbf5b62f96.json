@@ -1,0 +1,125 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3a",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3a",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3b",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allocating more resources reduces latency in a trade-off with resource utilization.",
+   "quote": "allocating more resources for SR/CB-PUSCH can reduce the latency, and vice versa."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "An optimal collision rate is hard to achieve in commercial networks because RAN lacks a direct mechanism to influence it.",
+   "quote": "the RAN lacks a direct mechanism to influence the collision rate of CB-PUSCH. Consequently, achieving an optimal collision rate for CB-PUSCH is not straightforward in commercial deployments."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH has an optimal collision rate region that maximizes resource efficiency.",
+   "quote": "there exists an optimal collision rate that maximizes resource efficiency for CB-PUSCH."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate BSR and DSR MAC CEs increase UE implementation complexity due to redundant information.",
+   "quote": "this approach may introduce additional complexity to the UE, as the UE needs to support both BSR and DSR reporting. Since the two MAC CEs contain redundant information, it may not only increase UE implementation complexity but also result in additional signalling overhead."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified MAC CE avoids redundant signaling overhead from separate BSR/DSR reports.",
+   "quote": "it may not only increase UE implementation complexity but also result in additional signalling overhead."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unifying BSR and DSR increases MAC CE size, worsening signalling overhead especially with finer granularity.",
+   "quote": "Unifying BSR and DSR may increase the size of the new MAC CE. Supporting finer granularity reporting may further aggravate this issue, resulting in increased signalling overhead."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MAC CE cannot be segmented so insufficient UL grant leads to inability to report buffer/delay status.",
+   "quote": "Since MAC CE cannot be segmented, if the UL grant allocated for SR-triggered unified BSR/DSR reporting is insufficient to accommodate the complete MAC CE, unable to report buffer/delay status may occur."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate MAC CE for predicted info avoids additional overhead for UEs that do not support prediction.",
+   "quote": "This can avoid additional signaling overhead and implementation complexity for UEs that do not support prediction as well."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,85 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Extending DRX Active Time over T_CR ensures the UE reliably monitors for the contention-resolution response, avoiding unnecessary re-attempts that add contention.",
+   "quote": "Study UE behaviour that treats a CB-PUSCH transmission as an activity trigger extending DRX Active Time over the T_CR window (re-applied per retry), so that the UE reliably monitors the contention-resolution response under a configured DRX cycle."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without defined behaviour for overlapping unavailability windows, the UE misses the contention-resolution response and performs an unnecessary re-attempt that increases contention on CB-PUSCH resources.",
+   "quote": "when such a window overlaps T_CR the response is missed, causing an unnecessary re-attempt"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The proposed behaviours can be specified using parameters already known to both UE and gNB without requiring any new over-the-air signalling.",
+   "quote": "UE-and-gNB behaviour for the T_CR window can be defined from already-known parameters (T_CR, DRX configuration, Δ_BWP) with no new over-the-air signalling"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Holding the UE awake or maintaining the active BWP through every failed-attempt backoff wastes power and resources unnecessarily since no grant drives these timers.",
+   "quote": "holding the UE awake or holding the active BWP through every failed-attempt backoff would waste power and resources unnecessarily"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The backoff interval typically has enough slack to accommodate due measurement occasions or BWP switches without delaying the re-attempt, making QoS-aware arbitration feasible within the existing timing.",
+   "quote": "The backoff interval typically has slack before the re-attempt instant that can accommodate a due measurement / SMTC / PRS occasion or BWP switch at no cost to access"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS-aware arbitration during T_CR allows measurement gaps and BWP switches to be resolved by data criticality rather than causing unconditional failures of contention resolution.",
+   "quote": "Overlapping measurement gaps / SMTC / PRS occasions are arbitrated against response monitoring by the QoS/criticality of the pending data."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,241 @@
+{
+ "links": [
+  {
+   "item": "O1a",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1b",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1b",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1b",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1c",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1c",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1a",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1a",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1b",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2a",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2b",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3a",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3b",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4a",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4b",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4c",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5a",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5b",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5c",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merging PDCP and RLC eliminates inter-layer SN interaction overhead and complexity",
+   "quote": "Eliminate inter-layer SN interaction overhead and complexity"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer simplifies L2 data processing flow and reduces latency and memory overhead",
+   "quote": "This avoids conflicts in the execution of inter-layer functions that may result in SDU discard, and reduces the inter-layer data processing latency and memory overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merging eliminates redundant header fields reducing air interface overhead",
+   "quote": "Inter-layer merging eliminates redundant header fields in the lower layer PDUs and the upper layer PDUs, and reduces the signaling and data overhead of air interface transmission."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Moving segmentation to MAC enables full pre-processing in merged layer, more hardware-friendly",
+   "quote": "if (re‑)segmentation and reassembly is supported at the MAC layer in 6G, the PDCP-RLC merged layer is able to enable pre-processing. Such a design is more hardware-friendly."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without split bearer, merged PDCP-RLC can still support DC by distributing traffic across different paths",
+   "quote": "If the architecture avoids split bearer and instead distributes traffic of different services/applications across different paths, the PDCP-RLC merged layer remains capable of supporting DC from a technical perspective."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Statically configured DRB-level discard timers cannot reflect dynamic requirements of diverse 6G services",
+   "quote": "Existing DRB-level discard timer may not be sufficient for diverse 6G services, as the statically configured timer cannot reflect the dynamic requirements of different data from 6G services."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Discarding low-importance blocking data releases blocked data and reduces latency",
+   "quote": "discarding the blocking data with lower importance or remaining time can release the blocked data and reduce latency"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-bearer fixed mode configuration cannot efficiently support different reliability/latency needs within same service",
+   "quote": "With the existing RLC design, such different requirements cannot be efficiently supported within a single RLC entity, and multiple bearers or a compromise on the RLC mode may be needed."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible RLC mode improves adaptability and reduces unnecessary retransmission overhead",
+   "quote": "Such a mechanism can provide more flexible data delivery behavior according to the requirements of different data, while reducing unnecessary retransmission overhead and processing complexity."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Concatenation significantly reduces AS protocol overhead for low-data-rate services",
+   "quote": "for services with low data rates, LTE has lower AS protocol overhead than NR because it supports concatenation in RLC sublayer. The more PDCP PDUs that can be concatenated, the smaller the AS protocol overhead"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Processing each SDU independently incurs significant overhead and complexity for small-packet traffic types",
+   "quote": "significant overhead and complexity will be incurred to process each SDU (e.g. header addition, cipher, integrity protection, etc.) independently"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Concatenating before integrity protection further reduces MAC-I overhead",
+   "quote": "if the concatenation function is performed before the integrity protection function when processing packets in AS layer, the number of MAC-I fields can be further reduced, leading to more prominent overhead reduction."
+  }
+ ],
+ "reported": []
+}

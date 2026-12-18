@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delay-critical traffic gains most from CB-PUSCH while other traffic causes unnecessary collision risk",
+   "quote": "Traffic that is delay-critical gains the most from bypassing the multi-step SR/BSR round-trip, whereas traffic that is small in volume or that still has sufficient remaining delay budget gains little from CB-PUSCH access, since the achievable latency reduction is marginal compared with waiting for a legacy grant."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Universal application of CB-PUSCH to all BSR triggers wastes contention resources and increases collisions",
+   "quote": "If CB-PUSCH is applied universally to every BSR trigger irrespective of the underlying traffic characteristics, such less time-critical traffic would nevertheless consume shared contention resources and compete with genuinely urgent traffic, resulting in unnecessary collision risk and inefficient use of the CB-PUSCH resource set."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static sizing cannot track instantaneous cell loading conditions efficiently",
+   "quote": "a resource set sized for light loading may become a collision bottleneck once loading increases, while a set sized for heavy loading would be over-provisioned and wasteful when loading is light."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment via lower-layer signalling avoids repeated higher-layer reconfiguration overhead",
+   "quote": "the NW can preconfigure CB-PUSCH resource sets via a higher-layer signalling, and dynamically adjust (e.g., activate and deactivate them) via lower-layer signalling."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Priority-based differentiation allows operators to offer differentiated service guarantees",
+   "quote": "differentiating CB-PUSCH resource access according to UE/traffic priority, e.g., by granting prioritized UEs a larger number of CB-PUSCH occasions and/or a resource set with a lower degree of sharing, allows the NW to offer differentiated latency and reliability guarantees on top of a fundamentally contention-based mechanism."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Random backoff disperses colliding UEs across multiple occasions reducing further collisions",
+   "quote": "instead of retransmitting immediately in the next available occasion, the UE draws a random backoff value and defers the retransmission accordingly, so that UEs colliding in a given occasion spread out across multiple subsequent occasions rather than retransmitting together again."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate resource sets prevent first-attempt collisions from degrading retransmission performance",
+   "quote": "two resource sets are preconfigured, and the UE uses one of them if the transmission is a first transmission, and the UE uses the other if the transmission is a retransmission, so that a first-attempt collision does not directly add to the loading experienced by other UEs' first attempts."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without separation of first transmissions and retransmissions a self-reinforcing collision loop emerges",
+   "quote": "a collision on the first attempt directly causes the affected UE to retransmit on the same set, which further increases the collision probability experienced both by that UE and by other UEs performing a first attempt in the same set."
+  }
+ ],
+ "reported": []
+}

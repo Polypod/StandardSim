@@ -1,0 +1,181 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged/single-SN layer raises open technical issues and its stability remains unproven.",
+   "quote": "both layering options (i.e., a merged layer and separate RLC and PDCP layers) for single SN framework raise a number of open technical issues. Even if all the open issues were resolved, its stability and compatibility across diverse services would remain unproven while it would provide marginal benefit."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Marginal gains of single SN do not justify the standardisation effort.",
+   "quote": "Such marginal gains do not justify the significant standardisation effort and specification impact involved."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single-SN approaches have limited adaptability to CU-DU split architectures.",
+   "quote": "Moreover, its adaptability to different architectural options including CU-DU split would be limited"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NR separate-layer stack is proven reliable in real-world deployments.",
+   "quote": "These functions were intentionally implemented in both layers to support the diverse scenarios and architectures with a common protocol stack, which have been proven reliable in real-world deployments."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Three distinct modes keep specification and implementation simple and predictable.",
+   "quote": "This keeps both the specification and the implementation simple and predictable"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Three RLC modes are thoroughly tested and proven in real LTE and NR deployments.",
+   "quote": "These modes are also thoroughly tested and stable, having been proven in real LTE and NR deployments, so retaining them avoids re-opening well-settled aspects such as PDU formats, window operation, state variables and timer handling."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merging retransmissions would force one mechanism to cover two unrelated requirements without removing duplicated functionality.",
+   "quote": "RLC ARQ and PDCP retransmission serve different purposes and operate on different time scales, so merging them would not remove a duplicated functionality but would instead force one mechanism to cover two unrelated requirements."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate retransmissions allow PDCP to remain unaffected by lower-layer reconfiguration and operate across CU-DU split.",
+   "quote": "Keeping the two functions separate also preserves the clean separation that allows PDCP to remain unaffected by lower-layer reconfiguration and to operate across CU-DU split deployment."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Unifying status reports adds complexity without functional gain and couples PDCP to lower-layer triggers.",
+   "quote": "This adds specification and implementation complexity without any functional gain, and it couples PDCP feedback to lower-layer triggers that PDCP is deliberately independent of."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Removing SO field eliminates redundant overhead in UM mode.",
+   "quote": "The SO field is therefore largely redundant in UM and consumes 16 bits per middle/last segment for no benefit."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed-size header enables hardware-friendly parsing and pipelined processing.",
+   "quote": "A variable-length header is not hardware-friendly, as the header length must be parsed before the payload boundary can be determined, which complicates fixed-offset parsing and pipelined processing in the receiver."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-concatenation reduces L2 headers and maximizes data processing capacity utilization.",
+   "quote": "The pre-concatenation function can reduce the number of L2 headers and maximize the utilization of the data processing capacity."
+  }
+ ],
+ "reported": []
+}

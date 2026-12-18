@@ -1,0 +1,208 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "AM has fundamentally different characteristics (status reporting, retransmission, polling) that cannot be meaningfully unified with UM.",
+   "quote": "AM has unique characteristics clearly different from UM. The unification gain is questionable."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Unifying UM and AM would require complex variable/RX window mechanisms for ARQ without clear benefit.",
+   "quote": "AM needs more complicated variable and RX window mechanism for ARQ. It is questionable how much unification gain can be achieved."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP and RLC retransmissions serve fundamentally different time scales and triggers, justifying separate operation.",
+   "quote": "PDCP retransmission is an event-triggered non-real-time operation in specific scenarios, e.g., HO, whereas RLC retransmission is a near-real-time operation in usual cases."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merging retransmissions ignores the distinct timing and trigger nature of PDCP vs RLC retransmission.",
+   "quote": "Historically, PDCP retransmission is primarily an event-triggered and non-real-time operation."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A unified compression framework simplifies 6G specifications by consolidating overlapping mechanisms.",
+   "quote": "For the sake of 6GR simplification, it is advisable to adopt a unified compression mechanism framework, to avoid independent features with overlapping goals."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ROHC, UDC, and EHC share commonalities as compression mechanisms, making a unified framework natural.",
+   "quote": "those are all compression mechanisms which have commonalities"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SN gap report is a proven baseline mechanism for congestion handling that avoids stalling the reordering window.",
+   "quote": "Without an explicit notification, the receiver reordering window remains stalled, or L2 latency will be increased up to two times of the reordering timer duration, by waiting for missing packets that will never be retransmitted."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CA duplication enhances reliability and reduces L2 latency by eliminating ARQ delay, relevant for higher frequency bands.",
+   "quote": "the reliability tool can reduce the L2 latency by eliminating ARQ delay. This remains highly relevant for 6G under the consideration of potential link instability in higher frequency bands."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Split bearer in CA enables dynamic throughput boosting and rapid adaptation to channel conditions without DC dependency.",
+   "quote": "By associating a single PDCP entity with two or more RLC entities (i.e., multiple logical channels) on different serving cells, the network can dynamically choose to either use a single reliable link for regular throughput or split the data stream for throughput boosting."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate SN space for control PDUs eliminates HOL blocking and allows independent control PDU handling.",
+   "quote": "Option 1 can have clear separations of SN spaces for data and control, so control PDU handling can be totally an independent behavior. Pre-processing is supported, and there is no HOL blocking issue for Option 1."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Shared SN space enables single window operation but requires careful SN assignment to avoid HOL blocking.",
+   "quote": "if consecutive SNs are associated to PDCP data PDU (no SN gap for data PDU) and some of the SNs are assigned to both data PDU and control PDU, i.e., control PDUs have the same SN as some of the data PDUs, then HOL blocking risk can be easily resolved under the single Tx/Rx window operation without complexity."
+  }
+ ]
+}

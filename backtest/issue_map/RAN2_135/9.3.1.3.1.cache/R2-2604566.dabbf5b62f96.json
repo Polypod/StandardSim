@@ -1,0 +1,235 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR-PUCCH is significantly more robust than PUSCH for scheduling requests, providing better coverage.",
+   "quote": "(SR-)PUCCH outperforms PUSCH in robustness with 11.6dB in required SNR at 10^-2 BLER."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy SR-BSR achieves reliability through HARQ combining gains on the subsequent data grant.",
+   "quote": "BSR transmission robustness over DG after SR transmission or dedicated CG is ensured by HARQ operation, which can obtain the combination gain with HARQ retransmission."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Configured grants suffer from resource under-utilization when traffic becomes sporadic.",
+   "quote": "Dynamic Grant avoids the resource under-utilization and \"padding overhead\" often associated with Configured Grants when traffic becomes sporadic."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PHR and BSR/DSR have fundamentally different triggering conditions making integration infeasible.",
+   "quote": "PHR has different trigger conditions and different information formats from BSR and DSR, making it infeasible to integrate them into one common report."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The network requires PHR to determine critical scheduling parameters such as MCS and MIMO layers.",
+   "quote": "PHR is needed for uplink scheduling to help NW determine the scheduling parameters, e.g., MCS, the number of MIMO layers, the amount of frequency resources of UL grants."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "The existing 5G LCP framework is proven to work well for commercial services today.",
+   "quote": "5G LCP framework works well for majority services in commercial network."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Using the legacy LCP framework saves signaling overhead compared to alternative designs.",
+   "quote": "Such an LCP procedure also saves downlink resource allocation signaling overhead, which is considered as resource-efficient."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static LCP restriction parameters prevent UEs from using available sub-optimal resources for urgent data.",
+   "quote": "When there is only UL grant(s) that does not fulfil the LCP restriction parameters of the LCH... the UE cannot use these UL grant(s) for urgent data transmission of the LCH."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed QoS parameters may no longer adequately reflect diverse 6G traffic characteristics like importance and inter-packet dependency.",
+   "quote": "The LCH priority determined by fixed QoS parameters may not function that well anymore."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The network lacks knowledge of buffer status at finer granularity than LCG level, making per-LCH grants impractical.",
+   "quote": "there is no idea whether NW would have the priori knowledge about UE's buffer status at a finer granularity than LCG (i.e., the currently supported granularity of BSR)"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "There is no identified requirement from 6G traffic to justify further scheduling granularity beyond grant priority.",
+   "quote": "there is either no motivation to further support respective scheduling grant allocation for all LCHs with no requirement from 6G traffic"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-BSR and CG-BSR demonstrate clear performance gains over legacy SR-BSR in delay and resource efficiency.",
+   "quote": "Both CB-BSR and CG-BSR achieve considerable gains over legacy SR-BSR procedure in terms of delay reduction and resource efficiency"
+  }
+ ],
+ "reported": []
+}

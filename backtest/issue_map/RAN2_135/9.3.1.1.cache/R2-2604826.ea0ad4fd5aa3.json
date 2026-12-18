@@ -1,0 +1,169 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC ARQ and PDCP recovery complement each other for different scenarios (Uu loss vs. handover) and cannot be simply replaced.",
+   "quote": "The two mechanisms complement each other and cannot be simply replaced."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate retransmission naturally fits CU-DU split with RLC in DU for fast ARQ and PDCP in CU for mobility.",
+   "quote": "It naturally adapts to the CU-DU split architecture: RLC ARQ is deployed in the DU side close to PHY, which meets the strict delay requirement of fast retransmission; PDCP recovery is deployed in the CU side, which cooperates with the mobility management process."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Separate retransmission is proven in LTE/NR commercial networks reducing 6G standardization risk.",
+   "quote": "The mechanism has been fully verified in LTE and NR commercial networks, with high reliability and clear implementation boundary, which can reduce the standardization and industrialization risk of 6G."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unified PDCP-anchored ARQ introduces F1 latency under CU-DU split making fast ARQ impossible.",
+   "quote": "After ARQ is moved up to PDCP, the retransmission path needs to pass through the F1 interface under CU-DU split, which introduces additional transmission delay and cannot meet the low latency requirement of fast ARQ."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Retransmission on transport network risks congestion and aggravates F1 load.",
+   "quote": "The retransmission flow runs on the transport network interface which may be congested, which is easy to aggravate the F1 interface load and affect the retransmission efficiency."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without RLC-level ARQ, segment-level retransmission is lost and whole-SDU retransmission wastes air interface resources.",
+   "quote": "Segment-level retransmission cannot be efficiently supported, and the retransmission of whole SDU will waste air interface resources."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN eliminates the mapping barrier between layers enabling unified status report format.",
+   "quote": "Single SN eliminates the SN mapping barrier between layers and lays a foundation for status report unification."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified format reduces control PDU overhead by replacing two independent formats.",
+   "quote": "the unified L2 status reporting eliminates protocol redundancy by replacing NR's two independent status report formats with a single format"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC-generated unified report avoids F1 round-trip delay for fast ARQ feedback.",
+   "quote": "avoiding the additional F1 round-trip delay that would be incurred if the report were generated at the PDCP layer, thereby satisfying the real-time latency requirement of fast ARQ retransmission."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Shared SN space causes HOL blocking where control PDU loss delays subsequent data PDUs.",
+   "quote": "If they are inserted into the data SN sequence, the loss or delay of a control PDU will block the in-order delivery of subsequent data PDUs at the receiving side, increasing the data transmission delay."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sharing SN space introduces unnecessary security context association complexity.",
+   "quote": "Sharing SN space will introduce unnecessary security context association and increase processing complexity."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Independent SN space for control PDUs allows out-of-order scheduling without affecting data continuity, avoiding HOL blocking.",
+   "quote": "Since control PDUs have independent SN sequences, they can be scheduled out of order in the RLC transmission queue without affecting the continuity of data SN, so as to ensure the low-delay transmission of control signaling and avoid HOL blocking."
+  }
+ ],
+ "reported": []
+}

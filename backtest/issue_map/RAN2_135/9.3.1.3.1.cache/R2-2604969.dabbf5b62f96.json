@@ -1,0 +1,77 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR LCP with constant PBR is unsuitable for bursty/aperiodic traffic with variable burst sizes",
+   "quote": "Available tokens (Bj) in 5G LCP, which are accumulated at a pre-configured constant rate (PBR), may not be suitable for an aperiodic and bursty traffic with highly variable burst size and/or highly variable inter-burst interval."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Constant-rate token accumulation leads to premature exhaustion for high-volume bursts",
+   "quote": "when encountering high-volume burst or short inter-burst interval or both together, the available token accumulated at such averaged rate may be exhausted very quickly, hence temporarily leaving no token to use for the remaining data in a current data burst."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR LCP causes unnecessary separation of PDUs belonging to the same PDU Set, adding extra delay",
+   "quote": "leaving insufficient resource left in the grant for finishing the remaining PDUs belonging to the same PDU Set in the second round and hence forcing the deferral of the transmission of them to another UL grant, causing extra delay."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDU Set/Burst-awareness avoids unnecessary separation of PDUs within the same set when resources suffice",
+   "quote": "can be set to the burst size to avoid unnecessary separation of PDUs belonging to the same PDU Set or data burst when the granted UL resources are sufficient for the entire PDU Set."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC scheduler can continue scheduling remaining PDUs of a PDU Set after Bj goes negative, reducing latency",
+   "quote": "used by the MAC scheduler to continue to schedule the transmission of remaining PDUs belonging to the same PDU Set or data burst after Bj of the LCH becomes a negative value, until there are no resources left in the grant or all PDUs belonging to the same PDU Set or data burst have been packed into the TB for transmission."
+  }
+ ],
+ "reported": []
+}

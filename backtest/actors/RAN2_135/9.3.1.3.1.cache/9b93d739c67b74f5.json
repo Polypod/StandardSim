@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues primarily through simulation results and quantitative performance comparisons, presenting numerical evidence to support its positions while maintaining a measured, analytical tone; when evaluation depends on unresolved physical-layer assumptions it explicitly flags the dependency rather than insisting on a conclusion, and is willing to defer or postpone its own proposals until upstream work stabilizes."
+  },
+  {
+   "how": "Frames arguments around methodological fairness—insisting that baselines be properly defined and comparisons be apples-to-apples—and uses deployment-relevant traffic scenarios (e.g., TCP buffer dynamics) to question the practical effectiveness of competing approaches; maintains a constructive, study-item-oriented tone that yields on timing and sequencing when other groups' progress is pending, but keeps returning to the need for adequate evaluation conditions before conclusions are drawn."
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Option 1 (MAC notifies all RLC entities) is simpler than requiring MAC to know the transmission mode of each LCH/RLC entity.",
+   "quote": "option 1 seems simpler since it allows MAC to provide a generic failure indication without considering the transmission mode of the associated RLC entity"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC can identify which LCHs/RLC entities are associated with the failed MAC PDU and indicate failure accordingly.",
+   "quote": "the MAC entity in the UE can identify the LCHs/RLC entities associated with the MAC SDUs included this failed MAC PDU"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UM RLC entity ignores the failure indication, so FARQ retransmission is effectively AM-only.",
+   "quote": "the UM RLC entity which receives the indication can ignore the indication"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AM RLC treats HARQ failure as NACK for all RLC SDUs/segments in the failed PDU and reconstructs new PDUs from them.",
+   "quote": "the AM RLC entity considers a negative ack is received for the RLC SDUs or RLC SDU segments included in the RLC PDU"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "If the failed RLC PDU was a control PDU (STATUS PDU), the AM RLC should re-trigger and reconstruct it.",
+   "quote": "the AM RLC entity can trigger the status report and construct a RLC control PDU (STATUS PDU) again"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CEs that are time-critical or need high reliability should be re-triggered by the MAC entity upon HARQ failure.",
+   "quote": "The failed MAC PDU may also include a MAC CE which may be time-critical or needs high reliability. In this case, the MAC entity can re-trigger the control information and re-generate the MAC CE."
+  }
+ ],
+ "reported": []
+}

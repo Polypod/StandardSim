@@ -1,0 +1,205 @@
+{
+ "links": [
+  {
+   "item": "O1-1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2-1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4-1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4-2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5-1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5-2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5-3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6-1",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "against"
+  },
+  {
+   "item": "O6-2",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "against"
+  },
+  {
+   "item": "O6-3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Discarding remaining UM segments upon HARQ NACK avoids unnecessary resource waste",
+   "quote": "if UE can discard the other RLC SDU segments of the RLC SDU in the corresponding MAC PDU based on UL HARQ process status of NACK, unnecessary resource waste can be avoided"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Re-triggering MAC CEs and RLC control PDUs upon HARQ failure reduces latency significantly",
+   "quote": "MAC CE and RLC control PDU can be sent as soon as possible, which is beneficial to communication"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Re-triggering RLC control PDUs avoids waiting for long next triggering conditions",
+   "quote": "UE can transmit these MAC CEs and RLC control PDUs only after the next triggering condition for these MAC CEs and RLC control PDUs is met. This delay may be very long."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Incrementing RETX_COUNT per HARQ indication causes premature RLF due to rapid count increase",
+   "quote": "due to the rapid increment of the RETX_COUNT, an RLF will be triggered quickly and prematurely, causing the UE to experience unnecessary service interruption"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy behavior increments RETX_COUNT at most once per RLC SDU per status report, preventing premature RLF",
+   "quote": "even if there are multiple NACKs for different RLC SDU segments in RLC status report, RETX_COUNT corresponding to the RLC SDU is only incremented once"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB set-level delivery provides significant latency reduction since typically only one CB fails per TB",
+   "quote": "Assume TB has 100 CBs and BLER=10%, on average, only one CB on average among the 100 CBs within the CB would fail"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TB-level delivery forces successful CBs to wait multiple HARQ RTTs behind a single failed CB",
+   "quote": "the performance improvement compared with TB-level delivery is the multiple HARQ RTT latency that the failed CB blocks the successful CBs"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current chain-like decoding prevents parallel processing even when CBs could be delivered early",
+   "quote": "Chain-like decoding of MAC PDU in the TB granularity forbids parallel demultiplexing/disassembly of CBs"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Metadata approaches leave data partially demultiplexable, complicating RX implementation for fragmented data management",
+   "quote": "data in each successfully received CB/CB set cannot be fully demultiplexed and disassembled, which significantly complicates the RX implementation for managing fragmented data"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Adding headers introduces excessive specification complexity including heavy RAN1 channel coding impact",
+   "quote": "Method 3 will introduce excessive specification complexity, particularly regarding its heavy impact on RAN1 channel coding (e.g., TBS determination and CB segmentation, etc)"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Boundary alignment via CB set-level LCP completely solves the problem with low specification and implementation impact",
+   "quote": "Method 1 can completely solve the problem, and it has less impact on both specification and implementation"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple TBs approach has higher specification impact and requires stronger UE capability than boundary alignment",
+   "quote": "Compared with Method 1, Method 2 has a higher specification impact and requires stronger UE capability"
+  }
+ ],
+ "reported": []
+}

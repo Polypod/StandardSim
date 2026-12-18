@@ -1,0 +1,209 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Event-triggered reporting is less resource consuming and more suitable for bursty traffic than periodic reporting.",
+   "quote": "Compared with Alternative 1, Alternative 2 is less resource consuming and more suitable for bursty traffic."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CE reduces scheduling latency compared to RRC signalling by avoiding extra processing delay and inter-layer interactions.",
+   "quote": "the scheduler can utilize it directly without incurring extra RRC processing delay or inter-layer interactions required for RRC signalling"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Implementation-based approaches avoid standardization impacts and can be deployed without protocol changes.",
+   "quote": "Solutions 2 and 3 are implementation-based and can be deployed without standardization impacts."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Standardized mapping to dedicated RB/LCH brings higher implementation complexity.",
+   "quote": "Solution 1 relies on standardization support, which inevitably brings higher implementation complexity."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dedicated high-priority RB/LCH approach has high resource overhead and limited scalability.",
+   "quote": "High resource overhead (each channel requires separate RLC entity)"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "1:1 QoS flow-to-DRB mapping completely eliminates HOL blocking from multiplexing with no protocol modification needed.",
+   "quote": "Completely eliminates HOL blocking caused by multiplexing multiple QoS flows onto the same DRB."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "1:1 mapping significantly increases DRB count, risking bearer resource exhaustion and poor scalability.",
+   "quote": "Significantly increases the number of DRBs, which may exhaust radio bearer resources."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A delivery indication bit in PDCP header is lightweight and readily deployable with minimal protocol change.",
+   "quote": "Lightweight and simple—only requires a single flag in the PDCP PDU header (e.g., 1 reserved bit)."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Bypassing reordering buffer via delivery indication may cause out-of-order delivery at upper layers.",
+   "quote": "Bypassing the reordering buffer may lead to out-of-order delivery at the upper layer, depending on the upper-layer protocol's tolerance."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The t-Delivery timer provides a generic solution across multiple HOL scenarios without header format changes.",
+   "quote": "A generic solution applicable across multiple HOL blocking scenarios."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "RAN2 should postpone service awareness signaling until SA2 concludes on coordination layer design.",
+   "quote": "RAN2 can postpone discussion on service awareness signaling until SA2's concludes on the coordination layer introduction and the RAN visibility of the exchanged information."
+  }
+ ],
+ "reported": []
+}

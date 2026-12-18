@@ -1,0 +1,119 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate MAC CE avoids complicated coexistence/unification with BSR/DSR triggering and cancellation",
+   "quote": "the triggering, cancellation of the burst information report is independent of those of BSR/DSR"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Unifying burst info with BSR/DSR makes triggering and cancellation very complicated",
+   "quote": "If a unified approach is selected, BSR, DSR and burst information will be included in the same MAC CE with variation of different MAC CE formats depending on optionality of fields, and the triggering, cancellation of these three types of reports will get very complicated."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predicted data is not urgent enough to justify finer granularity than legacy BSR",
+   "quote": "The predicted data information is not as urgent as the current buffer status information so there is no motivation to use a finer report granularity than the legacy BSR."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Finer granularity than per-LCG adds overhead without sufficient benefit for predictive information",
+   "quote": "To reduce report signaling overhead, other report granularity can also be considered, such as per-LCH, per-LCG as in BSR/DSR."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Splitting PDCP into multiple RLC bearers enables selective out-of-order delivery by QoS flow or packet type",
+   "quote": "one PDCP entity can split into multiple RLC bearers to carry different QoS flows or different types of data packets"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-QoS-flow in-order delivery configuration within one DRB addresses HOL blocking between flows",
+   "quote": "By different treatment of QoS flows on their in-order delivery configuration inside one DRB, the HOL blocking issue can be addressed to some extent."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "New 6G application traffic patterns resemble XR and can leverage PDU Set concept from day 1",
+   "quote": "The traffic patterns of these modern applications have some similarities with XR traffic, such as video frames with high data rate and different importance, burst data arrival, low latency, etc."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-modality awareness should extend to UE side beyond CN-to-gNB signalling",
+   "quote": "In 6G, multi-modality awareness can be implemented at UE side as well, to support UE QoS flow coordination and synchronization."
+  }
+ ],
+ "reported": []
+}

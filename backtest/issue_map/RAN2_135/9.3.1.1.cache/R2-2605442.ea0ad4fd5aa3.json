@@ -1,0 +1,156 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective out-of-order delivery avoids unnecessary lower-layer retransmissions that dynamic timer adaptation would cause",
+   "quote": "selective out-of-order delivery has fewer impacts to lower layers since adapting the t-Reordering timer may lead to unnecessary retransmissions at the lower layers if a packet is deemed as lost at the PDCP layer dynamically"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static single timer leads to multiplied delays when multiple gaps exist in the reordering window",
+   "quote": "since 5G NR only supports one timer to be running per PDCP receiving entity, multiple gaps in the reordering window can lead to multiplied delays on those received packets whose sequence numbers fall sequentially after the gaps"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static timer causes additional delays for packets not impacted by out-of-order delivery",
+   "quote": "Such static timer may also lead to additional delays on packets that are not impacted by out-of-order delivery (e.g., packets carrying TCP ACKs)"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer reduces header overhead and prevents duplicated SN space in standalone architecture",
+   "quote": "a merged sub-layer is more beneficial to reduce the header overhead as well as prevent duplicated SN space"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged layer avoids inter-layer communication needed for shared SN between separate layers",
+   "quote": "Such a new sub-layer also avoids the need for any inter-layer communication that may be required to ensure that the SN is reused"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate layers require increased inter-layer interaction for single SN operation",
+   "quote": "For separate PDCP and RLC, some increased inter-layer interaction is expected"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Combined mode avoids multiple DRB setups for differentiated treatment based on transfer mode",
+   "quote": "a combined mode of data transfer is beneficial in avoiding such multiple set up DRBs for differentiated treatment based on the mode of data transfer"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified mode reduces UE memory and processing constraints compared to setting up separate AM and UM DRBs",
+   "quote": "one merged DRB needs to be set up for AM mode whereas another merged DRB needs to be set up for UM mode of data transfer. This can obviously increase the memory as well as processing constraints on the UE"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unified L2 retransmission at higher layer degrades FARQ latency benefit due to F1 interface delay",
+   "quote": "if such a unified L2 retransmission function lies in a higher L2 (e.g., PDCP) – it may degrade the latency benefit offered by FARQ due to the added latency of the F1 interface"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Placing PDCP retransmissions at lower layer increases handover complexity in inter-DU scenarios",
+   "quote": "Placing the PDCP retransmissions at a lower L2 (e.g., RLC) may bring additional complexity during handover specifically relating to the inter-DU scenario"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified status report format is straightforward to design since segment information is only included when missing segments are identified",
+   "quote": "since the segment information is only included when missing segments are identified at the RLC receiving entity, it is not very difficult to design a unified status report format"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified status report is useful even without merged layer for simplicity",
+   "quote": "Even when a merged layer is not supported, a unified status report format is useful for simplicity"
+  }
+ ]
+}

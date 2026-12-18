@@ -1,0 +1,228 @@
+{
+ "links": [
+  {
+   "item": "O1-1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1-2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1-3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1-4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2-1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3-1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6-1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6-2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against"
+  },
+  {
+   "item": "O6-3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6-4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7-1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7-2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7-3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer creates difficulties for dual connectivity data splitting across nodes.",
+   "quote": "Merged PDCP and RLC layer would impose multiple functionality difficulties for various dual connectivity options."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merging complicates CU-DU split architecture design.",
+   "quote": "Merging PDCP and RLC would complicate the CU-DU split functionality under RAN3 discussion."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer impacts handover procedure and SDU/segment retransmission.",
+   "quote": "Merging PDCP and RLC into one layer will impact the handover procedure and the transmission of SDU and SDU segments."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Data duplication benefits cannot be realized with merged layers.",
+   "quote": "It is unclear how to support data duplication when PDCP and RLC are merged."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SN in PDCP header prevents RLC from identifying segments during reassembly.",
+   "quote": "If the SN is exclusively contained in the PDCP header, the RLC layer may not be able to correctly reassemble segmented SDUs."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SN in RLC header enables all segments to carry identical SN for correct reassembly.",
+   "quote": "Option 2 supports segmentation and reassembly naturally."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate SN space for control PDUs adds unnecessary protocol complexity.",
+   "quote": "it requires additional window managements for the PDCP control PDUs, which causes too much protocol complexity."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP-only retransmission has higher latency and cannot support segment-level retransmission.",
+   "quote": "If unified retransmission is supported in the PDCP layer, there is higher latency due to PDCP operations and F1-U delay under CU-DU split; there is also resource waste because retransmission for segments could not be supported."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC-only retransmission cannot handle security key change during handover.",
+   "quote": "If unified retransmission is supported in the RLC layer, after handover, the SDUs have to be handled with the target node's security functions before retransmission, which involves PDCP necessarily."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate retransmissions address both real-time Uu loss recovery and handover lossless delivery.",
+   "quote": "For 6G, it is preferred to keep separate PDCP and RLC retransmissions."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single SN allows RLC status report to serve both RLC and PDCP retransmission, reducing redundancy.",
+   "quote": "using the RLC status report for both RLC and PDCP retransmission can be considered under single SN."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unnecessary reordering introduces additional latency for services that do not need in-order delivery.",
+   "quote": "Currently, RAN is not aware of whether reordering is needed for a service flow. Additional latency may be unnecessarily introduced when reordering is applied."
+  }
+ ]
+}

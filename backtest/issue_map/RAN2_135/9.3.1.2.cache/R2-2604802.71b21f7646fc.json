@@ -1,0 +1,185 @@
+{
+ "links": [
+  {
+   "item": "P3a",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DRB separation via QoS-based traffic routing fundamentally resolves HOL blocking at the transmitter, making receiver-side OoO delivery unnecessary",
+   "quote": "with UE-reported QoS change information (Proposal 1) and corresponding DRB establishment (Proposal 2), HoL blocking can be fundamentally resolved at the transmitter side"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-packet inspection at the receiver for selective OoO delivery adds unjustified complexity when HOL blocking is already solved by DRB separation",
+   "quote": "the additional complexity of per-packet inspection at the receiver side is unjustified"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "t-Reordering timer adaptation has significantly lower implementation complexity than per-packet inspection for OoO delivery",
+   "quote": "Has significantly lower implementation complexity than per-packet inspection"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "t-Reordering timer adaptation only impacts the receiver side with no changes to transmitter behaviour",
+   "quote": "Only impacts the receiver side (PDCP), with no changes to transmitter behaviour"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "t-Reordering timer adaptation is already part of the existing PDCP framework",
+   "quote": "Is already part of the existing PDCP framework"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Timing as an interval relative to reporting transmission provides a deterministic reference enabling precise Just-in-Time scheduling",
+   "quote": "Standardizing timing as an interval relative to reporting transmission provides a deterministic reference for gNB \"Just-in-Time\" scheduling"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Implementation-agnostic timing interpretation ensures consistent multi-vendor interoperability",
+   "quote": "we ensure an implementation-agnostic interpretation. This is vital for maintaining consistent multi-vendor interoperability"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Complementary Early SR/BSR enables UE self-regulation without requiring standardized real-time performance monitoring for mispredictions",
+   "quote": "the coexistence of normal SR/BSR serves as a safety net that enables the UE to operate without stringent, standardized real-time performance monitoring"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Graceful degradation ensures system performance naturally reverts to standard scheduling if predictions are missed",
+   "quote": "this framework allows for incremental deployment and graceful degradation, ensuring that system performance naturally reverts to standard scheduling if a prediction is missed or a UE does not support the feature"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A dedicated MAC CE with unique LCID maximizes MAC layer efficiency by allowing standalone reporting or padding utilization",
+   "quote": "To maximize MAC layer efficiency, the UE should be allowed to report the Early BSR opportunistically, either as a standalone MAC CE (when sufficient resources are granted) or by utilizing padding space in a MAC PDU"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Tethering and UE aggregation are very common 6G scenarios where E2E experience depends on additional non-3GPP links and should be in study scope",
+   "quote": "In 6G era, it is very common that a user has multiple devices around the user"
+  }
+ ],
+ "reported": []
+}

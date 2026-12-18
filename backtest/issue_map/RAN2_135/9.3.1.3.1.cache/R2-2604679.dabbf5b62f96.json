@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to collision-free methods ensures service continuity and reliability after CB-PUSCH failures.",
+   "quote": "Treating CB-PUSCH as an initial fast path with a deterministic fallback to a collision-free scheduled method can ensure service continuity and reliability."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Direct RACH fallback avoids latency inherent in SR procedures when dedicated resources are missing.",
+   "quote": "to avoid the latency inherent to the SR procedure, the UE can be permitted to fall back directly to the RACH procedure once the CB-PUSCH retransmission limit is reached."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network control over CB-UL configuration allows balancing spectrum efficiency with strict latency requirements across different loads.",
+   "quote": "it is essential for the network to maintain control over the standardized configuration to ensure the latency requirements are met while maintaining the spectrum efficiency."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity SR enables immediate resource allocation by conveying buffer status or traffic type directly.",
+   "quote": "by allowing SR to deliver slightly detailed information such as buffer status level or traffic type, the network may be able to immediately allocate sufficient and appropriate UL resource to the UE upon SR reception."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Detailed SR reduces overall uplink scheduling latency compared to multi-step processes.",
+   "quote": "This approach thus can shorten the overall UL scheduling latency."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified mechanism efficiently combines delay and buffer reporting based on service characteristics.",
+   "quote": "So, to efficient and unify buffer status reporting, a unified buffer status reporting mechanism (say Unified BSR) can be used to report both buffer size and remaining time of buffered data"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network configuration of reporting types per service reduces signalling overhead compared to reporting all information always.",
+   "quote": "In order to reduce the signalling overhead, the delay status information can only be reported for services characterized by relatively strict packet delay budget (PDB) and the buffer size is reported for other services."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG-level reporting strikes a balance between reporting efficiency and accuracy for similar QoS requirements.",
+   "quote": "reporting the Unified BSR per LCG strikes a good balance between reporting efficiency and reporting accuracy."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Reporting per logical channel increases the size of the Unified BSR MAC CE which should be minimized.",
+   "quote": "since the Unified BSR itself is the signalling overhead, it is preferable to make the size of the Unified BSR as small as possible."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity like per-QF reporting can still be achieved via mapping configurations without changing the baseline.",
+   "quote": "One could argue that we may need to consider finer granularity such as per LCH reporting or per QF reporting. However, considering that multiple LCGs can be configured, network may configured one QF to one LCG mapping."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified triggering events support efficient network scheduling for 6G.",
+   "quote": "In 6G, to efficient network scheduling, all types of the triggering events defined for BSR and DSR should be supported for Unified BSR."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,205 @@
+{
+ "links": [
+  {
+   "item": "O7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE autonomous adjustment within NW-configured ranges is more efficient when no UE-NW alignment is needed, avoiding unnecessary signalling overhead.",
+   "quote": "For parameters doesn't need to be synced between UE and NW, UE autonomously adjust the L2 parameters within NW configured L2 parameter sets/values, e.g., under NW configured triggers or conditions, without indication to NW."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Requiring explicit NW confirmation for all adaptations adds latency and signalling overhead unnecessarily for parameters that do not affect peer state.",
+   "quote": "if common understanding is not needed between UE and NW, then UE can update the parameters based on NW provided parameter sets/ranges without further indication to NW"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Deferring per-parameter classification avoids premature standardization before UP functionality design stabilizes.",
+   "quote": "RAN2 can postpone the decision on which L2 parameters is needed to be synced between UE and NW until sufficient progress is made, e.g., when the UP functions are stable."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Classifying all parameters into detailed categories before UP functionality is stable risks rework and specification churn.",
+   "quote": "Case-by-case analysis is needed to understand whether the value of a given L2 parameter needs common understanding between the network and the UE."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic QoS profile changes (S2) pose fundamentally new requirements compared to legacy, warranting separate treatment in L2 adaptation design.",
+   "quote": "Scenario S2 where QoS can be dynamically changed also pose new requirement on L2 adaption compared to legacy."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Studying generic adaptation procedures independent of triggering condition wastes effort on scenarios already covered by legacy mechanisms.",
+   "quote": "Among the identified use cases, the important aspect is to identify what's additionally needed to be standardized compared to legacy mechanism."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NW deploys different scheduling strategies depending on whether data is in AS buffer, stuck in upper layers, or predicted, so the report must allow differentiation.",
+   "quote": "Due to different expectation and scheduling strategies used at NW's side for each cases, it is desired to allow NW to different cases either based on the different signaling (e..g, different MAC CEs), or based on different signaling included in the report"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reporting combined volume without distinguishing source prevents NW from applying appropriate scheduling strategy for each case.",
+   "quote": "for case 2, there are different cases: (1) generated burst in application layer and soon will be available at RAN, in such case the reported information/format can be similar to case 1. (2) Data is stuck in upper layer, e.g., due to TCP congestion, in such case even NW provides grant for the UE, the stuck packets still cannot be delivered to AS buffer for transmission."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG granularity aligns with legacy BSR and is sufficient since burst reporting serves scheduling purposes.",
+   "quote": "Considering the burst information report is mainly used for scheduling purpose, it is preferred to use the same granularity as legacy BSR (i.e., LCG)."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single bit in PDCP header enables selective out-of-order delivery to resolve intra-flow HOL blocking simply and effectively.",
+   "quote": "To solve intra-QoS-flow HoL blocking issue at higher layers, one bit is added in the PDCP header to indicate that the PDU can be delivered out of order."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "DRB-to-multiple-LCH mapping with per-LCH OoO configuration is more complex than a simple PDCP header bit approach for solving intra-flow HOLB.",
+   "quote": "This can be easily achieved by including one-bit indication in the PDU header to allow the receiver side to know whether out-of-order delivery is used for the PDU or not"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-18 XR solutions already provide PDU set differentiation within QoS flow and can serve as baseline for 6G study.",
+   "quote": "For scenario S3, XR solution can be seen as baseline for PDU set level differentiation within QoS flow while input from SA2/SA4 is needed on whether there will be additional granularity (e.g., burst) having different QoS attributes within the same QoS flow."
+  }
+ ],
+ "reported": []
+}

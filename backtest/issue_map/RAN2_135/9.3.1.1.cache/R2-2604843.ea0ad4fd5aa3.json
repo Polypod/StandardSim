@@ -1,0 +1,116 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC is the natural place for segmentation when CU-DU split is deployed because resource allocation is done in DU.",
+   "quote": "When HLS is deployed, it is hard for CU to handle segmentation since the resource allocation is done in DU."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Moving segmentation to MAC increases complexity of window management and SN numbering at MAC.",
+   "quote": "One option is it can be handled by MAC, but that increases complexity in terms of window management and SN numbering for MAC."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Option 2 (SN in RLC header) has a cleaner design with less standard impact on PDCP and RLC procedures.",
+   "quote": "we think Option 2 has a cleaner design and may have less standard impact on PDCP and RLC procedures."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Option 1 requires RLC to inspect into RLC SDU to parse PDCP header which is not standard practice.",
+   "quote": "This is normally not in a standard way and can be done by implementation."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Option 2 impacts F1 interface in CU-DU split scenario though no blocking issue exists.",
+   "quote": "One issue for Option 2 is how to support the SN transfer in CU-DU split scenario. It impacts F1 interface which is in RAN3 domain."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Alternative 1 (common SN space for control PDUs) has lower standard impact and lower complexity than alternatives.",
+   "quote": "Among these alternatives, we prefer Alternative 1 since is has lower standard impact and lower complexity."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Dedicated RB for control PDUs involves interaction between different PDCP entities and increases maintenance cost for sparse packets.",
+   "quote": "This alternative involves interaction between different PDCP entities. It may also increase the maintenance cost for a separate RB just for sparce packets."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HOL blocking risk from control PDU to SDU is not critical because control PDUs are far fewer than SDUs.",
+   "quote": "we think it is not a critical issue since the amount of PDCP Control PDU is much less than that of PDCP SDU."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple discard mechanisms introduced across NR releases create interworking complexities in standardization and implementation.",
+   "quote": "These discard related mechanisms are interworking together and introduce complexities in standardization and implementation."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unifying or restructuring discard mechanisms yields a cleaner design.",
+   "quote": "It is better to unify or re-struct these mechanisms to have a clean design."
+  }
+ ]
+}

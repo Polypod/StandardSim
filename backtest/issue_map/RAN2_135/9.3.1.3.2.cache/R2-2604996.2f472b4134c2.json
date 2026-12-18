@@ -1,0 +1,187 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Fragmented formats increase UE implementation complexity",
+   "quote": "This increases the UE implementation complexity, and it prevents the network from multiplexing the responses to 4-step and 2-step UEs into a single MAC PDU, even when the two RA types share the same RO."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified format enables multiplexing of responses to both RA types in one MAC PDU",
+   "quote": "it prevents the network from multiplexing the responses to 4-step and 2-step UEs into a single MAC PDU, even when the two RA types share the same RO."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current 5G RAR formats lack extensibility for future features",
+   "quote": "The payload layout is fixed and octet-aligned without an extension mechanism, so adding a new field for a new feature is problematic, as observed in Rel-20 coverage enhancement when the RAR needed an extension for beam indication."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate RNTIs add unnecessary complexity given large field overlap",
+   "quote": "Despite the large overlap, 5G defined three separate formats with two different RNTIs and two response windows."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff only postpones attempts without adding capacity; SIB reconfiguration too slow",
+   "quote": "the backoff only postpones the re-attempts without adding any capacity: the same RACH resources are shared by even more UEs, and the access latency further increases."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-19 PRACH adaptation does not help UEs already in RA procedure",
+   "quote": "it is a cell-level reconfiguration and does not help the UEs that already started the RA procedure on the congested resources."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAR/DCI-based provisioning resolves contention at per-RA-attempt time scale",
+   "quote": "In this way, the contention is resolved at the time scale of one RA attempt rather than one SIB modification period."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Uniform per-beam allocation causes congestion on hotspots and waste on light beams",
+   "quote": "the same amount of RACH resources is associated with every SSB beam regardless of the per-beam access load, which leads to congestion on hotspot beams and unused ROs on lightly loaded beams."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Beam-specific config complements spatial-domain energy saving",
+   "quote": "The beam-specific RACH configuration also complements the spatial-domain adaptation for network energy saving, since the RACH resources of the beams that are switched off can be deactivated accordingly."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Scattered occasions prevent deep sleep due to short inactivity gaps",
+   "quote": "ROs, SSB, SIB and paging occasions are configured independently of each other and scattered in time, so the inactivity gaps between them are too short for the network to enter a deep sleep state."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Clustering creates long gaps enabling deep sleep without reducing RACH resources",
+   "quote": "When the ROs, SSB, SIB and paging occasions are grouped into a compact cluster, the gap between two clusters becomes long enough for the network to enter a deep sleep state, without reducing the amount of RACH resources."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic CG parameter adjustment via L1/L2 avoids RRC reconfiguration overhead",
+   "quote": "an active CG configuration should be adjustable via L1/L2 signaling without RRC reconfiguration, e.g., adapting the CG parameters when the traffic pattern changes."
+  }
+ ],
+ "reported": []
+}

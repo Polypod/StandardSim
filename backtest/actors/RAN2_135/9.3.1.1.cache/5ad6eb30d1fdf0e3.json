@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, constructive tone, grounding positions in simulation results and performance evaluations while consistently framing conclusions as trade-offs that can be balanced; readily offers alternative phrasings or intermediate steps when other companies push back on details, but anchors compromise proposals in quantified evidence to keep discussions productive."
+  },
+  {
+   "how": "Supports the senior delegate's bridge posture by presenting concrete implementation data and deployment-oriented observations, using a collaborative tone that emphasizes feasibility and practical integration; tends to yield on secondary design choices when the senior delegate signals consensus is achievable, but will restate measured performance figures if a compromise appears to sacrifice too much efficiency."
+  }
+ ]
+}

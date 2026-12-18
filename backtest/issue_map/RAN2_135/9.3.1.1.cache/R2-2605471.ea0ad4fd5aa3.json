@@ -1,0 +1,105 @@
+{
+ "links": [
+  {
+   "item": "10",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "13",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "13",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RoHC has known shortcomings for IoT and 6G scenarios that motivate complementary mechanisms such as SCHC",
+   "quote": "This document examines the shortcomings of RoHC considering 6G requirements and proposes that RAN2 initiate a study to evaluate the need for complementary or enhanced header compression mechanisms."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RoHC initialization overhead degrades performance for sporadic traffic and high-loss environments",
+   "quote": "Applications with sporadic traffic patterns or high-loss environments would experience repeated initialization overhead, degrading overall performance"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RoHC is poorly suited for heterogeneous and sporadic traffic with unpredictable headers",
+   "quote": "Poorly suited for heterogeneous and sporadic traffic (and traffic with highly dynamic or unpredictable headers, which makes header compression virtually impossible)"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RoHC context synchronization overhead increases energy consumption for constrained IoT devices",
+   "quote": "RoHC complexity, context maintenance and synchronization overhead may increase energy consumption for battery-constrained IoT devices with sporadic traffic"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RoHC net benefit for IoT traffic characteristics is limited",
+   "quote": "Considering ROHC design and the IoT traffic characteristics, the net benefit of ROHC for IoT seems limited"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RoHC is not suited for lossy scenarios on constrained links with significant feedback delays such as NTN",
+   "quote": "ROCH may not be suited for lossy scenarios on constrained links with significant feedback delays (e.g. NTN)"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RoHC lacks standard multi-vendor context transfer during handovers limiting efficiency in high-mobility scenarios",
+   "quote": "there is no multi-vendor, standard procedure for transferring ROHC contexts between base stations"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RoHC implementation complexity and resource consumption are significant concerns",
+   "quote": "Complexity of implementation and high resource consumption for establishing and maintaining compression context and state machines"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RoHC may not be sufficiently energy-efficient for ultra-low-power devices requiring very long lifetime",
+   "quote": "ROHC may not be sufficiently energy-efficient for achieving a very long lifetime"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RoHC alone is insufficient for 6G IoT scenarios suggesting limitations extend to any scheme relying solely on it without enhancements",
+   "quote": "RAN2 to consider the limitations of RoHC, including context establishment, synchronization, and maintenance overhead, when evaluating header compression mechanisms for future IoT scenarios in 6G."
+  }
+ ],
+ "reported": []
+}

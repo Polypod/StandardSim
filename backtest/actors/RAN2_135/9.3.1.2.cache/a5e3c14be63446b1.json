@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "This delegate argues in a measured, collaborative tone, building its case through structured observations that reference system-level dependencies and existing specification baselines (e.g., SA2 study items, 5G QoS model) before proposing study items. It frequently acknowledges the need for cross-group coordination by suggesting liaison statements rather than insisting on unilateral solutions. It yields on specific parameter choices or option numbering when other delegates raise practical implementation concerns, but maintains its framing that end-to-end service experience must anchor any discussion."
+  }
+ ]
+}

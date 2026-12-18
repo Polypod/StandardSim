@@ -1,0 +1,141 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged L2 layers would naturally support a single status report, simplifying the protocol.",
+   "quote": "If the PDCP and RLC layers are merged into a single layer, a single status report would naturally be supported."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP-only retransmission incurs higher latency than RLC, aggravated by F1-U delay under CU-DU split.",
+   "quote": "PDCP is designed for non-real-time operation, so triggering and executing retransmission in PDCP incurs higher latency than in RLC, an effect that is aggravated by the F1-U delay under the CU-DU split architecture"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP can only retransmit complete SDUs, not segments, wasting resources.",
+   "quote": "PDCP can only retransmit complete SDUs and cannot retransmit SDU segments, leading to unnecessary resource consumption"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC-only retransmission fails during handover because security keys differ between source and target nodes.",
+   "quote": "because the source and target RAN nodes always use different security keys, SDUs/segments retransmitted by RLC on the basis of the source key cannot be correctly processed at the target side"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The two retransmission roles are complementary: RLC handles real-time reliability while PDCP handles handover lossless delivery.",
+   "quote": "These two roles are in fact complementary: RLC retransmission ensures reliability for real-time data transmission, while PDCP retransmission ensures lossless delivery during handover when the security material changes and RLC ARQ cannot operate across the source and target gNBs."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common status report at RLC avoids maintaining similar timers (t-RxDiscard and t-reordering).",
+   "quote": "This could avoid maintaining similar timers (t-RxDiscard, t-reordering) ."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC SN gap reporting resolves both PDCP and RLC gaps simultaneously, enabling timely convergence of state machines.",
+   "quote": "reporting the gap at the RLC SN level not only provides the same information needed by PDCP in single-SN operation, but also allows timely convergence of RLC state machines and window movement"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP SN gap report does not resolve corresponding RLC gap, causing delayed window advancement.",
+   "quote": "While a PDCP SN gap report can unblock PDCP in-order delivery, it does not resolve the corresponding RLC gap."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing reduces complexity at MAC PDU generation time by allowing early processing before UL grant arrival.",
+   "quote": "Upon arrival of an PDCP SDU the SDU can be processed straight down to the RLC PDU before the reception of an UL grant. This can reduce the processing complexity at the time of MAC PDU generation when the UL grant arrives"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-order delivery of delay-critical packets improves user experience/QoE without waiting for missing SDUs.",
+   "quote": "For delay-critical packets it might be better for the user experience/QoE when PDCP delivers the packets higher layer even though t-reordering might be still running."
+  }
+ ],
+ "reported": []
+}

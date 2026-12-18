@@ -1,0 +1,93 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Applying HARQ failure indication to UM saves radio resources by avoiding transmission of useless subsequent segments",
+   "quote": "in UM mode, when UMD PDU segments are transmitted, if a segment transmission has already failed, there is no need to transmit the subsequent segments of the same PDU; in this way, radio resources can be saved"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No additional design burden on MAC and physical layers for UM applicability",
+   "quote": "applying the final HARQ transmission result indication to UM mode will not increase the design burden on the MAC layer and the physical layer"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sender can inform receiver about stopped transmissions to avoid unnecessary waiting",
+   "quote": "the sender could inform the receiver of the PDU segment information that will no longer be transmitted, so as to avoid unnecessary waiting by the receiver"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Not all AM PDUs require FARQ; traditional ARQ suffices for low-importance or non-delay-critical PDUs",
+   "quote": "not all AM PDUs require to do FARQ. For example, for PDU Sets of low importance, there is no need to execute FARQ, the traditional ARQ mechanism is sufficient"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Only certain services like XR have extremely stringent latency requirements warranting FARQ",
+   "quote": "Only certain services, such as XR, have extremely stringent latency requirements"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Cross-layer interaction requires maintaining mapping between MAC subPDU and RLC PDU identifiers (SN, SI, SO)",
+   "quote": "This involves cross-layer interaction between RLC layer and MAC layer and requires maintaining a mapping relationship between a MAC subPDU and an RLC PDU that contain the same data."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Standardized mechanism enables fast ARQ retransmission trigger via RB ID and unique PDU identification",
+   "quote": "Based on the RB ID information of the delivered PDU and the aforementioned unique identification information of the PDU, the MAC layer can indicate the transmission result of this RLC PDU to the RLC layer, and the RLC layer then triggers the retransmission of this PDU."
+  }
+ ],
+ "reported": []
+}

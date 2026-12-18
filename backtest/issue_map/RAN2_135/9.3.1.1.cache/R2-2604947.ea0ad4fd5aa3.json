@@ -1,0 +1,124 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC-based segmentation adapts better to actual transmission opportunity due to direct knowledge of grant/TB size.",
+   "quote": "Moving segmentation closer to MAC may have potential benefits because MAC has direct knowledge of the actual grant size and transport block size."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "MAC-based segmentation introduces new dependencies, state handling, and signaling complexity.",
+   "quote": "this may also require MAC to become aware of Single SN-related information and may introduce additional complexity in MAC window/state handling, reassembly, ARQ interaction, and CU-DU split signaling"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MAC segmentation under CU-DU split requires additional inter-node signaling for SN awareness.",
+   "quote": "If segmentation is moved to MAC, the DU-side MAC may need additional information from the CU-side SN-owning layer, especially if the Single SN is assigned above the DU."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Strict in-order delivery increases HOL blocking and latency for delay-sensitive PDUs.",
+   "quote": "Strict in-order delivery within a DRB may increase HOL blocking and latency for delay-sensitive PDUs"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different packets within the same DRB may have different sensitivity to delay and ordering, requiring selective out-of-order delivery.",
+   "quote": "For mixed traffic or multiple flows mapped to the same DRB, a single strict reordering behavior may not always match the requirement of all packets."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Timer-based reordering leads to large receiver buffering and memory pressure at high throughput.",
+   "quote": "At high DL throughput, timer-based PDCP reordering may lead to large receiver buffering when missing PDUs block delivery of later received PDUs, which may increase memory pressure, processing load and latency."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common L2 retransmission should inform reordering when a missing PDU will not be recovered, reducing unnecessary waiting.",
+   "quote": "common L2 retransmission should not only decide what to retransmit, but should also provide a clear basis for when receiver reordering can stop waiting for a missing PDU"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without alignment between retransmission decisions and reordering, receiver continues waiting unnecessarily causing HOL blocking.",
+   "quote": "the receiver may continue waiting for a missing SN until the reordering timer expires, even when the common retransmission function has already determined that the missing PDU will not be recovered. This may unnecessarily increase HOL blocking and receiver buffering."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-UE grant avoids blocking high-priority or delay-critical data when finer-grant is LCH/LCG-specific and parallel PUSCH is not supported",
+   "quote": "If only per-LCH UL grant or per-LCG UL grant was introduced, there is the risk that UE has high priority data/MAC CE or delay-critical data but these data/MAC CE cannot be transmitted due to the UL grant is LCH/LCG specific."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE has better knowledge of buffer status than gNB so per-UE grant lets UE decide what to transmit",
+   "quote": "Since the UE has more accurate knowledge of its own buffer status than the aNB, it is preferable to let the UE determine the data to be transmit upon receiving UL grant."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-LCG or per-LCH grants risk blocking critical data under DFT-S-OFDM without parallel PUSCH",
+   "quote": "Under this scheme, simultaneous parallel PUSCH transmissions is not supported for a single UE."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified reporting should use similar triggers as existing BSR/DSR including event-triggered and periodic",
+   "quote": "For 6G, if unified scheduling information reporting is supported, it should also be triggered based on logical channel with similar triggers."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "New trigger events beyond existing ones are FFS and can be discussed later",
+   "quote": "Whether new triggers is necessary can be further discussed."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PHR remains important for UL scheduling and should continue to be supported separately in 6G",
+   "quote": "In 5G NR, besides BSR/DSR, PHR also plays an important role in UL scheduling. It informs the network of the remaining power headroom at the UE. Hence, PHR should also be supported in 6G."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy two-step LCP guarantees priority and prevents starvation, suitable as baseline",
+   "quote": "If UL scheduling granularity is per UE, the legacy two-step LCP can guarantee the priority while preventing starvation. It can be used as baseline in 6G."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed LCP parameters may not suit bursty traffic risking PDB violation due to insufficient tokens",
+   "quote": "With fixed LCP parameters, tokens are added into the token bucket uniformly according to the PBR (for GBR services, PBR is equal to GBR). Once the token bucket is full, no further tokens can be added."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic LCP parameter adjustment needed for bursty traffic e.g., relaxing bucket size or adjusting token rate",
+   "quote": "in 6G, it is worthwhile to investigate dynamic LCP parameters in order to meet the requirements of bursty data traffic, e.g. relax the bucket size restriction for bursty data traffic or adjusting the token addition rate based on the expected PDB of the data burst."
+  }
+ ],
+ "reported": []
+}

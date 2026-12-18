@@ -1,0 +1,159 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH performance depends heavily on unresolved physical layer assumptions making results inconclusive",
+   "quote": "CB-PUSCH performance over the baseline is highly dependent on the underlying physical layer assumptions."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current simulation results cannot determine whether CB-PUSCH provides meaningful benefits",
+   "quote": "it cannot be determined whether CB-PUSCH brings major benefits over the baseline or not"
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RTG significantly improves application-layer throughput for DL transfers by reducing UL ACK latency",
+   "quote": "Round-Trip Grants can provide 23% more throughput for a 100 MB transfer compared to SR with 20 ms PUCCH period"
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RTG achieves minimal UL delay without resource waste since it uses dynamic grants only",
+   "quote": "the low latency achieved by RTG is achieved only with Dynamics Grants (DG). In fact, RTG is a type of DG. So, if there is no traffic – e.g. because the transfer is done – there is no resource wasting like in CG."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "RTG can serve as a competitive differentiator for 6G systems",
+   "quote": "RTG can be a great 6G differentiator over 5G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH breaks down under high initial request load from concurrent DL TCP transfers",
+   "quote": "CB-PUSCH does not seem effective in a scenario with so many concurrent DL TCP transfers where UE buffers are constantly getting empty and then filled again."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Excessive collisions cause large worst-case delays even with 8 DMRS collision domains at moderate loads",
+   "quote": "Even with 8 collision domains (8 DMRS) CB-PUSCH cannot handle such concentrated load and already with circa 50 UEs the behavior starts to break down due to excessive collisions."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LR-BSR achieves the same latency reduction as CB-PUSCH at low load using dedicated resources",
+   "quote": "Low-resolution BSR (LR-BSR) brings the same benefits as CB-PUSCH at low load: cutting one cycle on initial requests."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PUCCH inactivity timer allows efficient reuse of UL control resources during gaps",
+   "quote": "By using a PUCCH inactivity timer – the aNB can reclaim UL resources on gaps of traffic."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH is suitable as a last-resort mechanism when PUCCH is unavailable, complementing rather than replacing dedicated procedures",
+   "quote": "Instead of considering CB-PUSCH as a general-purpose solution, CB-PUSCH should be investigated as part of a broader strategy."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,195 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH dramatically reduces BSR latency compared to SR-based approach",
+   "quote": "Based on the agreed common parameter set, CB-PUSCH reduces the mean successful-BSR latency from 3.75~12.5 ms (SR-based, depending on the SR periodicity) to about 1.25 ms."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Shared resource pool overhead is independent of UE count unlike dedicated SR",
+   "quote": "Unlike dedicated SR, whose PUCCH overhead grows with the number of connected UEs regardless of traffic activity, CB-PUSCH uses a shared resource pool on demand, so its overhead is independent of the number of connected UEs and remains negligible at the agreed traffic load"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Contention risk is manageable through procedure design",
+   "quote": "the contention risk is controllable by triggering/stop conditions and SR/RA fallback"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Trigger and stop conditions control offered load on shared resources",
+   "quote": "Trigger conditions and stop conditions for the CB-PUSCH procedure limits the offered load on the shared resources and preserves the latency and resource efficiency gains of CB-PUSCH."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate BSR/DSR procedures create redundant signaling and inconsistent cancellation",
+   "quote": "The 5G BSR/DSR separation leads to redundant signaling, inconsistent cancellation, and LCG-level granularity insufficient for 6G multi-service scenarios."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining two independent procedures creates unnecessary overhead and complex co-existence rules",
+   "quote": "a large portion of BSR and DSR information overlaps (both carry buffer-related information). Maintaining two independent procedures creates unnecessary overhead and complex co-existence rules."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LCG-level granularity is insufficient for 6G services with heterogeneous latency urgency within same LCG",
+   "quote": "multiple logical channels within the same LCG may have vastly different latency urgency. LCG-level reporting is insufficient for accurate per-LCH scheduling."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PHR has fundamentally different triggering conditions incompatible with BSR/DSR integration",
+   "quote": "PHR has fundamentally different triggering conditions from BSR/DSR: it is triggered by pathloss change or periodically, not by buffer status. Integrating PHR with BSR/DSR would create complex, incompatible trigger conditions."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Data importance/priority reporting enables better scheduling for AI and XR services beyond what delay status captures",
+   "quote": "data importance/priority information reporting is beneficial for AI and XR services where packet importance/priority is not fully captured by delay status alone"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Parallel RAN2 study avoids sequential work between working groups and provides RAN1 concrete assumptions",
+   "quote": "RAN1#125 has already agreed to evaluate the BSR via CB-PUSCH, so studying the CB-PUSCH procedure in RAN2 in parallel provides RAN1 with concrete procedure assumptions and avoids sequential work between the two working groups."
+  }
+ ],
+ "reported": []
+}

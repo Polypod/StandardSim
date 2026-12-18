@@ -1,0 +1,87 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "",
+   "option": "",
+   "stance": ""
+  },
+  {
+   "item": "P5",
+   "issue": "",
+   "option": "",
+   "stance": ""
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 1 CG suits periodic services with fixed packet size such as URLLC, while Type 2 CG offers flexibility for voice and similar services.",
+   "quote": "For 6GR, Type 1 CG can be used for periodical services with fixed packet size and periodicity, such as URLLC, as in NR."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment of CG periodicity and number of TOs allows allocated resources to adapt to uplink traffic burstiness.",
+   "quote": "other parameters, such as CG periodicity, number of CG PUSCH transmission occasions or time pattern of the CG resource in a CG period, could also be dynamically adjusted so that the allocated CG resources can adapt to UE's uplink traffic burstiness."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR LCID/eLCID/LX mechanisms have grown increasingly complex and overhead-heavy across releases.",
+   "quote": "These mechanisms have increased MAC subheader complexity and signaling overhead."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "An explicit L field in the MAC subheader enables direct determination of MAC CE boundaries without LCID-based length derivation.",
+   "quote": "Having an explicit L field in the MAC subheader would enable direct determination of MAC CE boundaries without LCID-based length derivation, thereby simplifying MAC PDU parsing and improving processing efficiency at the UE."
+  }
+ ],
+ "reported": []
+}

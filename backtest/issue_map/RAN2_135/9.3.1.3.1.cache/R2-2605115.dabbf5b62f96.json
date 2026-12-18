@@ -1,0 +1,235 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I20",
+   "option": "I20.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dedicated CG wastes spectral efficiency for aperiodic eMBB traffic and is rarely deployed.",
+   "quote": "\"Dedicated\" CG is seldom deployed in NR due to low resource efficiency."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Operators do not deploy dedicated CG because of the resource cost.",
+   "quote": "Therefore, we seldom observe CG deployed in NR."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH enables immediate BSR on data arrival, bypassing SR delay entirely.",
+   "quote": "Always-available contention-based uplink resources are introduced in 6G to enable early BSR transmission to reduce uplink scheduling latency."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Skipping SR significantly reduces UL latency as shown by simulation results (70% reduction for small packets).",
+   "quote": "Skip SR (Scheduling Request) procedure can significantly reduce the UL latency."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sharing CB resources among UEs keeps per-UE overhead minimal while addressing SR delays.",
+   "quote": "By sharing the resources among different users, the base station can schedule always-available resources to tackle SR availability delays while keeping the cost per user down as shown in Table 2."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to RACH avoids the significant additional latency that SR would introduce.",
+   "quote": "we don't expect UE fallback to legacy SR procedure, because SR introduce significant latency."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static NR LCP cannot simultaneously meet QoE targets and avoid starvation under varying channel conditions.",
+   "quote": "The static NR LCP configuration cannot simultaneously meet per-flow QoE targets and avoid starvation across different UL data rates that occur in a channel-variant condition."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A flexible framework with UE freedom plus network override achieves both QoE and starvation avoidance without continuous parameter retuning.",
+   "quote": "This flexible framework reaches both QoE targets (from user point of view) and starvation avoidance (from base station point of view) without the need to re-tune static LCP parameters (e.g., dynamic PBR adaptation)."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Override applied only when needed limits signalling overhead compared to continuous updates.",
+   "quote": "This flexible framework aligns the UE with the network scheduling on demand that guarantees starvation prevention and keeps signalling overhead limited."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single-LCH indication bounds DCI overhead to one LCH identifier rather than a list or bitmap.",
+   "quote": "Restricting the indication to at most one LCH also bounds the additional DCI signalling, i.e., only a single LCH identifier (rather than a list or a bitmap of LCHs) needs to be carried per grant."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multi-LCH indication increases UE complexity by requiring reconciliation of multiple directives within a single real-time grant.",
+   "quote": "A multi-LCH indication requires the UE to reconcile several per-LCH directives within a single real-time grant constraint which increase UE complexity."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single-LCH override captures the dominant case where typically only one prioritized LCH needs steering.",
+   "quote": "We expect that a single-LCH override indication already captures the dominant case, because at any given time it is typically one prioritized LCH whose allocation the network needs to steer, while the baseline behaviour is sufficient for the rest."
+  }
+ ],
+ "reported": []
+}

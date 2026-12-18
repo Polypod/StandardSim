@@ -1,0 +1,181 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different signaling types are suited to different burst information dynamics (MAC CE for fast-changing, UAI for static).",
+   "quote": "MAC CE could be exploited to carry burst information which is highly variable, while UAI may be suitable for burst information with relatively low update frequency."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Event-triggered and periodic reporting serve complementary purposes: timely updates vs. continuous awareness.",
+   "quote": "event-triggered reporting enables timely updates when burst information changes, while periodic reporting allows the network to continuously maintain burst awareness."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different burst types represent different traffic stages and have different scheduling significance.",
+   "quote": "Different burst types represent different stages of traffic generation and therefore may have different significance for uplink scheduling."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current scheduling treats UL and DL independently, preventing the network from coordinating cross-direction transmissions for interactive services.",
+   "quote": "the current scheduling mechanism treats uplink and downlink independently. Consequently, the network is not aware of whether an uplink transmission is expected to trigger a downlink response, nor the characteristics of the corresponding downlink transmission."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-direction knowledge enables proactive DRX adaptation to reduce round-trip delay.",
+   "quote": "the network may proactively adapt the DRX configuration such that the UE is active when the corresponding downlink response arrives, thereby avoiding unnecessary waiting time caused by the DRX cycle."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-modal flows have synchronization dependencies invisible to QoS configurations; without awareness RAN schedules them independently, degrading user experience.",
+   "quote": "multiple flows belonging to the same application (e.g., multi-modal services) may have implicit synchronization or dependency requirements, which are not reflected in QoS configurations. Without such awareness, the RAN may schedule these flows independently, potentially degrading the overall user experience."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Tethering delay/jitter is invisible to RAN, leading to inaccurate remaining delay budget estimation and incorrect scheduling.",
+   "quote": "Some factors such as tethering delay and/or jitter introduce additional latency uncertainty, but are not visible to the RAN, which may lead to inaccurate estimation of remaining delay budget and further resulting in incorrect scheduling or prioritization."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ACK packets do not require strict in-order delivery with data packets; bypassing reordering avoids throughput degradation from congestion window shrinkage.",
+   "quote": "The timely delivery of ACK packets is vital to prevent congestion window shrinkage and throughput collapse."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without standardized handling, PDCP/RLC control information delivery becomes implementation-dependent, reducing predictable protocol behavior.",
+   "quote": "If the handling of this case is left unspecified, the network cannot rely on consistent treatment of PDCP/RLC control information when the Bj of a logical channel is exhausted."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Leaving Bj-negative handling to UE implementation alone leads to inconsistent treatment of control information.",
+   "quote": "As a result, the delivery of such control information may become implementation dependent, reducing the network's ability to ensure predictable protocol behaviour."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Parameters only applied at one side do not require alignment, simplifying the adaptation procedure and signaling.",
+   "quote": "other functionalities/parameters are only applied at one side of the protocol stack (e.g., transmitter-side or receiver-side) and may not require such alignment. Different alignment requirements may consequently lead to different adaptation procedures and signaling requirements."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single statically configured reliability setting cannot match the variability of upper-layer behavior over a flow's lifetime.",
+   "quote": "A single, statically configured degree of reliability enforcement does not match this variability."
+  }
+ ],
+ "reported": []
+}

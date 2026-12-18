@@ -1,0 +1,98 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Asynchronous window updates under FARQ cause packets to be discarded at the receiver as out-of-window.",
+   "quote": "update of the transmitting window without corresponding update of the receiving window at the peer entity would lead to new packets being discarded at the receiver due to the packet being received out of window bounds."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Synchronous window operation is essential for 6G to avoid packet loss and resource wastage.",
+   "quote": "we think it is essential that the transmitting and receiving RLC AM entities operate synchronously in order to avoid packet loss and resource wastage."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Status reports provide an additional layer of reliability against L1 residual errors in FARQ indications.",
+   "quote": "An additional benefit of maintaining the status report is an added layer of reliability in case of L1 residual errors in the FARQ indication."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FARQ and status reports should complement each other rather than replace status reports.",
+   "quote": "instead of replacing the status report at RLC level, these approaches should be used as complementary for faster retransmission."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Flushing RLC buffers on HARQ ACK risks permanent packet loss if NACK is mis-detected as ACK.",
+   "quote": "if a HPS NACK is mis-detected as a HPS ACK by the UE, and if this causes the RLC (re)transmission buffers to be flushed then the packet recovery becomes impossible."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Waiting for RAN1 avoids duplicated discussions across working groups.",
+   "quote": "we think it may be better for RAN2 to wait for further progress in RAN1 to avoid duplicated discussions."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple TBs within a slot allow MAC to identify smaller codeblocks without introducing CBG restrictions.",
+   "quote": "Such solution can allow the MAC layer to identify the smaller codeblocks in a TB instead of introducing some restriction or indication of L1 code block groups (CBGs) while keeping code block groups (CBGs) concept."
+  }
+ ]
+}

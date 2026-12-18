@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues persistently through structured lists of specific proposals, restating each position with detailed technical rationale until consensus is reached; relies heavily on specification continuity and deployment practicality to justify that a given design choice should be maintained or extended. Repeats its evidence across multiple items rather than conceding individual points quickly, though it signals willingness to defer when dependencies on other working groups are explicitly acknowledged."
+  }
+ ]
+}

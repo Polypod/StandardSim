@@ -1,0 +1,103 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Internal RLC-MAC interaction does not need standardization, reducing specification effort.",
+   "quote": "detailed UE behavior is up to UE implementation and the internal RLC-MAC interaction does not need further specification"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing MAC header parsing functionality using LCIDs can be reused by the transmitter, making UE-implementation identification feasible.",
+   "quote": "This functionality can be reused by the MAC transmitter to identify the ARQ transmitters and corresponding ARQ PDUs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC entity uses existing RLC ARQ functionality to handle retransmissions triggered by HARQ failure.",
+   "quote": "the RLC entity uses RLC functionality to trigger ARQ retransmission"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Maximizes reuse of existing RLC specifications with no impact on RLC UM mode.",
+   "quote": "This would maximize the reuse of existing RLC specifications, specifically, there would be no impact on RLC UM."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "High correlation between CB decoding success/failure means early delivery of individual CBs yields very limited gains.",
+   "quote": "Under the assumption that there is high correlation between CB decoding success/failure, it is expected to have very limited gains, if any, by early delivery of CBs"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Early CB delivery increases complexity and overhead without proven benefit.",
+   "quote": "while increasing the complexity and overhead"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Aligning CB/CBG boundaries with MAC subPDU boundaries significantly increases overhead and deteriorates throughput.",
+   "quote": "such a simple approach may significantly increase the overhead and thus, deteriorate the achievable throughput"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Additional metadata overhead must be weighed against questionable gains from early processing.",
+   "quote": "we question the gain of early processing of MAC subPDUs, also given the fact that the additional overhead caused by the metadata needs to be considered"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "RAN2 should wait for RAN1 progress before pursuing HOL blocking solutions.",
+   "quote": "Contributions on HOL blocking should take into account RAN1 progress, understand the benefits, understand all solutions on HOL blocking in L2, etc."
+  }
+ ],
+ "reported": []
+}

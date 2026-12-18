@@ -1,0 +1,127 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "1 QoS flow to N DRBs or N LCHs leads to high memory constraints and power consumption on the UE",
+   "quote": "the mapping of 1 QoS flow to N DRBs or N LCHs can lead to high memory constraints as well power consumption on the UE and may not be necessary if the adaptive L2 parameters are designed well"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Unclear how N DRBs or N LCHs would be dynamically reconfigured unless pre-established, adding complexity",
+   "quote": "it is unclear how the N DRBs or N LCHs may be reconfigured dynamically unless these DRBs or LCHs are pre-established"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "N DRBs/LCHs may be redundant when not all are needed simultaneously",
+   "quote": "This can also be redundant when all N DRBs or N LCHs may not be needed simultaneously."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Mapping to N DRBs causes even more memory/power impact than N LCHs, especially with merged PDCP-RLC layers",
+   "quote": "The memory constraints and power consumption can be even more if the mapping is to N DRBs as compared to N LCHs which may be further pronounced subject to merged or separate layers between PDCP and RLC."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptive L2 parameters can make 1:N mapping unnecessary",
+   "quote": "may not be necessary if the adaptive L2 parameters are designed well"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Same granularity for all scheduling info streamlines network processing",
+   "quote": "it would also make the processing on the network side more streamlined if all scheduling information is obtained on a singular granularity basis"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified reporting framework is simpler at same granularity",
+   "quote": "it also makes the unification of scheduling information reporting framework simpler"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mechanisms to inform network of inaccurate estimation are useful when network has not yet scheduled UE",
+   "quote": "some mechanisms to inform the network of an inaccurate estimation may be particularly useful if the network had not yet scheduled the UE"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Early reporting may cause signaling overhead and redundancy if BSR is also triggered for same data",
+   "quote": "early reporting may also lead to some signaling overhead and redundancy if the same data for which early report was triggered also triggers a BSR"
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,177 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Retrying CB-PUSCH after failure increases collision probability and latency, so falling back to dedicated SR/BSR resources is better.",
+   "quote": "the UE should fallback to SR/BSR procedures based on dedicated resources whenever possible"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RACH is more reliable and offers better coverage than CB-PUSCH for BSR retransmission when no dedicated resource exists.",
+   "quote": "As compared to CB-PUSCH transmission, RACH procedure appears to be more reliable and offers better coverage."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "If CB-PUSCH latency is similar to 2-step RA, using RACH directly would be preferable.",
+   "quote": "If the UL latency performance of CB-PUSCH is similar to that of RACH (especially 2-step RA), it would likely be better for UE to directly use RACH procedure (Option 2) for BSR retransmission."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multi-bit SR impacts PUCCH capacity and requires RAN1 involvement, making it less desirable.",
+   "quote": "this may impact PUCCH capacity and require more RAN1 involvement, so such direction is not so desirable from our perspective"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Using SR configuration ID to convey buffer info avoids PHY impacts and can be studied by RAN2 alone.",
+   "quote": "it does not involve any PHY impacts, and hence RAN2 can study this direction without RAN1 support"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merging BSR, DSR, and Early Reporting into a unified framework avoids signalling fragmentation and reduces overhead.",
+   "quote": "we think RAN2 should target to merge all these into a unified BSR framework, to avoid signalling fragmentation that results in more signalling overhead"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delay information should be conditionally added to BSR MAC CE only when needed, rather than always reported.",
+   "quote": "the delay status can be an information that is conditionally augmented into the BSR MAC CE when one of the concerned LCG/LCH satisfies the condition of delay information reporting"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The 5G NR LCP procedure is inflexible because the same set of LCHs must serve both phases, causing inefficiency.",
+   "quote": "The LCP procedure in 5G NR is quite inflexible. For example, the UE is only allowed to serve a same set of LCHs for both Phase-1 and Phase-2 of the LCP procedure, which can result in resource inefficiency and undesirable latency."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE should have flexibility to serve different LCH sets in Phase-1 and Phase-2, leveraging application awareness.",
+   "quote": "the UE should have the flexibility to serve different sets of LCHs in Phase-1 and Phase-2 of the LCP procedure"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current restrictions prevent urgent packets from being transmitted in remaining resources, causing unnecessary delay.",
+   "quote": "even if a LCH is not selected in Phase-1, if it has an urgent packet (e.g. TCP ACK) that should be transmitted as soon as possible, we should at least allow this LCH to allocate the data in Phase-2 when there is some available remaining resource"
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,141 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.d",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Inter-QoS flow synchronization is necessary because multiple QoS flows can be correlated under dynamic QoS switching.",
+   "quote": "multiple QoS flows can be correlated, so traffic synchronization between QoS flows will be necessary."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Leveraging existing NR XR enhancements avoids introducing unnecessary architectural complexity.",
+   "quote": "To address these requirements without introducing unnecessary architectural complexity, leveraging the legacy enhancements from NR XR features is highly efficient."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NR XR features provide fine-grained prioritization and efficient resource utilization at L2.",
+   "quote": "these features are specifically designed to provide fine-grained prioritization and efficient resource utilization at the L2 layer"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independent parameter changes risk unintended throughput drops due to inter-parameter dependencies.",
+   "quote": "If the UE changes certain parameters without taking those interactions into account, it risks causing an unintended drop in throughput."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Switching pre-configured parameter sets ensures inter-parameter dependencies are respected.",
+   "quote": "it is natural to focus on the mechanism that UE switches L2 parameter set depending on conditions for dynamic L2 adaptation."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC-aware discard prevents waste of resources on redundant packets or loss of essential ones during congestion.",
+   "quote": "the UE can proactively discard redundant or non-essential packets during congestion. In our view, this would be the most efficient way to maintain end-to-end performance while alleviating network congestion."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple DRBs introduce excessive RRC configuration and bearer management overhead.",
+   "quote": "it inevitably introduces excessive RRC configuration and bearer management overhead"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sub-DRB configuration is a flexible candidate solution supporting both selective out-of-order delivery and t-Reordering adaptation within a single PDCP SN space.",
+   "quote": "the sub-DRB approach may be a flexible candidate solution for RAN2 study. Both selective out-of-order delivery and t-Reordering adaptation can be supported under the sub-DRB configuration within a single PDCP SN space."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Implementation complexity at PDCP entity must be carefully deliberated for sub-DRB approach.",
+   "quote": "the implementation complexity at PDCP entity must be carefully deliberated, including packet identification and detailed reordering operations (e.g., handling of SN gaps)."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictions too far in the future suffer from reduced reliability and limited practical utility.",
+   "quote": "upcoming data predictions extending too far into the future may suffer from reduced reliability and may have limited practical utility for dynamic network resource scheduling."
+  }
+ ],
+ "reported": []
+}

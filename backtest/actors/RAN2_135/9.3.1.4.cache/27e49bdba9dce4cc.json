@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a systematic, layered manner: builds each observation as a carefully scoped logical concern (often framed around conditions, validity, or consistency) and then restates it with escalating precision across multiple contribution items until the working group acknowledges the gap. Relies on deductive reasoning from existing specification structure rather than simulations; does not concede easily but will accept revised wording if the underlying concern is explicitly addressed in study items."
+  },
+  {
+   "how": "Reinforces the company's position through exhaustive enumeration of edge cases and cascading consequences, presenting chains of cause-and-effect to demonstrate that a problem propagates further than acknowledged. Tone is measured but firm, repeatedly returning to the same structural gaps from different angles; yields only when the contribution text itself incorporates the flagged issue into a concrete study item or work-item description."
+  }
+ ]
+}

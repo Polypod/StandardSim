@@ -1,0 +1,75 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The current NR LCP procedure (per MAC entity) cannot guarantee QoS for specific service streams in 6G because all selected logical channels compete within the same grant.",
+   "quote": "the current LCP procedure is per MAC entity. Even if the network wants to schedule one uplink resource for one specific service stream (for example, with delay problems), the resource will be used for all the selected logic channels on the UE side"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Even the 5G priority-based LCH selection mechanism cannot always ensure only the delay-problematic LCH is selected.",
+   "quote": "it cannot always ensure that only the LCH that has delay problems is selected"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG scheduling allows the network to guarantee QoS requirements of specific LCGs.",
+   "quote": "This allows the possibility for the network to guarantee the QoS requirements of some specific LCHs or LCGs."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH scheduling allows the network to guarantee QoS requirements of specific LCHs.",
+   "quote": "This allows the possibility for the network to guarantee the QoS requirements of some specific LCHs or LCGs."
+  }
+ ],
+ "reported": []
+}

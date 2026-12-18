@@ -1,0 +1,217 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer QLCH granularity enables prioritization based on urgency and importance rather than aggregate bytes, reducing UL access delay.",
+   "quote": "This would provide a finer scheduling and reporting granularity than LCH/LCG constructs, allowing the UE and the scheduler to prioritize uplink data in the buffer based on urgency and priority (e.g., remaining latency budget and importance) rather than only aggregate bytes, thereby reducing UL access delay and improving latency performance for traffic with different QoS characteristics."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR's incremental approach of adding optional features per release leads to increased implementation and deployment complexity.",
+   "quote": "NR brought enhancements from one release to the other with some optional features added to the existing design to improve support for specific traffic or service scenarios, leading to increased implementation and deployment complexity."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiplexing indices allow MAC to select LCHs based on PHY traits without needing explicit knowledge of the scheduling strategy.",
+   "quote": "With multiplexing indices configured, the UE MAC may multiplex data for different LCHs without relying on explicit knowledge of the scheduling strategy or the underlying physical layer properties used for a grant to meet the necessary QoS requirements for the associated LCH(s)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH shared among multiple UEs enables expedited transmission of both scheduling information and delay-sensitive data.",
+   "quote": "CB PUSCH resources shared among multiple UEs can enable expedited transmission of scheduling information and delay-sensitive control/data."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH does not need a preamble; DMRS scrambling suffices for contention separation when UE is time-synchronized.",
+   "quote": "A CB PUSCH transmission does not require the transmission of an accompanying preamble but requires scrambling by a DMRS sequence for contention separation."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH reliability degrades significantly under multi-user interference depending on antenna directivity and number of contending UEs.",
+   "quote": "CB-PUSCH reliability can be significantly impacted by the directivity of the aNB receive antenna and the number of UEs contending for the PUSCH resource, which both directly affect SINR."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Small delay-critical data benefits from CB-PUSCH transmission assuming contention is resolved and packet is not segmented.",
+   "quote": "In addition to BSR/DSR or combined reporting, small delay-critical data can benefit from transmission on CB-resources, assuming contention can be resolved and the data packet is not segmented."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can fall back to dedicated resources like SR or RA-SR when CB-PUSCH contention resolution fails.",
+   "quote,": "Alternatively, the UE may fall back to another type of resource, such as a dedicated resource (e.g. SR or RA-SR), if available."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "At higher contention, dedicated SR provides a contention-free mechanism for timely reporting, particularly for high-reliability traffic.",
+   "quote": "At higher contention conditions, dedicated SR resources in addition to CB-PUSCH resources are beneficial to support timely reporting of data arrival for high reliability traffic."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate BSR and DSR lead to stale control information and sub-optimal prioritization due to staggered delivery.",
+   "quote": "the BSR and DSR may arrive at different times (e.g., due to DRX or UL resource allocation limits), resulting in stale control information."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combined MAC CE gives scheduler simultaneous volume and timing visibility, reducing overhead and enabling better decisions sooner.",
+   "quote": "A combined MAC CE on the other hand provides the scheduler at the network with both data volume and remaining time information for each reported packet simultaneously, thus reducing control overhead and avoiding inconsistent and staggered reports."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "First grant after SR/CB-BSR cannot be tailored to recent PHR because triggered PHR is only multiplexed on that grant.",
+   "quote": "A first grant scheduled after SR or CB-BSR is not likely to be tailored for the UE's recent power headroom, as any triggered PHR is only multiplexed for transmission on such grant."
+  }
+ ],
+ "reported": []
+}

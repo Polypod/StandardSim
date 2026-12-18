@@ -1,0 +1,22 @@
+{
+ "links": [],
+ "ledger": [
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current NR MAC PDU format requires linear traversal that cannot be parallelized, making it not hardware-processing friendly for high data rates",
+   "quote": "This is not hardware-processing friendly at all and, in particular, it cannot be parallelized."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A divide-and-conquer approach with fixed checkpoints (MAC slots) enables fully parallelized hardware-friendly implementation",
+   "quote": "If that can be achieved, a hardware-friendly fully parallelized implementation is possible."
+  }
+ ],
+ "reported": []
+}

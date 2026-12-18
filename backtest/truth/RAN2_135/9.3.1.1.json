@@ -1,0 +1,126 @@
+{
+ "meeting": "RAN2#135",
+ "agenda_item": "9.3.1.1",
+ "statements": [
+  {
+   "id": "RAN2#135/9.3.1.1/A1",
+   "agenda_item": "9.3.1.1",
+   "topic": "Data transfer modes",
+   "status": "agreed",
+   "ffs": false,
+   "text": "RLC should support both UM-like and AM-like type of operation. Study further how we can make UM and AM like operations more efficient while ensuring that the simplicity of UM operation remains.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2604726",
+    "R2-2605135"
+   ],
+   "line": 9048,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.1/A2",
+   "agenda_item": "9.3.1.1",
+   "topic": "Concatenation",
+   "status": "agreed",
+   "ffs": false,
+   "text": "No concatenation in PDCP",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2604710",
+    "R2-2604687",
+    "R2-2604666"
+   ],
+   "line": 9106,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.1/A3",
+   "agenda_item": "9.3.1.1",
+   "topic": "Header compression",
+   "status": "agreed",
+   "ffs": false,
+   "text": "RAN2 assumes that RoHC will be supported",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2605471"
+   ],
+   "line": 9130,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.1/A4",
+   "agenda_item": "9.3.1.1",
+   "topic": "Header compression",
+   "status": "agreed",
+   "ffs": false,
+   "text": "RAN2 recognizes the limitations of RoHC in certain scenarios, particularly for small-to-medium, sporadic traffic and constrained devices, e.g., IoT devices, due to the overhead associated with context establishment, synchronization, and maintenance. RAN2 therefore considers SCHC as a complementary compression method to address these cases in 6G.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9132,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.1/A5",
+   "agenda_item": "9.3.1.1",
+   "topic": "Header compression",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Send LS to SA2 copying our agreements. Indicate that if this is supported in 6G, RAN2 will look at the impacts (if any) in WI phase only but SA2 can send us any questions before",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9134,
+   "confirmed": null,
+   "note": ""
+  },
+  {
+   "id": "RAN2#135/9.3.1.1/A6",
+   "agenda_item": "9.3.1.1",
+   "topic": "Header compression",
+   "status": "agreed",
+   "ffs": false,
+   "text": "UDC is supported for low data rates as an option for the network from Day1. Details can be discussed in WI phase.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2606051",
+    "R2-2604888"
+   ],
+   "line": 9162,
+   "confirmed": null,
+   "note": ""
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2604726": [
+   "Noted"
+  ],
+  "R2-2605135": [
+   "Noted"
+  ],
+  "R2-2604710": [
+   "Noted"
+  ],
+  "R2-2604687": [
+   "Noted"
+  ],
+  "R2-2605471": [
+   "Noted"
+  ],
+  "R2-2606051": [
+   "Approved"
+  ],
+  "R2-2604888": [
+   "Noted"
+  ]
+ },
+ "source": "report - Draft_RAN2_135_Meeting_Report_v3.md"
+}

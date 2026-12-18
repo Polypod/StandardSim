@@ -1,0 +1,221 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "AM and UM have completely different window operations and PDU header formats, making unification impractical",
+   "quote": "Considering the completely different designs in aspects like Tx window operation, Rx window operation and PDU header format, as well as the usage for distinct traffic, we haven't identified clear benefits and motivation to have a unified mode to replace AM and UM."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "No clear benefit has been identified for a unified RLC transmission mode",
+   "quote": "No clear benefits and motivation of a unified RLC transmission mode have been identified yet."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Encryption renders UDC ineffective since it conceals traffic content correlations",
+   "quote": "A large proportion of Internet traffic has been encrypted nowadays, which makes UDC less effective."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UDC requires AM DRB which is incompatible with latency-critical loss-tolerant 6G services",
+   "quote": "UDC could only be used in legacy AM DRB, which is not suitable for new emerging services like mobile AI whose traffic requires strict latency guaranteeing and can tolerate packet loss."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UDC imposes heavy processing burden on UE due to dictionary-based compression",
+   "quote": "UDC is processing intensive and will incur considerable processing burden to UE."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "SigComp already provides better SIP compression at upper layer unaffected by encryption",
+   "quote": "An upper-layer SIP compression mechanism (SigComp) has already been supported between UE and P-CSCF by SA2 and IETF, which is more useful than UDC and is not affected by transport/network layer encryptions."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "UDC commercialization status remains unclear after LTE and NR deployment",
+   "quote": "Although UDC has been specified in both LTE and NR, it seems that its actual commercialization status remains unclear."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP concatenation reduces L2 overhead significantly especially for small packets and when MAC-I length increases",
+   "quote": "In case the length of MAC-I increases in 6G, PDCP concatenation will bring about greater gains in overall overhead reduction."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Concatenation improves security processing efficiency across all scenarios and packet sizes",
+   "quote": "Based on numerical analysis and simulations results, PDCP SDU concatenation brings about benefits in overall overhead reduction and improved security processing efficiency."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Concatenation suits key 6G services like mobile AI and video with small-to-medium packets",
+   "quote": "PDCP SDU concatenation is more suitable for services characterized with small to medium packet size and dense traffic arrival."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Splitting multiplexing into inter-LCH and intra-LCH enables pre-processing while reducing header overhead",
+   "quote": "RAN2 to study splitting L2 multiplexing function into a MAC-level inter-LCH multiplexing and an upper layer intra-LCH multiplexing for 6GR, to support pre-processing and reduced L2 header overhead."
+  }
+ ],
+ "reported": []
+}

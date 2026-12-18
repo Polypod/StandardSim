@@ -1,0 +1,125 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.d",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Larger TBs in 6G make HOL blocking more severe, necessitating partial TB delivery to MAC.",
+   "quote": "the higher the data rates the larger the corresponding TBs, which also means a TB will contain more Code Blocks (CB)s."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HOL blocking creates processing bottlenecks with bursty arrivals and idle slots.",
+   "quote": "in some slots there is no data to be processed by MAC, RLC, PDCP, SDAP and Internet protocols, whereas in other slots there will be a lot of cumulative data to be processed."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "More CBs increase failure probability, leading to more frequent retransmissions that exacerbate HOL blocking.",
+   "quote": "Increasing the number of CBs in a TB also means there is a higher probability that at least one CB will fail, or stated otherwise, the retransmission ratio will increase"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delivering correctly decoded CB parts avoids waiting for full TB decoding success.",
+   "quote": "it is essential to address the problem at the root by designing 6G such that the correctly decoded parts of a TB can be delivered to MAC even if some CBs need retransmission."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RLC segmentation at CB boundaries minimizes changes to existing MAC and RLC protocols.",
+   "quote": "To achieve code block alignment to MAC subPDUs while minimizing changes on MAC and RLC protocols, one option is perform RLC segmentation on the CB boundaries."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC segmentation allows useful packets to be fully processed and delivered to higher layers or forwarded even when some CBs fail.",
+   "quote": "useful packets can be fully processed by the receiver side even for higher layers being delivered to the application (in downlink) or for further forwarding (on uplink)."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed-size blocks aligned to CBs and Internet MTUs allow extraction of complete protocol units from each successfully decoded CB.",
+   "quote": "whenever a CB is decoded a useful MAC subPDU, useful RLC SDU, useful PDCP SDU (which can be decrypted) and useful IP packet can be extracted."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.d",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Internet traffic has uniform packet sizes due to stable MTU constraints unlikely to change, making fixed-size optimization practical.",
+   "quote": "These characteristics of traffic are unlikely to change in the foreseeable future, because the main Internet protocols can only evolve slowly and any evolution may take decades for full equipment replacement."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues methodically from specification consistency and deployment practicality, framing each position as a natural extension of existing NR behaviour to minimize divergence; uses conditional language ('if supported', 'only needed if') to signal flexibility while anchoring requests in performance tradeoffs. Will accept compromise wording that preserves the principle of backward-compatible design, but pushes back firmly when proposals introduce unnecessary complexity or deviate from established procedures without clear justification."
+  }
+ ]
+}

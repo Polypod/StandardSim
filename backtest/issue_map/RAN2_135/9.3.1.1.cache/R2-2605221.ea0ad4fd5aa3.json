@@ -1,0 +1,138 @@
+{
+ "links": [
+  {
+   "item": "O2.1-1",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2.2-1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2.2-2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2.2-3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective ordering avoids HOL blocking when multiple QoS flows with different ordering requirements share an RB.",
+   "quote": "Forcing in-order-delivery for the whole RB may result in HOL blocking especially when multiple QoS flows are mapped to it."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Emerging applications like XR and mobile AI do not all require strict sequencing within a flow.",
+   "quote": "the emerging applications (e.g., XR, mobile AI, immersive, etc.) may provide packets which not all require sequencing with the other packets within the same flow."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's per-bearer reordering cannot accommodate mixed ordering requirements of multiplexed flows on the same DRB.",
+   "quote": "traffic mapped to the same DRB receive the same PDCP delivery treatment, even when the traffic multiplexed onto that DRB has different ordering and latency requirements."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QUIC and similar protocols can handle out-of-order delivery and do not require strict in-ordering by radio protocols.",
+   "quote": "other transport protocols, like QUIC, are increasingly used which may not require strict in-ordering by the radio protocols and can handle packets arriving out-of-order"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR static discardTimer keeps stale packets in buffer wasting memory, computing, and air interface resources.",
+   "quote": "This scheme results in keeping packets and their retransmissions in the transmission buffer that may already be late to be delivered to the receiving entity unnecessarily reserving memory and computing resources at the transmitter as well as actual transmission resources if such packets are eventually transmitted and received beyond their delay budget at the receiver."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Remaining-delay-budget-based discarding enables using radio resources only for data still relevant to the service and reduces memory requirements.",
+   "quote": "This enables using the radio resources only for data still relevant to the service as well as reduces the memory requirements at the transmitter."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Congestion management and application-level relevance can trigger intentional discard beyond timer expiry.",
+   "quote": "discard decisions may be triggered by congestion management mechanisms (e.g., to proactively clear the buffer) or by the application/AI considerations where the information content may no longer be relevant"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Discard should evolve from error-case handling to a full procedure supporting congestion and time-sensitivity.",
+   "quote": "the specification treatment of the discard mechanism needs to evolve from an error case basis to a procedure basis allowing discard to also handle congestion and time-sensitivity associated with the data."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Informing receiver of discarded SNs avoids unnecessary reordering delay caused by SN gaps.",
+   "quote": "it is beneficial for the transmitter to inform the receiver of the PDCP SNs corresponding to discarded packets, so that the receiver does not unnecessarily wait for packets that will no longer be transmitted."
+  }
+ ]
+}

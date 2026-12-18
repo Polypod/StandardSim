@@ -1,0 +1,146 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer in CU-DU split introduces unnecessary complexity as internal functions must be re-divided across CU and DU",
+   "quote": "applying a unified layer to a CU-DU split environment introduces unnecessary architectural complexity, as the internal functions of this layer would have to be divided again and implemented separately across the CU and DU"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer offers no real design advantage when functions are ultimately separated across nodes",
+   "quote": "this approach ends up functioning the same as having physically separate PDCP and RLC layers across different modules, which removes any real design advantages"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers maintain well-defined functional boundaries enabling stable and efficient split operations",
+   "quote": "the 6G system can maintain well-defined functional boundaries between network nodes while ensuring stable, simple, and efficient split network operations"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Separate layers inherit proven NR design with clear CU/DU boundary",
+   "quote": "This approach inherits the proven NR design, where the CU handles the PDCP functions and the DU manages the RLC functions with clear layer boundaries."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reduces redundant overhead from assigning two numbers per packet",
+   "quote": "it also leads to redundant overhead because the same data packet is assigned two different numbers as it moves down the protocol stack"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single SN simplifies the protocol stack by streamlining data processing",
+   "quote": "This approach aims to streamline data processing by operating a single SN across both the PDCP and RLC layers, thereby reducing redundant overhead and simplifying the protocol stack."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SN in PDCP header is straightforward to implement especially in functional split environments",
+   "quote": "this method is straightforward to implement, especially when transferring PDCP PDUs to the RLC layer in a functional split environment"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC reading PDCP header may violate layer independence",
+   "quote": "the RLC must understand the PDU format of a higher layer, which could violate the independence of each protocol layer"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Variable RLC headers based on segmentation info reduce redundant SN information",
+   "quote": "While using different header types based on Segmentation Info (SI) can reduce redundancy"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Variable header sizes may hinder hardware-friendly implementation due to inconsistent data structures",
+   "quote": "Modern high-speed hardware processing often performs better when data structures are consistent."
+  }
+ ]
+}

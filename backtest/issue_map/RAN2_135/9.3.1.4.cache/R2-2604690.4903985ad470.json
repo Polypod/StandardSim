@@ -1,0 +1,149 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CEs such as BFR and DSR carry critical information whose loss upon HARQ failure should be addressed",
+   "quote": "It may be beneficial to have means to cope with the loss of MAC CE(s) as some of them carry critical information such as BFR, DSR, etc."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Status reports are crucial for timely RLC retransmission and resolving window stalling, so their loss should be mitigated",
+   "quote": "Since the status report is crucial for triggering timely RLC retransmission and resolving window stalling, when UE knows it is lost due to the unsuccessful termination of the HARQ process, it may be beneficial to have means to cope with the loss of the control PDU(s)"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Naively retransmitting on either NACK leads to redundant retransmissions and protocol complexity in accounting",
+   "quote": "Always triggering the retransmissions upon reception of either NACK may appear to be a simple approach, but likely to be a less efficient way, considering the possibly (duplicated) redundant retransmission(s), and the protocol complexity/impact in terms of accounting the retransmissions."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Partial TB delivery triggers upper-layer timers prematurely, causing unnecessary packet discarding and loss declaration",
+   "quote": "Delivering part of a TB to the upper layers may cause RLC t-Reassembly and PDCP t-Reordering timers to be started earlier than intended, so that they expire before the remaining CB(s)/CBG(s) are received, resulting in unnecessary discarding of RLC SDU segments and in PDCP declaring packets as lost"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A mechanism intended to reduce latency may instead introduce packet loss that does not occur today",
+   "quote": "a mechanism intended to reduce latency may instead introduce packet loss that does not occur today"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Aligning variable-length MAC subPDUs to fixed-size CBs requires real-time PHY segmentation reproduction plus padding and overhead",
+   "quote": "fitting variable-length data to CB boundaries would require the MAC layer to reproduce the PHY segmentation calculation in real time and to account for the resulting padding, additional RLC SDU segmentation and indicator overhead when assembling the MAC PDU"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The complexity of boundary alignment outweighs any expected benefit",
+   "quote": "Fitting variable-length MAC subPDUs to the almost equally sized CBs determined by LDPC segmentation adds complexity that outweighs the expected gain."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Modifying the stable MAC PDU format to address lower-layer HOL blocking is unjustified",
+   "quote": "Modifying the MAC PDU format, a stable and fundamental part of the L2 design, in order to address a lower-layer HOL blocking issue is not justified."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,123 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate retransmission functions allow each mechanism to be optimized for its specific purpose without cross-constraints",
+   "quote": "Maintaining separate retransmission functions allows each retransmission mechanism to be optimized according to its specific purpose without introducing constraints from the other mechanism."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Two windows in CU-DU split are naturally associated with different nodes and do not add significant complexity",
+   "quote": "maintaining two windows does not necessarily introduce significant additional complexity"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate RLC ARQ avoids F1 latency by keeping time-sensitive retransmissions local to DU",
+   "quote": "maintaining separate RLC and PDCP retransmission functions avoids introducing additional F1 latency and enables time-sensitive retransmission procedures to remain local to the DU"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing well-understood LTE/NR functions reduces specification and implementation effort",
+   "quote": "The specification efforts and implementation complexity can be reduced."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single L2 retransmission procedure is unclear and impacts on protocol design are not fully understood",
+   "quote": "the impact on protocol design and implementation complexity is not yet fully understood"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unified retransmission suffers additional delay under F1 congestion or increased F1 latency",
+   "quote": "In case of F1 congestion or increased F1 latency, the retransmissions may experience additional delay."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A single SN does not eliminate need for separate window operations at CU and DU",
+   "quote": "adopting a single SN does not necessarily eliminate the need for separate window operations at CU and DU"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Enforcing a single window across entities requires additional state synchronization between CU and DU",
+   "quote": "enforcing a single window across different protocol entities may require additional state synchronization and coordination between CU and DU, which could reduce the benefits of single-window management"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified status reporting avoids redundant procedures since PDCP and RLC reports carry similar ACK/NACK information",
+   "quote": "separate PDCP and RLC status report procedures seem redundant and would be beneficial to unify these two status reports"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified status reporting improves signaling efficiency",
+   "quote": "Unified L2 status reporting can avoid redundant reporting procedures and improve signaling efficiency."
+  }
+ ],
+ "reported": []
+}

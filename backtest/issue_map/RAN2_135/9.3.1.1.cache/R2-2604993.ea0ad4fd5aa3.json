@@ -1,0 +1,199 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SN in PDCP header creates segmentation issues requiring complicated processing",
+   "quote": "carrying the SN in the PDCP header requires additional processing/procedure for segmentation"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SN in RLC UM header adds more overhead than 2-byte gain and increases F1 signaling overhead",
+   "quote": "carrying the SN in the RLC UM header adds more overhead than 2 bytes gain achieved by single SN and increases F1 signaling overhead as well"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Control PDUs sharing data SN space causes HOL blocking at receiver",
+   "quote": "If PDCP control PDUs consume SNs from the same single SN space for data PDU, a lost PDCP control PDU stalls in-order delivery of data, which causes another HOL blocking issue at the receiver side."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate SN space for control PDUs defeats the purpose of single SN and needs another window mechanism",
+   "quote": "if the separate SN space is introduced for the PDCP control PDU, it doesn't mean single SN anymore and another window mechanism may be needed"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN with separate layer requires resolving multiple complex issues for marginal gain",
+   "quote": "These new problems should be resolved, and this may require another complex mechanism to achieve small gains from single SN with separate layer."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UDC cannot compress encrypted payloads and most user traffic is TLS/QUIC encrypted",
+   "quote": "UDC cannot achieve a compression gain if payload is encrypted and currently most of user traffic is TLS/QUIC encrypted."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UDC dictionary maintenance is memory-intensive and conflicts with 6G low-memory design goals",
+   "quote": "the compressor and decompressor must maintain a synchronized dictionary buffer per bearer. This is memory and processing-intensive per packet, which conflicts with the 6G design goals of hardware-friendly processing and low memory"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "ROHC is mature, widely implemented and commercially proven since UMTS",
+   "quote": "ROHC has been part of PDCP since UMTS and is a mature, widely implemented and commercially proven function."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Moving retransmission to CU-UP means every packet pays CU-DU interface latency",
+   "quote": "every packet's recovery may pay CU-DU interface latency"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Segment retransmission over F1-U creates excessive signaling and breaks functional isolation",
+   "quote": "This creates excessive signaling overhead, complex tight interactions between CU and DU, and breaks the functional isolation between layers."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Binary AM/UM separation cannot serve services with intermediate reliability-latency requirements",
+   "quote": "There is no intermediate configurable mode allowing a reliability or latency target, which would be suitable for 6G services with flexible but non-zero reliability requirements."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate AM/UM PDU formats increase hardware complexity",
+   "quote": "Separate AM/UM PDU formats increase hardware complexity."
+  }
+ ],
+ "reported": []
+}

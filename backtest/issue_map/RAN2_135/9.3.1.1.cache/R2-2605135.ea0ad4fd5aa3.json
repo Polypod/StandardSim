@@ -1,0 +1,100 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-PDU reliability selection accommodates dynamic QoS within a single bearer",
+   "quote": "a per-bearer UM/AM choice cannot accommodate reliability that varies per PDU."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Avoids HOL blocking between PDUs with different reliability requirements",
+   "quote": "while preventing head-of-line blocking between PDUs with different reliability requirements."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed per-bearer mode forces multiple bearers to handle mixed reliability",
+   "quote": "RLC mode is fixed per bearer, UM never retransmits and AM retransmits everything, so a mix needs multiple bearers."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Rel-19 give-up was retrofitted onto a mechanism not designed for it",
+   "quote": "the capability was retrofitted onto a mechanism not designed for it."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Rel-19 approach requires receiver-fabricated acknowledgements to advance the window",
+   "quote": "the Rel-19 give-up relies on AM's cumulative ACK/ARQ window and needs a receiver-fabricated acknowledgement to advance it."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No windowing bookkeeping simplifies both transmitter and receiver",
+   "quote": "Not having windows to manage obviously allows both the transmitter and the receiver to be simpler"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Receiver-side gap detection is unreliable and causes spurious retransmissions, so transmitter-driven design avoids this",
+   "quote": "Acting on a gap would therefore produce spurious retransmissions."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Asymmetric smart-TX/simple-RX design separates decisions from delivery",
+   "quote": "The transmitter is smart: it owns every reliability decision i.e. what to (re)transmit and what to give up, decides what to prioritise and holds the retransmission memory for the reliable PDUs still in flight."
+  }
+ ]
+}

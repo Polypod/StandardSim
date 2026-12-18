@@ -1,0 +1,209 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network can control collisions by providing more CB-PUSCH resources",
+   "quote": "The network can control the collisions either by providing more CB-PUSCH resources or by keeping the number of UEs low"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-based contention and backoff control is critical for capacity, similar to RACH",
+   "quote": "Network based control of the level of contention and backoff by each contenting UEs is critical to ensure capacity – similar to RACH"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without proper contention control, latency degrades beyond the slotted aloha inflection point",
+   "quote": "if the offered load exceeds the slotted aloha inflection point, then the latency will get worse"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RACH already supports data inclusion and HARQ making it a natural baseline for CB-PUSCH",
+   "quote": "the data transmitted during RACH procedure also supports HARQ and this should be considered also for data (again based on RACH as baseline)"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting CB-PUSCH to only BSR/SR is not ideal since RACH already carries logical channel data",
+   "quote": "Designing a new contention-based scheme just for a couple of special logical channels (e.g. BSR/SR) hence seems not really ideal."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A separate scheme limited to BSR/SR adds unnecessary complexity versus reusing RACH-like approach",
+   "quote": "Designing a new contention-based scheme just for a couple of special logical channels (e.g. BSR/SR) hence seems not really ideal."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early reporting data depends on application-layer buffer and is independent of L2 parameters, warranting separate design",
+   "quote": "B_max value for early reporting is independent of the B_max value for L2 BSR since this depends on the application layer buffered data (which may include predicted data)"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Application-level predicted data may exceed L2 buffer size requiring separate reporting",
+   "quote": "This data may be even larger than the data in L2 buffer since this may be application-level data which may be generated in future."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Exponential distribution provides good balance between quantization error and overhead",
+   "quote": "This provides a good balance between the relative quantization error from the BSR reports and the overhead of the BSR size."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCP must handle diverse QoS requirements including GBR, priority, PDB, fairness and dynamic changes",
+   "quote": "Dynamic changes to priority between logical channels (for fast QoS changes) and within logical channel to avoid HoL blocking."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network should control UL grant usage restriction per priority or logical channel via DCI indication",
+   "quote": "This mechanism can be reused and/or enhanced in 6G so that the network can control UL grant usage for a priority, a specific logical channel or a logical channel group."
+  }
+ ],
+ "reported": []
+}

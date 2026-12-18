@@ -1,0 +1,98 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UDC reduces SIP/SDP transmission delay by avoiding segmentation over the radio interface, which is critical for IMS voice call setup.",
+   "quote": "This reduction is critical as it can reduce or eliminate the need for IMS SIP/SDP packet segmentation, thereby saving substantial transmission delay and improving radio resource utilisation efficiency."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UDC reduces PUSCH transmission duration and PA duty cycle, lowering UE power consumption.",
+   "quote": "Data compression effectively reduces PUSCH transmission duration and the operating duty cycle of the power amplifier (PA), which directly lowers UE power consumption and extends battery life"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Smaller compressed PDUs improve link robustness under low SINR, benefiting cell-edge users and NTN scenarios.",
+   "quote": "Smaller compressed PDUs enhance link robustness under low SINR conditions, improving transmission reliability and success rate."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reduced PDU sizes free PRBs, allowing more users within the same spectrum and improving system capacity.",
+   "quote": "Reduced PDU sizes reduce the utilization of PRBs, allowing the network to accommodate more users or services within the same available spectrum."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UDC introduces additional computational complexity and processing latency at both UE and network, plus potential delays from buffer reset on checksum mismatch.",
+   "quote": "This processing loop introduces additional computational complexity and processing latency at both the UE and the network."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Not introducing UDC in Day-1 would repeat the substantial commercial deployment delay seen with 5G Rel-15.",
+   "quote": "However, UDC was not introduced in 5G Rel-15, which directly resulted in a substantial delay in its commercial deployment."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing the existing 4G/5G UDC framework avoids new specification effort.",
+   "quote": "Reusing 4G/5G UDC framework, UDC is supported in 6G from Day-1."
+  }
+ ]
+}

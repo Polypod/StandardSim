@@ -1,0 +1,73 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC explicitly signaling affected data to RLC avoids unnecessary retransmissions",
+   "quote": "it would be preferable for the RLC entity to be able to identify the data associated with the HARQ failure indication"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Explicit MAC-to-RLC signaling introduces additional cross-layer interactions and requires MAC awareness of TB-to-RLC mapping",
+   "quote": "it may introduce additional cross-layer interactions and require the MAC entity to be aware of the mapping between the TB and the RLC data PDUs"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UM RLC retransmission is resource-inefficient and needs careful consideration",
+   "quote": "the retransmission of UM RLC data requires careful consideration from a resource efficiency perspective"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Not all unacknowledged data should be retransmitted; filtering avoids unnecessary retransmissions",
+   "quote": "the RLC entity may not need to retransmit all data that has not been acknowledged, even when the fast ARQ retransmission is triggered"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Re-triggering CEs/control PDUs rather than blind retransmission provides up-to-date information",
+   "quote": "retransmission as-is may result in reporting outdated information. Instead, it can be considered that, upon reception of the HARQ process failure indication, the UE re-triggers the MAC CEs and RLC control PDUs associated with the indication."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Independent triggering by both mechanisms causes redundant frequent retransmissions requiring coordination",
+   "quote": "If both the HARQ process failure indication and the RLC status report independently trigger retransmission, redundant and frequent retransmissions may occur."
+  }
+ ],
+ "reported": []
+}

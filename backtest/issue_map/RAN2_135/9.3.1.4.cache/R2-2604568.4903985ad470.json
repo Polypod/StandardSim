@@ -1,0 +1,173 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Collaborative recording between MAC and RLC avoids complex local status generation while enabling standardized identification of affected RLC entities",
+   "quote": "For above solution, a complex interaction between MAC and RLC might be required, so a collaborative recording mechanism can be considered."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Coordination between legacy SN-based ARQ and FARQ-assisted ARQ is needed to avoid redundant retransmissions wasting radio resources",
+   "quote": "RAN2 agrees to study coordination between legacy SN-based ARQ retransmission and Faster HARQ assisted ARQ retransmission in order to avoid redundant ARQ retransmission."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SN-based RLC status reporting must always be retained because DCI miss-detection (1% BLER) means UE may not receive the FARQ indication",
+   "quote": "UE RLC cannot trigger retransmission properly if ARQ retransmission only triggered by Faster ARQ indication, when considering DCI miss-detection."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DL FARQ indication from UE to gNB is beneficial when UE detects potential NACK-to-ACK error via new transmission scheduling after sending NACK",
+   "quote": "DL Faster ARQ indication from UE to aNB is beneficial when potential HARQ feedback error is detected by UE, i.e., in case of HARQ new transmission scheduling is received on certain HARQ process after HARQ NACK UCI was sent."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static timer configuration at receiving side is inefficient for 6G dynamic QoS services; only transmitter has precise timing of PDU discarding",
+   "quote": "this receiver-centric approach may lead to unnecessary PDU buffering or suboptimal latency reduction, as only the transmitter possesses the precise timing of PDU discarding."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Residual TB failure probability is not higher than 1%, making L2 enhancements ineffective for over 99% of transmissions",
+   "quote": "Certain L2 enhancements for each TB to mitigate the lower layer HOL blocking might be ineffective for more than 99% of all TB transmissions."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CBG-level LCP introduces increased segmentation overhead, more LCP rounds, higher padding probability, and additional PHY complexity for every TB",
+   "quote": "For CBG-level LCP, the drawbacks include increased segmentation overhead, more rounds of LCP procedures, higher probability of padding bytes and additional processing complexity at PHY layer."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Adding subPDU location indication within CB/CBG incurs continuous overhead, higher calculation complexity, and additional PHY processing",
+   "quote": "For indicating the location of the next MAC subPDU header within the CB/CBG unit, the cost points include overhead from additional indication, higher calculation complexity and additional complexity at PHY layer."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Delivering correctly decoded CBs preceding first error CB incurs no extra overhead and only adds Rx-side processing triggered in less than 1% of cases",
+   "quote": "Delivering to MAC the correctly decoded CBs preceding the first error CB upon HARQ retransmission termination is a best-effort solution that only introduces additional processing on the Rx side. It incurs no extra overhead and its effectiveness depends on the location of the first error CB."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Partial TB delivery avoids waste of radio resources and improves user experience even with incomplete transmission",
+   "quote": "Allowing upper layers to parse the correctly received portion of a TB avoids waste of radio resources and helps enhance user experience."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Overhead-inducing solutions are only useful for less than 1% of cases where TB ends up in failure, questioning whether benefits justify cost",
+   "quote": "For solutions that introduce additional overhead within the MAC PDU, it remains unclear whether the benefits justify the cost, considering that such enhancements are only useful for less than 1% cases where a TB ends up in failure."
+  }
+ ],
+ "reported": []
+}

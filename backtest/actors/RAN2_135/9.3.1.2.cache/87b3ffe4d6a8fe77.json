@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from structured observation lists that build up context before landing on proposals, citing deployment realities of tethered and multi-device scenarios alongside specification-level reasoning about what RAN can and cannot derive; tone is measured and constructive, frequently proposing study items or LS exchanges with SA2/SA4 as a way to keep discussions open rather than forcing premature conclusions. Yields on intermediate framing when another group's baseline is referenced but holds firm on the need for RAN-side awareness and cross-layer information exchange."
+  },
+  {
+   "how": "Relies heavily on concrete performance figures (e.g., latency reduction percentages) and internal UE capability descriptions to ground arguments in measurable outcomes rather than abstract principles; frames positions around what the AS layer can demonstrably identify and handle, using implementation evidence to justify why certain approaches are insufficient. Tends to propose incremental study paths and per-parameter analysis as compromise routes, yielding on procedural sequencing while insisting that technical sufficiency claims must be backed by simulation or deployment data."
+  }
+ ]
+}

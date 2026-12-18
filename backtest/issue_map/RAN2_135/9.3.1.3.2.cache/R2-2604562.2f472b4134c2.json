@@ -1,0 +1,167 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": [],
+   "option": "",
+   "stance": ""
+  },
+  {
+   "item": "O2",
+   "issue": [],
+   "option": "",
+   "stance": ""
+  },
+  {
+   "item": "O3",
+   "issue": [],
+   "option": "",
+   "stance": ""
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": [],
+   "option": "",
+   "stance": ""
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I16",
+   "option": "I16.d",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": [],
+   "option": "",
+   "stance": ""
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different scenarios (NR-U, NTN, MSG1 repetition) require different window start positions making a single unified start time infeasible",
+   "quote": "it is hard to force the RAR window starting position same without considering UE power consumption."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A unified flexible RAR format with variable size impacts decoding efficiency of the MAC PDU",
+   "quote": "If a unified RAR format is introduced in 6G, it means the RAR format will have a flexible format and flexible size. It will impact the efficiency of decoding RAR MAC PDU."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Fallback RAR having the same format as legacy RAR but different definitions for different RA types results in functional redundancy",
+   "quote": "The fallback RAR has the same format with legacy RAR, but different definition for different RA type and it result in functional redundancy."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate RA-RNTI and MSGB-RNTI occupy more RNTI space for RACH purpose",
+   "quote": "However, this will occupy more RNTI space for RACH purpose."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "If both 2-step and 4-step RACH are mandatory from day one, they can share the same RNTI space",
+   "quote": "In 6G, if we assume 4 step RACH and 2 step RACH will be supported from day one and the two feature are mandatory features, then the RA-RNTI can be in the same space."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate RACH resources lead to lower utilization rate and complex configuration",
+   "quote": "the drawback is lower RACH resource utilization rate and complex configuration."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate resources allow gNB to easily detect MSG1/MSGA and know the RA type via MSG1 reception",
+   "quote": "The separate RACH resource for 2 step RACH and 4 step RACH is easy for gNB to detect MSG1/MSGA and gNB can know the 2 step RACH and 4 step RACH via MSG1 reception."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Timely RACH activation based on real load helps network energy saving compared to R19 paging DCI approach which may be delayed",
+   "quote": "The timely RACH activation based on real RACH load will be more helpful for the network energy saving."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-carrier RACH can improve RACH capacity when N-carrier cell is studied",
+   "quote": "performing RACH via more than one carrier can be studied to improve the RACH capacity."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified CG with DCI revision of Type 1 meets service latency requirements and adapts to changing packet attributes",
+   "quote": "To meet the service latency and changes in service packet attributes, a unified CG for CG type 1 and CG type 2 can be considered in 6G."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Shared CG for a group of UEs increases resource utilization for both CG types",
+   "quote": "To increase the resource utilization for CG type 1 and type 2, RAN2 can consider configuring a shared configured grant for a group of UEs."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,5833 @@
+{
+ "meeting": "RAN2#135",
+ "agenda_item": "9.3.1.3.2",
+ "params": {
+  "delegates_cap": 3,
+  "delegates_at_lead_tdocs": [
+   2,
+   4
+  ],
+  "volume_saturation_tdocs": 4,
+  "persona_budget_chars": 3000
+ },
+ "companies": {
+  "Fraunhofer IIS": {
+   "class": "research",
+   "weight": 0.3,
+   "lead_tdocs": 2,
+   "tdocs": [
+    "R2-2605217",
+    "R2-2605248"
+   ],
+   "speaks": true,
+   "delegates": 2,
+   "allies": {
+    "Fraunhofer HHI": 2
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.2,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "ASUSTeK": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2605654"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.83,
+    "market": 0.08,
+    "complexity": 0.08
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": -0.4,
+      "I3.b": 0.8,
+      "I3.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I3.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2605654 P1",
+       "R2-2605654 P2"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.8,
+      "I4.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I4.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605654 P2a",
+       "R2-2605654 P2b"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.8,
+      "I10.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I10.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605654 P3",
+       "R2-2605654 P5",
+       "R2-2605654 P7"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.8,
+      "I11.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I11.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605654 P4",
+       "R2-2605654 P7"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605654 P7"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.8,
+      "I13.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I13.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605654 P7"
+      ]
+     }
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.8,
+      "I14.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I14.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605654 P6"
+      ]
+     }
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Apple": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2605094"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.38,
+    "market": 0.08,
+    "complexity": 0.54
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605094 O5",
+       "R2-2605094 P2"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605094 O4",
+       "R2-2605094 P2"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.8,
+      "I4.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604558 (report)"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": -0.4,
+      "I6.b": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2605094 O2",
+       "R2-2605094 O3"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": -0.4,
+      "I19.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I19.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2605094 P3"
+      ]
+     }
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.8,
+      "I20.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I20.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605094 P5"
+      ]
+     }
+    }
+   }
+  },
+  "CATT": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604891"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.58,
+    "market": 0.08,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604891 P2"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604891 P3"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": -0.4,
+      "I3.b": -0.4,
+      "I3.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2604891 P4"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.8,
+      "I4.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604891 P4"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": -0.4,
+      "I5.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2604891 P1"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": -0.4,
+      "I10.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I10.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604891 P5"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": -0.4,
+      "I11.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604891 P5"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": -0.4,
+      "I12.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I12.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604891 P5"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "ETRI": {
+   "class": "research",
+   "weight": 0.25,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604885"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.43,
+    "market": 0.21,
+    "complexity": 0.36
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.4,
+      "I1.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2604885 P7"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": -0.4,
+      "I3.b": 0.8,
+      "I3.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604885 P1"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.8,
+      "I4.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604885 P2"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": -0.4,
+      "I5.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2604885 P6"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.8,
+      "I9.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I9.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604885 P3"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.8,
+      "I10.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I10.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604885 P5"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.8,
+      "I11.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604885 P5"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604885 P5"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.8,
+      "I13.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I13.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604885 P5"
+      ]
+     }
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.8,
+      "I14.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I14.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604885 P4"
+      ]
+     }
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Ericsson": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2605391"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.87,
+    "market": 0.07,
+    "complexity": 0.07
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605391 O15",
+       "R2-2605391 O16",
+       "R2-2605391 P5",
+       "R2-2605391 P6"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605391 P6"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4,
+      "I3.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604558 (report)"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.8,
+      "I5.b": -0.4,
+      "I5.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605391 P6"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605391 P6"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4,
+      "I8.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605391 P5",
+       "R2-2605391 P6"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.8,
+      "I10.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I10.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605391 O19",
+       "R2-2605391 P7"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605391 O17",
+       "R2-2605391 O18",
+       "R2-2605391 P7"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": -0.4,
+      "I16.b": -0.4,
+      "I16.c": -0.4,
+      "I16.d": 0.8
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I16.d",
+      "stance": "support",
+      "evidence": [
+       "R2-2605391 O1",
+       "R2-2605391 O10",
+       "R2-2605391 O11",
+       "R2-2605391 O12",
+       "R2-2605391 O13",
+       "R2-2605391 O14",
+       "R2-2605391 O2",
+       "R2-2605391 O3",
+       "R2-2605391 P1",
+       "R2-2605391 P4"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": -0.4,
+      "I18.b": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I18.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2605391 O4",
+       "R2-2605391 O5",
+       "R2-2605391 P2"
+      ]
+     }
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.8,
+      "I19.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I19.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605391 O6",
+       "R2-2605391 O7",
+       "R2-2605391 O8",
+       "R2-2605391 O9",
+       "R2-2605391 P3"
+      ]
+     }
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "HONOR": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2605448"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605448 O1",
+       "R2-2605448 P2"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605448 O1",
+       "R2-2605448 O2"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4,
+      "I3.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605448 P1"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2605448 P1"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": -0.4,
+      "I8.b": -0.4,
+      "I8.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2605448 O2"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.8,
+      "I9.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I9.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605448 P3"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.8,
+      "I10.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I10.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605448 P4"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.8,
+      "I11.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I11.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605448 P3",
+       "R2-2605448 P5"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": -0.4,
+      "I16.b": -0.4,
+      "I16.c": -0.4,
+      "I16.d": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I16.d",
+      "stance": "support",
+      "evidence": [
+       "R2-2605448 P6",
+       "R2-2605448 P7"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.8,
+      "I19.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I19.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605448 P7"
+      ]
+     }
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "InterDigital": {
+   "class": "ip",
+   "weight": 0.312,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2605225"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.79,
+    "market": 0.07,
+    "complexity": 0.14
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605225 O1",
+       "R2-2605225 O2",
+       "R2-2605225 O3",
+       "R2-2605225 P1"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": -0.4,
+      "I3.b": 0.8,
+      "I3.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604558 (report)"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.8,
+      "I4.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605225 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605225 O4",
+       "R2-2605225 O5",
+       "R2-2605225 P2"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.8,
+      "I10.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I10.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605225 P4"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605225 P4"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.8,
+      "I19.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I19.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605225 P5"
+      ]
+     }
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Lenovo": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2605310"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.77,
+    "market": 0.08,
+    "complexity": 0.15
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605310 O1",
+       "R2-2605310 P1"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605310 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2605310 P1"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": -0.4,
+      "I8.b": -0.4,
+      "I8.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2605310 P2"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": -0.4,
+      "I16.b": -0.4,
+      "I16.c": -0.4,
+      "I16.d": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I16.d",
+      "stance": "support",
+      "evidence": [
+       "R2-2605310 P4"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605310 P6"
+      ]
+     }
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.8,
+      "I19.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I19.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605310 P5"
+      ]
+     }
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "NEC": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604562"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.71,
+    "market": 0.07,
+    "complexity": 0.21
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.4,
+      "I1.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2604562 P2"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.4,
+      "I2.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2604562 P2"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": -0.4,
+      "I5.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2604562 P1"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": -0.4,
+      "I8.b": -0.4,
+      "I8.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2604562 P2"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.8,
+      "I10.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I10.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604562 P4"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.4,
+      "I13.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I13.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2604562 P5"
+      ]
+     }
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": -0.4,
+      "I16.b": -0.4,
+      "I16.c": -0.4,
+      "I16.d": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I16.d",
+      "stance": "support",
+      "evidence": [
+       "R2-2604562 P6"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "NTT DOCOMO": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604643"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.5,
+    "market": 0.17,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": -0.4,
+      "I11.b": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I11.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604643 O1",
+       "R2-2604643 P1",
+       "R2-2604643 P2"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Nokia": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604867"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.71,
+    "market": 0.07,
+    "complexity": 0.21
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604867 O1",
+       "R2-2604867 P1"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": -0.4,
+      "I3.b": 0.8,
+      "I3.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I3.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604867 P3",
+       "R2-2604867 P4"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2604558 (report)"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": -0.4,
+      "I7.b": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I7.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604867 O2",
+       "R2-2604867 P2"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": -0.4,
+      "I10.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I10.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604867 P5"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": -0.4,
+      "I11.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604867 P6"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.8,
+      "I20.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I20.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604867 P7"
+      ]
+     }
+    }
+   }
+  },
+  "OPPO": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604713"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.62,
+    "market": 0.08,
+    "complexity": 0.31
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604713 P4"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": -0.4,
+      "I3.b": -0.4,
+      "I3.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2604713 P3"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.8,
+      "I7.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I7.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604713 P1",
+       "R2-2604713 P2"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": -0.4,
+      "I16.b": -0.4,
+      "I16.c": 0.8,
+      "I16.d": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I16.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2604713 O1",
+       "R2-2604713 P5"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Ofinno": {
+   "class": "ip",
+   "weight": 0.312,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604996"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.73,
+    "market": 0.07,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604996 O1",
+       "R2-2604996 P1"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604996 O1",
+       "R2-2604996 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": -0.4,
+      "I3.b": 0.8,
+      "I3.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604558 (report)"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.8,
+      "I10.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I10.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604996 O2",
+       "R2-2604996 O3",
+       "R2-2604996 P2",
+       "R2-2604996 P3"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.8,
+      "I11.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I11.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604996 O4",
+       "R2-2604996 P4"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604996 O5",
+       "R2-2604996 P5"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": -0.4,
+      "I16.b": -0.4,
+      "I16.c": 0.8,
+      "I16.d": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I16.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2604996 P6"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.8,
+      "I19.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I19.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604996 P7"
+      ]
+     }
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Philips": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604933"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.5,
+    "market": 0.17,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.8,
+      "I16.b": -0.4,
+      "I16.c": -0.4,
+      "I16.d": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I16.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604933 O1",
+       "R2-2604933 P1"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.8,
+      "I17.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I17.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604933 P3"
+      ]
+     }
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.8,
+      "I20.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I20.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604933 O2",
+       "R2-2604933 O3",
+       "R2-2604933 P4"
+      ]
+     }
+    }
+   }
+  },
+  "Samsung": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604674"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.62,
+    "market": 0.08,
+    "complexity": 0.31
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604674 P4",
+       "R2-2604674 P5",
+       "R2-2604674 P6"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604674 P6"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.8,
+      "I10.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I10.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604674 P2",
+       "R2-2604674 P3"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": -0.4,
+      "I14.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I14.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604674 P1"
+      ]
+     }
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Sharp": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604937"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.69,
+    "market": 0.08,
+    "complexity": 0.23
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604937 O1",
+       "R2-2604937 P1"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604937 O1",
+       "R2-2604937 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.8,
+      "I5.b": -0.4,
+      "I5.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I5.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604937 O2",
+       "R2-2604937 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604937 P2"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604937 O4",
+       "R2-2604937 P4"
+      ]
+     }
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.8,
+      "I19.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I19.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604937 O5",
+       "R2-2604937 P5"
+      ]
+     }
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Spreadtrum": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2605259"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {
+    "UNISOC": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.2,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605259 P1",
+       "R2-2605259 P2",
+       "R2-2605259 P3",
+       "R2-2605259 P4"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605259 P4"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605259 O2",
+       "R2-2605259 P5"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": -0.2,
+      "I8.b": -0.2,
+      "I8.c": 0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.c",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2605259 O1"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "TCL": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2605786"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.33,
+    "market": 0.33,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Wistron": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604895"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.7,
+    "market": 0.1,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.8,
+      "I15.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I15.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604895 O1",
+       "R2-2604895 O2",
+       "R2-2604895 O3",
+       "R2-2604895 O4",
+       "R2-2604895 P1",
+       "R2-2604895 P2",
+       "R2-2604895 P3"
+      ]
+     }
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Xiaomi": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2604591"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.62,
+    "market": 0.08,
+    "complexity": 0.31
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604591 P2",
+       "R2-2604591 P3"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.4,
+      "I2.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2604591 P2"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.7,
+      "I4.b": 0.0
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "oppose",
+      "evidence": [
+       "R2-2604558 (report)"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.8,
+      "I7.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I7.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604591 P1"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.4,
+      "I8.b": -0.2,
+      "I8.c": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2604591 P2"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": -0.4,
+      "I16.b": 0.8,
+      "I16.c": -0.4,
+      "I16.d": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I16.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604591 P4"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": -0.4,
+      "I17.b": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I17.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2604591 O1",
+       "R2-2604591 P6"
+      ]
+     }
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2604591 P5"
+      ]
+     }
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "ZTE": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2605414"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {
+    "Sanechips": 1
+   },
+   "expertise": {
+    "technical": 0.58,
+    "market": 0.08,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605414 P5"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605414 P5"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4,
+      "I3.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605414 P1"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I4.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2605414 O1",
+       "R2-2605414 P2"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.8,
+      "I5.b": -0.4,
+      "I5.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605414 P6"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Fraunhofer HHI": {
+   "class": "research",
+   "weight": 0.3,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2605217",
+    "R2-2605248"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Fraunhofer IIS": 2
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.2,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Sanechips": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2605414"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "ZTE": 1
+   },
+   "expertise": {
+    "technical": 0.58,
+    "market": 0.08,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605414 P5"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605414 P5"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4,
+      "I3.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605414 P1"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I4.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2605414 O1",
+       "R2-2605414 P2"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.8,
+      "I5.b": -0.4,
+      "I5.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605414 P6"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "UNISOC": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2605259"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Spreadtrum": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.2,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605259 P1",
+       "R2-2605259 P2",
+       "R2-2605259 P3",
+       "R2-2605259 P4"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605259 P4"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0,
+      "I3.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2605259 O2",
+       "R2-2605259 P5"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": -0.2,
+      "I8.b": -0.2,
+      "I8.c": 0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.c",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2605259 O1"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0,
+      "I16.c": 0.0,
+      "I16.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I19": {
+     "stance": {
+      "I19.a": 0.0,
+      "I19.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I20": {
+     "stance": {
+      "I20.a": 0.0,
+      "I20.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  }
+ },
+ "delegates": [
+  {
+   "name": "Fraunhofer IIS delegate 1",
+   "company": "Fraunhofer IIS",
+   "class": "research",
+   "lead": true,
+   "seniority": "mid",
+   "style": "bridge",
+   "how": "Argues from analytical observations and scaling reasoning, presenting quantitative examples to frame the problem before proposing directions for study; tone is measured and constructive, framing conclusions as areas warranting further investigation rather than firm positions. Will adjust proposed study items when other companies raise practical concerns about feasibility or complexity.",
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.2,
+    "complexity": 0.2
+   },
+   "positions": "- (no position of its own in this agenda item)"
+  },
+  {
+   "name": "Fraunhofer IIS delegate 2",
+   "company": "Fraunhofer IIS",
+   "class": "research",
+   "lead": false,
+   "seniority": "mid",
+   "style": "bridge",
+   "how": "Builds arguments through systematic decomposition of existing mechanisms' limitations, using logical progression from observed properties to identified gaps; tone is collaborative and open-ended, consistently phrasing proposals as invitations to study rather than mandates. Tends to yield on specific wording of study objectives while maintaining that the underlying issue merits attention.",
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.2,
+    "complexity": 0.2
+   },
+   "positions": "- (no position of its own in this agenda item)"
+  },
+  {
+   "name": "ASUSTeK delegate 1",
+   "company": "ASUSTeK",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Argues persistently from deployment-level reasoning about real-world conditions, repeating its position across multiple contributions until the text reflects its view; cites broad industry support by referencing co-signing companies to reinforce its stance. Maintains a measured but firm tone, restating evidence rather than escalating, and yields only when a compromise preserves the core principle it has championed.",
+   "expertise": {
+    "technical": 0.83,
+    "market": 0.08,
+    "complexity": 0.08
+   },
+   "positions": "- RACH type selection mechanism: supports \"RSRP threshold plus additional scenario-specific conditions (e.g., NTN propagation delay)\" (R2-2605654 P1, R2-2605654 P2)\n- RACH type switching from 2-step to 4-step: supports \"Yes, support one-way UE-triggered switching (2-step to 4-step) based on configured conditions (e.g., failed attempt threshold); detailed conditions FFS\" (R2-2605654 P2a, R2-2605654 P2b)\n- Provision of additional RACH resources by RAR or DCI: supports \"Yes, study provision of additional RACH resources by RAR or DCI for fast load management\" (R2-2605654 P3, R2-2605654 P5, R2-2605654 P7)\n- Beam-specific RACH resource configuration: supports \"Yes, study beam-specific RACH resource configuration adapting to per-beam load distribution\" (R2-2605654 P4, R2-2605654 P7)\n- Clustering of RACH resources with other common signals: supports \"Yes, study clustered RACH resources with other common signals to create long inactivity gaps for network deep sleep\" (R2-2605654 P7)\n- Multi-carrier/multi-cell random access: supports \"Yes, study multi-carrier/multi-cell random access\" (R2-2605654 P7)\n- Simplification of RACH resource set selection procedure: supports \"Postpone until the set of features requiring RACH partitioning is known\" (R2-2605654 P6)"
+  },
+  {
+   "name": "Apple delegate 1",
+   "company": "Apple",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Argues persistently by citing specific design consequences and compatibility facts drawn from existing NR architecture, restating its evidence across multiple points to reinforce each position; maintains a measured but firm tone grounded in specification-level detail rather than speculation, yielding only when the counterparty demonstrates that a concrete design drawback it has identified can be resolved without undermining the underlying principle.",
+   "expertise": {
+    "technical": 0.38,
+    "market": 0.08,
+    "complexity": 0.54
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2605094 O5, R2-2605094 P2)\n- Common RNTI for RA response reception: supports \"Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI\" (R2-2605094 O4, R2-2605094 P2)\n- RACH type switching from 2-step to 4-step: supports \"Yes, support one-way UE-triggered switching (2-step to 4-step) based on configured conditions (e.g., failed attempt threshold); detailed conditions FFS\" (R2-2604558 (report))\n- Unified RAR window duration: supports \"No, different window lengths per RA type reflecting their different processing timelines\" (R2-2605094 O2, R2-2605094 O3)\n- Dynamic CG parameter adaptation via L1/L2 signaling: supports \"Postpone until RAN1 makes related progress\" (R2-2605094 P3)\n- MAC CE format enhancements for 6G: supports \"Yes, study a unified and simplified MAC CE format addressing LCID space consumption, scalability, and parsing complexity\" (R2-2605094 P5)"
+  },
+  {
+   "name": "CATT delegate 1",
+   "company": "CATT",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues firmly from specification design logic and system-level feasibility, presenting each point as a clear technical conclusion rather than an open question; repeats its position across multiple items to reinforce consistency, and only yields on lower-priority details when it explicitly signals that further progress depends on other layers' work.",
+   "expertise": {
+    "technical": 0.58,
+    "market": 0.08,
+    "complexity": 0.33
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2604891 P2)\n- Common RNTI for RA response reception: supports \"Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI\" (R2-2604891 P3)\n- RACH type selection mechanism: supports \"Per-attempt re-selection: UE dynamically selects RA type for each attempt based on latest conditions\" (R2-2604891 P4)\n- RACH type switching from 2-step to 4-step: supports \"Yes, support one-way UE-triggered switching (2-step to 4-step) based on configured conditions (e.g., failed attempt threshold); detailed conditions FFS\" (R2-2604891 P4)\n- RAR window start time reference for unified design: supports \"Defer: discuss case-by-case; one fixed unified start time is infeasible\" (R2-2604891 P1)\n- Provision of additional RACH resources by RAR or DCI: supports \"Postpone until RAN1 reaches conclusions on additional RACH design\" (R2-2604891 P5)\n- Beam-specific RACH resource configuration: supports \"Postpone until RAN1 provides input on spatial-domain PRACH adaptation feasibility\" (R2-2604891 P5)\n- Clustering of RACH resources with other common signals: supports \"Do not study clustering now\" (R2-2604891 P5)"
+  },
+  {
+   "name": "ETRI delegate 1",
+   "company": "ETRI",
+   "class": "research",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Argues persistently from structured, multi-point contribution lists that lay out numbered positions with explicit conditions and candidate criteria, repeating its evidence across items until each point is acknowledged; tone is methodical and firm, citing the breadth of interrelated requirements as justification for holding its line. It yields on individual sub-items when a competing position has accumulated sufficient support across multiple contributions, but does not retreat from its overall f",
+   "expertise": {
+    "technical": 0.43,
+    "market": 0.21,
+    "complexity": 0.36
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports with conditions \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2604885 P7)\n- RACH type selection mechanism: supports \"RSRP threshold plus additional scenario-specific conditions (e.g., NTN propagation delay)\" (R2-2604885 P1)\n- RACH type switching from 2-step to 4-step: supports \"Yes, support one-way UE-triggered switching (2-step to 4-step) based on configured conditions (e.g., failed attempt threshold); detailed conditions FFS\" (R2-2604885 P2)\n- RAR window start time reference for unified design: supports \"Defer: discuss case-by-case; one fixed unified start time is infeasible\" (R2-2604885 P6)\n- RA prioritization via differentiated power ramping and backoff: supports \"Yes, support differentiated power ramping and backoff for high-priority RA triggers (applicable triggers FFS)\" (R2-2604885 P3)\n- Provision of additional RACH resources by RAR or DCI: supports \"Yes, study provision of additional RACH resources by RAR or DCI for fast load management\" (R2-2604885 P5)\n- Beam-specific RACH resource configuration: supports \"Yes, study beam-specific RACH resource configuration adapting to per-beam load distribution\" (R2-2604885 P5)\n- Clustering of RACH resources with other common signals: supports \"Yes, study clustered RACH resources with other common signals to create long inactivity gaps for network deep sleep\" (R2-2604885 P5)\n- Multi-carrier/multi-cell random access: supports \"Yes, study multi-carrier/multi-cell random access\" (R2-2604885 P5)\n- Simplification of RACH resource set selection procedure: supports \"Postpone until the set of features requiring RACH partitioning is known\" (R2-2604885 P4)"
+  },
+  {
+   "name": "Ericsson delegate 1",
+   "company": "Ericsson",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues in a measured, senior tone grounded in existing NR deployment experience and specification logic, repeatedly pointing to how current mechanisms already behave or have been agreed elsewhere; yields on sequencing (e.g., deferring to another working group) when the argument is about timing rather than substance, but holds firm on principles by citing redundancy of effort and prior agreements.",
+   "expertise": {
+    "technical": 0.87,
+    "market": 0.07,
+    "complexity": 0.07
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2605391 O15, R2-2605391 O16, R2-2605391 P5 ...)\n- Common RNTI for RA response reception: supports \"Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI\" (R2-2605391 P6)\n- RACH type selection mechanism: supports \"RSRP threshold only as the baseline selection criterion\" (R2-2604558 (report))\n- RAR window start time reference for unified design: supports \"Window starts relative to end of respective UL transmission (after PRACH preamble for 4-step, after MsgA PUSCH for 2-step)\" (R2-2605391 P6)\n- Unified RAR window duration: supports \"Yes, same maximum window length for both RA types (set to accommodate longer PUSCH decoding time)\" (R2-2605391 P6)\n- Shared RO/preamble configuration for 2-step and 4-step RA: supports \"Yes, enable shared/common RO and preamble configuration (no partitioning)\" (R2-2605391 P5, R2-2605391 P6)\n- Provision of additional RACH resources by RAR or DCI: supports \"Yes, study provision of additional RACH resources by RAR or DCI for fast load management\" (R2-2605391 O19, R2-2605391 P7)\n- Clustering of RACH resources with other common signals: supports \"Yes, study clustered RACH resources with other common signals to create long inactivity gaps for network deep sleep\" (R2-2605391 O17, R2-2605391 O18, R2-2605391 P7)\n- 6G CG type design: supports \"Unified CG framework with RRC configuring initial state and DCI for dynamic parameter modification\" (R2-2605391 O1, R2-2605391 O10, R2-2605391 O11 ...)\n- UL CG skipping mechanism: supports \"Discuss further considering trade-offs (power saving vs. receiver ambiguity) before deciding\" (R2-2605391 O4, R2-2605391 O5, R2-2605391 P2)\n- Dynamic CG parameter adaptation via L1/L2 signaling: supports \"Yes, study dynamic CG parameter adjustment via L1/L2 signaling\" (R2-2605391 O6, R2-2605391 O7, R2-2605391 O8 ...)"
+  },
+  {
+   "name": "HONOR delegate 1",
+   "company": "HONOR",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Presents a structured, numbered list of proposals and observations, repeating each point across discussions until acknowledged. Relies heavily on specification-level reasoning about what RAN2 should study or consider, framing positions as concrete options with clear alternatives. Maintains a persistent but measured tone, restating its enumerated items rather than escalating rhetoric, and yields only when another party provides specific counter-evidence tied to the same item numbering.",
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2605448 O1, R2-2605448 P2)\n- Common RNTI for RA response reception: supports \"Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI\" (R2-2605448 O1, R2-2605448 O2)\n- RACH type selection mechanism: supports \"RSRP threshold only as the baseline selection criterion\" (R2-2605448 P1)\n- RACH type switching from 2-step to 4-step: supports with conditions \"Yes, support one-way UE-triggered switching (2-step to 4-step) based on configured conditions (e.g., failed attempt threshold); detailed conditions FFS\" (R2-2605448 P1)\n- Shared RO/preamble configuration for 2-step and 4-step RA: supports \"Defer pending RAN1 LS reply on feasibility of non-partitioned design\" (R2-2605448 O2)\n- RA prioritization via differentiated power ramping and backoff: supports \"Yes, support differentiated power ramping and backoff for high-priority RA triggers (applicable triggers FFS)\" (R2-2605448 P3)\n- Provision of additional RACH resources by RAR or DCI: supports \"Yes, study provision of additional RACH resources by RAR or DCI for fast load management\" (R2-2605448 P4)\n- Beam-specific RACH resource configuration: supports \"Yes, study beam-specific RACH resource configuration adapting to per-beam load distribution\" (R2-2605448 P3, R2-2605448 P5)\n- 6G CG type design: supports \"Unified CG framework with RRC configuring initial state and DCI for dynamic parameter modification\" (R2-2605448 P6, R2-2605448 P7)\n- Dynamic CG parameter adaptation via L1/L2 signaling: supports \"Yes, study dynamic CG parameter adjustment via L1/L2 signaling\" (R2-2605448 P7)"
+  },
+  {
+   "name": "InterDigital delegate 1",
+   "company": "InterDigital",
+   "class": "ip",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Anchors arguments in concrete examples of limitations observed in existing specifications and their downstream consequences, restating those limitations persistently until acknowledged; maintains a measured but firm tone, citing prior-release design decisions as evidence that current approaches are insufficient. Repeats its observations across multiple items to reinforce the pattern rather than escalating rhetorically, and yields on specific implementation details when the broader direction is a",
+   "expertise": {
+    "technical": 0.79,
+    "market": 0.07,
+    "complexity": 0.14
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2605225 O1, R2-2605225 O2, R2-2605225 O3 ...)\n- RACH type selection mechanism: supports \"RSRP threshold plus additional scenario-specific conditions (e.g., NTN propagation delay)\" (R2-2604558 (report))\n- RACH type switching from 2-step to 4-step: supports \"Yes, support one-way UE-triggered switching (2-step to 4-step) based on configured conditions (e.g., failed attempt threshold); detailed conditions FFS\" (R2-2605225 P3)\n- Unified RAR window duration: supports \"Yes, same maximum window length for both RA types (set to accommodate longer PUSCH decoding time)\" (R2-2605225 O4, R2-2605225 O5, R2-2605225 P2)\n- Provision of additional RACH resources by RAR or DCI: supports \"Yes, study provision of additional RACH resources by RAR or DCI for fast load management\" (R2-2605225 P4)\n- Clustering of RACH resources with other common signals: supports \"Yes, study clustered RACH resources with other common signals to create long inactivity gaps for network deep sleep\" (R2-2605225 P4)\n- Dynamic CG parameter adaptation via L1/L2 signaling: supports \"Yes, study dynamic CG parameter adjustment via L1/L2 signaling\" (R2-2605225 P5)"
+  },
+  {
+   "name": "Lenovo delegate 1",
+   "company": "Lenovo",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Argues persistently through structured lists of specific proposals, restating each position with detailed technical rationale until consensus is reached; relies heavily on specification continuity and deployment practicality to justify that a given design choice should be maintained or extended. Repeats its evidence across multiple items rather than conceding individual points quickly, though it signals willingness to defer when dependencies on other working groups are explicitly acknowledged.",
+   "expertise": {
+    "technical": 0.77,
+    "market": 0.08,
+    "complexity": 0.15
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2605310 O1, R2-2605310 P1)\n- Common RNTI for RA response reception: supports \"Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI\" (R2-2605310 P1)\n- RAR window start time reference for unified design: supports \"Window starts at a common reference point (e.g., after preamble transmission) regardless of RA type\" (R2-2605310 P1)\n- Shared RO/preamble configuration for 2-step and 4-step RA: supports \"Defer pending RAN1 LS reply on feasibility of non-partitioned design\" (R2-2605310 P2)\n- 6G CG type design: supports \"Unified CG framework with RRC configuring initial state and DCI for dynamic parameter modification\" (R2-2605310 P4)\n- UL CG skipping mechanism: supports \"Yes, support UL CG skipping as a baseline feature\" (R2-2605310 P6)\n- Dynamic CG parameter adaptation via L1/L2 signaling: supports \"Yes, study dynamic CG parameter adjustment via L1/L2 signaling\" (R2-2605310 P5)"
+  },
+  {
+   "name": "NEC delegate 1",
+   "company": "NEC",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "bridge",
+   "how": "Argues in a measured, constructive tone, laying out detailed technical observations and structured open questions to frame what still needs confirmation before convergence is possible. Frequently acknowledges trade-offs on both sides and proposes intermediate or conditional arrangements that allow different positions to coexist. Yields on specific sizing or parameter details when the broader design direction has clear working-group consensus, but keeps raising prerequisite questions until those ",
+   "expertise": {
+    "technical": 0.71,
+    "market": 0.07,
+    "complexity": 0.21
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports with conditions \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2604562 P2)\n- Common RNTI for RA response reception: supports with conditions \"Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI\" (R2-2604562 P2)\n- RAR window start time reference for unified design: supports \"Defer: discuss case-by-case; one fixed unified start time is infeasible\" (R2-2604562 P1)\n- Shared RO/preamble configuration for 2-step and 4-step RA: supports \"Defer pending RAN1 LS reply on feasibility of non-partitioned design\" (R2-2604562 P2)\n- Provision of additional RACH resources by RAR or DCI: supports \"Yes, study provision of additional RACH resources by RAR or DCI for fast load management\" (R2-2604562 P4)\n- Multi-carrier/multi-cell random access: supports with conditions \"Yes, study multi-carrier/multi-cell random access\" (R2-2604562 P5)\n- 6G CG type design: supports \"Unified CG framework with RRC configuring initial state and DCI for dynamic parameter modification\" (R2-2604562 P6)"
+  },
+  {
+   "name": "NTT DOCOMO delegate 1",
+   "company": "NTT DOCOMO",
+   "class": "operator",
+   "lead": true,
+   "seniority": "senior",
+   "style": "concede",
+   "how": "Argues from the record of prior discussions and their outcomes, citing what was already raised and why it did not reach agreement; frames positions as unresolved questions needing clarification from another group rather than asserting a definitive stance. Tone is measured and procedural, deferring to specification effort elsewhere when strong inter-dependency arguments are made, and willing to yield on details once feasibility concerns are adequately addressed.",
+   "expertise": {
+    "technical": 0.5,
+    "market": 0.17,
+    "complexity": 0.33
+   },
+   "positions": "- Beam-specific RACH resource configuration: supports \"Postpone until RAN1 provides input on spatial-domain PRACH adaptation feasibility\" (R2-2604643 O1, R2-2604643 P1, R2-2604643 P2)"
+  },
+  {
+   "name": "Nokia delegate 1",
+   "company": "Nokia",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues from specification-level analysis, systematically pointing to existing structural relationships between procedures and the consequences of deviation from established design principles; tone is measured but firm, repeatedly restating alignment with working-group objectives and prior agreements when challenged. Yields only on points explicitly deferred pending input from another group (e.g., RAN1), framing those as procedural sequencing rather than substantive concession.",
+   "expertise": {
+    "technical": 0.71,
+    "market": 0.07,
+    "complexity": 0.21
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2604867 O1, R2-2604867 P1)\n- RACH type selection mechanism: supports \"RSRP threshold plus additional scenario-specific conditions (e.g., NTN propagation delay)\" (R2-2604867 P3, R2-2604867 P4)\n- RACH type switching from 2-step to 4-step: supports with conditions \"Yes, support one-way UE-triggered switching (2-step to 4-step) based on configured conditions (e.g., failed attempt threshold); detailed conditions FFS\" (R2-2604558 (report))\n- CB-PUSCH framework integration: supports \"No, keep CB-PUSCH as a separate MAC procedure with independently configured resources\" (R2-2604867 O2, R2-2604867 P2)\n- Provision of additional RACH resources by RAR or DCI: supports \"Postpone until RAN1 reaches conclusions on additional RACH design\" (R2-2604867 P5)\n- Beam-specific RACH resource configuration: supports \"Postpone until RAN1 provides input on spatial-domain PRACH adaptation feasibility\" (R2-2604867 P6)\n- MAC CE format enhancements for 6G: supports \"Yes, study a unified and simplified MAC CE format addressing LCID space consumption, scalability, and parsing complexity\" (R2-2604867 P7)"
+  },
+  {
+   "name": "OPPO delegate 1",
+   "company": "OPPO",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Argues from structured design principles and clear enumeration of options, presenting positions as logical consequences of established framework distinctions. Repeats its principled stance firmly across contributions, relying on the coherence of its architectural reasoning rather than deployment data or simulation results, and yields only when a compromise preserves the fundamental separation it insists upon.",
+   "expertise": {
+    "technical": 0.62,
+    "market": 0.08,
+    "complexity": 0.31
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2604713 P4)\n- RACH type selection mechanism: supports \"Per-attempt re-selection: UE dynamically selects RA type for each attempt based on latest conditions\" (R2-2604713 P3)\n- CB-PUSCH framework integration: supports \"Yes, study commonalities and unify CB-PUSCH with 2-step CBRA under the RACH framework\" (R2-2604713 P1, R2-2604713 P2)\n- 6G CG type design: supports \"Three types: immediate-activation Type 1, DCI-controlled Type 2, and hybrid Type 3 with both RRC and DCI control\" (R2-2604713 O1, R2-2604713 P5)"
+  },
+  {
+   "name": "Ofinno delegate 1",
+   "company": "Ofinno",
+   "class": "ip",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Argues persistently from identified shortcomings in existing specifications, framing each issue as a concrete complexity or inefficiency already present in deployed systems; repeats the same structural critique across multiple contributions without softening language. Maintains that proposed study items are necessary and well-motivated, citing specification-level fragmentation and resource waste as evidence rather than simulations or deployment data. Does not offer alternative formulations when ",
+   "expertise": {
+    "technical": 0.73,
+    "market": 0.07,
+    "complexity": 0.2
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2604996 O1, R2-2604996 P1)\n- Common RNTI for RA response reception: supports \"Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI\" (R2-2604996 O1, R2-2604996 P1)\n- RACH type selection mechanism: supports \"RSRP threshold plus additional scenario-specific conditions (e.g., NTN propagation delay)\" (R2-2604558 (report))\n- Provision of additional RACH resources by RAR or DCI: supports \"Yes, study provision of additional RACH resources by RAR or DCI for fast load management\" (R2-2604996 O2, R2-2604996 O3, R2-2604996 P2 ...)\n- Beam-specific RACH resource configuration: supports \"Yes, study beam-specific RACH resource configuration adapting to per-beam load distribution\" (R2-2604996 O4, R2-2604996 P4)\n- Clustering of RACH resources with other common signals: supports \"Yes, study clustered RACH resources with other common signals to create long inactivity gaps for network deep sleep\" (R2-2604996 O5, R2-2604996 P5)\n- 6G CG type design: supports \"Three types: immediate-activation Type 1, DCI-controlled Type 2, and hybrid Type 3 with both RRC and DCI control\" (R2-2604996 P6)\n- Dynamic CG parameter adaptation via L1/L2 signaling: supports \"Yes, study dynamic CG parameter adjustment via L1/L2 signaling\" (R2-2604996 P7)"
+  },
+  {
+   "name": "Philips delegate 1",
+   "company": "Philips",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Philips argues by laying out clear, numbered positions backed by references to existing NR design and its known shortcomings, presenting each point as a logical necessity rather than a preference. It repeats the same structural arguments across contributions without softening language, relying on simplicity and efficiency reasoning rather than simulations or deployment data. It yields only when a competing position is shown to be strictly more efficient or less complex in concrete terms.",
+   "expertise": {
+    "technical": 0.5,
+    "market": 0.17,
+    "complexity": 0.33
+   },
+   "positions": "- 6G CG type design: supports \"Type 1 and Type 2 CG as baseline\" (R2-2604933 O1, R2-2604933 P1)\n- Dynamic CG periodicity adjustment: supports \"Yes, study dynamic adjustment of CG periodicity and number of transmission occasions\" (R2-2604933 P3)\n- MAC CE format enhancements for 6G: supports \"Yes, study a unified and simplified MAC CE format addressing LCID space consumption, scalability, and parsing complexity\" (R2-2604933 O2, R2-2604933 O3, R2-2604933 P4)"
+  },
+  {
+   "name": "Samsung delegate 1",
+   "company": "Samsung",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues in a measured but firm manner, grounding its positions in detailed procedural analysis and specification-level reasoning about existing mechanisms. Repeats its technical rationale across successive contributions without softening its stance, presenting each point as a natural extension of current system behavior. Yields only when an alternative is shown to be strictly simpler with no loss of functional capability.",
+   "expertise": {
+    "technical": 0.62,
+    "market": 0.08,
+    "complexity": 0.31
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2604674 P4, R2-2604674 P5, R2-2604674 P6)\n- Common RNTI for RA response reception: supports \"No, maintain separate RA-RNTI and MsgB-RNTI\" (R2-2604674 P6)\n- Provision of additional RACH resources by RAR or DCI: supports \"Yes, study provision of additional RACH resources by RAR or DCI for fast load management\" (R2-2604674 P2, R2-2604674 P3)\n- Simplification of RACH resource set selection procedure: supports \"Discuss simplification now\" (R2-2604674 P1)"
+  },
+  {
+   "name": "Sharp delegate 1",
+   "company": "Sharp",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Argues persistently from a combination of system-level efficiency reasoning and implementation practicality, restating its positions across multiple contribution items with firm, declarative language. Relies on logical deductions about complexity reduction, latency impact, and interference minimization rather than extensive simulation data, presenting conclusions as established observations. Does not soften its framing even when addressing contested design choices, and tends to repeat the same r",
+   "expertise": {
+    "technical": 0.69,
+    "market": 0.08,
+    "complexity": 0.23
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2604937 O1, R2-2604937 P1)\n- Common RNTI for RA response reception: supports \"Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI\" (R2-2604937 O1, R2-2604937 P1)\n- RAR window start time reference for unified design: supports \"Window starts relative to end of respective UL transmission (after PRACH preamble for 4-step, after MsgA PUSCH for 2-step)\" (R2-2604937 O2, R2-2604937 P2)\n- Unified RAR window duration: supports \"Yes, same maximum window length for both RA types (set to accommodate longer PUSCH decoding time)\" (R2-2604937 P2)\n- UL CG skipping mechanism: supports \"Yes, support UL CG skipping as a baseline feature\" (R2-2604937 O4, R2-2604937 P4)\n- Dynamic CG parameter adaptation via L1/L2 signaling: supports \"Yes, study dynamic CG parameter adjustment via L1/L2 signaling\" (R2-2604937 O5, R2-2604937 P5)"
+  },
+  {
+   "name": "Spreadtrum delegate 1",
+   "company": "Spreadtrum",
+   "class": "chipset",
+   "lead": true,
+   "seniority": "senior",
+   "style": "bridge",
+   "how": "This senior delegate presents structured, multi-point contributions that lay out several positions simultaneously, using references to existing NR specification baselines and cross-layer dependencies (e.g., deferring certain questions to other working groups) to build a credible, incremental case. It frames proposals as natural extensions of legacy mechanisms rather than radical departures, and explicitly marks open issues with 'FFS' or 'pending on RAN1' to signal flexibility. When strong counte",
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.2,
+    "complexity": 0.2
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2605259 P1, R2-2605259 P2, R2-2605259 P3 ...)\n- Common RNTI for RA response reception: supports \"Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI\" (R2-2605259 P4)\n- Unified RAR window duration: supports \"Yes, same maximum window length for both RA types (set to accommodate longer PUSCH decoding time)\" (R2-2605259 O2, R2-2605259 P5)\n- Shared RO/preamble configuration for 2-step and 4-step RA: supports with conditions \"Defer pending RAN1 LS reply on feasibility of non-partitioned design\" (R2-2605259 O1)"
+  },
+  {
+   "name": "TCL delegate 1",
+   "company": "TCL",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "concede",
+   "how": "Argues in a measured, problem-identification style, framing concerns through observed limitations in current behaviour rather than aggressive advocacy. Relies on logical reasoning about edge cases and signalling overhead to build its case. Willing to yield on specific procedural details when the broader study objective is accepted or when stronger arguments from other parties carry the day, preferring to keep the discussion productive rather than defend every point.",
+   "expertise": {
+    "technical": 0.33,
+    "market": 0.33,
+    "complexity": 0.33
+   },
+   "positions": "- (no position of its own in this agenda item)"
+  },
+  {
+   "name": "Wistron delegate 1",
+   "company": "Wistron",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "concede",
+   "how": "Argues in a measured, analytical style, grounding positions in careful examination of existing specification structures and reuse opportunities rather than deployment data or simulations. Presents observations as logical extensions of current procedures and explicitly acknowledges dependencies on parameters like payload size and overhead before drawing conclusions. Concedes gracefully when the weight of standardization effort or cross-layer coordination requirements make its preferred approach i",
+   "expertise": {
+    "technical": 0.7,
+    "market": 0.1,
+    "complexity": 0.2
+   },
+   "positions": "- Partial acceptance and targeted retransmission of MsgA payload: supports \"Yes, study partial acceptance with targeted retransmission based on explicit/implicit information\" (R2-2604895 O1, R2-2604895 O2, R2-2604895 O3 ...)"
+  },
+  {
+   "name": "Xiaomi delegate 1",
+   "company": "Xiaomi",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Argues methodically by decomposing complex features into structured comparison tables across multiple parameters, then systematically walking through each dimension to demonstrate alignment or divergence. Repeats its unification analysis across successive agenda items with the same evidence-driven, checklist-style approach, holding firmly to its conclusions even when other parties raise alternative perspectives.",
+   "expertise": {
+    "technical": 0.62,
+    "market": 0.08,
+    "complexity": 0.31
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2604591 P2, R2-2604591 P3)\n- Common RNTI for RA response reception: supports with conditions \"Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI\" (R2-2604591 P2)\n- RACH type switching from 2-step to 4-step: opposes \"Yes, support one-way UE-triggered switching (2-step to 4-step) based on configured conditions (e.g., failed attempt threshold); detailed conditions FFS\" (R2-2604558 (report))\n- CB-PUSCH framework integration: supports \"Yes, study commonalities and unify CB-PUSCH with 2-step CBRA under the RACH framework\" (R2-2604591 P1)\n- Shared RO/preamble configuration for 2-step and 4-step RA: supports with conditions \"Yes, enable shared/common RO and preamble configuration (no partitioning)\" (R2-2604591 P2)\n- 6G CG type design: supports \"Enhanced Type 1 with DCI activation/deactivation plus Type 2\" (R2-2604591 P4)\n- Dynamic CG periodicity adjustment: supports \"No, CG does not support dynamic periodicity change\" (R2-2604591 O1, R2-2604591 P6)\n- UL CG skipping mechanism: supports \"Yes, support UL CG skipping as a baseline feature\" (R2-2604591 P5)"
+  },
+  {
+   "name": "ZTE delegate 1",
+   "company": "ZTE",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "bridge",
+   "how": "Argues methodically from specification consistency and deployment practicality, framing each position as a natural extension of existing NR behaviour to minimize divergence; uses conditional language ('if supported', 'only needed if') to signal flexibility while anchoring requests in performance tradeoffs. Will accept compromise wording that preserves the principle of backward-compatible design, but pushes back firmly when proposals introduce unnecessary complexity or deviate from established pr",
+   "expertise": {
+    "technical": 0.58,
+    "market": 0.08,
+    "complexity": 0.33
+   },
+   "positions": "- Unified RAR/MsgB MAC PDU format for 2-step and 4-step RA: supports \"Yes, adopt a unified RAR/MsgB MAC PDU format (NR MsgB as starting point) with common subheaders carrying legacy RAR, fallbackRAR, and successRAR\" (R2-2605414 P5)\n- Common RNTI for RA response reception: supports \"Yes, unify RA-RNTI and MsgB-RNTI into a single common RNTI\" (R2-2605414 P5)\n- RACH type selection mechanism: supports \"RSRP threshold only as the baseline selection criterion\" (R2-2605414 P1)\n- RACH type switching from 2-step to 4-step: supports \"No, rely solely on fallback mechanism; do not support intra-procedure type switching\" (R2-2605414 O1, R2-2605414 P2)\n- RAR window start time reference for unified design: supports \"Window starts relative to end of respective UL transmission (after PRACH preamble for 4-step, after MsgA PUSCH for 2-step)\" (R2-2605414 P6)"
+  }
+ ],
+ "audit": []
+}

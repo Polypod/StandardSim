@@ -1,0 +1,179 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Rel-19 LCP enhancements are limited to XR/delay-critical traffic and do not address lower-priority LCHs or new AI traffic patterns.",
+   "quote": "This enhancement was primarily designed for XR traffic and does not address the disadvantaged position of lower-priority LCHs."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static LCP parameters cannot handle unpredictable AI traffic with burst latency requirements.",
+   "quote": "Static or semi-static LCP parameter configurations may not be suitable for such traffic."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AI application traffic requires burst-level latency guarantees rather than per-packet treatment, necessitating burst-aware LCP.",
+   "quote": "burst latency should be guaranteed for the entire data set rather than for an individual packet"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic parameter adaptation is needed because static PBR values cannot reflect instantaneous traffic demand and delay constraints.",
+   "quote": "static LCP parameters (e.g., PBR) may not accurately reflect the instantaneous traffic demand and delay constraints, potentially causing an LCH to under-allocate or over-allocate resources during the first round of LCP"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-LCH UL grant requires significant changes to UE reporting procedures and may undermine early reporting effectiveness.",
+   "quote": "it requires significant changes to UE reporting procedures and may negatively impact on the effectiveness of UE early reporting, as the UL grant assigned to an individual LCH may become insufficient or excessive by the time it is used"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Per-UE grant with LCG reporting is preferred as it requires only enhancements to the legacy LCP framework without changing fundamental reporting structures.",
+   "quote": "This option requires enhancements to the legacy LCP framework, such as relaxed LCP restrictions, dynamic PBR configuration, LCH rate control, and mechanisms to avoid head-of-line (HOL) blocking. This is our preferred option."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-bit SR carrying additional scheduling information reduces UL scheduling latency by enabling more suitable initial grant allocation.",
+   "quote": "additional scheduling information in SR would enable more suitable initial grant allocation to reduce the UL scheduling latency"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-bit SR significantly reduces PUCCH resource consumption compared to implicit SR approaches mapping LCHs to multiple SR configurations.",
+   "quote": "a multi-bit SR can significantly reduce PUCCH resource consumption"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Implicit SR approach lacks flexibility and scalability when supporting many differentiated traffic flows.",
+   "quote": "the implicit approach may require additional SR configurations and associated signaling, reducing flexibility and scalability when supporting a large number of traffic flows or differentiated scheduling requirements"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LCG-only reporting granularity prevents the network from making scheduling decisions at LCH level.",
+   "quote": "if the UE buffer and delay status is at LCG granularity, the NW cannot make scheduling decisions at LCH granularity"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Finer scheduling granularity could reduce the need for a complex LCP algorithm to distribute resources among LCHs.",
+   "quote": "It may help to address current challenges, such as LCH rate control and delay-aware resource allocation, while reducing the need to have a complex LCP algorithm to distribute resources among LCHs."
+  }
+ ],
+ "reported": []
+}

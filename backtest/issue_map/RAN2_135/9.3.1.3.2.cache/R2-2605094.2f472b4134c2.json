@@ -1,0 +1,147 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I19",
+   "option": "I19.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unifying Msg2 and MsgB windows would extend the 4-step RA window unnecessarily, wasting UE power on monitoring.",
+   "quote": "a longer Msg2 window may occur for 4-step RA, which would waste more UE power for Msg2 reception"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sharing RNTI space improves efficiency of RNTI usage with no ambiguity issues regardless of RO sharing configuration.",
+   "quote": "Using the same RNTI space for RA-RNTI and MsgB-RNTI can improve the efficiency of RNTI usage without any issues."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NR MsgB format is already compatible with Msg2/RAR format, making unification feasible without design problems.",
+   "quote": "According to NR design, the MsgB format is compatible with Msg2 format, so there will be no problem in using MsgB format for both 2-step RA and 4-step RA in 6G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The fallbackRAR in 2-step RA and RAR in 4-step RA share the same format, simplifying unification.",
+   "quote": "the fallbackRAR in 2-step RA and RAR in 4-step RA have the same format, so that the Msg2 format can be merged into MsgB format to achieve the unification purpose"
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR MAC CE specification has become bloated and implementation cumbersome due to numerous distinct types across releases.",
+   "quote": "as the number of MAC CEs increases throughout evolution across several releases, the specification gets bloated, and implementation also becomes more cumbersome"
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "LCID space evolved into a complex patch-based system lacking scalability through multiple ad-hoc extensions.",
+   "quote": "the LCID space of 5G NR MAC header design evolved into a complex, \"patch-based\" system due to a lack of scalability"
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Truncated MAC CE versions prevent comprehensive delivery of control information when UL resources are limited.",
+   "quote": "some control information cannot be delivered to the network in a comprehensive manner"
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Mixing fixed-sized and variable-sized MAC CEs significantly increases processing complexity.",
+   "quote": "5G NR has both fixed-sized and variable-sized MAC CE, which significantly increases processing and implementation complexity as the L-Field in MAC subheader only exists in variable-sized MAC CE (instead of all types of MAC CEs)"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A unified RO type selection/switching framework can serve 2-step/4-step RA and other features like Msg1 repetition and SBFD simultaneously.",
+   "quote": "the RO type selection and switching also need to be considered during the RACH procedure to cover all the features which need the different RO types"
+  },
+  {
+   "issue": "I19",
+   "option": "I19.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Dynamic CG activation/deactivation depends on DCI design and adjustable PUSCH parameters primarily in RAN1 scope, so RAN2 should wait.",
+   "quote": "Since both DCI design and adjustable PUSCH parameters (such as MCS and TBS) are mainly in the RAN1 scope, we tend to think it is better for RAN2 to study these aspects after some preliminary conclusions are drawn by RAN1."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,143 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy ARQ serves as safety net when fast ARQ fails due to feedback errors, ensuring robust delivery.",
+   "quote": "We think the legacy ARQ can be considered as a safety net for cases where fast ARQ might fail due to feedback errors or missed indications."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-layered retransmission strategy ensures both low latency and reliability.",
+   "quote": "This multi-layered retransmission strategy ensures both low latency and reliability."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fast HARQ failure indication enables immediate re-triggering of time-sensitive control elements rather than waiting for polling or timers.",
+   "quote": "By utilizing the fast HARQ failure indication, the MAC and upper layers can immediately re-trigger the transmission of these control PDUs in the next available grant."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Same benefit as fast data retransmission is achieved easily for control PDUs.",
+   "quote": "We think the same benefit as fast data retransmission can be achieved easily."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Holding back successfully decoded CBGs until entire TB is recovered causes unnecessary processing delays.",
+   "quote": "This sequential dependency causes unnecessary processing delays."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delivering CBGs immediately allows MAC to start decoding without waiting for full TB.",
+   "quote": "the receiver can be capable of delivering successfully decoded CBGs to the MAC entity immediately, allowing the MAC layer to start decoding and de-multiplexing of the MAC PDU without waiting for the entire TB reception."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Metadata at TB start prevents on-the-fly processing and creates transmitter implementation burden.",
+   "quote": "Introducing metadata at the start of a TB would force the transmitter to pre-calculate or buffer the entire contents of MAC PDU before the first bit can be sent."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Metadata introduces additional processing latency at the transmitter.",
+   "quote": "This creates another implementation burden and introduces additional processing latency."
+  }
+ ],
+ "reported": []
+}

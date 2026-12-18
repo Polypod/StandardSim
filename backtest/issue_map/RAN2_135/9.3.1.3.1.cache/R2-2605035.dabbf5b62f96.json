@@ -1,0 +1,93 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Random backoff reduces collision probability on CB-PUSCH by preventing immediate retransmission after failure.",
+   "quote": "UEs refrain from immediate retransmission and instead retry after a random waiting period, thereby lowering the probability of recurring collisions."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without backoff, collisions in massive-access scenarios cause decoding failures, increased retransmission overhead, degraded tail latency, and reduced capacity.",
+   "quote": "In massive-access and high-load scenarios, such collisions result in PUSCH decoding failures, increased retransmission overhead, degraded tail latency, and reduced system capacity."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR LCP parameters are semi-statically configured and cannot flexibly adapt to dynamically varying QoS requirements.",
+   "quote": "key LCP parameters including Prioritized Bit Rate (PBR) and Bucket Size Duration (BSD) are semi-statically configured in NR, which fails to flexibly adapt to dynamically varying QoS service requirements."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-autonomous tuning within network-configured range enables real-time resource balancing across logical channels for concurrent 6G services.",
+   "quote": "This enables real-time resource balancing across multiple logical channels and accommodates the concurrent service requirements of 6G multimodal hybrid services."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PHR information is critical for guaranteeing uplink transmission performance and optimizing network resource scheduling.",
+   "quote": "Such information is critical for guaranteeing uplink transmission performance and optimizing network resource scheduling."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG-level reporting effectively reduces signalling overhead and processing complexity while achieving favorable balance between efficiency and visibility.",
+   "quote": "reporting buffer and delay status per LCG, as a reasonable baseline inherited from LTE and NR, can effectively reduce uplink signalling overhead and processing complexity, while achieving a favorable balance between signalling efficiency and scheduling visibility"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCH-level reporting is necessary as supplement for stringent deterministic requirements of extreme 6G services like URLLC and industrial control.",
+   "quote": "to satisfy the stringent deterministic transmission requirements of diverse extreme services in 6G such as URLLC and industrial control, LCH-level reporting is necessary as a supplement to provide more accurate and fine-grained status information for critical logical flows."
+  }
+ ],
+ "reported": []
+}

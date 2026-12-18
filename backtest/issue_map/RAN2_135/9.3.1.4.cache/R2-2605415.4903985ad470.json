@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RLC involvement is needed anyway for segmentation/re-segmentation, making the RLC-notification approach cleaner",
+   "quote": "Given that segmentation and re-segmentation is anyway likely to be specified in an upper layer similar to RLC layer, it seems both options would require the RLC layer to be involved in retransmission."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Option B (MAC notifies RLC) is the cleaner design choice",
+   "quote": "Given this, option B might be the cleaner option."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Some MAC CEs may need reconstruction with up-to-date information before retransmission, requiring selective handling",
+   "quote": "some MAC CEs may need to be reconstructed to provide a more up to date information if they are retransmitted"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Case-by-case analysis for each MAC CE type makes detailed specification premature at this stage",
+   "quote": "Since this needs case-by-case analysis for each MAC CE, we propose to postpone the detailed discussion to the WI phase once the MAC CEs and their contents are finalized."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Handling of MAC CEs can be deferred to stage 3 without blocking FARQ progress",
+   "quote": "handling of MAC CEs in the TB is FFS (left to stage 3)"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ARQ provides no benefit for UM mode so FARQ should not apply to UM",
+   "quote": "ARQ is only beneficial for AM mode PDUs. So, FARQ should be applied only for AM mode PDUs."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "All failed SDUs should undergo segmentation/re-segmentation for retransmission regardless of grant size differences",
+   "quote": "Segmentation/Resegmentation should be possible for FARQ retransmissions (similar to SDUs subject to ARQ retransmissions)"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC entity explicitly indicates failure of MAC SDUs to corresponding RLC entities",
+   "quote": "the MAC entity indicates the failure of the MAC SDU(s) in the TB to the corresponding RLC entity, which then triggers an ARQ retransmission for the AM PDUs in the TB"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Partial delivery of successfully decoded CBs eliminates delay for already-decoded SDUs/MAC CEs",
+   "quote": "This causes a delay for successfully decoded SDUs/MAC CEs and can be considered as a kind of HoL blocking for these."
+  }
+ ],
+ "reported": []
+}

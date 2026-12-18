@@ -1,0 +1,105 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Concatenation improves L2 processing scalability by sharing security and processing context across multiple SDUs",
+   "quote": "By allowing multiple PDCP SDUs to be carried within a single PDCP PDU, PDCP concatenation enables them to share a common processing context and security operation, so that one round of processing is performed instead of many"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Larger contiguous data units suit burst transfers and zero-copy handling better than small per-packet units",
+   "quote": "it forms larger contiguous data units that are better suited to burst transfers and zero-copy handling"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Waiting for additional SDUs before constructing a PDU may increase latency and offset benefits",
+   "quote": "concatenation may require a transmitting entity to wait for additional SDUs before constructing a PDU. Excessive waiting may increase latency and offset the benefits obtained from protocol overhead reduction."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDU sets provide deterministic boundaries controlling the efficiency-latency trade-off",
+   "quote": "Once the boundary condition for the PDU set is reached, the concatenated PDU can be generated and forwarded to lower layers. In this manner, concatenation remains deterministic while still benefiting from aggregation gains."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reduces overhead by avoiding multiple sequence numbering frameworks for the same flow",
+   "quote": "Single SN also reduces protocol overhead by avoiding the need to carry and maintain multiple sequence numbering frameworks for the same packet flow."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple functions can share a common packet identity rather than maintaining independent state",
+   "quote": "multiple functions such as security, in-order delivery, segmentation/re-segmentation, duplicate detection and retransmission procedures may use a common packet identity rather than maintaining independent sequence numbering spaces"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Encapsulating control PDU in RLC control PDU avoids consuming a data SN and eliminates HOL blocking",
+   "quote": "Encapsulation keeps the control PDU outside the data SN space, so it neither consumes a data SN nor blocks the data reordering window."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "If ARQ or segmentation is needed for a control PDU, a separate RLC-level SN can be used without introducing a second PDCP SN space",
+   "quote": "a separate SN can be allocated in RLC for that purpose without affecting the common SN used for data; this RLC-level SN is not a second PDCP SN space and is therefore consistent with the RAN2 agreement not to introduce multiple PDCP sequence-number spaces within a DRB."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Even if an SN is assigned from the data space, prioritisation at Tx and immediate processing at Rx prevent HOL blocking",
+   "quote": "This confirms that even the SN-assignment approach need not cause HOL blocking, so control-PDU handling is a matter of protocol design rather than an obstacle to Single SN."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SN scheme choice should be driven by dynamic L2 design and RLC design needs, not by the merge/separate decision",
+   "quote": "The choice of SN scheme should therefore be driven by the factors that actually shape L2 behaviour, namely the dynamic L2 design (adaptation of L2 parameters/behaviour to QoS and radio conditions) and the RLC design (RLC mode simplification, reordering/window handling, and ARQ), rather than by the merge/separate-layer decision."
+  }
+ ],
+ "reported": []
+}

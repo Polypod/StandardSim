@@ -1,0 +1,67 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "N/A (general service awareness)",
+   "option": "N/A",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing QoS framework alone is insufficient for diverse modern services; SCPs complement it to enable better scheduling decisions.",
+   "quote": "the existing QoS framework remains necessary but is, by itself, not always sufficient to enable efficient service-aware radio optimization."
+  },
+  {
+   "issue": "N/A (general service awareness)",
+   "option": "N/A",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Service characteristic awareness can improve scheduler decisions during congestion by distinguishing e.g. background sync from latency-critical traffic.",
+   "quote": "especially in cases of network congestion where additional knowledge of the service characteristics can help influencing scheduler decisions."
+  },
+  {
+   "issue": "N/A (general service awareness)",
+   "option": "N/A",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Operator networks observe concrete inefficiencies (e.g., cloud sync competing with real-time services before events) that SCP-based awareness could resolve.",
+   "quote": "automatic cloud syncronisation of smartphones takes away resources from more latency critical communication, even though the sync process could easily wait until the game starts"
+  },
+  {
+   "issue": "N/A (general service awareness)",
+   "option": "N/A",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A limited set of standardized profiles covers a wide variety of applications, making the approach extensible and future-proof without application-specific identifiers.",
+   "quote": "This approach is inherently extensible, technology-neutral, and resilient to the continuous evolution of applications, since newly introduced services are expected to map naturally onto existing or slightly extended sets of standardized traffic characteristics."
+  },
+  {
+   "issue": "N/A (general service awareness)",
+   "option": "N/A",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SCP templates provide compact signalling with minimal overhead while still enabling implementation-specific optimization.",
+   "quote": "Such templates provide a compact mechanism for conveying meaningful traffic characteristics with minimal signalling overhead while allowing implementation-specific scheduler optimization."
+  },
+  {
+   "issue": "N/A (general service awareness)",
+   "option": "N/A",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Independent UL and DL SCP indication allows the RAN to pre-allocate resources, reducing scheduling latency.",
+   "quote": "the RAN scheduler can prepare radio resources before the actual user data is transmitted, thereby reducing scheduling latency and improving overall resource utilization."
+  }
+ ],
+ "reported": []
+}

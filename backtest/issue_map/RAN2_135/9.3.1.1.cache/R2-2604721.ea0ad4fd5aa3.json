@@ -1,0 +1,96 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I13",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Signalling HARQ staleness avoids wasting resources and power on expired packets",
+   "quote": "Retransmitting expired packets is bad for UE due to wasted power, increased latency or packet discard for subsequent data. It is bad from network perspective as it results in wasted resources and increased uplink interference."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without remaining-discard-time signalling, receiver timers cause stale out-of-order packets during reassembly/reordering",
+   "quote": "currently without precise indication of remaining time until discard, the standard receive RLC and PDCP timers would render out-of-order stale while waiting in reassembly/reordering buffer for the next in-sequence packet, which would have also already become stale"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing DSR mechanism lacks per-packet granularity and does not exist for downlink",
+   "quote": "DSR mechanism doesn’t tell the precise remaining time per packet and does not exist for downlink."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adapting receiver timers based on remaining discard time prevents stale delivery",
+   "quote": "signal the remaining time until packet discard (atleast in certain scenarios such as time sensitive networks) to the receiver to adapt the RLC/PDCP timers accordingly and prevent packets from becoming stale while waiting to be delivered to upper layers"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current spec prevents SN gap report when RLC retransmission is aborted by discardTimer, causing unnecessary delay",
+   "quote": "When RLC retransmission is aborted due to discardTimer expiry, SN gap report is not sent by Tx PDCP entity. This results in undesired reassembly/reordering delay for packets which have been discarded and will not be retransmitted."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Missing SN gap report triggers unnecessary RLC NACK reports impacting downlink capacity",
+   "quote": "The undesired RLC NACK reports impacts downlink capacity, which can be a concern at cell edge."
+  }
+ ]
+}

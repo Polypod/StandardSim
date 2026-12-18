@@ -1,0 +1,49 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-parameter categorisation resolves Proposal 9 more precisely than per-functionality approach",
+   "quote": "This can be answered per-parameter rather than per-functionality, giving a more precise result."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Per-parameter classification narrows the scope of the C1 vs C2 model FFS",
+   "quote": "this also helps narrow the FFS in Proposal 8 on which control model (C1 vs C2) applies per functionality"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Requiring UE-network synchronisation for every parameter switch adds overhead that reduces adaptation benefit",
+   "quote": "If every parameter switch requires UE-network synchronisation, the additional overhead may reduce the benefit of L2-speed adaptation."
+  }
+ ],
+ "reported": []
+}
