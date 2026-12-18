@@ -75,7 +75,7 @@ def statement(m: dict, iss: dict, option: str) -> str:
     label = next(o["label"] for o in iss["options"] if o["id"] == option)
     backing = [l["ref"] for l in m["links"] if l["option"] == option and l["stance"] == "for" and " P" in l["ref"]]
     text = {it["ref"]: it["text"] for it in m["items"]}
-    top = max(set(backing), key=backing.count) if backing else None
+    top = max(dict.fromkeys(backing), key=backing.count) if backing else None   # ties: first in link order (a set's order varies per process)
     return f"{iss['title']}: {label}" + (f" (e.g. {text[top][:200]})" if top else "")
 
 

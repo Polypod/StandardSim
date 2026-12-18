@@ -32,6 +32,9 @@ def fake_llm(script):
 
     def llm(messages, temperature=0.7, max_tokens=None):
         calls.append(messages)
+        if "feature lead (FL)" in messages[0]["content"]:
+            ids = [l.split(" ")[0] for l in messages[1]["content"].splitlines() if l.startswith("L")]
+            return {"label": "baseline, rest FFS", "ffs": "details", "removes": ids}
         if "You judge arguments" in messages[0]["content"]:
             return {"arguments": [{"n": 1, "strength": "evidence"}], "rebuttals": [{"n": 2, "holds": True}]}
         who = messages[0]["content"].split("You are ")[1].split(" delegate")[0]
@@ -82,11 +85,10 @@ def test_chair_sustained_objection_and_compromise():
     blocked = "Nokia" if d["option"] == "I1.b" else "Ericsson"
     assert d["result"] == "ffs" and blocked in d["objectors"]
     # a compromise removing a con raised by the objector -> working assumption; without the effect -> ffs
-    for on, want in ((True, "working_assumption"), (False, "ffs")):
+    for on, want in ((True, "agreed_ffs"), (False, "ffs")):
         c2 = cfg(); c2["effects"]["compromise"] = on
         s2 = E.IssueSim(M, ACTORS, ISSUE, c2)
         mine = "L2" if blocked == "Nokia" else "L1"
-        s2.ledger[int(mine[1:]) - 1]["polarity"] = "con"
         s2.apply({"type": "act", "n": 1, "speaker": "Apple delegate 1", "company": "Apple",
                   "act": {"act": "propose_compromise", "compromise": {"label": "optional", "removes": [mine]}, "text": ""}})
         s2.apply({"type": "chair"})
@@ -120,3 +122,36 @@ def test_min_supporters():
     sim = E.IssueSim(M, ACTORS, dict(ISSUE, exclusive=False), cfg(min_supporters=3))
     sim.apply({"type": "chair"})
     assert all(d["result"] == "ffs" for d in sim.outcome["decisions"])          # at most 2 companies back an option
+
+
+def test_statement_tie_break_is_stable():
+    from backend.app.meeting import merit
+    m = dict(M, items=[{"ref": "R1 P1", "text": "first"}, {"ref": "R2 P1", "text": "second"}],
+             links=[{"ref": "R1 P1", "option": "I1.b", "stance": "for"}, {"ref": "R2 P1", "option": "I1.b", "stance": "for"}])
+    assert merit.statement(m, ISSUE, "I1.b") == "SN: Separate SN (e.g. first)"
+
+
+def test_fl_compromise_unblocks_candidate(tmp_path):
+    c = cfg(rounds=0)
+    sim = E.IssueSim(M, ACTORS, ISSUE, c)
+    assert sim.decisions()[0]["blocked_by"] == "objection"
+    res = E.run_issue(M, ACTORS, ISSUE, c, 0, fake_llm(script), tmp_path / "I1.json")
+    assert any(e["type"] == "fl_compromise" for e in res["events"])
+    assert res["outcome"]["decisions"][0]["result"] == "agreed_ffs"
+    off = cfg(rounds=0); off["effects"]["compromise"] = False
+    assert E.replay(M, ACTORS, ISSUE, off, res["events"])["decisions"][0]["result"] == "ffs"
+    res2 = E.run_issue(M, ACTORS, ISSUE, c, 0, lambda *a, **k: {"label": "x", "removes": []}, tmp_path / "I1b.json")
+    assert res2["outcome"]["decisions"][0]["result"] == "ffs"           # defers nothing -> objection stands
+
+
+def test_budget_jitter_not_discussed(tmp_path):
+    m = dict(M, issues=[ISSUE, dict(ISSUE, id="I2")])
+    actors = copy.deepcopy(ACTORS)
+    for v in actors["companies"].values():
+        v["state"]["I2"] = copy.deepcopy(v["state"]["I1"]); v["state"]["I2"]["position"] = None
+    actors["companies"]["Apple"]["state"]["I2"]["position"] = {"option": "x"}
+    c = cfg(issue_share=0.5, rank_noise=0.0)
+    assert E.agenda(m, actors, c, 0) == {"I1"}                           # more stake
+    assert E.seed_cfg(c, 1) == E.seed_cfg(c, 1) and E.seed_cfg(c, 1)["support_level"] != E.seed_cfg(c, 2)["support_level"]
+    res = E.run_issue(m, actors, m["issues"][1], c, 0, fake_llm(script), tmp_path / "I2.json", treated=False)
+    assert res["outcome"] == {"decisions": [], "not_discussed": True} and len(res["events"]) == 1
