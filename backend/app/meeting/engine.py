@@ -5,8 +5,14 @@
 Per issue a thread: the feature lead (FL) opens it (options, tally), k rounds of delegate turns (one model call each,
 a schema-checked act), one judge call per round (argument strength, does a rebuttal hold), code updates (ledger,
 merit, social state), offline exchanges between rounds, FL summary, bandwagon, then positions (by code, from the
-state) and the chair rule. Issues where fewer than `min_debaters` companies hold a position are decided by the chair
-rule without a thread.
+state) and the chair rule. When the chair's candidate is blocked only by sustained objections, the FL drafts the
+narrowest common ground (one model call: what is agreed, what stays FFS, which objections the FFS part answers); code
+accepts it when it answers every objector, and the result is "agreed_ffs". Issues where fewer than `min_debaters`
+companies hold a position are decided by the chair rule without a thread.
+
+Time budget: per run the chair treats only the top `issue_share` of issues by stake (summed weight of the companies
+holding a position, with per-run noise); the rest are "not discussed" (no thread, no agreement). Run diversity: per
+run the thresholds in `jitter` vary uniformly around their defaults, and the speaker order is noisy.
 
 All state changes go through IssueSim.apply(event); a run records its events per issue (on disk after every turn:
 an interrupted run resumes at the first unfinished issue). `ablate` replays the recorded events with effects switched
@@ -43,6 +49,8 @@ CONFIG = {
     "bandwagon_share": 0.6, "bandwagon_conviction": 0.5, "bandwagon_step": 0.3,
     "support_level": 0.3, "object_level": -0.4, "sustained_conviction": 0.6, "block_weight": 0.6,
     "chair_merit_share": 0.5, "min_support_share": 0.4, "min_supporters": 3,
+    "issue_share": 0.7, "rank_noise": 0.3, "speaker_noise": 1.0,
+    "jitter": {"support_level": 0.1, "min_support_share": 0.05},
     "criteria": M.CRITERIA, "tilt": M.TILT, "status": M.STATUS,
 }
 ACTS = ("raise_pro", "raise_con", "rebut", "concede", "support", "object", "conditional", "propose_compromise", "comment")
@@ -65,6 +73,14 @@ For each numbered ARGUMENT rate its strength: "assertion" (claim only), "reasone
 "evidence" (simulation results, data, a specification fact). For each numbered REBUTTAL decide whether it holds against
 the entry it targets (true/false).
 Answer JSON: {"arguments": [{"n": 1, "strength": "reasoned"}], "rebuttals": [{"n": 2, "holds": true}]}"""
+
+
+FL_COMPROMISE_PROMPT = """You are the feature lead (FL) of a 3GPP discussion. The chair's candidate below has broad support
+but is blocked by sustained objections. Draft the narrowest agreement the objectors can accept, as 3GPP chairs do:
+keep what is broadly supported (a baseline, a scope limited to the uncontested case, or a study), and leave the
+contested part for further study (FFS). Name the objections (ledger ids) that the FFS part answers; only list an id when
+the FFS part really defers what that entry objects to.
+Answer JSON: {"label": "the agreement text", "ffs": "what stays FFS", "removes": ["L3"]}"""
 
 
 def _llm(messages, temperature=0.7, max_tokens=2048) -> dict:
@@ -147,8 +163,15 @@ class IssueSim:
         elif a["act"] in ("support", "object", "conditional"):
             self.declared[c] = a
         elif a["act"] == "propose_compromise" and a.get("compromise"):
-            self.compromises.append({"by": c, "label": a["compromise"].get("label", ""),
+            self.compromises.append({"by": c, "option": None, "label": a["compromise"].get("label", ""),
                                      "removes": [r for r in a["compromise"].get("removes", []) if self.entry(r)]})
+
+    def _fl_compromise(self, ev):
+        self.compromises.append({"by": "FL", "option": ev["option"], "label": ev["label"], "ffs": ev.get("ffs", ""),
+                                 "removes": [r for r in ev["removes"] if self.entry(r)]})
+
+    def _not_discussed(self, ev):
+        self.outcome = {"decisions": [], "not_discussed": True}
 
     def _judge(self, ev):
         for n, strength in ev.get("strength", {}).items():
@@ -246,42 +269,56 @@ class IssueSim:
         objectors = self.objectors(o)
         support = self.support_of(o)
         backers = sum(1 for c in self.stake if self.state[c]["stance"][o] > self.cfg["support_level"])
+        blocked_by = None
         if support < self.cfg["min_support_share"] or backers < self.cfg["min_supporters"]:
-            result = "ffs"
+            result, blocked_by = "ffs", "support"
         elif not objectors:
             result = "agreed"
-        elif self.cfg["effects"]["compromise"] and self._answered(objectors):
-            result = "working_assumption"
+        elif self.cfg["effects"]["compromise"] and self._answered(objectors, o):
+            result = "agreed_ffs"
         else:
-            result = "ffs"
-        return {"option": o, "result": result, "support": round(support, 3), "backers": backers, "objectors": objectors}
+            result, blocked_by = "ffs", "objection"
+        return {"option": o, "result": result, "support": round(support, 3), "backers": backers, "objectors": objectors,
+                "blocked_by": blocked_by}
 
-    def _chair(self, ev):
-        """Exclusive issue: the candidate is the best blend of merit share and support share, agreed with enough
-        support and no sustained objection above the weight threshold; a compromise answering the objection gives a
-        working assumption; else FFS. Non-exclusive issue: every option is decided this way on its own."""
+    def decisions(self) -> List[dict]:
         ms = M.shares(self.neutral_merit())
         if self.iss.get("exclusive", True):
             ss = self.support_shares()
             blend = {o: self.cfg["chair_merit_share"] * ms[o] + (1 - self.cfg["chair_merit_share"]) * ss[o] for o in self.opts}
-            decisions = [self._decide(max(blend, key=blend.get))]
+            out = [self._decide(max(blend, key=blend.get))]
         else:
-            decisions = [self._decide(o) for o in self.opts]
-        for d in decisions:
+            out = [self._decide(o) for o in self.opts]
+        for d in out:
             d["merit_share"] = round(ms[d["option"]], 3)
-        self.outcome = {"decisions": decisions}
+        return out
 
-    def _answered(self, objectors) -> bool:
-        """A compromise answers an objection when it removes a con raised by an objector or one of the objector's
-        criterion (its strongest heard con against the candidate's side)."""
+    def _chair(self, ev):
+        """Exclusive issue: the candidate is the best blend of merit share and support share, agreed with enough
+        support and no sustained objection above the weight threshold; a compromise answering every objection gives
+        "agreed_ffs"; else FFS. Non-exclusive issue: every option is decided this way on its own."""
+        self.outcome = {"decisions": self.decisions()}
+
+    def _answered(self, objectors, option) -> bool:
+        """A compromise (for this option, or a delegate's for any) answers the objections when, for every objector, it
+        defers an objection that objector raised (a con of the option, or a pro of its alternative), or a con of the
+        option on a criterion of a con the objector has heard."""
         for comp in self.compromises:
-            removed = [self.entry(r) for r in comp["removes"]]
-            if any(set(e["companies"]) & set(objectors) for e in removed if e):
-                return True
-            crit = {e["criterion"] for e in removed if e}
-            if crit and all(any(e["criterion"] in crit and e["polarity"] == "con" for e in self.heard(o)) for o in objectors):
+            if comp["option"] not in (None, option):
+                continue
+            removed = [e for e in (self.entry(r) for r in comp["removes"]) if e and self.objection(e, option)]
+            crit = {e["criterion"] for e in removed if e["option"] == option}
+            if removed and all(any(o in e["companies"] for e in removed) or
+                               any(e["polarity"] == "con" and e["option"] == option and e["criterion"] in crit
+                                   for e in self.heard(o))
+                               for o in objectors):
                 return True
         return False
+
+    @staticmethod
+    def objection(e: dict, option: str) -> bool:
+        """A ledger entry that argues against option: a con of it, or a pro of an alternative."""
+        return (e["option"] == option) == (e["polarity"] == "con")
 
 
 # --- live run ------------------------------------------------------------------------------------------------------
@@ -349,8 +386,47 @@ def _judge(sim: IssueSim, acts: List[dict], llm: Callable) -> dict:
     return {"type": "judge", "strength": strength, "rebuttals": rebuttals}
 
 
-def run_issue(m: dict, actors: dict, issue: dict, cfg: dict, seed: int, llm: Callable, path: pathlib.Path) -> dict:
-    """One thread; events written after every turn; a finished file is reused (resume)."""
+def _fl_compromise(sim: IssueSim, d: dict, llm: Callable) -> Optional[dict]:
+    """The FL drafts common ground for a candidate blocked by objections; None when there is nothing to defer."""
+    o = d["option"]
+    lab = {x["id"]: x["label"] for x in sim.iss["options"]}
+    obj = set(d["objectors"])
+    rel = [e for e in sim.ledger if sim.objection(e, o) and (e["option"] == o or obj & set(e["companies"]))]
+    rel.sort(key=lambda e: (not obj & set(e["companies"]), e["status"] == "rebutted", -e["strength"]))
+    if not rel:
+        return None
+    user = (f"ISSUE {sim.iss['title']}: {sim.iss['question']}\nCANDIDATE {o}: {lab[o]} (support {d['support']:.0%})\n"
+            f"OBJECTORS: {', '.join(sorted(obj))}\nOBJECTIONS AND ALTERNATIVES (ledger):\n" +
+            "\n".join(f"{e['id']} [{e['option']} {e['polarity']} {e['criterion']}, {e['status']}, {', '.join(e['companies'])}] "
+                      f"{e['claim']}" for e in rel[:15]))
+    out = llm([{"role": "system", "content": FL_COMPROMISE_PROMPT}, {"role": "user", "content": user}], temperature=0.3)
+    if not isinstance(out, dict) or not out.get("label"):
+        return None
+    ids = {e["id"] for e in rel}
+    return {"type": "fl_compromise", "option": o, "label": str(out["label"])[:400], "ffs": str(out.get("ffs") or "")[:400],
+            "removes": [r for r in out.get("removes") or [] if r in ids]}
+
+
+def seed_cfg(cfg: dict, seed: int) -> dict:
+    """The run's config: thresholds in cfg["jitter"] drawn uniformly around their defaults (same for every issue)."""
+    rng, c = random.Random(f"cfg:{seed}"), copy.deepcopy(cfg)
+    for k, d in sorted(cfg["jitter"].items()):
+        c[k] = cfg[k] + rng.uniform(-d, d)
+    return c
+
+
+def agenda(m: dict, actors: dict, cfg: dict, seed: int) -> set:
+    """Issues the chair treats in this run: top issue_share by stake, with rank noise."""
+    rng = random.Random(f"agenda:{seed}")
+    stake = {i["id"]: sum(v["weight"] for v in actors["companies"].values() if v["state"][i["id"]]["position"])
+             for i in m["issues"]}
+    ranked = sorted(m["issues"], key=lambda i: -stake[i["id"]] * (1 + cfg["rank_noise"] * (rng.random() - 0.5)))
+    return {i["id"] for i in ranked[:max(1, round(cfg["issue_share"] * len(ranked)))]}
+
+
+def run_issue(m: dict, actors: dict, issue: dict, cfg: dict, seed: int, llm: Callable, path: pathlib.Path,
+              treated: bool = True) -> dict:
+    """One thread; events written after every turn; a finished file is reused (resume). cfg is the run's (seed_cfg)."""
     if path.exists():
         done = json.loads(path.read_text())
         if done.get("outcome"):
@@ -364,13 +440,16 @@ def run_issue(m: dict, actors: dict, issue: dict, cfg: dict, seed: int, llm: Cal
         sim.apply(ev)
         path.write_text(json.dumps({"issue": issue["id"], "seed": seed, "events": events, "outcome": sim.outcome},
                                    ensure_ascii=False, default=list))
+    if not treated:
+        emit({"type": "not_discussed"})
+        return {"issue": issue["id"], "seed": seed, "events": events, "outcome": sim.outcome}
     debaters = [d for d in actors["delegates"] if d["company"] in sim.stake]
     if len({d["company"] for d in debaters}) >= cfg["min_debaters"]:
         n = 0
         for r in range(cfg["rounds"]):
             sim.fl_text = _fl_text(sim, opening=(r == 0))
             ranked = sorted(debaters, key=lambda d: -(actors["companies"][d["company"]]["weight"] *
-                                                      sim.state[d["company"]]["conviction"] + rng.random() * 0.5))
+                                                      sim.state[d["company"]]["conviction"] + rng.random() * cfg["speaker_noise"]))
             round_acts = []
             for d in ranked[:cfg["speakers_per_round"]]:
                 n += 1
@@ -390,6 +469,12 @@ def run_issue(m: dict, actors: dict, issue: dict, cfg: dict, seed: int, llm: Cal
                     pairs.append([a, b])
             emit({"type": "offline", "pairs": pairs})
         emit({"type": "summary"})
+    if cfg["effects"]["compromise"]:
+        for d in sim.decisions():
+            if d["blocked_by"] == "objection":
+                ev = _fl_compromise(sim, d, llm)
+                if ev:
+                    emit(ev)
     emit({"type": "chair"})
     return {"issue": issue["id"], "seed": seed, "events": events, "outcome": sim.outcome}
 
@@ -402,17 +487,15 @@ def replay(m: dict, actors: dict, issue: dict, cfg: dict, events: List[dict]) ->
 
 
 def predictions(m: dict, outcomes: List[Dict[str, dict]], method: str) -> dict:
-    """Per issue and option: p = share of runs agreeing it (agreed or working assumption)."""
+    """Per issue and option: p = share of runs agreeing it (agreed, or agreed with the contested part FFS)."""
     preds = []
     n = len(outcomes)
     for iss in m["issues"]:
         for o in iss["options"]:
             hits = [d for r in outcomes if r.get(iss["id"]) for d in r[iss["id"]]["decisions"]
-                    if d["option"] == o["id"] and d["result"] in ("agreed", "working_assumption")]
-            wa = sum(h["result"] == "working_assumption" for h in hits)
+                    if d["option"] == o["id"] and d["result"] in ("agreed", "agreed_ffs")]
             preds.append({"id": f"e-{o['id']}", "text": M.statement(m, iss, o["id"]), "p": round(len(hits) / n, 3),
-                          "status": "working_assumption" if hits and wa * 2 > len(hits) else "agreed",
-                          "issue": iss["id"], "option": o["id"]})
+                          "status": "agreed", "issue": iss["id"], "option": o["id"]})
     return {"meeting": m["meeting"], "agenda_item": m["agenda_item"], "method": method, "predictions": preds}
 
 
@@ -422,9 +505,12 @@ def run(m: dict, actors: dict, out_dir: pathlib.Path, runs: int, cfg: dict, llm:
     tasks = [(s, iss) for s in range(runs) for iss in m["issues"]]
     for s in range(runs):
         (out_dir / f"run{s}").mkdir(exist_ok=True)
+    cfgs = {s: seed_cfg(cfg, s) for s in range(runs)}
+    treated = {s: agenda(m, actors, cfg, s) for s in range(runs)}
     with ThreadPoolExecutor(cfg["concurrency"]) as ex:
-        results = list(ex.map(lambda t: run_issue(m, actors, t[1], cfg, t[0], llm,
-                                                  out_dir / f"run{t[0]}" / f"{t[1]['id']}.json"), tasks))
+        results = list(ex.map(lambda t: run_issue(m, actors, t[1], cfgs[t[0]], t[0], llm,
+                                                  out_dir / f"run{t[0]}" / f"{t[1]['id']}.json",
+                                                  t[1]["id"] in treated[t[0]]), tasks))
     outcomes = [dict() for _ in range(runs)]
     for r in results:
         outcomes[r["seed"]][r["issue"]] = r["outcome"]
@@ -440,9 +526,10 @@ def ablate(m: dict, actors: dict, out_dir: pathlib.Path, runs: int, cfg: dict) -
         c["effects"].update(off)
         res = [dict() for _ in range(runs)]
         for s in range(runs):
+            cs = seed_cfg(c, s)
             for iss in m["issues"]:
                 rec = json.loads((out_dir / f"run{s}" / f"{iss['id']}.json").read_text())
-                res[s][iss["id"]] = replay(m, actors, iss, c, rec["events"])
+                res[s][iss["id"]] = replay(m, actors, iss, cs, rec["events"])
         out[name] = res
     return out
 
@@ -458,6 +545,7 @@ def main():
     if a.config:
         over = json.loads(pathlib.Path(a.config).read_text())
         cfg["effects"].update(over.pop("effects", {}))
+        cfg["jitter"].update(over.pop("jitter", {}))
         cfg.update(over)
     slug = re.sub(r"[^\w.-]", "_", m["meeting"])
     out_dir = ROOT / "backtest" / "runs" / slug / m["agenda_item"] / a.label
@@ -469,7 +557,7 @@ def main():
         method = a.label if name == "all" else f"{a.label}.{name}"
         (pred_dir / f"{m['agenda_item']}.{method}.json").write_text(
             json.dumps(predictions(m, res, method), ensure_ascii=False, indent=1) + "\n")
-    agreed = sum(d["result"] != "ffs" for r in outcomes for o in r.values() for d in o["decisions"])
+    agreed = sum(d["result"] in ("agreed", "agreed_ffs") for r in outcomes for o in r.values() for d in o["decisions"])
     print(f"{a.runs} runs x {len(m['issues'])} issues in {time.time() - t0:.0f} s; {agreed} agreements over all runs; "
           f"predictions -> {pred_dir}/{m['agenda_item']}.{a.label}*.json")
 
