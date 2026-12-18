@@ -406,5 +406,499 @@
    ],
    "reason": "Candidate 13 mentions signaling alternatives including DCI to adapt CG parameters, which aligns with the TRUTH's decision to study LCP adaptation considering DCI and understand key issues, though it is broader in scope."
   }
+ },
+ "2803e91406e09e7df6f1afd2": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision about listing RLC AM functions (Transfer of upper layer PDUs, Error Correction through ARQ, Segmentation and re-segmentation, Reassembly, SDU discard, Duplicate Detection, RLC re-establishment) with an Editor's Note for possible FFS in the corresponding TP.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision about listing RLC AM functions (Transfer of upper layer PDUs, Error Correction through ARQ, Segmentation and re-segmentation, Reassembly, SDU discard, Duplicate Detection, RLC re-establishment) with an Editor's Note for possible FFS in the corresponding TP."
+  }
+ },
+ "c8f14b40ac652f098f4a558a": {
+  "matches": [],
+  "reason": "None of the candidates address Protocol error detection in AM or the related FFS decision; they cover different topics such as SN design, data transfer modes, ARQ window management, and segmentation.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address Protocol error detection in AM or the related FFS decision; they cover different topics such as SN design, data transfer modes, ARQ window management, and segmentation."
+  }
+ },
+ "75f85b5e67b7a10bf8d46dc7": {
+  "matches": [],
+  "reason": "None of the candidates state the specific requirement that ARQ for 6G RLC needs an unambiguous SN between transmitter and receiver while explicitly noting this does not imply a longer SN or a particular single/separate SN scheme.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates state the specific requirement that ARQ for 6G RLC needs an unambiguous SN between transmitter and receiver while explicitly noting this does not imply a longer SN or a particular single/separate SN scheme."
+  }
+ },
+ "a19e8e28cba48ae80e4658f3": {
+  "matches": [],
+  "reason": "None of the candidates address polling support in 6G RLC or deferring its details to the normative phase.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address polling support in 6G RLC or deferring its details to the normative phase."
+  }
+ },
+ "b4d31aabceb80831d9feff1b": {
+  "matches": [
+   "c-I6.a",
+   "c-I6.b"
+  ],
+  "reason": "TRUTH states ARQ relies on a windowing mechanism with FFS on which specific window model (NR-style Rx-managed vs lower-edge/Tx-managed) and dimensioning; candidates 14 and 15 correspond to the two main window-management alternatives left open under that FFS, while candidate 16 explicitly rejects windowing.",
+  "raw": {
+   "matches": [
+    14,
+    15
+   ],
+   "reason": "TRUTH states ARQ relies on a windowing mechanism with FFS on which specific window model (NR-style Rx-managed vs lower-edge/Tx-managed) and dimensioning; candidates 14 and 15 correspond to the two main window-management alternatives left open under that FFS, while candidate 16 explicitly rejects windowing."
+  }
+ },
+ "f0e704c67e6b73cb134ea0c5": {
+  "matches": [
+   "c-I7.c"
+  ],
+  "reason": "Candidate 19 matches the TRUTH by stating that SN gap handling (including transmitter indication mechanisms) is left FFS to be decided once the overall ARQ design is settled, which aligns with the TRUTH's position that such mechanisms are FFS for the normative phase.",
+  "raw": {
+   "matches": [
+    19
+   ],
+   "reason": "Candidate 19 matches the TRUTH by stating that SN gap handling (including transmitter indication mechanisms) is left FFS to be decided once the overall ARQ design is settled, which aligns with the TRUTH's position that such mechanisms are FFS for the normative phase."
+  }
+ },
+ "95af285ab35445f84f946e72": {
+  "matches": [],
+  "reason": "No candidate addresses the specific decision that the 6G RLC receiver supports out-of-sequence reception (e.g. due to HARQ) and delivers reassembled SDUs to upper layers without reordering.",
+  "raw": {
+   "matches": [],
+   "reason": "No candidate addresses the specific decision that the 6G RLC receiver supports out-of-sequence reception (e.g. due to HARQ) and delivers reassembled SDUs to upper layers without reordering."
+  }
+ },
+ "6450b1cfd5e09db39ba57976": {
+  "matches": [
+   "c-I7.c"
+  ],
+  "reason": "Candidate 19 matches the TRUTH by deferring/leaving FFS a topic (SN gap handling, which relates to what status reports should convey) until the ARQ design is settled, consistent with deciding once the ARQ design is understood.",
+  "raw": {
+   "matches": [
+    19
+   ],
+   "reason": "Candidate 19 matches the TRUTH by deferring/leaving FFS a topic (SN gap handling, which relates to what status reports should convey) until the ARQ design is settled, consistent with deciding once the ARQ design is understood."
+  }
+ },
+ "6d6ffb0ab8f1a0bebea17511": {
+  "matches": [
+   "c-I7.b"
+  ],
+  "reason": "Candidate 18 explicitly covers the decision to stop re-transmission of already discarded data at the transmitter (matching TRUTH's core point about early stopping), and its example describes receiver-side gap handling without explicit indication, which aligns with the TRUTH's discussion of SN gaps for submitted SDUs.",
+  "raw": {
+   "matches": [
+    18
+   ],
+   "reason": "Candidate 18 explicitly covers the decision to stop re-transmission of already discarded data at the transmitter (matching TRUTH's core point about early stopping), and its example describes receiver-side gap handling without explicit indication, which aligns with the TRUTH's discussion of SN gaps for submitted SDUs."
+  }
+ },
+ "9c00ab47bcc1b003174d0c7d": {
+  "matches": [
+   "c-I1.a"
+  ],
+  "reason": "Candidate 1 matches the TRUTH's observation that using a single SN common to PDCP and RLC results in out-of-sequence transmission from the RLC viewpoint, as both describe the same technical consequence of the shared-SN approach.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 matches the TRUTH's observation that using a single SN common to PDCP and RLC results in out-of-sequence transmission from the RLC viewpoint, as both describe the same technical consequence of the shared-SN approach."
+  }
+ },
+ "5a52a12d271b76a1a79a011a": {
+  "matches": [
+   "c-I8.a"
+  ],
+  "reason": "Candidate 20 explicitly states that ARQ retransmission and mobility/data-recovery retransmission are kept as separate procedures, which is identical to the TRUTH decision.",
+  "raw": {
+   "matches": [
+    20
+   ],
+   "reason": "Candidate 20 explicitly states that ARQ retransmission and mobility/data-recovery retransmission are kept as separate procedures, which is identical to the TRUTH decision."
+  }
+ },
+ "d664bf36946903e2fce97148": {
+  "matches": [
+   "c-I17.a"
+  ],
+  "reason": "Candidate 45 explicitly deprioritizes per-packet congestion marking mechanisms (e.g., AQM) for L2 queue management and prioritizes flow-level rate adaptation, which matches the TRUTH decision not to study per-packet marking mechanisms.",
+  "raw": {
+   "matches": [
+    45
+   ],
+   "reason": "Candidate 45 explicitly deprioritizes per-packet congestion marking mechanisms (e.g., AQM) for L2 queue management and prioritizes flow-level rate adaptation, which matches the TRUTH decision not to study per-packet marking mechanisms."
+  }
+ },
+ "0a04e2c5a48628962e8c6db0": {
+  "matches": [
+   "c-I17.b"
+  ],
+  "reason": "Candidate 46 matches TRUTH by describing support for faster DL and UL queue management in 6G RAN via a queue management indication in L2 from aNB to UE, which is the same technical content and direction as the truth statement about queue management assistance indication with AS signaling.",
+  "raw": {
+   "matches": [
+    46
+   ],
+   "reason": "Candidate 46 matches TRUTH by describing support for faster DL and UL queue management in 6G RAN via a queue management indication in L2 from aNB to UE, which is the same technical content and direction as the truth statement about queue management assistance indication with AS signaling."
+  }
+ },
+ "157883ac3e545cc6c97596f9": {
+  "matches": [
+   "c-I17.a"
+  ],
+  "reason": "Candidate 45 matches TRUTH by prioritizing flow-level rate adaptation (rate control) as baseline while deprioritizing per-packet congestion marking mechanisms, aligning with the decision that at least rate control information is considered and additional information like marking is FFS.",
+  "raw": {
+   "matches": [
+    45
+   ],
+   "reason": "Candidate 45 matches TRUTH by prioritizing flow-level rate adaptation (rate control) as baseline while deprioritizing per-packet congestion marking mechanisms, aligning with the decision that at least rate control information is considered and additional information like marking is FFS."
+  }
+ },
+ "36833dc6c964752cb76cb17d": {
+  "matches": [
+   "c-I7.a"
+  ],
+  "reason": "Candidate 17 describes explicit indication from the transmitter for handling SN gaps (including SN gap report), which directly matches the TRUTH decision that PDCP SN gap indication is supported.",
+  "raw": {
+   "matches": [
+    17
+   ],
+   "reason": "Candidate 17 describes explicit indication from the transmitter for handling SN gaps (including SN gap report), which directly matches the TRUTH decision that PDCP SN gap indication is supported."
+  }
+ },
+ "efc5207751b49174c1452fb7": {
+  "matches": [
+   "c-I3.a"
+  ],
+  "reason": "Candidate 6 states that CB-PUSCH applies to BSR (MAC CE) and leaves support for other use cases to a later phase, which matches the TRUTH decision that CB-PUSCH applies to BSR/DSR while applicability to data or other use cases should be discussed further.",
+  "raw": {
+   "matches": [
+    6
+   ],
+   "reason": "Candidate 6 states that CB-PUSCH applies to BSR (MAC CE) and leaves support for other use cases to a later phase, which matches the TRUTH decision that CB-PUSCH applies to BSR/DSR while applicability to data or other use cases should be discussed further."
+  }
+ },
+ "2e8d44a7be536934e8e2fcc4": {
+  "matches": [],
+  "reason": "None of the candidates address the procedural decision about scheduling detailed framework discussion at RAN2#137bis; they all concern specific technical decisions on CB-PUSCH, LCP, SR, and related topics.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the procedural decision about scheduling detailed framework discussion at RAN2#137bis; they all concern specific technical decisions on CB-PUSCH, LCP, SR, and related topics."
+  }
+ },
+ "2ccc0eceed827ac7a8b2be99": {
+  "matches": [
+   "c-I4.b",
+   "c-I6.a"
+  ],
+  "reason": "TRUTH states that positive feedback from NW (e.g., UL grant addressed to UE identity) is needed before timer expiry for contention resolution in CB-PUSCH; candidate 14 directly describes this implicit acknowledgment mechanism via C-RNTI-addressed PDCCH within a timer, and candidate 10 supports HARQ/confirmation-based cancellation which aligns with requiring positive feedback before declaring success.",
+  "raw": {
+   "matches": [
+    10,
+    14
+   ],
+   "reason": "TRUTH states that positive feedback from NW (e.g., UL grant addressed to UE identity) is needed before timer expiry for contention resolution in CB-PUSCH; candidate 14 directly describes this implicit acknowledgment mechanism via C-RNTI-addressed PDCCH within a timer, and candidate 10 supports HARQ/confirmation-based cancellation which aligns with requiring positive feedback before declaring success."
+  }
+ },
+ "5f21219b6dcfaee90161d1a4": {
+  "matches": [
+   "c-I8.a"
+  ],
+  "reason": "Candidate 20 describes configuring multiple CB-PUSCH configurations mapped to different LCHs/LCGs (network-configured usage eligibility per LCH or LCG), which matches the TRUTH's decision that network can configure usage eligibility for CB-PUSCH resource per LCH or LCG.",
+  "raw": {
+   "matches": [
+    20
+   ],
+   "reason": "Candidate 20 describes configuring multiple CB-PUSCH configurations mapped to different LCHs/LCGs (network-configured usage eligibility per LCH or LCG), which matches the TRUTH's decision that network can configure usage eligibility for CB-PUSCH resource per LCH or LCG."
+  }
+ },
+ "e0588ec07471b97d2c590922": {
+  "matches": [],
+  "reason": "None of the candidates specifically address the decision to further study options for resource selection between SR and CB-PUSCH resources for initial transmission when dedicated PUSCH resources are not available.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates specifically address the decision to further study options for resource selection between SR and CB-PUSCH resources for initial transmission when dedicated PUSCH resources are not available."
+  }
+ },
+ "84b5aeb2da625f2fc8076038": {
+  "matches": [
+   "c-I11.b"
+  ],
+  "reason": "Candidate 30 describes the token-bucket based mechanism with PBR/BSD as the baseline for LCP with dynamic adaptation parameters, which aligns with TRUTH's statement that token bucket and PBR is used as a baseline for LCP.",
+  "raw": {
+   "matches": [
+    30
+   ],
+   "reason": "Candidate 30 describes the token-bucket based mechanism with PBR/BSD as the baseline for LCP with dynamic adaptation parameters, which aligns with TRUTH's statement that token bucket and PBR is used as a baseline for LCP."
+  }
+ },
+ "4ee9c59886b0b983cca26dba": {
+  "matches": [
+   "c-I10.a"
+  ],
+  "reason": "Candidate 26 matches the TRUTH decision to study LCP adaptation considering DCI and service differentiation, as it addresses LCH prioritization via DCI field semantics for grant-specific service differentiation, which is part of the broader study on LCP adaptation with DCI and service differentiation.",
+  "raw": {
+   "matches": [
+    26
+   ],
+   "reason": "Candidate 26 matches the TRUTH decision to study LCP adaptation considering DCI and service differentiation, as it addresses LCH prioritization via DCI field semantics for grant-specific service differentiation, which is part of the broader study on LCP adaptation with DCI and service differentiation."
+  }
+ },
+ "98dd626f79b189a448599a0a": {
+  "matches": [
+   "e-I3.a"
+  ],
+  "reason": "Candidate 6 explicitly states that PDCP and RLC are kept separated with the same L2 function distribution as NR, and its example directly quotes the TRUTH's list of AM functions (Transfer of upper layer PDUs; Error Correction through ARQ; Segmentation and re-segmentation; Reassembly; SDU discard; Duplicate Detection), matching the decision to retain NR-like RLC AM functions.",
+  "raw": {
+   "matches": [
+    6
+   ],
+   "reason": "Candidate 6 explicitly states that PDCP and RLC are kept separated with the same L2 function distribution as NR, and its example directly quotes the TRUTH's list of AM functions (Transfer of upper layer PDUs; Error Correction through ARQ; Segmentation and re-segmentation; Reassembly; SDU discard; Duplicate Detection), matching the decision to retain NR-like RLC AM functions."
+  }
+ },
+ "b96aed4d6cdef8bc739b1bed": {
+  "matches": [
+   "e-I3.a"
+  ],
+  "reason": "Candidate 6 lists AM RLC functions including error correction/detection (ARQ) as in NR, which encompasses the TRUTH decision that 6G RLC supports protocol error detection in AM similar to NR.",
+  "raw": {
+   "matches": [
+    6
+   ],
+   "reason": "Candidate 6 lists AM RLC functions including error correction/detection (ARQ) as in NR, which encompasses the TRUTH decision that 6G RLC supports protocol error detection in AM similar to NR."
+  }
+ },
+ "641ae7a030b04436df823a01": {
+  "matches": [],
+  "reason": "None of the candidates states the general principle that ARQ for 6G RLC requires an unambiguous SN between transmitter and receiver while implying neither a non-wrapping SN nor a particular single or separate SN scheme; all candidates address specific design choices (single vs separate SN, SN placement, window management, etc.) rather than this overarching neutrality requirement.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates states the general principle that ARQ for 6G RLC requires an unambiguous SN between transmitter and receiver while implying neither a non-wrapping SN nor a particular single or separate SN scheme; all candidates address specific design choices (single vs separate SN, SN placement, window management, etc.) rather than this overarching neutrality requirement."
+  }
+ },
+ "4a553846a850a9bde8f94337": {
+  "matches": [
+   "e-I6.b"
+  ],
+  "reason": "Candidate 15 mentions that the transmitter 'polls for status reports based on defined triggers,' which aligns with TRUTH's decision that 6G RLC supports polling, while all other candidates address different topics (SN design, data transfer modes, segmentation, etc.) without mentioning polling support.",
+  "raw": {
+   "matches": [
+    15
+   ],
+   "reason": "Candidate 15 mentions that the transmitter 'polls for status reports based on defined triggers,' which aligns with TRUTH's decision that 6G RLC supports polling, while all other candidates address different topics (SN design, data transfer modes, segmentation, etc.) without mentioning polling support."
+  }
+ },
+ "622f6d47608ba536ebb9b302": {
+  "matches": [
+   "e-I6.b"
+  ],
+  "reason": "Candidate 15 describes a Tx-managed window where the transmitter indicates applicable window edges/lower bound to the receiver, which aligns with the TRUTH's FFS on whether the ARQ window mechanism uses a lower-edge-based approach specified at both transmitter and receiver.",
+  "raw": {
+   "matches": [
+    15
+   ],
+   "reason": "Candidate 15 describes a Tx-managed window where the transmitter indicates applicable window edges/lower bound to the receiver, which aligns with the TRUTH's FFS on whether the ARQ window mechanism uses a lower-edge-based approach specified at both transmitter and receiver."
+  }
+ },
+ "eaa0d87abf84d1b340e259e2": {
+  "matches": [
+   "e-I7.c"
+  ],
+  "reason": "Candidate 19 matches the TRUTH by deferring/leaving FFS the handling of SN gaps caused by transmitter stop/discard until the broader ARQ design is settled, which aligns with the TRUTH's decision that mechanisms and/or indications for such gaps are FFS for the normative phase.",
+  "raw": {
+   "matches": [
+    19
+   ],
+   "reason": "Candidate 19 matches the TRUTH by deferring/leaving FFS the handling of SN gaps caused by transmitter stop/discard until the broader ARQ design is settled, which aligns with the TRUTH's decision that mechanisms and/or indications for such gaps are FFS for the normative phase."
+  }
+ },
+ "dafdf9bb67850d9560a25abc": {
+  "matches": [],
+  "reason": "No candidate addresses the specific decision that the 6G RLC receiver supports out-of-sequence reception (e.g., due to HARQ) and delivers reassembled SDUs to upper layers without reordering; candidates discuss related topics like selective out-of-order delivery at PDCP level or ARQ window management, but none state this particular RLC-level decision.",
+  "raw": {
+   "matches": [],
+   "reason": "No candidate addresses the specific decision that the 6G RLC receiver supports out-of-sequence reception (e.g., due to HARQ) and delivers reassembled SDUs to upper layers without reordering; candidates discuss related topics like selective out-of-order delivery at PDCP level or ARQ window management, but none state this particular RLC-level decision."
+  }
+ },
+ "12ff39d6b340148f884dd3b5": {
+  "matches": [
+   "e-I7.c"
+  ],
+  "reason": "Candidate 19 matches the TRUTH decision to leave the matter FFS and decide once the ARQ design is settled, as it explicitly states 'Leave FFS / decide once ARQ design is settled' for related SN gap handling.",
+  "raw": {
+   "matches": [
+    19
+   ],
+   "reason": "Candidate 19 matches the TRUTH decision to leave the matter FFS and decide once the ARQ design is settled, as it explicitly states 'Leave FFS / decide once ARQ design is settled' for related SN gap handling."
+  }
+ },
+ "22043ebd393f016604eaba59": {
+  "matches": [
+   "e-I7.a",
+   "e-I7.b"
+  ],
+  "reason": "Candidates 17 and 18 both address the same decision as TRUTH — that the transmitter may stop/discard RLC SDUs early (when PDCP discards them), creating SN gaps — differing only in how the resulting gaps are handled (explicit indication vs. autonomous receiver handling), which is a complementary aspect of the same core decision.",
+  "raw": {
+   "matches": [
+    17,
+    18
+   ],
+   "reason": "Candidates 17 and 18 both address the same decision as TRUTH — that the transmitter may stop/discard RLC SDUs early (when PDCP discards them), creating SN gaps — differing only in how the resulting gaps are handled (explicit indication vs. autonomous receiver handling), which is a complementary aspect of the same core decision."
+  }
+ },
+ "9c908af4dfafa309eb373745": {
+  "matches": [
+   "e-I1.b"
+  ],
+  "reason": "Candidate 2 states that separate SNs are used in PDCP and RLC, which matches the TRUTH's conclusion that with a separate RLC SN (as in NR), in-sequence transmission can be ensured by implementation, while the common-SN approach leads to out-of-sequence issues.",
+  "raw": {
+   "matches": [
+    2
+   ],
+   "reason": "Candidate 2 states that separate SNs are used in PDCP and RLC, which matches the TRUTH's conclusion that with a separate RLC SN (as in NR), in-sequence transmission can be ensured by implementation, while the common-SN approach leads to out-of-sequence issues."
+  }
+ },
+ "a2697041a83ffd8cf9a5eefb": {
+  "matches": [
+   "e-I8.a"
+  ],
+  "reason": "Candidate 20 states that RLC ARQ and PDCP retransmission are kept as separate mechanisms (as in NR), which matches the TRUTH decision to keep ARQ retransmission and mobility/data-recovery retransmission as separate procedures.",
+  "raw": {
+   "matches": [
+    20
+   ],
+   "reason": "Candidate 20 states that RLC ARQ and PDCP retransmission are kept as separate mechanisms (as in NR), which matches the TRUTH decision to keep ARQ retransmission and mobility/data-recovery retransmission as separate procedures."
+  }
+ },
+ "69606db066701c1a2c4685e5": {
+  "matches": [
+   "e-I17.a"
+  ],
+  "reason": "Candidate 45 explicitly deprioritizes per-packet congestion marking mechanisms (AQM) and prioritizes flow-level rate adaptation, which aligns with the TRUTH decision to not study per-packet marking mechanisms for L2 queue management.",
+  "raw": {
+   "matches": [
+    45
+   ],
+   "reason": "Candidate 45 explicitly deprioritizes per-packet congestion marking mechanisms (AQM) and prioritizes flow-level rate adaptation, which aligns with the TRUTH decision to not study per-packet marking mechanisms for L2 queue management."
+  }
+ },
+ "6a5c707a1c329225edae08a2": {
+  "matches": [
+   "e-I17.b"
+  ],
+  "reason": "Candidate 46 covers the same decision to study faster queue management in 6G RAN using L2 signalling (SN gap indication for UL/DL) related to AQM packet drops, which aligns with TRUTH's study of queue management assistance indication in L2 from aNB to UE via AS signaling.",
+  "raw": {
+   "matches": [
+    46
+   ],
+   "reason": "Candidate 46 covers the same decision to study faster queue management in 6G RAN using L2 signalling (SN gap indication for UL/DL) related to AQM packet drops, which aligns with TRUTH's study of queue management assistance indication in L2 from aNB to UE via AS signaling."
+  }
+ },
+ "497a1be7e590f8167f3689b9": {
+  "matches": [
+   "e-I17.a"
+  ],
+  "reason": "Candidate 45 covers the TRUTH decision: it adopts flow-level rate control as baseline (matching 'at least rate control information is considered') and deprioritizes per-packet congestion marking mechanisms like AQM (matching 'FFS if any additional information is needed such as marking information').",
+  "raw": {
+   "matches": [
+    45
+   ],
+   "reason": "Candidate 45 covers the TRUTH decision: it adopts flow-level rate control as baseline (matching 'at least rate control information is considered') and deprioritizes per-packet congestion marking mechanisms like AQM (matching 'FFS if any additional information is needed such as marking information')."
+  }
+ },
+ "f0729d6b694c29ce474d4152": {
+  "matches": [
+   "e-I17.b"
+  ],
+  "reason": "Candidate 46 explicitly supports SN gap indication (UL/DL) to avoid reordering delays after AQM packet drops, which matches the TRUTH decision that PDCP SN gap indication is supported.",
+  "raw": {
+   "matches": [
+    46
+   ],
+   "reason": "Candidate 46 explicitly supports SN gap indication (UL/DL) to avoid reordering delays after AQM packet drops, which matches the TRUTH decision that PDCP SN gap indication is supported."
+  }
+ },
+ "eed23922218eec4edd03d2b3": {
+  "matches": [
+   "e-I3.a"
+  ],
+  "reason": "Candidate 6 states that CB-PUSCH applies to BSR with other use cases left for later discussion, which matches the TRUTH decision that CB-PUSCH applies to BSR/DSR while applicability to data or other use cases should be discussed after understanding further details.",
+  "raw": {
+   "matches": [
+    6
+   ],
+   "reason": "Candidate 6 states that CB-PUSCH applies to BSR with other use cases left for later discussion, which matches the TRUTH decision that CB-PUSCH applies to BSR/DSR while applicability to data or other use cases should be discussed after understanding further details."
+  }
+ },
+ "925a9fb730870be4bf712f7f": {
+  "matches": [],
+  "reason": "None of the candidates address the decision to hold detailed framework discussion at least in RAN2#137bis; they all focus on specific technical choices about CB-PUSCH, LCP, or other topics rather than the meeting scheduling/planning decision.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the decision to hold detailed framework discussion at least in RAN2#137bis; they all focus on specific technical choices about CB-PUSCH, LCP, or other topics rather than the meeting scheduling/planning decision."
+  }
+ },
+ "922e76e0704ee569553120d2": {
+  "matches": [
+   "e-I6.a"
+  ],
+  "reason": "Candidate 14 describes implicit contention resolution via a UL grant addressed to the UE's C-RNTI as positive acknowledgment, which matches TRUTH's statement that an uplink grant for initial transmission addressed to UE identity serves as positive feedback for successful contention resolution.",
+  "raw": {
+   "matches": [
+    14
+   ],
+   "reason": "Candidate 14 describes implicit contention resolution via a UL grant addressed to the UE's C-RNTI as positive acknowledgment, which matches TRUTH's statement that an uplink grant for initial transmission addressed to UE identity serves as positive feedback for successful contention resolution."
+  }
+ },
+ "b818a988611bc7805204a6a4": {
+  "matches": [
+   "e-I8.a"
+  ],
+  "reason": "Candidate 20 covers the same decision as TRUTH: network can configure usage eligibility for CB-PUSCH resource per LCH or LCG (via LCH-based restrictions and mapping to separate CB-PUSCH resources), with other granularity considerations left open.",
+  "raw": {
+   "matches": [
+    20
+   ],
+   "reason": "Candidate 20 covers the same decision as TRUTH: network can configure usage eligibility for CB-PUSCH resource per LCH or LCG (via LCH-based restrictions and mapping to separate CB-PUSCH resources), with other granularity considerations left open."
+  }
+ },
+ "f8ee4d00ad20ef3301a173fc": {
+  "matches": [],
+  "reason": "None of the candidates specifically addresses studying resource selection options between SR and CB-PUSCH resources for initial transmission when dedicated PUSCH resources are not available; they cover other aspects such as framework definition, payload scope, HARQ, backoff, or collision control.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates specifically addresses studying resource selection options between SR and CB-PUSCH resources for initial transmission when dedicated PUSCH resources are not available; they cover other aspects such as framework definition, payload scope, HARQ, backoff, or collision control."
+  }
+ },
+ "3be90ad0b414b9d6fa71ad32": {
+  "matches": [
+   "e-I11.b"
+  ],
+  "reason": "Candidate 30 states that the token bucket model (with PBR) is adopted as the starting point/baseline for LCP, which matches TRUTH's decision to use token bucket and PBR as a baseline for LCP.",
+  "raw": {
+   "matches": [
+    30
+   ],
+   "reason": "Candidate 30 states that the token bucket model (with PBR) is adopted as the starting point/baseline for LCP, which matches TRUTH's decision to use token bucket and PBR as a baseline for LCP."
+  }
+ },
+ "9ede6a8431c0b9977d9a4231": {
+  "matches": [
+   "e-I10.a",
+   "e-I10.b",
+   "e-I10.c"
+  ],
+  "reason": "The TRUTH decision is to study LCP adaptation considering DCI and service differentiation; candidates 26, 27, and 28 all address the semantics of a DCI field for service differentiation in LCP (prioritization, restriction, or both modes), which falls under studying LCP adaptation with DCI and service differentiation as part of understanding key issues.",
+  "raw": {
+   "matches": [
+    26,
+    27,
+    28
+   ],
+   "reason": "The TRUTH decision is to study LCP adaptation considering DCI and service differentiation; candidates 26, 27, and 28 all address the semantics of a DCI field for service differentiation in LCP (prioritization, restriction, or both modes), which falls under studying LCP adaptation with DCI and service differentiation as part of understanding key issues."
+  }
  }
 }

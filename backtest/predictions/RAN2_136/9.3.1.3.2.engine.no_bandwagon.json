@@ -1,0 +1,391 @@
+{
+ "meeting": "RAN2#136",
+ "agenda_item": "9.3.1.3.2",
+ "method": "engine.no_bandwagon",
+ "predictions": [
+  {
+   "id": "e-I1.a",
+   "text": "CB-PUSCH framework definition: Separate CB-PUSCH framework with possible reuse of applicable CG/2-step RA elements (e.g. Define CB-PUSCH as a separate framework from the Random Access procedure and configured grant operation.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "e-I1.b",
+   "text": "CB-PUSCH framework definition: Integrate CB-PUSCH into the 2-step RA framework (e.g. Once RAN1 feedback is available, RAN2 can consider further, whether to support CB-PUSCH along with other features such as 2-step RACH, multi-bit SR etc (if supported) with an aim to have a unified fra)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "e-I1.c",
+   "text": "CB-PUSCH framework definition: Integrate CB-PUSCH into the CG framework (e.g. For modelling purposes, CB-PUSCH should be modelled as a shared configured grant (CG) resource-based scheme, where the same CG resources are configured by the network for multiple UEs.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.c"
+  },
+  {
+   "id": "e-I2.a",
+   "text": "CB-PUSCH resource configuration independence from RACH: CB-PUSCH resources are configured separately from RACH and not associated with PRACH occasions (e.g. CB-PUSCH resources may be configured, per UE or per UE group, and may share a common configuration across UEs. Multiple CB-PUSCH configurations may be configured for a UE. The CB-PUSCH resources are v)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "e-I2.b",
+   "text": "CB-PUSCH resource configuration independence from RACH: CB-PUSCH shares resources with or is based on RACH configuration",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "e-I3.a",
+   "text": "CB-PUSCH payload scope: BSR only (MAC CE) (e.g. CB-PUSCH transmission applies to BSR. Support for other use cases is left for normative phase.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "e-I3.b",
+   "text": "CB-PUSCH payload scope: BSR plus small data when it fits in the CB-PUSCH resource (e.g. When there are remaining resources after carrying a BSR on CB-PUSCH, data can be transmitted on the CB-PUSCH.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "e-I3.c",
+   "text": "CB-PUSCH payload scope: BSR, data, and RRC messages (e.g., for IDLE/INACTIVE UEs) (e.g. RAN2 decide if CB-PUSCH might be applicable to other use cases as listed below (in the first or future releases), which in turn will impact whether the CB-PUSCH resource configuration is broadcasted o)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.c"
+  },
+  {
+   "id": "e-I4.a",
+   "text": "HARQ support for CB-PUSCH: No HARQ for CB-PUSCH (e.g. HARQ is not applied to Contention-based PUSCH, regardless of the use case.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "e-I4.b",
+   "text": "HARQ support for CB-PUSCH: Support HARQ for CB-PUSCH (e.g. A CB-PUSCH transmission does not cancel a pending SR unless the transmission is confirmed, and when the failure detection timer expires the UE falls back to SR, if configured, and otherwise to RACH.)",
+   "p": 0.8,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "e-I5.a",
+   "text": "CB-PUSCH failure handling and fallback: Re-attempt with backoff up to a network-configured limit, then fallback to SR (if configured) or RACH (e.g. The CB-PUSCH framework includes at least (Details are left to the normative phase):)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "e-I5.b",
+   "text": "CB-PUSCH failure handling and fallback: Re-attempt with backoff; UE may stop using CB-PUSCH until reconfigured after repeated failures (e.g. When the number of consecutive failed CB-PUSCH attempts reaches a threshold, introduce a prohibit timer to control the BSR transmission on CB-PUSCH resources.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "e-I5.c",
+   "text": "CB-PUSCH failure handling and fallback: Re-attempt as baseline without mandatory fallback to SR/RACH",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.c"
+  },
+  {
+   "id": "e-I6.a",
+   "text": "CB-PUSCH contention resolution response: Implicit: UL grant addressed to UE's C-RNTI serves as positive acknowledgment (e.g. The CB-PUSCH framework includes at least (Details are left to the normative phase):)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "e-I6.b",
+   "text": "CB-PUSCH contention resolution response: Explicit group-common response via common RNTI (e.g., in Type1-PDCCH CSS) (e.g. RAN2 should study an efficient group-common network response mechanism for shared-DMRS CB-PUSCH, allowing multiple CB-PUSCH UEs to receive their respective feedback through common downlink signaling.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "e-I6.c",
+   "text": "CB-PUSCH contention resolution response: Timer-based only: success inferred by absence of failure indication before timer expiry",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.c"
+  },
+  {
+   "id": "e-I7.a",
+   "text": "CB-PUSCH backoff mechanism: Network-indicated backoff (similar to RACH BI) (e.g. When the CB-PUSCH transmission fails due to contention resolution timer expiry, the UE may perform: - Backoff: CB-PUSCH re-attempts based on NW indicated backoff parameter. - Fallback: upon reaching a)",
+   "p": 0.6,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "e-I7.b",
+   "text": "CB-PUSCH backoff mechanism: RRC-configured backoff parameters mapped to LCH/LCG/priority (e.g. The network may configure different CB-PUSCH backoff values for different services/traffics, based on the logical channel or traffic type that triggered the transmission.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "e-I7.c",
+   "text": "CB-PUSCH backoff mechanism: Both network-indicated and UE-determined backoff supported (e.g. To control collisions, the UE applies a configurable or indicated random backoff period after a period of time has elapsed since the CB-PUSCH transmission (a CB-PUSCH failed attempt).)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.c"
+  },
+  {
+   "id": "e-I8.a",
+   "text": "CB-PUSCH per-service differentiation: Multiple CB-PUSCH configurations mapped to different LCHs/LCGs (separate pools) (e.g. CB-PUSCH configuration should allow, based on traffic characteristics (e.g. LCH, device type, …) - usage restriction (e.g. LCH based restrictions); - differentiation via mapping to separate CB-PUSCH r)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "e-I8.b",
+   "text": "CB-PUSCH per-service differentiation: Single common pool with traffic-characteristic-based parameter variation (e.g., different backoff per LCH within same pool) (e.g. The transmission triggered by some LCHs may be allowed to use CB-PUSCH resource under some conditions (e.g. based on the number of SR attempts, or based on urgency of buffered packets))",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "e-I8.c",
+   "text": "CB-PUSCH per-service differentiation: Single common pool without per-service differentiation (e.g. It is preferable to have CB-PUSCH resource broadcasted and shared for all allowed UEs/services and all enabled use cases.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.c"
+  },
+  {
+   "id": "e-I9.a",
+   "text": "CB-PUSCH collision/load control methods: Dynamic activation/deactivation of CB-PUSCH resources by the network (e.g. After configuring CB-PUSCH resources, the network is able to activate/deactivate at any time the CB-PUSCH resources, depending on the congestion status.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "e-I9.b",
+   "text": "CB-PUSCH collision/load control methods: Access scaling factor / prohibit timer / enhanced BSR cancellation (e.g. RAN2 to restrict which BSR(s) can be transmitted on CB-PUSCH resources for CB-PUSCH load control.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "e-I9.c",
+   "text": "CB-PUSCH collision/load control methods: All of the above (dynamic adaptation, access control, prohibit timers, etc.) (e.g. Study CB-PUSCH further collision management alternatives beyond backoff.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.c"
+  },
+  {
+   "id": "e-I10.a",
+   "text": "Service differentiation DCI field semantics: Prioritization: indicated LCH(s) served first, remaining resources available to other LCHs per LCP (e.g. If an additional field is introduced to allow the NW to enable service differentiation for the LCH(s) served during LCP, support this field to be used LCH prioritization.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "e-I10.b",
+   "text": "Service differentiation DCI field semantics: Restriction: only indicated LCH(s) can use the grant (e.g. Upon reception of the contention-based UL grant, the MAC entity shall select the logical channels which are configured with allowed for using of contention based UL grant.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "e-I10.c",
+   "text": "Service differentiation DCI field semantics: Both modes supported, selected by RRC configuration and/or dynamic DCI indication (e.g. RAN2 discussion which systematic direction is our target: - UE is only responsible for LCP within the LCH group indicated in DCI, NW is responsible to provide per LCH group scheduling - network adapti)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.c"
+  },
+  {
+   "id": "e-I11.a",
+   "text": "LCP parameter dynamic adaptation scope: PBR and BSD adaptation (e.g. The dynamic change of LCP priority and PBR can be supported in 6G LCP procedure, RAN2 to first discuss the condition of dynamic change for the case of no QoS profile change.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "e-I11.b",
+   "text": "LCP parameter dynamic adaptation scope: Token-bucket parameters (PBR, BSD, Bj) adaptation (e.g. Token bucket model is adopted as the starting point for solving the starvation issue of low priority LCHs.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "e-I11.c",
+   "text": "LCP parameter dynamic adaptation scope: Full LCP parameter set adaptation including PBR, BSD, Bj, and priority (e.g. In addition to studying dynamic priority adjustment in LCP, also support to study dynamically adjustable LCP parameters (e.g., PBR, BSD, Bj) in 6G.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.c"
+  },
+  {
+   "id": "e-I12.a",
+   "text": "LCP enhancement for future/expected data arrival: Yes, study LCP enhancement to reserve/prioritize UL resources for expected future data based on arrival time and latency urgency (e.g. When the expected future data has a tighter remaining packet delay budget than data already available in the AS buffer, the UE should be able to prioritize or reserve the relevant UL resource for the )",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "e-I12.b",
+   "text": "LCP enhancement for future/expected data arrival: Do not study this now / not needed",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "e-I13.a",
+   "text": "Multi-bit SR payload and study scope: Quantized buffer size only",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "e-I13.b",
+   "text": "Multi-bit SR payload and study scope: Buffer status and/or delay/service information with multiple payload types (e.g. Consider multi-bit SR for performance evaluation for CB-PUSCH, especially in TDD.)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "e-I13.c",
+   "text": "Multi-bit SR payload and study scope: Include predicted future data arrival information along with buffer/delay status (e.g. RAN2 to study the RAN2 impacts from multi-bit SR, including its payload content with multi-bit, MAC procedures and RRC configurations.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.c"
+  },
+  {
+   "id": "e-I14.a",
+   "text": "TCP/QUIC latency reduction study: Yes, study UL pre-scheduling based on DL data arrival and avoiding resource request cycles for TCP/QUIC (e.g. Study how to avoid resource request cycles (SR/BSR/Tx) for bi-directional TCP/QUIC traffic.)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "e-I14.b",
+   "text": "TCP/QUIC latency reduction study: Do not study TCP/QUIC-specific solutions now",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.b"
+  },
+  {
+   "id": "e-I15.a",
+   "text": "CB-PUSCH applicability in RRC_IDLE/INACTIVE: Yes, study CB-PUSCH for IDLE/INACTIVE (e.g., skipping Msg1/Msg2, larger payload for RRC setup/resume + BSR) (e.g. RAN2 decide if CB-PUSCH might be applicable to other use cases as listed below (in the first or future releases), which in turn will impact whether the CB-PUSCH resource configuration is broadcasted o)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.a"
+  },
+  {
+   "id": "e-I15.b",
+   "text": "CB-PUSCH applicability in RRC_IDLE/INACTIVE: No, CB-PUSCH is limited to RRC_CONNECTED",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.b"
+  },
+  {
+   "id": "e-I16.a",
+   "text": "Periodic UL grants for fast BSR delivery: Yes, support periodic UL grants for fast BSR delivery (e.g. Periodic UL grants (i.e. configured grants) for fast BSR delivery is supported in 6G. For each UL grant of the periodic UL grants for fast BSR delivery, the indication of its usage via PUCCH can be op)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.a"
+  },
+  {
+   "id": "e-I16.b",
+   "text": "Periodic UL grants for fast BSR delivery: Do not pursue; rely on CB-PUSCH or 2-step RACH for contention-based BSR",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.b"
+  },
+  {
+   "id": "e-I17.a",
+   "text": "LCP granularity finer than LCH: Yes, study LCP at QoS flow or sub-LCH granularity (e.g. Study new designs for the LCP procedure to support from 6G Day 1 mixed data traffic with different transmission characteristics.)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.a"
+  },
+  {
+   "id": "e-I17.b",
+   "text": "LCP granularity finer than LCH: No, keep LCH-level granularity as baseline (e.g. If RAN2 agrees to adopt the 5G NR LCP framework as the baseline for 6G, UE reporting per LCG with a UL grant per UE is the preferred approach, since it preserves UE-side LCP flexibility and mainly req)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.b"
+  },
+  {
+   "id": "e-I18.a",
+   "text": "PDU Set / data burst integrity in LCP: Yes, adapt Bj/scheduling to avoid unnecessary separation of PDUs in the same set/burst (e.g. 6G LCP should take into account the integrity of PDU sets (PSIHI = true) and data bursts (e.g. AI traffic), so that once part of a set or burst has been transmitted, the rest can be completed within i)",
+   "p": 1.0,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.a"
+  },
+  {
+   "id": "e-I18.b",
+   "text": "PDU Set / data burst integrity in LCP: Do not address PDU Set/burst integrity in LCP now",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.b"
+  },
+  {
+   "id": "e-I19.a",
+   "text": "Traffic shaping and LCH exemption in LCP: Yes, study per-LCH traffic shaping with configurable exemption conditions (e.g. UL traffic shaping (e.g. via a leaky bucket/PBR) can be optionally configured for per LCH. If configured, certain SDUs can be exempt from traffic shaping in LCP. Exemption conditions and limits can be)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I19",
+   "option": "I19.a"
+  },
+  {
+   "id": "e-I19.b",
+   "text": "Traffic shaping and LCH exemption in LCP: Do not study traffic shaping as a separate mechanism",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I19",
+   "option": "I19.b"
+  }
+ ]
+}
