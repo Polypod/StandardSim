@@ -843,6 +843,31 @@ class SimulationRunner:
         threading.Thread(target=_wait_and_release, daemon=True, name=f"drain-{simulation_id}").start()
     
     @classmethod
+    def get_graph_memory_status(cls, state: SimulationRunState) -> Dict[str, Any]:
+        """Graph memory progress for the UI: live (run sending), draining (ended, remainder being sent), done, off.
+        Counts are this backend's updater only (after a backend restart: what it resumed)."""
+        # the Zep backend (unmaintained) has no draining updaters: its live one only
+        find = getattr(ZepGraphMemoryManager, 'find_updater', ZepGraphMemoryManager.get_updater)
+        try:
+            updater = find(state.simulation_id)
+        except Exception as e:
+            logger.warning(f"Graph memory status unavailable: {state.simulation_id}, error={e}")
+            updater = None
+        if not updater:
+            return {"enabled": state.graph_memory_update, "state": "done" if state.graph_memory_update else "off",
+                    "backlog": 0, "sent": None, "total": None, "failed": None}
+        stats = updater.get_stats()
+        draining = getattr(updater, 'is_draining', lambda: False)()
+        return {
+            "enabled": True,
+            "state": "draining" if draining else "live",
+            "backlog": stats.get("backlog", stats.get("queue_size", 0)),
+            "sent": stats.get("items_sent", 0),
+            "total": stats.get("total_activities", 0),
+            "failed": stats.get("failed_count", 0),  # batches given up after retries
+        }
+
+    @classmethod
     def _resume_graph_backlog(cls, simulation_id: str, old: 'SimulationRunState'):
         """An ended simulation whose graph memory drain was cut short (backend stopped mid-drain): send the rest."""
         cursor_path = cls._graph_cursor_path(simulation_id)

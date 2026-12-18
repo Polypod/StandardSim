@@ -105,6 +105,9 @@ class Config:
     
     # OASIS simulation config
     OASIS_DEFAULT_MAX_ROUNDS = int(os.environ.get('OASIS_DEFAULT_MAX_ROUNDS', '10'))
+    # command-wait mode (agents kept for interviews) closes after this long without a command (0: never);
+    # read by scripts/run_parallel_simulation.py from the inherited environment
+    SIMULATION_IDLE_TIMEOUT_HOURS = float(os.environ.get('SIMULATION_IDLE_TIMEOUT_HOURS', '2'))
     OASIS_SIMULATION_DATA_DIR = os.path.join(os.path.dirname(__file__), '../uploads/simulations')
     
     # OASIS platform available actions config

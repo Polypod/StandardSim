@@ -146,6 +146,18 @@
           </div>
         </div>
 
+        <!-- Interviews need the simulation's agents (command-wait mode, closes after inactivity) -->
+        <div
+          v-if="envStatus && (activeTab === 'survey' || chatTarget === 'agent')"
+          class="env-notice"
+          :class="{ closed: !envStatus.env_alive }"
+        >
+          <template v-if="envStatus.env_alive">
+            Agents are available for interviews{{ envStatus.idle_timeout_hours ? `; they close after ${envStatus.idle_timeout_hours} h without one` : '' }}.
+          </template>
+          <template v-else>{{ agentsClosedMessage }}</template>
+        </div>
+
         <!-- Chat Mode -->
         <div v-if="activeTab === 'chat'" class="chat-container">
 
@@ -413,7 +425,7 @@
 <script setup>
 import { ref, computed, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import { chatWithReport, getReport, getAgentLog } from '../api/report'
-import { interviewAgents, getSimulationProfilesRealtime } from '../api/simulation'
+import { interviewAgents, getSimulationProfilesRealtime, getEnvStatus } from '../api/simulation'
 
 const props = defineProps({
   reportId: String,
@@ -444,6 +456,14 @@ const selectedAgents = ref(new Set())
 const surveyQuestion = ref('')
 const surveyResults = ref([])
 const isSurveying = ref(false)
+
+// Simulation environment (agents for interviews): { env_alive, idle_timeout_hours, ... } or null if unknown
+const envStatus = ref(null)
+const agentsClosedMessage = computed(() => {
+  const h = envStatus.value?.idle_timeout_hours
+  return `The simulated agents are closed${h ? ` (after ${h} h without an interview, or the simulation was stopped)` : ''}. ` +
+    'Restart the simulation (Step 3) to interview them; the Report Agent chat still works.'
+})
 
 // Report Data
 const reportOutline = ref(null)
@@ -638,6 +658,23 @@ const renderMarkdown = (content) => {
   return html
 }
 
+const loadEnvStatus = async () => {
+  if (!props.simulationId) return
+  try {
+    const res = await getEnvStatus({ simulation_id: props.simulationId })
+    envStatus.value = res.data || null
+  } catch {
+    envStatus.value = null
+  }
+}
+
+// An interview fails with HTTP 400 once the agents closed: recheck and say so instead of a generic error
+const interviewErrorMessage = async (err) => {
+  await loadEnvStatus()
+  if (envStatus.value && !envStatus.value.env_alive) return agentsClosedMessage.value
+  return err.response?.data?.error || err.message
+}
+
 // Chat Methods
 const sendMessage = async () => {
   if (!chatInput.value.trim() || isSending.value) return
@@ -662,10 +699,11 @@ const sendMessage = async () => {
       await sendToAgent(message)
     }
   } catch (err) {
-    addLog(`Send failed: ${err.message}`)
+    const msg = chatTarget.value === 'agent' ? await interviewErrorMessage(err) : err.message
+    addLog(`Send failed: ${msg}`)
     chatHistory.value.push({
       role: 'assistant',
-      content: `Sorry, an error occurred: ${err.message}`,
+      content: `Sorry, an error occurred: ${msg}`,
       timestamp: new Date().toISOString()
     })
   } finally {
@@ -862,7 +900,7 @@ const submitSurvey = async () => {
       throw new Error(res.error || 'Request failed')
     }
   } catch (err) {
-    addLog(`Survey send failed: ${err.message}`)
+    addLog(`Survey send failed: ${await interviewErrorMessage(err)}`)
   } finally {
     isSurveying.value = false
   }
@@ -954,6 +992,7 @@ watch(() => props.reportId, (newId) => {
 watch(() => props.simulationId, (newId) => {
   if (newId) {
     loadProfiles()
+    loadEnvStatus()
   }
 }, { immediate: true })
 </script>
@@ -1476,6 +1515,20 @@ watch(() => props.simulationId, (newId) => {
 }
 
 /* Chat Container */
+.env-notice {
+  padding: 8px 16px;
+  font-size: 12px;
+  color: #4B5563;
+  background: #F3F4F6;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.env-notice.closed {
+  color: #8A5A00;
+  background: #FFF8E6;
+  border-bottom-color: #F3E2B8;
+}
+
 .chat-container {
   flex: 1;
   display: flex;

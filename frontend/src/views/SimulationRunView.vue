@@ -41,7 +41,7 @@
           :graphData="graphData"
           :loading="graphLoading"
           :currentPhase="3"
-          :isSimulating="isSimulating"
+          :isSimulating="graphUpdating"
           @refresh="refreshGraph"
           @toggle-maximize="toggleMaximize('graph')"
         />
@@ -60,6 +60,7 @@
           @next-step="handleNextStep"
           @add-log="addLog"
           @update-status="updateStatus"
+          @graph-memory-busy="graphMemoryBusy = $event"
         />
       </div>
     </main>
@@ -121,6 +122,9 @@ const statusText = computed(() => {
 })
 
 const isSimulating = computed(() => currentStatus.value === 'processing')
+// the graph keeps growing after the run while graph memory sends its backlog
+const graphMemoryBusy = ref(false)
+const graphUpdating = computed(() => isSimulating.value || graphMemoryBusy.value)
 
 // --- Helpers ---
 const addLog = (msg) => {
@@ -243,7 +247,7 @@ const loadSimulationData = async () => {
 const loadGraph = async (graphId) => {
   // When simulating, auto refresh does not show full-screen loading to avoid flicker
   // Show loading on manual refresh or initial load
-  if (!isSimulating.value) {
+  if (!graphUpdating.value) {
     graphLoading.value = true
   }
   
@@ -251,7 +255,7 @@ const loadGraph = async (graphId) => {
     const res = await getGraphData(graphId)
     if (res.success) {
       graphData.value = res.data
-      if (!isSimulating.value) {
+      if (!graphUpdating.value) {
         addLog('Graph data loaded successfully')
       }
     }
@@ -289,11 +293,12 @@ const stopGraphRefresh = () => {
   }
 }
 
-watch(isSimulating, (newValue) => {
+watch(graphUpdating, (newValue, oldValue) => {
   if (newValue) {
     startGraphRefresh()
   } else {
     stopGraphRefresh()
+    if (oldValue) refreshGraph()  // final state once the last activities are in
   }
 }, { immediate: true })
 
