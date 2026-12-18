@@ -109,3 +109,26 @@ def test_stop_all_without_drain_abandons_at_once(fake, tmp_path):
     u._worker_thread.join()
     sent = json.loads(cursor.read_text()).get('twitter', 0) if cursor.exists() else 0
     assert sent < 50 and sum(fake.episodes) <= sent + mu.ZepGraphMemoryUpdater.BATCH_SIZE
+
+
+def test_graph_memory_status_live_draining_done(fake):
+    from backend.app.services import simulation_runner as sr
+    M = mu.ZepGraphMemoryManager
+    state = sr.SimulationRunState(simulation_id='sim', graph_memory_update=True)
+    status = sr.SimulationRunner.get_graph_memory_status
+    assert status(sr.SimulationRunState(simulation_id='other'))['state'] == 'off'
+
+    u = M.create_updater('sim', 'g')
+    _activities(u, 12)
+    s = status(state)
+    assert s['state'] == 'live' and s['total'] == 12
+
+    M.stop_updater('sim')
+    assert M.find_updater('sim') is u and M.find_updater('other') is None
+    s = status(state)
+    assert s['state'] == 'draining' and s['backlog'] + s['sent'] <= 12 and s['failed'] == 0
+
+    u._worker_thread.join()
+    assert M.find_updater('sim') is None
+    assert status(state)['state'] == 'done'
+    assert sum(fake.episodes) == 12

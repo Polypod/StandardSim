@@ -10,7 +10,7 @@ import asyncio
 import json
 import os
 import threading
-from typing import Dict, Any, List, Optional
+from typing import Dict, Any, List, Optional, Tuple
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from queue import Queue, Empty
@@ -415,7 +415,7 @@ class ZepGraphMemoryManager:
     """Manages multiple ZepGraphMemoryUpdater instances. Interface unchanged."""
 
     _updaters: Dict[str, ZepGraphMemoryUpdater] = {}
-    _draining: List[ZepGraphMemoryUpdater] = []  # stopped, still sending their remainder
+    _draining: List[Tuple[str, ZepGraphMemoryUpdater]] = []  # (simulation_id, updater): stopped, still sending their remainder
     _lock = threading.Lock()
     _stop_all_done = False
 
@@ -433,7 +433,7 @@ class ZepGraphMemoryManager:
         # without a cursor the previous run's updater drains in the background: a (force) restart must not wait
         # minutes for its leftover activities to go through the LLM
         if old and not cursor_path:
-            cls._drain(old)
+            cls._drain(simulation_id, old)
         logger.info(f"Created updater: simulation_id={simulation_id}, graph_id={graph_id}")
         return updater
 
@@ -442,10 +442,19 @@ class ZepGraphMemoryManager:
         return cls._updaters.get(simulation_id)
 
     @classmethod
-    def _drain(cls, updater: ZepGraphMemoryUpdater):
+    def find_updater(cls, simulation_id: str) -> Optional[ZepGraphMemoryUpdater]:
+        """The simulation's live updater, else its newest one still draining (for status display)."""
+        with cls._lock:
+            live = cls._updaters.get(simulation_id)
+            if live:
+                return live
+            return next((u for sid, u in reversed(cls._draining) if sid == simulation_id and u.is_draining()), None)
+
+    @classmethod
+    def _drain(cls, simulation_id: str, updater: ZepGraphMemoryUpdater):
         """Stop without waiting (outside the lock); stop_all still waits for it at shutdown."""
         with cls._lock:
-            cls._draining = [u for u in cls._draining if u.is_draining()] + [updater]
+            cls._draining = [(sid, u) for sid, u in cls._draining if u.is_draining()] + [(simulation_id, updater)]
         updater.stop(wait=False)
 
     @classmethod
@@ -454,7 +463,7 @@ class ZepGraphMemoryManager:
         with cls._lock:
             updater = cls._updaters.pop(simulation_id, None)
         if updater:
-            cls._drain(updater)
+            cls._drain(simulation_id, updater)
             logger.info(f"Stopped updater: simulation_id={simulation_id} (remaining activities drain in the background)")
         return updater
 
@@ -466,7 +475,7 @@ class ZepGraphMemoryManager:
             return
         cls._stop_all_done = True
         with cls._lock:
-            updaters = list(cls._updaters.items()) + [(None, u) for u in cls._draining]
+            updaters = list(cls._updaters.items()) + list(cls._draining)
             cls._updaters.clear()
             cls._draining = []
         for simulation_id, updater in updaters:

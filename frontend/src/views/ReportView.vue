@@ -67,7 +67,7 @@ import { useRoute, useRouter } from 'vue-router'
 import GraphPanel from '../components/GraphPanel.vue'
 import Step4Report from '../components/Step4Report.vue'
 import { getProject, getGraphData } from '../api/graph'
-import { getSimulation } from '../api/simulation'
+import { getSimulation, getRunStatus } from '../api/simulation'
 import { getReport } from '../api/report'
 
 const route = useRoute()
@@ -137,6 +137,19 @@ const toggleMaximize = (target) => {
 }
 
 // --- Data Logic ---
+// Non-blocking: a report started while the simulation's activities still go into the graph may miss them
+const warnIfGraphMemoryDraining = async (simId) => {
+  try {
+    const res = await getRunStatus(simId)
+    const gm = res.data?.graph_memory
+    if (gm && ['live', 'draining'].includes(gm.state)) {
+      addLog(`Note: graph memory is still sending ${gm.backlog} simulation activities; this report may miss them (regenerate after it finishes for the full picture)`)
+    }
+  } catch {
+    // status is informational only
+  }
+}
+
 const loadReportData = async () => {
   try {
     addLog(`Loading report data: ${currentReportId.value}`)
@@ -148,6 +161,8 @@ const loadReportData = async () => {
       simulationId.value = reportData.simulation_id
       
       if (simulationId.value) {
+        if (!['completed', 'failed'].includes(reportData.status)) warnIfGraphMemoryDraining(simulationId.value)
+
         // Get simulation information
         const simRes = await getSimulation(simulationId.value)
         if (simRes.success && simRes.data) {

@@ -88,6 +88,34 @@
             </div>
           </div>
         </div>
+
+        <!-- Graph memory: activities sent to the knowledge graph (continues after the run until the backlog is sent) -->
+        <div
+          v-if="graphMemory.enabled"
+          class="platform-status graph-memory"
+          :class="{ active: graphMemoryBusy, completed: graphMemory.state === 'done' }"
+        >
+          <div class="platform-header">
+            <span class="platform-name">Graph Memory</span>
+          </div>
+          <div class="platform-stats">
+            <span v-if="graphMemory.state === 'live'" class="stat">
+              <span class="stat-label">SENT</span>
+              <span class="stat-value mono">{{ graphMemory.sent }}<span class="stat-total">/{{ graphMemory.total }}</span></span>
+            </span>
+            <span v-else-if="graphMemory.state === 'draining'" class="stat">
+              <span class="stat-label">SENDING</span>
+              <span class="stat-value mono">{{ graphMemory.backlog }}<span class="stat-total"> left</span></span>
+            </span>
+            <span v-else class="stat">
+              <span class="stat-value">Up to date</span>
+            </span>
+            <span v-if="graphMemory.failed" class="stat">
+              <span class="stat-label">FAILED</span>
+              <span class="stat-value mono failed-count">{{ graphMemory.failed }}<span class="stat-total"> batches</span></span>
+            </span>
+          </div>
+        </div>
       </div>
 
       <div class="action-controls">
@@ -101,6 +129,11 @@
           <span v-if="!isGeneratingReport" class="arrow-icon">→</span>
         </button>
       </div>
+    </div>
+
+    <div v-if="phase === 2 && graphMemory.state === 'draining'" class="graph-memory-notice">
+      Graph memory: sending {{ graphMemory.backlog }} remaining activities… The report reads the graph,
+      so it is best generated after this finishes (you can start it now; it may miss these activities).
     </div>
 
     <!-- Main Content: Dual Timeline -->
@@ -308,7 +341,7 @@ const props = defineProps({
   systemLogs: Array
 })
 
-const emit = defineEmits(['go-back', 'next-step', 'add-log', 'update-status'])
+const emit = defineEmits(['go-back', 'next-step', 'add-log', 'update-status', 'graph-memory-busy'])
 
 const router = useRouter()
 
@@ -337,6 +370,11 @@ const twitterActionsCount = computed(() => {
 const redditActionsCount = computed(() => {
   return allActions.value.filter(a => a.platform === 'reddit').length
 })
+
+// Graph memory status from run-status (absent before the first poll)
+const graphMemory = computed(() => runStatus.value.graph_memory || {})
+const graphMemoryBusy = computed(() => ['live', 'draining'].includes(graphMemory.value.state))
+watch(graphMemoryBusy, (busy) => emit('graph-memory-busy', busy))
 
 // Format simulation elapsed time (calculated based on rounds and minutes per round)
 const formatElapsedTime = (currentRound) => {
@@ -370,6 +408,7 @@ const resetAllState = () => {
   actionIds.value = new Set()
   prevTwitterRound.value = 0
   prevRedditRound.value = 0
+  prevGraphMemoryState = null
   startError.value = null
   isStarting.value = false
   isStopping.value = false
@@ -447,7 +486,7 @@ const handleStopSimulation = async () => {
     if (res.success) {
       addLog('✓ Simulation stopped')
       phase.value = 2
-      stopPolling()
+      stopDetailPolling()  // status polling continues while graph memory drains (fetchRunStatus stops it)
       emit('update-status', 'completed')
     } else {
       addLog(`Stop failed: ${res.error || 'Unknown error'}`)
@@ -471,20 +510,25 @@ const startDetailPolling = () => {
   detailTimer = setInterval(fetchRunStatusDetail, 3000)
 }
 
-const stopPolling = () => {
-  if (statusTimer) {
-    clearInterval(statusTimer)
-    statusTimer = null
-  }
+const stopDetailPolling = () => {
   if (detailTimer) {
     clearInterval(detailTimer)
     detailTimer = null
   }
 }
 
+const stopPolling = () => {
+  if (statusTimer) {
+    clearInterval(statusTimer)
+    statusTimer = null
+  }
+  stopDetailPolling()
+}
+
 // Track previous round for each platform to detect changes and output logs
 const prevTwitterRound = ref(0)
 const prevRedditRound = ref(0)
+let prevGraphMemoryState = null
 
 const fetchRunStatus = async () => {
   if (!props.simulationId) return
@@ -508,8 +552,17 @@ const fetchRunStatus = async () => {
         prevRedditRound.value = data.reddit_current_round
       }
       
+      const gmState = data.graph_memory?.state
+      if (gmState !== prevGraphMemoryState) {
+        if (gmState === 'draining') addLog(`Graph memory: sending ${data.graph_memory.backlog} remaining activities`)
+        if (gmState === 'done' && prevGraphMemoryState) addLog('✓ Graph memory up to date')
+        if (data.graph_memory?.failed) addLog(`Graph memory: ${data.graph_memory.failed} batches failed`)
+        prevGraphMemoryState = gmState
+      }
+
       // Check if simulation is completed (by runner_status or platform completion status)
       const isCompleted = data.runner_status === 'completed' || data.runner_status === 'stopped'
+      const isFailed = data.runner_status === 'failed'
       
       // Additional check: If backend hasn't updated runner_status yet, but platforms reported completion
       // Check twitter_completed and reddit_completed status
@@ -518,19 +571,24 @@ const fetchRunStatus = async () => {
       // An explicit runner failure is authoritative. Platform completion flags
       // can be stale or partial when one subprocess exits successfully before
       // another subprocess fails, so inferred completion must not mask it.
-      if (isFailed) {
-        addLog(t('log.simFailed') + (data.error ? `: ${data.error}` : ''))
-        phase.value = 2
-        stopPolling()
-        emit('update-status', 'error')
-      } else if (isCompleted || platformsCompleted) {
-        if (platformsCompleted && !isCompleted) {
-          addLog('✓ Detected all platform simulations have ended')
+      const finished = isFailed || isCompleted || platformsCompleted
+      if (finished && phase.value !== 2) {
+        if (isFailed) {
+          addLog('✗ Simulation failed' + (data.error ? `: ${data.error}` : ''))
+          emit('update-status', 'error')
+        } else {
+          if (platformsCompleted && !isCompleted) {
+            addLog('✓ Detected all platform simulations have ended')
+          }
+          addLog('✓ Simulation completed')
+          emit('update-status', 'completed')
         }
-        addLog('✓ Simulation completed')
         phase.value = 2
-        stopPolling()
-        emit('update-status', 'completed')
+      }
+      if (finished) {
+        // after the run, keep polling status only while graph memory still sends its backlog
+        stopDetailPolling()
+        if (!['live', 'draining'].includes(gmState)) stopPolling()
       }
     }
   } catch (err) {
@@ -658,6 +716,9 @@ const handleNextStep = async () => {
   }
   
   isGeneratingReport.value = true
+  if (graphMemoryBusy.value) {
+    addLog(`Note: graph memory is still sending ${graphMemory.value.backlog} activities; the report may miss them`)
+  }
   addLog('Starting report generation...')
   
   try {
@@ -890,6 +951,18 @@ onUnmounted(() => {
   font-size: 9px;
   color: #999;
   font-weight: 400;
+}
+
+.stat-value.failed-count {
+  color: #C0392B;
+}
+
+.graph-memory-notice {
+  padding: 8px 24px;
+  font-size: 12px;
+  color: #8A5A00;
+  background: #FFF8E6;
+  border-bottom: 1px solid #F3E2B8;
 }
 
 .status-badge {

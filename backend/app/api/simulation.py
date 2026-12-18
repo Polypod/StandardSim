@@ -1579,13 +1579,16 @@ def get_run_status(simulation_id: str):
                 "reddit_actions_count": 200,
                 "total_actions_count": 350,
                 "started_at": "2025-12-01T10:00:00",
-                "updated_at": "2025-12-01T10:30:00"
+                "updated_at": "2025-12-01T10:30:00",
+                "graph_memory": {"enabled": true, "state": "live", "backlog": 12,
+                                 "sent": 300, "total": 312, "failed": 0}
+                // state: live (run sending) | draining (ended, sending the remainder) | done | off
             }
         }
     """
     try:
         run_state = SimulationRunner.get_run_state(simulation_id)
-        
+
         if not run_state:
             return jsonify({
                 "success": True,
@@ -1600,10 +1603,12 @@ def get_run_status(simulation_id: str):
                     "total_actions_count": 0,
                 }
             })
-        
+
+        result = run_state.to_dict()
+        result["graph_memory"] = SimulationRunner.get_graph_memory_status(run_state)
         return jsonify({
             "success": True,
-            "data": run_state.to_dict()
+            "data": result
         })
         
     except Exception as e:
@@ -1996,6 +2001,13 @@ def get_simulation_comments(simulation_id: str):
 
 # ============== Interview endpoints ==============
 
+def _env_closed_message() -> str:
+    hours = Config.SIMULATION_IDLE_TIMEOUT_HOURS
+    idle = f"they close after {hours:g} h without an interview, or " if hours else ""
+    return (f"The simulated agents are no longer running ({idle}the simulation was stopped or ended). "
+            "Restart the simulation to interview them.")
+
+
 @simulation_bp.route('/interview', methods=['POST'])
 def interview_agent():
     """
@@ -2085,7 +2097,7 @@ def interview_agent():
         if not SimulationRunner.check_env_alive(simulation_id):
             return jsonify({
                 "success": False,
-                "error": "The simulation environment is not running or has been closed. Please ensure the simulation is complete and in command-wait mode."
+                "error": _env_closed_message()
             }), 400
         
         # Optimize prompt by adding a prefix to avoid Agent tool invocation
@@ -2220,7 +2232,7 @@ def interview_agents_batch():
         if not SimulationRunner.check_env_alive(simulation_id):
             return jsonify({
                 "success": False,
-                "error": "The simulation environment is not running or has been closed. Please ensure the simulation is complete and in command-wait mode."
+                "error": _env_closed_message()
             }), 400
 
         # Optimize each interview prompt by adding a prefix to avoid Agent tool invocation
@@ -2327,7 +2339,7 @@ def interview_all_agents():
         if not SimulationRunner.check_env_alive(simulation_id):
             return jsonify({
                 "success": False,
-                "error": "The simulation environment is not running or has been closed. Please ensure the simulation is complete and in command-wait mode."
+                "error": _env_closed_message()
             }), 400
 
         # Optimize prompt by adding a prefix to avoid Agent tool invocation
@@ -2458,6 +2470,7 @@ def get_env_status():
                 "env_alive": true,
                 "twitter_available": true,
                 "reddit_available": true,
+                "idle_timeout_hours": 2.0,  // command-wait mode closes after this long without a command (0: never)
                 "message": "Environment is running, can receive Interview commands"
             }
         }
@@ -2481,7 +2494,7 @@ def get_env_status():
         if env_alive:
             message = "Environment is running, can receive Interview commands"
         else:
-            message = "Environment is not running or has been closed"
+            message = _env_closed_message()
 
         return jsonify({
             "success": True,
@@ -2490,6 +2503,7 @@ def get_env_status():
                 "env_alive": env_alive,
                 "twitter_available": env_status.get("twitter_available", False),
                 "reddit_available": env_status.get("reddit_available", False),
+                "idle_timeout_hours": Config.SIMULATION_IDLE_TIMEOUT_HOURS,
                 "message": message
             }
         })
