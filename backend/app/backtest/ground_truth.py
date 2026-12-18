@@ -7,6 +7,10 @@ from the chair's decision blocks ("Agreements", "Agreements on X", "Working assu
 indented line, or a Word table cell), item by item ("1 ...", "1. ...", "- ...", sub-bullets attached). Each statement
 keeps the chair's sub-topic (the bold heading above it) and the Tdocs treated since the previous block. Parsing is
 deterministic; a human confirms each file (`confirmed` per statement, plan decision D6) before it counts.
+
+--bullets (meeting-report drafts without decision headers, e.g. RAN2#135): every top-level unescaped "- " line outside
+a table is the chair's decision too, unless it is a Tdoc disposition or an email discussion ("- [POST..."); company
+comments in these reports are escaped ("\\- Nokia thinks ...") and do not count.
 """
 import argparse
 import html
@@ -83,14 +87,14 @@ def section(md: str, ai: str) -> List[tuple]:
     raise SystemExit(f"agenda item {ai} not found")
 
 
-def parse(md: str, ai: str, meeting: str) -> dict:
+def parse(md: str, ai: str, meeting: str, bullets: bool = False) -> dict:
     rows = section(md, ai)
     statements: List[Statement] = []
     dispositions: dict = {}
     topic, recent, last_tdoc = "", [], None
     i = 0
     while i < len(rows):
-        no, raw, _ = rows[i]
+        no, raw, in_tab = rows[i]
         plain = _plain(raw)
         m_tdoc = re.match(r"^\[?(R2-\d{7})\]?", plain)
         if m_tdoc:
@@ -143,6 +147,15 @@ def parse(md: str, ai: str, meeting: str) -> dict:
             recent = []
             i = j
             continue
+        if bullets and raw.startswith("- ") and not in_tab and not DISPOSITION.match(raw.strip()) \
+                and not re.match(r"- \\?\[", raw):
+            text = _plain(raw[2:])
+            statements.append(Statement(
+                id=f"{meeting}/{ai}/A{len(statements) + 1}", agenda_item=ai, topic=topic,
+                status="working_assumption" if "working assumption" in text.lower() else "agreed",
+                ffs=bool(re.search(r"\bFFS\b|further stud", text, re.I)), text=text, header="report bullet",
+                context_tdocs=list(recent), line=no))
+            recent = []
         i += 1
     return {"meeting": meeting, "agenda_item": ai, "statements": [asdict(s) for s in statements],
             "tdoc_dispositions": dispositions}
@@ -167,9 +180,10 @@ def review_sheet(truth: dict, source: str) -> str:
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("md"); ap.add_argument("ai"); ap.add_argument("--meeting", required=True)
+    ap.add_argument("--bullets", action="store_true", help="report format: unescaped top-level bullets are decisions")
     ap.add_argument("--out", default=str(pathlib.Path(__file__).resolve().parents[3] / "backtest" / "truth"))
     a = ap.parse_args()
-    truth = parse(pathlib.Path(a.md).read_text(), a.ai, a.meeting)
+    truth = parse(pathlib.Path(a.md).read_text(), a.ai, a.meeting, a.bullets)
     truth["source"] = pathlib.Path(a.md).name
     folder = pathlib.Path(a.out) / re.sub(r"[^\w.-]", "_", a.meeting)
     folder.mkdir(parents=True, exist_ok=True)

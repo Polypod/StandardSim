@@ -88,3 +88,34 @@ def test_blocks_items_topics_context():
 
 def test_section_stops_at_the_next_agenda_item():
     assert [s["text"] for s in parse(NOTES, "9.3.1.2", "RAN2#136")["statements"]] == ["Not in 9.3.1.1"]
+
+
+REPORT = r"""
+#### 9.3.1.1 Upper UP
+
+**Concatenation**
+
+R2-2605001 Concatenation in PDCP Nokia discussion
+
+\- Qualcomm thinks that concatenation helps.
+
+- Noted
+
+- No concatenation in PDCP
+
+<!-- -->
+
+- \[POST135\]\[022\]\[6G UP\] Header compression LS (Orange)
+
+- FFS whether RLC concatenates
+
+#### 9.3.1.2 QoS
+"""
+
+
+def test_report_bullets_only_with_flag():
+    assert parse(REPORT, "9.3.1.1", "RAN2#135")["statements"] == []
+    t = parse(REPORT, "9.3.1.1", "RAN2#135", bullets=True)
+    assert [(s["text"], s["topic"], s["ffs"]) for s in t["statements"]] == [
+        ("No concatenation in PDCP", "Concatenation", False), ("FFS whether RLC concatenates", "Concatenation", True)]
+    assert t["statements"][0]["context_tdocs"] == ["R2-2605001"] and t["tdoc_dispositions"] == {"R2-2605001": ["Noted"]}
