@@ -2,7 +2,7 @@
 name = "mirofish-backend"
 version = "0.1.0"
 description = "MiroFish - A concise and general-purpose collective intelligence engine for predicting everything"
-requires-python = ">=3.11"
+requires-python = ">=3.11.5"
 license = { text = "AGPL-3.0" }
 authors = [
     { name = "MiroFish Team" }
@@ -72,6 +72,10 @@ override-dependencies = [
     # unstructured >= 0.24.1 needs psutil >= 7.2.2; camel-ai pins < 6 but calls only APIs psutil 7 keeps
     # (Process, process_iter, cpu_count/percent, virtual_memory, exceptions).
     "psutil>=7.2.2",
+    # beautifulsoup4 (via unstructured) allows any soupsieve; < 4.0.0 has ReDoS/recursion advisories
+    # (GHSA-mmhr-3c5m-f64f, GHSA-6655-6qjp-jx7x, GHSA-7g44-g9rc-x53w). soupsieve >= 3 needs Python >= 3.11.5,
+    # hence requires-python above: otherwise the lock keeps a 2.10 branch for 3.11.0-3.11.4.
+    "soupsieve>=4",
 ]
 
 [tool.hatch.build.targets.wheel]
