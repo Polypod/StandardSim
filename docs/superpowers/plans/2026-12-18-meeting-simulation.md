@@ -173,6 +173,23 @@ within budget; Henrik reviews 5 personas.
 discussion adds over the Tdocs alone); ablation table for the social effects (all / none / each off), effects that
 worsen F1/Brier default off; one agenda item, one meeting, 5 runs in ≤ 1 h on the Spark; process memory ≤ 2 GB.
 
+**Gate result (2026-12-18).** Pooled over RAN2#136 (9.3.1.1, 9.3.1.3.2; tuned there) and RAN2#135bis (9.3.1.1,
+9.3.1.3.1, 9.3.1.3.2, 9.3.1.3.3; held out): 6 cases, 48 truth statements (not yet confirmed by Henrik).
+
+| method | found | predicted (p ≥ 0.5) | correct | F1 | Brier |
+|---|---|---|---|---|---|
+| (c) merit rule | 21/48 | 100 | 19 | 0.26 | 0.273 |
+| engine, all effects on (held-out run) | 16/48 | 56 | 15 | 0.30 | 0.249 |
+| engine, gate defaults (replay) | 19/48 | 60 | 17 | **0.33** | 0.252 |
+
+(a) the tally rule exists only for RAN2#136 9.3.1.1 (F1 0.09). Brier is truth-weighted per case. Ablation (replay of
+the recorded runs, pooled F1 / Brier with the effect off): persuasion 0.25 / 0.261, compromise 0.24 / 0.239, anchoring
+0.29 / 0.255 (keep all three on); info_spread 0.33 / 0.254 (worsens F1: off, delegates read the whole thread);
+coalitions 0.30 / 0.249 and bandwagon 0.30 / 0.249 (no effect: off). Runs: 26-36 min for 5 runs, max RSS 181 MB.
+Limits: the defaults were chosen on both meetings, so the next meeting is the honest held-out; ablation replays the
+acts, a live run with an effect off could differ. Open in phase 4: carry-forward between meetings, runs in their own
+scope (the engine is a CLI today).
+
 ## Phase 5: trend channel (external influence)
 
 - Broadcast channel where only large companies and operators post (statements derived from their positions and

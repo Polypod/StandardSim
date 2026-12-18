@@ -42,7 +42,10 @@ EFFECTS = ("info_spread", "persuasion", "anchoring", "coalitions", "bandwagon", 
 CONFIG = {
     "rounds": 2, "speakers_per_round": 6, "thread_tail": 6, "ledger_view": 20, "min_debaters": 2,
     "concurrency": 8, "temperature": 0.7,
-    "effects": {e: True for e in EFFECTS},
+    # Defaults from the phase-4 gate (ablation pooled over RAN2#136 + #135bis, 6 cases, 48 statements): info_spread
+    # off (F1 0.33 vs 0.30 with it on: all delegates read the whole thread), coalitions and bandwagon off (no effect).
+    "effects": {"info_spread": False, "persuasion": True, "anchoring": True, "coalitions": False, "bandwagon": False,
+                "compromise": True},
     "persuasion_rate": 0.5, "merit_scale": 1.5, "anchor_rate": 0.3, "anchor_floor": -0.3,
     "conviction_step": 0.05, "camp_bonus": 0.3, "harden_step": 0.02,
     "offline_pairs": 3, "ally_pair_share": 0.6,
@@ -518,8 +521,9 @@ def run(m: dict, actors: dict, out_dir: pathlib.Path, runs: int, cfg: dict, llm:
 
 
 def ablate(m: dict, actors: dict, out_dir: pathlib.Path, runs: int, cfg: dict) -> Dict[str, List[Dict[str, dict]]]:
-    """Variants: all effects, none, each one off; outcomes from replaying the recorded events."""
-    variants = {"all": {}, "none": {e: False for e in EFFECTS}} | {f"no_{e}": {e: False} for e in EFFECTS}
+    """Variants: the run's config, all effects on, none, each one switched from the config; replayed outcomes."""
+    variants = {"default": {}, "all": {e: True for e in EFFECTS}, "none": {e: False for e in EFFECTS}} | {
+        (f"no_{e}" if cfg["effects"][e] else f"with_{e}"): {e: not cfg["effects"][e]} for e in EFFECTS}
     out = {}
     for name, off in variants.items():
         c = copy.deepcopy(cfg)
@@ -554,7 +558,7 @@ def main():
     pred_dir = ROOT / "backtest" / "predictions" / slug
     pred_dir.mkdir(parents=True, exist_ok=True)
     for name, res in ablate(m, actors, out_dir, a.runs, cfg).items():
-        method = a.label if name == "all" else f"{a.label}.{name}"
+        method = a.label if name == "default" else f"{a.label}.{name}"
         (pred_dir / f"{m['agenda_item']}.{method}.json").write_text(
             json.dumps(predictions(m, res, method), ensure_ascii=False, indent=1) + "\n")
     agreed = sum(d["result"] in ("agreed", "agreed_ffs") for r in outcomes for o in r.values() for d in o["decisions"])
