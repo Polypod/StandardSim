@@ -49,3 +49,9 @@ def test_score_skips_rejected_truth(tmp_path):
     pred.write_text(json.dumps({"meeting": "M", "agenda_item": "1", "method": "t", "predictions": PREDS}))
     r = sc.score(pred, tmp_path / "truth", fake_judge([]), tmp_path / "cache.json")
     assert r["truth"] == 2 and r["unconfirmed"] == 2 and r["recall"] == 0.5
+
+
+def test_numbers_map_back_to_ids():
+    cands = [{"id": "t1"}, {"id": "r7"}, {"id": "x"}]
+    assert sc._numbers_to_ids([2, "[3]", "t1", 2, 9, "none"], cands) == ["r7", "x", "t1"]
+    assert sc._numbers_to_ids(3, cands) == ["x"]
