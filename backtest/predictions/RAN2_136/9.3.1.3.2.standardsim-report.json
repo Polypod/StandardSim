@@ -1,0 +1,175 @@
+{
+ "meeting": "RAN2#136",
+ "agenda_item": "9.3.1.3.2",
+ "method": "standardsim-report",
+ "predictions": [
+  {
+   "id": "r1",
+   "text": "Configuration flexibility is required to control collision probability for CB-PUSCH.",
+   "status": "agreed",
+   "p": 0.9
+  },
+  {
+   "id": "r2",
+   "text": "Backoff for CB-PUSCH may be indicated by the network in a manner similar to RACH backoff.",
+   "status": "agreed",
+   "p": 0.7
+  },
+  {
+   "id": "r3",
+   "text": "Differentiation of CB-PUSCH configuration based on service/traffic characteristics continues to be studied, with per-LCH/LCG resource configuration supported as a mechanism allowing specific logical channels to trigger BSR for CB-PUSCH transmission while others use conventional SR-BSR procedures.",
+   "status": "agreed",
+   "p": 0.7
+  },
+  {
+   "id": "r4",
+   "text": "Re-attempting CB-PUSCH transmission after failure timer expiry is optional (may) rather than mandatory (shall) UE behaviour.",
+   "status": "agreed",
+   "p": 0.7
+  },
+  {
+   "id": "r5",
+   "text": "UE behaviour specification for CB-PUSCH must account for fallback to legacy SR/RACH mechanisms when contention exceeds manageable thresholds.",
+   "status": "agreed",
+   "p": 0.7
+  },
+  {
+   "id": "r6",
+   "text": "It is up to the network to decide whether to configure SR and/or CB-PUSCH for BSR.",
+   "status": "agreed",
+   "p": 0.9
+  },
+  {
+   "id": "r7",
+   "text": "Details of interaction between SR, CB-PUSCH, and other scheduling schemes are left to the normative phase.",
+   "status": "working_assumption",
+   "p": 0.9
+  },
+  {
+   "id": "r8",
+   "text": "An additional field (at least 1 bit, no more than 3 bits) in the UL DCI enables service differentiation for LCH(s) served during LCP associated with the UL grant.",
+   "status": "agreed",
+   "p": 0.9
+  },
+  {
+   "id": "r9",
+   "text": "The topic of dynamic adaptation of LCP parameters (with focus on priority adaptation) remains under study without new agreement beyond the existing mandate; token-bucket parameter adaptation (PBR, BSD) remains FFS.",
+   "status": "working_assumption",
+   "p": 0.7
+  },
+  {
+   "id": "r10",
+   "text": "Proposals for application-aware enhanced LCP procedure based on metadata from higher layers are noted but not agreed at RAN2#136.",
+   "status": "working_assumption",
+   "p": 0.5
+  },
+  {
+   "id": "r11",
+   "text": "LCP procedure and scheduling granularity continue to be studied together for 6G.",
+   "status": "agreed",
+   "p": 0.7
+  },
+  {
+   "id": "r12",
+   "text": "LTE-based simulation scoping for CB-PUSCH evaluation persists as a working assumption without new resolution.",
+   "status": "working_assumption",
+   "p": 0.7
+  },
+  {
+   "id": "r13",
+   "text": "Resources should be shared among multiple UEs to resolve low resource efficiency, per the foundational RAN2#132 agreement.",
+   "status": "agreed",
+   "p": 0.7
+  },
+  {
+   "id": "r14",
+   "text": "A process agreement is reached that proposing companies use identical evaluation benchmarks so that agreements at RAN2#138 reflect validated engineering consensus.",
+   "status": "working_assumption",
+   "p": 0.5
+  },
+  {
+   "id": "r15",
+   "text": "CB-PUSCH performance evaluations continue to rely on simulation parameters agreed at prior meetings, including equal resource allocation for SR and CB-PUSCH, as a working assumption.",
+   "status": "working_assumption",
+   "p": 0.7
+  },
+  {
+   "id": "r16",
+   "text": "RAN2 observations drawn from current simulation assumptions remain provisionally valid pending RAN1 inputs, which will not automatically devalue currently agreed observations.",
+   "status": "working_assumption",
+   "p": 0.7
+  },
+  {
+   "id": "r17",
+   "text": "HARQ is assumed not to be used in CB-PUSCH for evaluation purposes, though whether HARQ applies remains FFS.",
+   "status": "working_assumption",
+   "p": 0.7
+  },
+  {
+   "id": "r18",
+   "text": "Whether the UL DCI service-differentiation field serves LCH restriction or LCH prioritization is explicitly deferred to the normative phase without decision at RAN2#136.",
+   "status": "working_assumption",
+   "p": 0.7
+  },
+  {
+   "id": "r19",
+   "text": "Collision probability is accepted as the single most important factor determining CB-PUSCH performance gains, but no formal agreement specifies acceptable collision thresholds or target rates.",
+   "status": "working_assumption",
+   "p": 0.7
+  },
+  {
+   "id": "r20",
+   "text": "NTN simulation scoping for CB-PUSCH evaluation persists as a working assumption without validation across deployment scenarios.",
+   "status": "working_assumption",
+   "p": 0.5
+  },
+  {
+   "id": "r21",
+   "text": "Fallback from CB-PUSCH to legacy SR/RACH is assumed compatible across implementations, with precise interaction boundaries governed by implicit understanding rather than explicit normative text.",
+   "status": "working_assumption",
+   "p": 0.7
+  },
+  {
+   "id": "r22",
+   "text": "RAN2 does not pursue an entirely new standalone framework for contention-based BSR (CB-BSR); instead leveraging existing 2-step RACH resources configured dedicated for BSR is recommended over greenfield design.",
+   "status": "agreed",
+   "p": 0.5
+  },
+  {
+   "id": "r23",
+   "text": "RAN2 does not expand CB-PUSCH applicability beyond BSR transmission until further input is received from RAN1.",
+   "status": "agreed",
+   "p": 0.9
+  },
+  {
+   "id": "r24",
+   "text": "RAN2 does not make reattempt behavior after CB-PUSCH failure timer expiry mandatory; it remains optional UE behaviour.",
+   "status": "agreed",
+   "p": 0.7
+  },
+  {
+   "id": "r25",
+   "text": "RAN2 does not agree on whether the UL DCI field is used for LCH restriction or LCH prioritization; this design choice is deferred.",
+   "status": "working_assumption",
+   "p": 0.7
+  },
+  {
+   "id": "r26",
+   "text": "RAN2 does not pursue studying an enhanced LCP procedure where scheduling is based on application-aware metadata received from higher layers.",
+   "status": "agreed",
+   "p": 0.5
+  },
+  {
+   "id": "r27",
+   "text": "Hard partitioning of uplink control channel resources for SR is not efficient and should be avoided unless clearly needed.",
+   "status": "agreed",
+   "p": 0.5
+  },
+  {
+   "id": "r28",
+   "text": "How CB-PUSCH is configured (considering current RACH/CG resources), failure handling details after timer expiry, and whether HARQ applies to CB-PUSCH all remain FFS with no resolution at RAN2#136.",
+   "status": "working_assumption",
+   "p": 0.9
+  }
+ ]
+}

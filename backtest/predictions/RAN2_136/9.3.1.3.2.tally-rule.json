@@ -1,0 +1,356 @@
+{
+ "meeting": "RAN2#136",
+ "agenda_item": "9.3.1.3.2",
+ "method": "tally-rule",
+ "major_companies": [
+  "OPPO",
+  "Ericsson",
+  "Fraunhofer IIS",
+  "Xiaomi",
+  "Ofinno",
+  "LG Electronics Inc.",
+  "Google",
+  "MediaTek Inc.",
+  "WILUS Inc.",
+  "Fraunhofer HHI"
+ ],
+ "source": "/home/henrik/.local/state/spark/rlm/research/20261218-112419-1368/answer.md",
+ "predictions": [
+  {
+   "id": "t1",
+   "text": "avoid resource request cycles for TCP/QUIC",
+   "status": "agreed",
+   "p": 0.917,
+   "tdocs": [
+    "R2-2608235"
+   ],
+   "basis": "aligned 11, opposed 0"
+  },
+  {
+   "id": "t2",
+   "text": "dynamically schedule small UL resources on DL data arrival",
+   "status": "agreed",
+   "p": 0.909,
+   "tdocs": [
+    "R2-2608235"
+   ],
+   "basis": "aligned 10, opposed 0"
+  },
+  {
+   "id": "t3",
+   "text": "aNB distinguishes DL traffic triggering UL arrival",
+   "status": "agreed",
+   "p": 0.9,
+   "tdocs": [
+    "R2-2608235"
+   ],
+   "basis": "aligned 9, opposed 0"
+  },
+  {
+   "id": "t4",
+   "text": "reduce UL packet latency (TCP/QUIC focus)",
+   "status": "agreed",
+   "p": 0.909,
+   "tdocs": [
+    "R2-2608235"
+   ],
+   "basis": "aligned 10, opposed 0"
+  },
+  {
+   "id": "t5",
+   "text": "information for precise pre-scheduling",
+   "status": "agreed",
+   "p": 0.9,
+   "tdocs": [
+    "R2-2608235"
+   ],
+   "basis": "aligned 9, opposed 0"
+  },
+  {
+   "id": "t6",
+   "text": "R2-2608351: TP for CB-PUSCH (clause 6.1)",
+   "status": "agreed",
+   "p": 0.111,
+   "tdocs": [
+    "R2-2608351"
+   ],
+   "basis": "aligned 1, opposed 7"
+  },
+  {
+   "id": "t7",
+   "text": "down-prioritize integrating CB-PUSCH into CG framework",
+   "status": "agreed",
+   "p": 0.897,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 2"
+  },
+  {
+   "id": "t8",
+   "text": "down-prioritize integrating CB-PUSCH into two-step RA framework",
+   "status": "agreed",
+   "p": 0.812,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 5"
+  },
+  {
+   "id": "t9",
+   "text": "separate framework with reuse of CG/2-step RA elements",
+   "status": "agreed",
+   "p": 0.812,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 5"
+  },
+  {
+   "id": "t10",
+   "text": "agree the TP captured in clause 6.1",
+   "status": "agreed",
+   "p": 0.771,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 27, opposed 7"
+  },
+  {
+   "id": "t11",
+   "text": "LCP finer grant indication baseline = prioritization",
+   "status": "agreed",
+   "p": 0.3,
+   "tdocs": [
+    "R2-2608811"
+   ],
+   "basis": "aligned 6, opposed 3, major opposed: LG Electronics"
+  },
+  {
+   "id": "t12",
+   "text": "restriction considered in WI phase if useful",
+   "status": "agreed",
+   "p": 0.49,
+   "tdocs": [
+    "R2-2608811"
+   ],
+   "basis": "aligned 2, opposed 0"
+  },
+  {
+   "id": "t13",
+   "text": "signaling alternatives (DCI, MAC CE, small RRC) to adapt CG parameters",
+   "status": "agreed",
+   "p": 0.49,
+   "tdocs": [
+    "R2-2608811"
+   ],
+   "basis": "aligned 2, opposed 0"
+  },
+  {
+   "id": "t14",
+   "text": "CB-PUSCH applies to BSR only",
+   "status": "agreed",
+   "p": 0.083,
+   "tdocs": [
+    "R2-2608811"
+   ],
+   "basis": "aligned 1, opposed 4, major opposed: Google"
+  },
+  {
+   "id": "t15",
+   "text": "UE identity carried in payload",
+   "status": "agreed",
+   "p": 0.75,
+   "tdocs": [
+    "R2-2608811"
+   ],
+   "basis": "aligned 3, opposed 0"
+  },
+  {
+   "id": "t16",
+   "text": "implicit positive ACK via subsequent UL grant to C-RNTI",
+   "status": "agreed",
+   "p": 0.49,
+   "tdocs": [
+    "R2-2608811"
+   ],
+   "basis": "aligned 2, opposed 1"
+  },
+  {
+   "id": "t17",
+   "text": "random selection of CB resource and DMRS",
+   "status": "agreed",
+   "p": 0.75,
+   "tdocs": [
+    "R2-2608811"
+   ],
+   "basis": "aligned 3, opposed 0"
+  },
+  {
+   "id": "t18",
+   "text": "Most mobile Internet traffic relies on bi-directional flow of packets due to Internet prot",
+   "status": "agreed",
+   "p": 0.9,
+   "tdocs": [],
+   "basis": "aligned 9, opposed 0"
+  },
+  {
+   "id": "t19",
+   "text": "In TCP/QUIC traffic, the arrival of DL data triggers UL data arrival shortly after.",
+   "status": "agreed",
+   "p": 0.9,
+   "tdocs": [],
+   "basis": "aligned 9, opposed 0"
+  },
+  {
+   "id": "t20",
+   "text": "There are practical limitations to address TCP/QUIC latency reduction in 5G NR. In particu",
+   "status": "agreed",
+   "p": 0.9,
+   "tdocs": [],
+   "basis": "aligned 9, opposed 0"
+  },
+  {
+   "id": "t21",
+   "text": "The end-to-end latency of TCP/QUIC traffic is artificially increased during slow start pha",
+   "status": "agreed",
+   "p": 0.9,
+   "tdocs": [],
+   "basis": "aligned 9, opposed 0"
+  },
+  {
+   "id": "t22",
+   "text": "Reducing UL resource request delay is very important for NTNs. At a later stage, it may be",
+   "status": "agreed",
+   "p": 0.9,
+   "tdocs": [],
+   "basis": "aligned 9, opposed 0"
+  },
+  {
+   "id": "t23",
+   "text": "Simulation results show that the app layer throughput can be largely improved for small tr",
+   "status": "agreed",
+   "p": 0.9,
+   "tdocs": [],
+   "basis": "aligned 9, opposed 0"
+  },
+  {
+   "id": "t24",
+   "text": "CB-PUSCH and UL pre-scheduling can work together and complement each other.",
+   "status": "agreed",
+   "p": 0.9,
+   "tdocs": [],
+   "basis": "aligned 9, opposed 0"
+  },
+  {
+   "id": "t25",
+   "text": "There is a need for a low complexity and scalable solution where several hundreds of conne",
+   "status": "agreed",
+   "p": 0.963,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 0"
+  },
+  {
+   "id": "t26",
+   "text": "Integrating CB-PUSCH into the CG or two-step RA framework requires CB-PUSCH-specific chang",
+   "status": "agreed",
+   "p": 0.963,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 0"
+  },
+  {
+   "id": "t27",
+   "text": "Separate framework means considering some applicable configuration elements and functions",
+   "status": "agreed",
+   "p": 0.963,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 0"
+  },
+  {
+   "id": "t28",
+   "text": "Integrating CB-PUSCH into the two-step RA framework requires extensive changes to the exis",
+   "status": "agreed",
+   "p": 0.963,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 0"
+  },
+  {
+   "id": "t29",
+   "text": "It adds specification complexity to support both preamble-free operation and preamble-base",
+   "status": "agreed",
+   "p": 0.963,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 0"
+  },
+  {
+   "id": "t30",
+   "text": "Sharing resources between CB-PUSCH and two-step RA affects the ability to independently co",
+   "status": "agreed",
+   "p": 0.963,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 0"
+  },
+  {
+   "id": "t31",
+   "text": "It is insufficient to define contention-based access via only sharing the same CG allocati",
+   "status": "agreed",
+   "p": 0.963,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 0"
+  },
+  {
+   "id": "t32",
+   "text": "Integrating CB-PUSCH into the CG framework requires changes to the existing procedure (e.g",
+   "status": "agreed",
+   "p": 0.963,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 0"
+  },
+  {
+   "id": "t33",
+   "text": "The update CG framework would need to support both existing dedicated CG operation and con",
+   "status": "agreed",
+   "p": 0.963,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 0"
+  },
+  {
+   "id": "t34",
+   "text": "Sharing CG and CB-PUSCH resources may complicate collision control, while separate resourc",
+   "status": "agreed",
+   "p": 0.963,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 0"
+  },
+  {
+   "id": "t35",
+   "text": "The following new functions are relevant for CB-PUSCH:",
+   "status": "agreed",
+   "p": 0.963,
+   "tdocs": [
+    "R2-2608810"
+   ],
+   "basis": "aligned 26, opposed 0"
+  }
+ ]
+}

@@ -25,7 +25,7 @@ TRUTH is one decision the meeting recorded. CANDIDATES are predicted decisions, 
 A candidate matches when it states the same decision: the same technical content and the same direction (supporting,
 excluding, deferring). Wording, detail level and examples may differ; a candidate that covers TRUTH as one part of a
 broader statement matches. A candidate on the same topic with a different or opposite outcome does not match.
-Answer JSON: {"matches": [ids of matching candidates], "reason": "<one sentence>"}"""
+Answer JSON: {"matches": [numbers of matching candidates], "reason": "<one sentence>"}"""
 
 
 def _key(truth: str, cands: List[dict]) -> str:
@@ -34,10 +34,22 @@ def _key(truth: str, cands: List[dict]) -> str:
 
 
 def llm_judge(truth: str, cands: List[dict]) -> dict:
+    """Candidates go out numbered 1..n (models answer with bare numbers whatever the id looks like) and come back
+    as their ids; anything that is not a candidate's number is dropped."""
     from ..utils.llm_client import LLMClient
-    msg = "TRUTH: " + truth + "\n\nCANDIDATES:\n" + "\n".join(f"[{c['id']}] {c['text']}" for c in cands)
-    return LLMClient().chat_json([{"role": "system", "content": JUDGE_PROMPT}, {"role": "user", "content": msg}],
-                                 temperature=0, max_tokens=2048)
+    msg = "TRUTH: " + truth + "\n\nCANDIDATES:\n" + "\n".join(f"[{i}] {c['text']}" for i, c in enumerate(cands, 1))
+    v = LLMClient().chat_json([{"role": "system", "content": JUDGE_PROMPT}, {"role": "user", "content": msg}],
+                              temperature=0, max_tokens=2048)
+    return {"matches": _numbers_to_ids(v.get("matches", []), cands), "reason": v.get("reason", ""), "raw": v}
+
+
+def _numbers_to_ids(raw, cands: List[dict]) -> List[str]:
+    out = []
+    for m in raw if isinstance(raw, list) else [raw]:
+        digits = re.sub(r"\D", "", str(m))
+        if digits and 1 <= int(digits) <= len(cands) and cands[int(digits) - 1]["id"] not in out:
+            out.append(cands[int(digits) - 1]["id"])
+    return out
 
 
 def _truth_text(s: dict) -> str:
@@ -54,7 +66,8 @@ def match(truth: List[dict], preds: List[dict], judge: Callable = llm_judge, cac
         k = _key(_truth_text(s), preds)
         if k not in cache:
             v = judge(_truth_text(s), preds) if preds else {"matches": [], "reason": "no predictions"}
-            cache[k] = {"matches": [m for m in v.get("matches", []) if m in ids], "reason": v.get("reason", "")}
+            cache[k] = {"matches": [m for m in v.get("matches", []) if m in ids], "reason": v.get("reason", ""),
+                        "raw": v.get("raw")}
             cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
         out[s["id"]] = cache[k]
     return out
