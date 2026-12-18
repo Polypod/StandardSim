@@ -1,0 +1,217 @@
+# Meeting simulation: personas that argue grounded positions, read out as agreements (plan, 2026-12-18)
+
+**Why:** `docs/review-2026-12-18.md`. The persona debate stays (character and expertise shape how delegates drive and
+argue); what changes is what they argue about (proposals per agenda item), what they know (their own company's Tdoc
+positions), where they argue (threads per issue, not a public feed), and how the debate becomes a result (feature lead
+and chair steps, agreements per proposal across meetings). Public trends from large companies and operators become a
+separate, switchable influence. A light, explicit layer of social dynamics (information spread, persuasion through
+technical discussion, coalition forming / polarization, bandwagon) moves positions between turns; it is the mechanism
+by which delegates convince each other towards consensus, and the backtest measures whether it helps.
+
+**Goal:** for a set of RAN2 agenda items, predict per proposal its status after each of the next meetings (agreed,
+working assumption, FFS, not pursued, compromise variant) with a probability and the arguments that moved it; measured
+against real chair notes before it is trusted.
+
+**Kept:** Tdoc ingestion with metadata, the technical extraction prompt and the Graphiti graph, run supervision
+(systemd scopes, reattach, on-demand units), report and interview tooling (re-prompted), the frontend shell.
+**Replaced:** the OASIS Twitter/Reddit feed as the debate medium, the stance-less persona generation, the
+"future rehearsal / crowd behavior" report prompts. **Removed at the end:** OASIS, torch and twhin-bert from the
+simulation path (after phase 4 passes its gate).
+
+Each phase ends with a gate (numbers, measured) and is its own detailed task plan in this folder when it starts.
+
+---
+
+## Open decisions (Henrik)
+
+| # | Decision | Recommendation |
+|---|---|---|
+| D1 | Debate engine: own small engine with structured meeting acts, or OASIS Reddit with a custom agenda feed | **Own engine.** OASIS actions are social (like, repost) and do not map to support/object/conditional; its event loop and recommenders caused the runtime problems; a structured act is needed for the read-out. Personas and threads stay. |
+| D2 | Backtest meetings and agenda items | RAN2#135bis and #136, AI 9.3.1.x (6G L2): Tdocs already ingested for #136, references exist for 9.3.1.1 |
+| D3 | Actors: one agent per company, or several delegates for large companies | Delegates per company in proportion to its Tdoc count in the item (cap 3); one speaks per turn |
+| D4 | Company weight table (vendor/operator class, defaults) | Defaults from contribution volume and class, editable JSON, shown in the report |
+| D5 | Keep the MiroFish social path | Behind a flag until the phase 4 gate, then removed |
+| D7 | Social dynamics: explicit state (position + conviction per delegate and issue, updated by rules) or left to the LLM's free text | **Explicit, light state.** The LLM writes the arguments and judges them; the update rules are small, parameterised and switchable, so each effect can be ablated in the backtest instead of hoped for. See "Social dynamics" below. |
+| D6 | Human labels for the ground truth | ~1–2 h per agenda item of Henrik's time to confirm parsed agreements (≥ 90 % agreement rule, as in the RLM bench) |
+
+---
+
+## Social dynamics (low level, explicit)
+
+How a 3GPP discussion converges: delegates argue technically, hear arguments they had not weighed, check them against
+their company's interest, and move (or not); camps form around the big contributors; once a direction has momentum,
+the undecided follow. The engine models that with a small state and a few rules, not a sociophysics simulation.
+
+**The core is a merit comparison of competing solutions.** An issue (sub-topic) has two or more alternative
+solutions (option A from one camp, option B from another, sometimes a hybrid). Delegates raise pros and cons of each
+option, rebut or concede them, and usually the option that comes out technically best wins, judged against views the
+group already shares: established agreements from earlier meetings, and general consensus on what matters (technical
+merit, market need, implementation complexity). The social effects below only modulate that: who has heard which
+pro/con, how hard a company holds on, and when the room tips.
+
+**Pros/cons ledger per issue** (kept by the feature-lead agent, visible to everyone in the thread):
+
+| Option | Criterion (`technical` / `market` / `complexity`) | Pro or con | Claim, evidence, source company | Status: raised / rebutted / conceded / accepted |
+
+- Seeded from the Tdocs (phase 2: the pros/cons each Tdoc already argues for its option and against the others).
+- Updated by the acts in the thread: a delegate raises a pro or con, rebuts one (with evidence), or concedes one.
+- **Shared criteria weights** (the group's established view, e.g. backward compatibility and UE complexity weigh
+  heavily in RAN2) plus a per-company tilt (an operator weighs market, a chipset vendor UE complexity). Defaults
+  editable, shown in the report, tuned on one meeting only.
+- **Merit score per option** = weighted sum of accepted pros minus accepted cons (rebutted claims count little,
+  conceded ones fully). It is what a neutral expert would conclude from the discussion so far.
+
+**State per delegate and issue:** preferred option and stance towards each option in [-1, 1] (oppose … support;
+conditional = a stance with a condition),
+conviction in [0, 1], the set of arguments heard. Initial values from the issue map (phase 2) and the company's Tdocs.
+
+**Arguments are typed** (from the acts in phase 4): `technical` (performance, correctness, evidence from simulations),
+`market` (deployment need, operator requirement, timeline/ecosystem), `complexity` (spec effort, UE/network
+implementation cost, backward compatibility, testability). Each carries its source company and a strength the judge
+assigns (evidence quoted, simulation results, mere assertion).
+
+**Mechanisms (each one switchable, each one a parameter):**
+
+| Effect | Rule (per turn, listener-side) | Grounding |
+|---|---|---|
+| Information spread | A delegate only weighs arguments it has heard: in the issue thread, in the FL summary, or via offline/bilateral exchanges (a few pairs per round, more likely between allies and the same region/class). New arguments spread; repeated ones add little. | Who has read which Tdoc / attended which offline session |
+| Persuasion by discussion | The delegate re-evaluates the options from the ledger entries it has heard, with the shared criteria weights and its company's tilt; its stance moves towards that evaluation by (1 − conviction) and by its expertise in the criterion (an RF expert trusts a `technical` PHY con more than a market claim). Conviction rises when its option's pros stand, falls when an unanswered strong con stands. | Pros and cons are how positions really change |
+| Company anchoring | Each delegate is pulled back towards its company's interest (stubbornness weight, Friedkin–Johnsen style); a delegate cannot cross to support against a core company interest, only to `conditional` or silence. | Delegates argue for their company, not for themselves |
+| Coalitions / polarization | Companies with aligned stances form a camp (co-signing, joint compromise text); arguments from the own camp weigh more, from the other camp less; opposing camps can harden (conviction up) when both repeat themselves. | Way-forward proposals with many co-signers; entrenched FFS items |
+| Bandwagon / herd | When the FL tally shows a clear majority including heavy-weight companies, undecided and low-conviction delegates move towards it (threshold-based, weighted by D4 weights); a heavy-weight objector damps it. | "Majority view" in FL summaries, last-minute convergence |
+| Concession and compromise | When a sustained objection meets a majority, the chair rule invites a compromise; a delegate accepts if the compromise addresses its argument type (e.g. a `complexity` objection met by an optional feature / UE capability). | Typical WA / optional-feature outcomes |
+
+**Where the LLM is and isn't:** the LLM writes each delegate's turn (in character), picks the act (which pro/con to
+raise, rebut or concede, chosen from what its expertise and company care about), and the judge types and rates
+arguments and decides whether a rebuttal holds; ledger, scores and stance updates are code. The LLM sees its own stance and conviction as context, so the text
+stays consistent with the state.
+
+**Measured, not assumed:** the backtest runs the engine with all effects, with none, and with each one off (ablation);
+an effect stays on by default only if it does not worsen agreement F1/Brier. The read-out shows per proposal which
+effect moved whom (argument trail).
+
+---
+
+## Phase 0: fixes that hold either way (small, first)
+
+- Graph memory: persistent per-platform cursor (last action line sent), resume from it on reattach; the backend does
+  not stop while its queue is non-empty (drain before exit; the on-demand backend stays wanted until drained).
+- Graphiti budgets: `extract_summaries_batch` output budget sized to the batch (42/95 cut today), thinking off or
+  capped for `extract_edges`, skip `dedupe_edges` calls with no existing facts.
+- Finished runs exit: idle timeout in command-wait mode (default 2 h, configurable), and the report step closes the
+  environments when done.
+- `action_logger` total rounds from `minutes_per_round`; generated-but-unused config fields removed from the UI.
+
+**Gate:** tests for cursor resume, drain-before-exit, idle exit; a 5-round run on the current path with graph backlog 0
+at exit and no truncated Graphiti answers.
+
+## Phase 1: backtest harness and ground truth (before any engine work)
+
+- **Data:** extend spark-stack's ingest (`rlm/ingest/spark_3gpp.py`, fetch today covers Docs/Inbox/LSin/LSout) to fetch
+  the chair notes and meeting report of a meeting; convert like other documents.
+- **Ground truth:** parse chair notes per agenda item into `{statement, status, tdocs}` (agreed, WA, FFS, not pursued,
+  noted); Henrik confirms a sample (D6).
+- **Inputs per backtest case:** the Tdocs of meeting N (and the agreements of N-1 as starting state), never the chair
+  notes of N.
+- **Scoring:** match predicted proposal outcomes to ground-truth statements (deterministic matching by Tdoc/proposal
+  id first, judged text match second, judge validated ≥ 90 % against labels); metrics: agreement recall and
+  precision, status accuracy, Brier score of the probabilities.
+- **Baselines (the simulation must beat them):** (c) merit rule: the option with the best merit score from the
+  Tdoc-seeded ledger alone (no discussion); (a) tally rule: agreed if the feature-lead/Tdoc tally has a clear
+  majority including no major objector; (b) the current StandardSim report.
+
+**Gate:** ground truth for ≥ 2 agenda items confirmed; both baselines scored; harness runs offline in minutes.
+
+## Phase 2: issue map (what is argued)
+
+- Deterministic extraction of `Proposal N:` / `Observation N:` from every Tdoc (the helpers in
+  `rlm/skills/3gpp/helpers.py` already parse Tdoc metadata and items).
+- Model step: group proposals into issues per agenda item; classify each company's position per issue (support,
+  oppose, conditional, silent) with a quoted line and Tdoc as evidence; feature lead summaries' tallies take
+  precedence where present.
+- Per issue: the alternative solutions (options) and the pros/cons each Tdoc claims for its option and against the
+  others, typed by criterion, with quote and Tdoc (seed of the ledger).
+- Output `issue_map.json` per project (also written to the graph as proposal/position edges).
+
+**Gate:** against the RLM real references (RAN2#136 AI 9.3.1.1): tally recall ≥ 0.72 and precision ≥ 0.64 (the
+current research harness's level), attribution ≥ 0.95, zero quotes not found in a Tdoc.
+
+## Phase 3: grounded actors (who argues, and how)
+
+- Companies and delegates from the issue map (who actually contributed), weights from D4; no stereotype stance
+  strings.
+- Persona = company positions per issue and their evidence (what to argue) + personality, seniority, expertise
+  (how: insist, bridge, concede, object), generated from the company's own Tdocs, not the corpus head.
+- Initial social state per delegate and issue (stance, conviction, expertise profile, company interest anchor) from
+  the issue map and the company's Tdocs; camp membership from co-signed Tdocs.
+- Interview stays possible per delegate.
+
+**Gate:** persona audit: every stated position traces to the issue map (automatic check, 100 %); persona text
+within budget; Henrik reviews 5 personas.
+
+## Phase 4: meeting engine (where and when they argue)
+
+- One thread per issue, opened by a feature-lead agent with the proposals and current tally; delegates of that agenda
+  item take turns (bounded thread view: summary + last N replies).
+- Structured acts, schema-validated: `raise_pro` / `raise_con` (option, criterion, claim, evidence), `rebut` (ledger
+  entry, evidence), `concede` (ledger entry), `support` / `object` (option; `sustained` flag) / `conditional`
+  (condition), `propose_compromise` (hybrid option, which cons it removes), `comment`; free text alongside for the
+  record.
+- Discussion order per issue: options presented, pros/cons round(s), rebuttals, FL summary with the ledger and merit
+  scores, then positions; the chair step weighs merit and support (consensus = best-merit option with no sustained
+  objection above the weight threshold).
+- Social dynamics layer (section above): judge rates arguments, code updates stance/conviction, offline exchanges
+  between thread rounds, bandwagon after each FL summary. All effects behind switches and parameters in the run config.
+- Per meeting: k discussion rounds, feature-lead summary (way forward), chair step with an explicit rule (consensus =
+  no sustained objection by a company above the weight threshold; else FFS or compromise into the next round).
+  Agreements carry forward; between meetings companies update positions and may table compromise proposals.
+- Several runs per case (seeds/temperature) give the probabilities. Concurrency bounded (default 8) so other lane users
+  get through; no torch, no recommender.
+- Supervision unchanged: run in its own scope, reattachable state on disk per turn.
+
+**Gate:** on the backtest cases, beats baselines (a) and (c) on agreement F1 and Brier ((c) shows what the
+discussion adds over the Tdocs alone); ablation table for the social effects (all / none / each off), effects that
+worsen F1/Brier default off; one agenda item, one meeting, 5 runs in ≤ 1 h on the Spark; process memory ≤ 2 GB.
+
+## Phase 5: trend channel (external influence)
+
+- Broadcast channel where only large companies and operators post (statements derived from their positions and
+  public requirements); delegates see the top few as background.
+- Weight switch; the backtest reports its effect (on/off) instead of assuming one.
+
+**Gate:** effect measured on the backtest cases; default on only if it does not worsen F1/Brier.
+
+## Phase 6: read-out, report, UI
+
+- Result per proposal: status timeline over meetings, probability, argument trail (who moved it, with which act).
+- Report prompts rewritten: grounded in the issue map and the run; no "crowd behavior"; background knowledge only when
+  labelled.
+- UI: Step 3 shows meetings, threads and live tallies instead of a feed; Step 4 the per-proposal table first.
+- README and spark-stack CLAUDE.md updated; OASIS path removed (D5).
+
+**Gate:** Henrik reviews one full report for a backtest case against its real chair notes.
+
+---
+
+## Risks
+
+- **Few ground-truth cases:** two meetings and a handful of agenda items cannot prove generalisation; add meetings
+  (ingest is cheap) before tuning on one case.
+- **Position classification errors** propagate into every run: phase 2's gate is strict for that reason.
+- **Too many knobs:** the social effects add parameters; keep each to one or two, fix defaults on one meeting, and
+  prefer turning an effect off over tuning it.
+- **Overfitting the rule:** the chair rule and weights are parameters; tune them on one meeting, report on another.
+- **Lane load:** runs share the Spark's model with other users; bounded concurrency and runs off-hours.
+- **Scope creep:** the trend channel and UI come last; phases 1–4 alone answer "does it predict better than a tally".
+
+## Order and size (rough)
+
+| Phase | Size |
+|---|---|
+| 0 fixes | 1 day |
+| 1 backtest + ground truth | 2–3 days + D6 labelling |
+| 2 issue map | 2–3 days |
+| 3 actors | 1–2 days |
+| 4 engine + social dynamics | 4–6 days |
+| 5 trend channel | 1 day |
+| 6 read-out/report/UI | 2–3 days |
