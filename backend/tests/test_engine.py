@@ -100,9 +100,10 @@ def test_run_ablate_predictions(tmp_path):
     outcomes = E.run(M, ACTORS, out, 2, cfg(), fake_llm(script))
     assert len(outcomes) == 2 and set(outcomes[0]) == {"I1"}
     ab = E.ablate(M, ACTORS, out, 2, cfg())
-    assert set(ab) == {"all", "none"} | {f"no_{e}" for e in E.EFFECTS}
-    assert ab["all"] == outcomes
-    p = E.predictions(M, ab["all"], "engine")
+    fx = E.CONFIG["effects"]
+    assert set(ab) == {"default", "all", "none"} | {("no_" if fx[e] else "with_") + e for e in E.EFFECTS}
+    assert ab["default"] == outcomes                    # replaying the run's own config reproduces it
+    p = E.predictions(M, ab["default"], "engine")
     assert [x["id"] for x in p["predictions"]] == ["e-I1.a", "e-I1.b"]
     assert all(0 <= x["p"] <= 1 for x in p["predictions"]) and p["predictions"][1]["text"].startswith("SN: Separate SN")
 
