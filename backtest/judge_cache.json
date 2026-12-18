@@ -1652,5 +1652,85 @@
    ],
    "reason": "The TRUTH decision to study LCP adaptation considering DCI and service differentiation is covered by candidates 26-28 which discuss the semantics of a DCI field for service differentiation in LCP (prioritization, restriction, or both), all falling under the same broader study topic."
   }
+ },
+ "aebcd095313051a693cb553b": {
+  "matches": [
+   "e-I3.a"
+  ],
+  "reason": "Candidate 6 limits CB-PUSCH payload scope to BSR/MAC CE only, which aligns with the TRUTH decision that CB-PUSCH applies to BSR/DSR while other use cases (data, BIR) are deferred for further discussion.",
+  "raw": {
+   "matches": [
+    6
+   ],
+   "reason": "Candidate 6 limits CB-PUSCH payload scope to BSR/MAC CE only, which aligns with the TRUTH decision that CB-PUSCH applies to BSR/DSR while other use cases (data, BIR) are deferred for further discussion."
+  }
+ },
+ "5bbe6530467b55023e34276e": {
+  "matches": [],
+  "reason": "The TRUTH states that detailed discussion on the framework can take place at least in RAN2#137bis, which is a procedural/scheduling decision about when to discuss the CB-PUSCH framework. None of the candidates address this scheduling decision; they all propose specific technical positions on various aspects of CB-PUSCH design rather than deciding where or when the discussion should take place.",
+  "raw": {
+   "matches": [],
+   "reason": "The TRUTH states that detailed discussion on the framework can take place at least in RAN2#137bis, which is a procedural/scheduling decision about when to discuss the CB-PUSCH framework. None of the candidates address this scheduling decision; they all propose specific technical positions on various aspects of CB-PUSCH design rather than deciding where or when the discussion should take place."
+  }
+ },
+ "526eb5fb0838002f80450a0f": {
+  "matches": [
+   "e-I6.a"
+  ],
+  "reason": "Candidate 14 describes the same decision that contention resolution for CB-PUSCH can be achieved via an implicit positive acknowledgment (UL grant addressed to UE identity/C-RNTI), which directly matches TRUTH's statement that positive feedback from NW (an uplink grant addressed to UE identity) confirms successful contention resolution.",
+  "raw": {
+   "matches": [
+    14
+   ],
+   "reason": "Candidate 14 describes the same decision that contention resolution for CB-PUSCH can be achieved via an implicit positive acknowledgment (UL grant addressed to UE identity/C-RNTI), which directly matches TRUTH's statement that positive feedback from NW (an uplink grant addressed to UE identity) confirms successful contention resolution."
+  }
+ },
+ "91f3e832e2df58f588025083": {
+  "matches": [
+   "e-I8.a"
+  ],
+  "reason": "Candidate 20 describes per-LCH/LCG CB-PUSCH resource configuration (usage eligibility per LCH or LCG), which directly matches the TRUTH decision that network can configure usage eligibility for CB-PUSCH resource per LCH or LCG, with other granularity left FFS.",
+  "raw": {
+   "matches": [
+    20
+   ],
+   "reason": "Candidate 20 describes per-LCH/LCG CB-PUSCH resource configuration (usage eligibility per LCH or LCG), which directly matches the TRUTH decision that network can configure usage eligibility for CB-PUSCH resource per LCH or LCG, with other granularity left FFS."
+  }
+ },
+ "4585f4cc6b50f7a7de2c8c64": {
+  "matches": [],
+  "reason": "None of the candidates specifically addresses the decision to further study resource selection options between SR and CB-PUSCH resources for initial transmission when dedicated PUSCH resources are not available in the BSR/DSR use case.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates specifically addresses the decision to further study resource selection options between SR and CB-PUSCH resources for initial transmission when dedicated PUSCH resources are not available in the BSR/DSR use case."
+  }
+ },
+ "a07f9f1422c1b57172c73d8d": {
+  "matches": [
+   "e-I11.b"
+  ],
+  "reason": "Candidate 30 states that the token-bucket based mechanism with dynamic adaptation of LCP parameters (PBR, BSD, Bj) can be considered for the LCP procedure, which aligns with TRUTH's decision to use token bucket and PBR as a baseline for LCP while considering further enhancements.",
+  "raw": {
+   "matches": [
+    30
+   ],
+   "reason": "Candidate 30 states that the token-bucket based mechanism with dynamic adaptation of LCP parameters (PBR, BSD, Bj) can be considered for the LCP procedure, which aligns with TRUTH's decision to use token bucket and PBR as a baseline for LCP while considering further enhancements."
+  }
+ },
+ "3ae602b96e3ff469e04d9e54": {
+  "matches": [
+   "e-I10.a",
+   "e-I10.b",
+   "e-I10.c"
+  ],
+  "reason": "The TRUTH decision is to study LCP adaptation considering DCI and service differentiation; candidates 26, 27, and 28 all address the same topic of using DCI fields for service differentiation in LCP (prioritization, restriction, or both), which aligns with studying LCP adaptation considering DCI and service differentiation.",
+  "raw": {
+   "matches": [
+    26,
+    27,
+    28
+   ],
+   "reason": "The TRUTH decision is to study LCP adaptation considering DCI and service differentiation; candidates 26, 27, and 28 all address the same topic of using DCI fields for service differentiation in LCP (prioritization, restriction, or both), which aligns with studying LCP adaptation considering DCI and service differentiation."
+  }
  }
 }
