@@ -195,3 +195,17 @@ def test_carry_forward_settled_and_excluded(tmp_path):
         dict(iss, exclusive=True, options=iss["options"][:2])                    # two options still open
     assert E.open_issue(dict(m2, prior=agreed | {"settled": {}, "excluded": {"I1.c": ["x"], "I1.b": ["x"]}}),
                         dict(iss, exclusive=True)) is None                       # one left on an exclusive issue
+
+
+def test_trend_channel_posts_heavy_weights_and_operators():
+    actors = copy.deepcopy(ACTORS)
+    actors["companies"]["Apple"]["weight"] = 0.2                                   # light, not an operator: silent
+    actors["companies"]["Vodafone"] = company({"I1.a": 0.6, "I1.b": -0.2}, 0.5, 0.1, "operator")
+    actors["companies"]["Tiny"] = company({"I1.a": 0.0, "I1.b": 0.2}, 0.5, 0.9)    # no preference above support_level
+    on = cfg(); on["effects"]["trend"] = True
+    posts = [e for e in E.IssueSim(M, actors, ISSUE, on).ledger if e["source"] == "trend"]
+    assert [(e["id"], e["companies"], e["option"]) for e in posts] == [
+        ("T1", ["Nokia"], "I1.a"), ("T2", ["Ericsson"], "I1.b"), ("T3", ["Vodafone"], "I1.a")]
+    assert all(e["criterion"] == "market" and e["heard"] == set(actors["companies"]) for e in posts)
+    assert not [e for e in E.IssueSim(M, actors, ISSUE, cfg()).ledger if e["source"] == "trend"]
+    assert [e["id"] for e in E.IssueSim(M, actors, ISSUE, on).ledger if e["source"] != "trend"] == ["L1", "L2"]

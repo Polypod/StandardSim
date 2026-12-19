@@ -11,6 +11,10 @@ narrowest common ground (one model call: what is agreed, what stays FFS, which o
 accepts it when it answers every objector, and the result is "agreed_ffs". Issues where fewer than `min_debaters`
 companies hold a position are decided by the chair rule without a thread.
 
+Trend channel (effect "trend", off by default): heavy-weight companies and operators publicly back their preferred
+option per issue (market pros everyone hears, as background; positions are the only source, no public requirement
+documents are ingested).
+
 Carry-forward: options earlier meetings' agreements settled or excluded (issue map "prior") are not decided again: an
 issue with nothing left is "settled" (no thread, outside the time budget), otherwise the thread covers the open options
 and the FL opening names the earlier agreements.
@@ -44,14 +48,14 @@ from .actors import persona_text
 from .issue_map import open_issue
 
 ROOT = pathlib.Path(__file__).resolve().parents[3]
-EFFECTS = ("info_spread", "persuasion", "anchoring", "coalitions", "bandwagon", "compromise")
+EFFECTS = ("info_spread", "persuasion", "anchoring", "coalitions", "bandwagon", "compromise", "trend")
 CONFIG = {
     "rounds": 2, "speakers_per_round": 6, "thread_tail": 6, "ledger_view": 20, "min_debaters": 2,
     "concurrency": 8, "temperature": 0.7,
     # Defaults from the phase-4 gate (ablation pooled over RAN2#136 + #135bis, 6 cases, 48 statements): info_spread
     # off (F1 0.33 vs 0.30 with it on: all delegates read the whole thread), coalitions and bandwagon off (no effect).
     "effects": {"info_spread": False, "persuasion": True, "anchoring": True, "coalitions": False, "bandwagon": False,
-                "compromise": True},
+                "compromise": True, "trend": False},
     "persuasion_rate": 0.5, "merit_scale": 1.5, "anchor_rate": 0.3, "anchor_floor": -0.3,
     "conviction_step": 0.05, "camp_bonus": 0.3, "harden_step": 0.02,
     "offline_pairs": 3, "ally_pair_share": 0.6,
@@ -115,6 +119,8 @@ class IssueSim:
                                     "polarity": e["polarity"], "claim": e["claim"], "companies": list(e["companies"]),
                                     "source": e["tdoc"], "status": "raised", "strength": 0.6,
                                     "heard": set(e["companies"])})
+        if cfg["effects"].get("trend"):
+            self.ledger += self._trend_posts(issue)
         self.declared: Dict[str, dict] = {}       # company -> last support/object/conditional act
         self.compromises: List[dict] = []
         self.thread: List[dict] = []
@@ -124,6 +130,23 @@ class IssueSim:
         ids = {a for kind in ("settled", "excluded") for o, x in pr.get(kind, {}).items()
                if o.split(".")[0] == issue["id"] for a in x}
         self.earlier = [a["text"] for a in pr.get("agreements", []) if a["id"] in ids]
+
+    def _trend_posts(self, issue: dict) -> List[dict]:
+        """Trend channel (plan phase 5): every heavy-weight company (weight >= block_weight) and every operator with a
+        position on the issue publicly backs the option its company interest prefers: a market pro everyone hears,
+        rated as an assertion. Own ids (T1..) so ledger ids in recorded events stay valid."""
+        lab = {o["id"]: o["label"] for o in issue["options"]}
+        posts = []
+        for c in sorted(self.stake, key=lambda c: -self.comp[c]["weight"]):
+            v = self.comp[c]
+            st = self.anchor[c]
+            best = max(st, key=st.get) if st else None
+            if (v["weight"] >= self.cfg["block_weight"] or v["class"] == "operator") and best and st[best] > self.cfg["support_level"]:
+                posts.append({"id": f"T{len(posts) + 1}", "option": best, "criterion": "market", "polarity": "pro",
+                              "claim": f"{c} ({v['class']}) publicly backs: {lab[best]}", "companies": [c],
+                              "source": "trend", "status": "raised", "strength": STRENGTH["assertion"],
+                              "heard": set(self.comp)})
+        return posts
 
     # --- views -------------------------------------------------------------------------------------------------
     def entry(self, eid):
