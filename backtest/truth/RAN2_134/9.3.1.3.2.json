@@ -1,0 +1,141 @@
+{
+ "meeting": "RAN2#134",
+ "agenda_item": "9.3.1.3.2",
+ "statements": [
+  {
+   "id": "RAN2#134/9.3.1.3.2/A1",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Random Access",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Support 2-step RA and 4-step RA. Find commonalities in MAC with the aim to unify (if possible) but the design should ensure that 4 step RA can work without the need for 2-step RA",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2603051",
+    "R2-2603112",
+    "R2-2602949",
+    "R2-2602941",
+    "R2-2603455",
+    "R2-2603913",
+    "R2-2603016"
+   ],
+   "line": 9931,
+   "confirmed": true,
+   "note": "",
+   "kind": "decision"
+  },
+  {
+   "id": "RAN2#134/9.3.1.3.2/A2",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Random Access",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Indicate to RAN1 our decision to support 2-step and 4-step and take into account. Explain that RAN2 discussed whether it is possible to do 2-step and 4-step without RACH partitioning and ask whether it is possible.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2603051",
+    "R2-2603112",
+    "R2-2602949",
+    "R2-2602941",
+    "R2-2603455",
+    "R2-2603913",
+    "R2-2603016"
+   ],
+   "line": 9933,
+   "confirmed": true,
+   "note": "",
+   "kind": "procedural"
+  },
+  {
+   "id": "RAN2#134/9.3.1.3.2/A3",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Random Access",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study RACH designs that enable more efficient use of resources for RA load management and energy saving purposes",
+   "subitems": [
+    "\\[AT134\\]\\[010\\]\\[6G UP\\] Random Access (Huawei)"
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2603051",
+    "R2-2603112",
+    "R2-2602949",
+    "R2-2602941",
+    "R2-2603455",
+    "R2-2603913",
+    "R2-2603016"
+   ],
+   "line": 9935,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#134/9.3.1.3.2/A4",
+   "agenda_item": "9.3.1.3.2",
+   "topic": "Configured Grants",
+   "status": "agreed",
+   "ffs": false,
+   "text": "UE can be configured with one or multiple CG configurations. For each configuration we can allow RRC and/or DCI signaling at least for activation/deactivation. Understanding is that more than one CG can be active at a time, but the UE transmits only on one at time per cell. Further details can be discussed in stage 3.",
+   "subitems": [],
+   "header": "Agreements on CG",
+   "context_tdocs": [
+    "R2-2604385",
+    "R2-2603049",
+    "R2-2604066",
+    "R2-2603039",
+    "R2-2603455",
+    "R2-2603620"
+   ],
+   "line": 10078,
+   "confirmed": true,
+   "note": "",
+   "kind": "decision"
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2603051": [
+   "Noted"
+  ],
+  "R2-2603112": [
+   "Noted"
+  ],
+  "R2-2602941": [
+   "Noted"
+  ],
+  "R2-2603455": [
+   "Noted"
+  ],
+  "R2-2603913": [
+   "Noted"
+  ],
+  "R2-2603016": [
+   "Noted"
+  ],
+  "R2-2603049": [
+   "Noted"
+  ],
+  "R2-2604066": [
+   "Noted"
+  ],
+  "R2-2603039": [
+   "Noted"
+  ],
+  "R2-2603620": [
+   "Noted"
+  ],
+  "R2-2603464": [
+   "Noted"
+  ],
+  "R2-2602949": [
+   "Noted"
+  ],
+  "R2-2603419": [
+   "Noted"
+  ]
+ },
+ "source": "report - R2-2604502.md"
+}

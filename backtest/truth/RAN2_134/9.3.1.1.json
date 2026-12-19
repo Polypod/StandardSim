@@ -1,0 +1,300 @@
+{
+ "meeting": "RAN2#134",
+ "agenda_item": "9.3.1.1",
+ "statements": [
+  {
+   "id": "RAN2#134/9.3.1.1/A1",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN",
+   "status": "agreed",
+   "ffs": false,
+   "text": "For a separate PDCP and RLC layer architecture, at least the following 5G PDCP and RLC SN-based functionality are considered:",
+   "subitems": [
+    "PDCP performs security, in-order delivery, header compression, duplicate detection, retransmission.",
+    "RLC performs (re)segmentation, reassembly, duplicate detection and ARQ."
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602927"
+   ],
+   "line": 8823,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A2",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN",
+   "status": "agreed",
+   "ffs": true,
+   "text": "For a merged layer architecture, the PDCP-RLC merged layer performs at least: security, in-order delivery, header compression, duplicate detection, retransmission",
+   "subitems": [
+    "FFS how to handle (re)-segmentation and reassembly. One option is it can handled by MAC, but that increases complexity in terms of window management and SN numbering for MAC.",
+    "FFS on NW side whether ARQ can run on the network interface (e.g. Xa) that is subject to congestion."
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602927"
+   ],
+   "line": 8828,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A3",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN",
+   "status": "agreed",
+   "ffs": false,
+   "text": "RAN2 aims to address all supported scenarios/architectures, as determined by RAN plenary with a common protocol stack (for PDCP/RLC), i.e., deployment options should not impact protocol stack",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602927"
+   ],
+   "line": 8833,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A4",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN",
+   "status": "agreed",
+   "ffs": true,
+   "text": "As observations to the study, the impact of Single SN on overhead and processing is as follows:",
+   "subitems": [
+    "Header reduction by up to ~2 bytes in the combined L2 header (for the first segment of the PDU).",
+    "Depending on layering and header design, packet processing may also be simplified if we have a merged window operation.",
+    "For separate PDCP and RLC, some increased inter-layer interaction is expected.",
+    "FFS Segmentation details, e.g., how segmentation entity tracks PDCP SN and how single SN is carried across the two headers."
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602927"
+   ],
+   "line": 8834,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A5",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN",
+   "status": "agreed",
+   "ffs": false,
+   "text": "RAN2 to note that single SN requires additional complexity to support 6G-6G split bearer DC (if agreed by plenary).",
+   "subitems": [
+    "Note: DC split bearer as defined in 5G, i.e., PDCP anchor and 1 RLC leg per Cell group.",
+    "For separate layer with single SN"
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602927"
+   ],
+   "line": 8841,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A6",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Segmentation and ARQ are supported for PDCP Control PDU (at least for separate layer and if needed). RAN2 to discuss how an SN can be assigned to PDCP control PDU for that purpose and the possible HOL blocking risk",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602927"
+   ],
+   "line": 8846,
+   "confirmed": true,
+   "note": "",
+   "kind": "decision"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A7",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN",
+   "status": "agreed",
+   "ffs": false,
+   "text": "New RLC window initialization procedure is needed to align with the continuing PDCP SN with RLC re-establishment",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602927"
+   ],
+   "line": 8847,
+   "confirmed": true,
+   "note": "",
+   "kind": "decision"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A8",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN",
+   "status": "agreed",
+   "ffs": true,
+   "text": "Pending RAN3/plenary decisions on HLS, From RAN2 point of view, it is noted that:",
+   "subitems": [
+    "Single SN with separate layers is possible with CU-DU split (assuming no split bearer)",
+    "At least the following functions should reside in the DU: segmentation, (re)segmentation, reassembly",
+    "F1 impacts depending on SN field placement and interactions required between CU and DU can be further studied by RAN3."
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602927"
+   ],
+   "line": 8848,
+   "confirmed": true,
+   "note": "",
+   "kind": "procedural"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A9",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN",
+   "status": "agreed",
+   "ffs": false,
+   "text": "RAN2 to study how RLC SN gaps are handled, e.g., due to PDCP discard, for separate window case.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602927"
+   ],
+   "line": 8854,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A10",
+   "agenda_item": "9.3.1.1",
+   "topic": "Reordering",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Capture the following shortcoming: 5G PDCP reordering mechanism causes high Rx memory requirements at DL peak throughput, latency and lacks ability to adapt to QoE.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2603206",
+    "R2-2603741",
+    "R2-2603744",
+    "R2-2603754",
+    "R2-2603474",
+    "R2-2602938"
+   ],
+   "line": 8963,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A11",
+   "agenda_item": "9.3.1.1",
+   "topic": "Reordering",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study simple reordering mechanisms to address this shortcoming.",
+   "subitems": [
+    "\\[AT134\\]\\[006\\]\\[6G UP\\] L2 retransmission (Mediatek)"
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2603206",
+    "R2-2603741",
+    "R2-2603744",
+    "R2-2603754",
+    "R2-2603474",
+    "R2-2602938"
+   ],
+   "line": 8965,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A12",
+   "agenda_item": "9.3.1.1",
+   "topic": "Reordering",
+   "status": "agreed",
+   "ffs": false,
+   "text": "As in NR, there are two triggers for retransmission:",
+   "subitems": [
+    "RLC retransmission to deal with data losses over the Uu",
+    "PDCP reestablishment, recovery"
+   ],
+   "header": "Agreement",
+   "context_tdocs": [
+    "R2-2604393"
+   ],
+   "line": 8981,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A13",
+   "agenda_item": "9.3.1.1",
+   "topic": "Reordering",
+   "status": "agreed",
+   "ffs": false,
+   "text": "As in NR, retransmissions of both SDUs and SDU-segments are necessary.",
+   "subitems": [],
+   "header": "Agreement",
+   "context_tdocs": [
+    "R2-2604393"
+   ],
+   "line": 8987,
+   "confirmed": true,
+   "note": "",
+   "kind": "decision"
+  },
+  {
+   "id": "RAN2#134/9.3.1.1/A14",
+   "agenda_item": "9.3.1.1",
+   "topic": "Reordering",
+   "status": "agreed",
+   "ffs": true,
+   "text": "A common L2 retransmission function is only possible with a single SN. FFS details",
+   "subitems": [
+    "For the next meeting, companies are encouraged to provide input on the following aspects:",
+    "Address the identified set of benefits and drawbacks of each approach to handle the two retransmission triggers",
+    "Single window operation when considering a CU-DU split (depending the RAN plenary decision on CU-DU split)",
+    "Common status reporting in case of different termination points for the two retransmission triggers"
+   ],
+   "header": "Agreement",
+   "context_tdocs": [
+    "R2-2604393"
+   ],
+   "line": 8989,
+   "confirmed": true,
+   "note": "",
+   "kind": "decision"
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2603741": [
+   "Noted"
+  ],
+  "R2-2603744": [
+   "Noted"
+  ],
+  "R2-2603754": [
+   "Noted"
+  ],
+  "R2-2603474": [
+   "Noted"
+  ],
+  "R2-2602938": [
+   "Noted"
+  ]
+ },
+ "source": "report - R2-2604502.md"
+}

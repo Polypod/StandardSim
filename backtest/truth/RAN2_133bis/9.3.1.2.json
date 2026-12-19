@@ -1,0 +1,301 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.2",
+ "statements": [
+  {
+   "id": "RAN2#133bis/9.3.1.2/A1",
+   "agenda_item": "9.3.1.2",
+   "topic": "Traffic, application, service awareness",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Observation from RAN2 point of view: The legacy 5G QoS framework based on GBR resource types and uniform PDB/PER enforcement is optimized for deterministic services, that may lead (e.g. to significant spectral inefficiency and resource over-provisioning). For some scenarios (will complete later).",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2601487",
+    "R2-2602412",
+    "R2-2601893",
+    "R2-2601992",
+    "R2-2601830",
+    "R2-2602345",
+    "R2-2602127",
+    "R2-2601464",
+    "R2-2601557",
+    "R2-2602249",
+    "R2-2601567",
+    "R2-2602510"
+   ],
+   "line": 9592,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.2/A2",
+   "agenda_item": "9.3.1.2",
+   "topic": "Traffic, application, service awareness",
+   "status": "agreed",
+   "ffs": true,
+   "text": "From RAN2 point of view, as baseline for discussion we assume UE/aNB receives packets from upper layers/CN at least QoS flow granularity. At least, support flexible mapping to RBs (1:1 and N:1). FFS other mechanisms (e.g. RAN handling granularity,1:N etc).",
+   "subitems": [
+    "RAN dynamic QoS"
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2601487",
+    "R2-2602412",
+    "R2-2601893",
+    "R2-2601992",
+    "R2-2601830",
+    "R2-2602345",
+    "R2-2602127",
+    "R2-2601464",
+    "R2-2601557",
+    "R2-2602249",
+    "R2-2601567",
+    "R2-2602510"
+   ],
+   "line": 9593,
+   "confirmed": true,
+   "note": "",
+   "kind": "decision"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.2/A3",
+   "agenda_item": "9.3.1.2",
+   "topic": "Traffic, application, service awareness",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Observation from RAN2 point of view: Some 6G services like Mobile AI and XR, may have stringent requirements on QoS metrics (e.g., latency, packet loss rate) and the QoS requirements may be dynamically variable. The existing static QoS mechanism is inherently incapable of adapting to such dynamicity.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2601487",
+    "R2-2602412",
+    "R2-2601893",
+    "R2-2601992",
+    "R2-2601830",
+    "R2-2602345",
+    "R2-2602127",
+    "R2-2601464",
+    "R2-2601557",
+    "R2-2602249",
+    "R2-2601567",
+    "R2-2602510"
+   ],
+   "line": 9595,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.2/A4",
+   "agenda_item": "9.3.1.2",
+   "topic": "Traffic, application, service awareness",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study RAN2 aspects of dynamic QoS from RAN2 perspective, in at least the following scenarios (e.g. for XR and mobile AI traffic):",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2601487",
+    "R2-2602412",
+    "R2-2601893",
+    "R2-2601992",
+    "R2-2601830",
+    "R2-2602345",
+    "R2-2602127",
+    "R2-2601464",
+    "R2-2601557",
+    "R2-2602249",
+    "R2-2601567",
+    "R2-2602510"
+   ],
+   "line": 9596,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.2/A5",
+   "agenda_item": "9.3.1.2",
+   "topic": "Traffic, application, service awareness",
+   "status": "agreed",
+   "ffs": false,
+   "text": "An application may dynamically switch its traffic between a set of QoS flows",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2601487",
+    "R2-2602412",
+    "R2-2601893",
+    "R2-2601992",
+    "R2-2601830",
+    "R2-2602345",
+    "R2-2602127",
+    "R2-2601464",
+    "R2-2601557",
+    "R2-2602249",
+    "R2-2601567",
+    "R2-2602510"
+   ],
+   "line": 9598,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.2/A6",
+   "agenda_item": "9.3.1.2",
+   "topic": "Traffic, application, service awareness",
+   "status": "agreed",
+   "ffs": false,
+   "text": "A QoS flow may dynamically change one of its QoS attributes",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2601487",
+    "R2-2602412",
+    "R2-2601893",
+    "R2-2601992",
+    "R2-2601830",
+    "R2-2602345",
+    "R2-2602127",
+    "R2-2601464",
+    "R2-2601557",
+    "R2-2602249",
+    "R2-2601567",
+    "R2-2602510"
+   ],
+   "line": 9599,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.2/A7",
+   "agenda_item": "9.3.1.2",
+   "topic": "Traffic, application, service awareness",
+   "status": "agreed",
+   "ffs": false,
+   "text": "PDUs (PDU sets) within the same QoS flow may have varying QoS attributes",
+   "subitems": [
+    "RAN awareness"
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2601487",
+    "R2-2602412",
+    "R2-2601893",
+    "R2-2601992",
+    "R2-2601830",
+    "R2-2602345",
+    "R2-2602127",
+    "R2-2601464",
+    "R2-2601557",
+    "R2-2602249",
+    "R2-2601567",
+    "R2-2602510"
+   ],
+   "line": 9600,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.2/A8",
+   "agenda_item": "9.3.1.2",
+   "topic": "Traffic, application, service awareness",
+   "status": "agreed",
+   "ffs": false,
+   "text": "RAN awareness of burst information (e.g. size of burst and time information) for both UL and DL is beneficial. Continue study on how to detect and provide this information. For RAN2, focus on UL. For DL, some coordination with SA2 is required.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2601487",
+    "R2-2602412",
+    "R2-2601893",
+    "R2-2601992",
+    "R2-2601830",
+    "R2-2602345",
+    "R2-2602127",
+    "R2-2601464",
+    "R2-2601557",
+    "R2-2602249",
+    "R2-2601567",
+    "R2-2602510"
+   ],
+   "line": 9603,
+   "confirmed": true,
+   "note": "",
+   "kind": "procedural"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.2/A9",
+   "agenda_item": "9.3.1.2",
+   "topic": "Traffic, application, service awareness",
+   "status": "agreed",
+   "ffs": true,
+   "text": "Service characteristic awareness information (e.g. 5G XR-like information awareness) would be beneficial. FFS which information and how it is done. Some coordination with SA2 and SA4 is required.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2601487",
+    "R2-2602412",
+    "R2-2601893",
+    "R2-2601992",
+    "R2-2601830",
+    "R2-2602345",
+    "R2-2602127",
+    "R2-2601464",
+    "R2-2601557",
+    "R2-2602249",
+    "R2-2601567",
+    "R2-2602510"
+   ],
+   "line": 9604,
+   "confirmed": true,
+   "note": "",
+   "kind": "procedural"
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2601487": [
+   "Noted"
+  ],
+  "R2-2602412": [
+   "Noted"
+  ],
+  "R2-2601893": [
+   "Noted"
+  ],
+  "R2-2601992": [
+   "Noted"
+  ],
+  "R2-2601830": [
+   "Noted"
+  ],
+  "R2-2602345": [
+   "Noted"
+  ],
+  "R2-2602127": [
+   "Noted"
+  ],
+  "R2-2601464": [
+   "Noted"
+  ],
+  "R2-2601557": [
+   "Noted"
+  ],
+  "R2-2602249": [
+   "Noted"
+  ],
+  "R2-2601567": [
+   "Noted"
+  ],
+  "R2-2602510": [
+   "Noted"
+  ]
+ },
+ "source": "report - R2-2602902.md"
+}

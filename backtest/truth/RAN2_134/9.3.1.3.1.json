@@ -1,0 +1,55 @@
+{
+ "meeting": "RAN2#134",
+ "agenda_item": "9.3.1.3.1",
+ "statements": [
+  {
+   "id": "RAN2#134/9.3.1.3.1/A1",
+   "agenda_item": "9.3.1.3.1",
+   "topic": "LCP",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study LCP procedure and scheduling granularity to support the various types of 6G traffic. Identify problem and scenario to solve.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2603111",
+    "R2-2602940",
+    "R2-2602948",
+    "R2-2604156",
+    "R2-2603353",
+    "R2-2603455"
+   ],
+   "line": 9671,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2603111": [
+   "Noted"
+  ],
+  "R2-2602940": [
+   "Noted"
+  ],
+  "R2-2602948": [
+   "Noted"
+  ],
+  "R2-2604156": [
+   "Noted"
+  ],
+  "R2-2603353": [
+   "Noted"
+  ],
+  "R2-2603455": [
+   "Noted"
+  ],
+  "R2-2603263": [
+   "Noted"
+  ],
+  "R2-2603051": [
+   "Noted"
+  ]
+ },
+ "source": "report - R2-2604502.md"
+}

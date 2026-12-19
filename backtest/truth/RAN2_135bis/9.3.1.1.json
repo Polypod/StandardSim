@@ -21,7 +21,8 @@
    ],
    "line": 8717,
    "confirmed": true,
-   "note": ""
+   "note": "",
+   "kind": "decision"
   },
   {
    "id": "RAN2#135bis/9.3.1.1/A2",
@@ -42,7 +43,8 @@
    ],
    "line": 8719,
    "confirmed": true,
-   "note": ""
+   "note": "",
+   "kind": "scope"
   },
   {
    "id": "RAN2#135bis/9.3.1.1/A3",
@@ -64,7 +66,8 @@
    ],
    "line": 8859,
    "confirmed": true,
-   "note": ""
+   "note": "",
+   "kind": "decision"
   }
  ],
  "tdoc_dispositions": {

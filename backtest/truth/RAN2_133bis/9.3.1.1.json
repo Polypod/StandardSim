@@ -1,0 +1,426 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.1",
+ "statements": [
+  {
+   "id": "RAN2#133bis/9.3.1.1/A1",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Separate L2 sublayers vs. single L2 sublayer",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Scenario 1: Assuming no CU-DU split (or equivalent) and no Dual Connectivity.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2601444",
+    "R2-2601463"
+   ],
+   "line": 8967,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A2",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Separate L2 sublayers vs. single L2 sublayer",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Scenario 2: Assuming CU-DU split (or equivalent) and no Dual Connectivity.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 8969,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A3",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Separate L2 sublayers vs. single L2 sublayer",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Scenario 3: Assuming CU-DU split (or equivalent) and possible Dual Connectivity, e.g., for FR1/FR2 non-collocated deployments discussed by RANP.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 8971,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A4",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Separate L2 sublayers vs. single L2 sublayer",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Option 1: PDCP and RLC operate with separate sequence numbers, like 5G.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 8977,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A5",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Separate L2 sublayers vs. single L2 sublayer",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Option 2: Unified Sequence numbers between PDCP and RLC, but separate layers.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 8979,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A6",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Separate L2 sublayers vs. single L2 sublayer",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Option 3: Merge PDCP and RLC into a single layer.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 8981,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A7",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Separate L2 sublayers vs. single L2 sublayer",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Continue study how the single SN functionality would work under different architecture scenarios (e.g. no CU-DU split, CU-DU split, split bearer DC), to understand the impacts, complexity, pros/cons, and where relevant functionalities resides etc.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2601622"
+   ],
+   "line": 9035,
+   "confirmed": true,
+   "note": "",
+   "kind": "procedural"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A8",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Control PDU handling (If time allows)",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Option 1: Assign PDCP SNs for PDCP control PDUs and trigger SN gap report to indicate discard of PDCP control PDUs;",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2601622"
+   ],
+   "line": 9057,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A9",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Control PDU handling (If time allows)",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Option 2: Assign separate PDCP SN to PDCP control PDUs;",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9059,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A10",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Control PDU handling (If time allows)",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Option 3: Transmit the control PDUs on SRB.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9061,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A11",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Control PDU handling (If time allows)",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Option 1. SN is allocated to the Control PDU as in NR.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2601723"
+   ],
+   "line": 9069,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A12",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Control PDU handling (If time allows)",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Option 2. SN is NOT allocated to the Control PDU.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9071,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A13",
+   "agenda_item": "9.3.1.1",
+   "topic": "Single SN – Control PDU handling (If time allows)",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Option 3. While SN is allocated to some Control PDUs, it is not allocated to others.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9073,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A14",
+   "agenda_item": "9.3.1.1",
+   "topic": "L2 re-transmissions",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study possibility of common L2 retransmission function for UL and DL (including RLC/PDCP status report), including benefits, impacts, taking into account architecture options.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2601577",
+    "R2-2601991",
+    "R2-2601829",
+    "R2-2602041"
+   ],
+   "line": 9121,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A15",
+   "agenda_item": "9.3.1.1",
+   "topic": "Reordering",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Combining in-order delivery and out-of-order delivery;",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2601894",
+    "R2-2601463",
+    "R2-2602178",
+    "R2-2602557",
+    "R2-2601906"
+   ],
+   "line": 9189,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A16",
+   "agenda_item": "9.3.1.1",
+   "topic": "Reordering",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Adjusting PDCP reordering procedure based on service requirements dynamically.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9191,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A17",
+   "agenda_item": "9.3.1.1",
+   "topic": "Reordering",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Adapt to application QoE needs",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2601463"
+   ],
+   "line": 9199,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A18",
+   "agenda_item": "9.3.1.1",
+   "topic": "Reordering",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Reduce memory usage at high DL throughput",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9201,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A19",
+   "agenda_item": "9.3.1.1",
+   "topic": "Reordering",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Support multiple flows in a DRB with different reordering requirements",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9203,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A20",
+   "agenda_item": "9.3.1.1",
+   "topic": "Queue management/discarding",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study mechanisms for congestion management",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2602041",
+    "R2-2602039",
+    "R2-2602178"
+   ],
+   "line": 9233,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A21",
+   "agenda_item": "9.3.1.1",
+   "topic": "Header/data compression",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Support for IMS services;",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [
+    "R2-2601463",
+    "R2-2601498",
+    "R2-2602288",
+    "R2-2602289",
+    "R2-2601577",
+    "R2-2601906"
+   ],
+   "line": 9295,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A22",
+   "agenda_item": "9.3.1.1",
+   "topic": "Header/data compression",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Facilitation of TN/NTN convergence;",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9297,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A23",
+   "agenda_item": "9.3.1.1",
+   "topic": "Header/data compression",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Improvement of UE power saving;",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9299,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.1/A24",
+   "agenda_item": "9.3.1.1",
+   "topic": "Header/data compression",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Enhancement of uplink coverage.",
+   "subitems": [],
+   "header": "report bullet",
+   "context_tdocs": [],
+   "line": 9301,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2601444": [
+   "Noted"
+  ],
+  "R2-2601463": [
+   "Noted"
+  ],
+  "R2-2601622": [
+   "Noted"
+  ],
+  "R2-2601829": [
+   "Noted"
+  ],
+  "R2-2602041": [
+   "Noted"
+  ],
+  "R2-2601894": [
+   "Noted"
+  ],
+  "R2-2602178": [
+   "Noted"
+  ],
+  "R2-2602039": [
+   "Noted"
+  ]
+ },
+ "source": "report - R2-2602902.md"
+}

@@ -18,7 +18,8 @@
    ],
    "line": 10552,
    "confirmed": true,
-   "note": ""
+   "note": "",
+   "kind": "procedural"
   },
   {
    "id": "RAN2#135/9.3.1.4/A2",
@@ -32,7 +33,8 @@
    "context_tdocs": [],
    "line": 10556,
    "confirmed": true,
-   "note": ""
+   "note": "",
+   "kind": "decision"
   }
  ],
  "tdoc_dispositions": {

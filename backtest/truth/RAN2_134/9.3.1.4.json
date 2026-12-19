@@ -1,0 +1,77 @@
+{
+ "meeting": "RAN2#134",
+ "agenda_item": "9.3.1.4",
+ "statements": [
+  {
+   "id": "RAN2#134/9.3.1.4/A1",
+   "agenda_item": "9.3.1.4",
+   "topic": "Higher layer HOL",
+   "status": "agreed",
+   "ffs": false,
+   "text": "No need to address HOL blocking for RLC/PDCP control PDUs specifically in study.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2603477",
+    "R2-2602950",
+    "R2-2603463",
+    "R2-2603013",
+    "R2-2603052",
+    "R2-2603753",
+    "R2-2602942",
+    "R2-2603040",
+    "R2-2603858"
+   ],
+   "line": 10348,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#134/9.3.1.4/A2",
+   "agenda_item": "9.3.1.4",
+   "topic": "Higher layer HOL",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study other HOL blocking issues from both RX and TX perspective. Understanding is if we design a solution for upper layer data, we may apply it to PDCP/RLC control PDUs. QoS framework would need to be taken into account and RAN2 can evaluate if anything additional is needed",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2603477",
+    "R2-2602950",
+    "R2-2603463",
+    "R2-2603013",
+    "R2-2603052",
+    "R2-2603753",
+    "R2-2602942",
+    "R2-2603040",
+    "R2-2603858"
+   ],
+   "line": 10350,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2603477": [
+   "Noted"
+  ],
+  "R2-2602950": [
+   "Noted"
+  ],
+  "R2-2603463": [
+   "Noted"
+  ],
+  "R2-2602942": [
+   "Noted"
+  ],
+  "R2-2603040": [
+   "Noted"
+  ],
+  "R2-2603858": [
+   "Noted"
+  ]
+ },
+ "source": "report - R2-2604502.md"
+}

@@ -17,7 +17,8 @@
    ],
    "line": 10082,
    "confirmed": true,
-   "note": ""
+   "note": "",
+   "kind": "decision"
   },
   {
    "id": "RAN2#135bis/9.3.1.3.3/A2",
@@ -34,7 +35,8 @@
    ],
    "line": 10084,
    "confirmed": true,
-   "note": ""
+   "note": "",
+   "kind": "decision"
   },
   {
    "id": "RAN2#135bis/9.3.1.3.3/A3",
@@ -51,7 +53,8 @@
    ],
    "line": 10086,
    "confirmed": true,
-   "note": ""
+   "note": "",
+   "kind": "decision"
   },
   {
    "id": "RAN2#135bis/9.3.1.3.3/A4",
@@ -68,7 +71,8 @@
    ],
    "line": 10088,
    "confirmed": true,
-   "note": ""
+   "note": "",
+   "kind": "decision"
   },
   {
    "id": "RAN2#135bis/9.3.1.3.3/A5",
@@ -85,7 +89,8 @@
    ],
    "line": 10090,
    "confirmed": true,
-   "note": ""
+   "note": "",
+   "kind": "procedural"
   },
   {
    "id": "RAN2#135bis/9.3.1.3.3/A6",
@@ -104,7 +109,8 @@
    ],
    "line": 10146,
    "confirmed": true,
-   "note": ""
+   "note": "",
+   "kind": "scope"
   }
  ],
  "tdoc_dispositions": {

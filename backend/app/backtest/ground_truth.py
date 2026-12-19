@@ -1,6 +1,7 @@
 """Chair notes / meeting report (Markdown from spark-stack's ingest) -> what one agenda item decided.
 
   python -m backend.app.backtest.ground_truth <md file> <agenda item> --meeting RAN2#136 [--out backtest/truth]
+  python -m backend.app.backtest.ground_truth tag <truth.json>...     # kind per statement (model), kept once set
 
 Writes <out>/<meeting folder>/<ai>.json (statements + Tdoc dispositions) and <ai>.md (review sheet). Statements come
 from the chair's decision blocks ("Agreements", "Agreements on X", "Working assumption(s)" as a bold or plain line, an
@@ -8,6 +9,13 @@ indented line, or a Word table cell), item by item ("1 ...", "1. ...", "- ...", 
 keeps the chair's sub-topic (the bold heading above it) and the Tdocs treated since the previous block. Parsing is
 deterministic and the text is the chair's verbatim, so a statement counts as confirmed (`confirmed: true`); a reviewer
 rejects one with `confirmed: false` and a `note` (plan decision D6).
+
+Kind (tag, one model call per file): "decision" settles a technical question (supported / not supported, a baseline, a
+choice between alternatives, an agreed behaviour, also as a working assumption or with details FFS), "scope" frames the
+study without settling a choice (what to study, scenarios, assumptions on the study's scope, options to be studied),
+"procedural" (LS, postponement, email discussion, TR/TP handling, FFS only). Outcome prediction is scored on decisions
+(score --kinds decision); early study meetings decide little. A set kind is never overwritten (a reviewer corrects it
+in the JSON; re-extraction keeps it like confirmed).
 
 --bullets (meeting-report drafts without decision headers, e.g. RAN2#135): every top-level unescaped "- " line outside
 a table is the chair's decision too, unless it is a Tdoc disposition or an email discussion ("- [POST..."); company
@@ -43,6 +51,7 @@ class Statement:
     line: int = 0
     confirmed: Optional[bool] = True   # verbatim chair text; a reviewer sets False with a note to reject it
     note: str = ""
+    kind: Optional[str] = None         # decision | scope | procedural (tag), a reviewer may correct it
 
 
 def _plain(line: str) -> str:
@@ -167,16 +176,50 @@ def parse(md: str, ai: str, meeting: str, bullets: bool = False) -> dict:
             "tdoc_dispositions": dispositions}
 
 
+KINDS = ("decision", "scope", "procedural")
+KIND_PROMPT = """You classify the decisions a 3GPP RAN2 meeting recorded for one agenda item (numbered STATEMENTS).
+"decision": settles a technical question: something is supported or not supported, adopted as a baseline, chosen
+  between alternatives, or a behaviour/function is agreed (also as a working assumption, or with details FFS; an
+  assumption that fixes a design choice counts).
+"scope": frames the study without settling a choice: what to study or consider, study scenarios, assumptions about the
+  study's scope or deployment, lists of options or candidates to be studied, problem statements, aims.
+"procedural": LS sent or approved, postponement or waiting for another group, email discussions, TR/TP handling, a
+  statement that only leaves something FFS.
+Answer JSON: {"kinds": {"1": "decision"}}"""
+
+
+def tag(truth: dict, llm=None) -> int:
+    """Kind for every statement without one (one model call); returns how many were tagged."""
+    todo = [s for s in truth["statements"] if s.get("kind") not in KINDS]
+    if not todo:
+        return 0
+    if llm is None:
+        from ..utils.llm_client import LLMClient
+        llm = lambda msgs: LLMClient().chat_json(msgs, temperature=0, max_tokens=4096)
+    text = "\n".join(f"[{n}] {s['text']}" + "".join(f"\n    - {x}" for x in s.get("subitems", []))
+                     for n, s in enumerate(todo, 1))
+    got = llm([{"role": "system", "content": KIND_PROMPT}, {"role": "user", "content": "STATEMENTS:\n" + text}])
+    got = got.get("kinds") if isinstance(got, dict) else None
+    n = 0
+    for i, s in enumerate(todo, 1):
+        k = got.get(str(i)) if isinstance(got, dict) else None
+        if k in KINDS:
+            s["kind"], n = k, n + 1
+    return n
+
+
 def review_sheet(truth: dict, source: str) -> str:
     out = [f"# Ground truth {truth['meeting']} AI {truth['agenda_item']}", "",
            f"Source: `{source}`. Statements are the chair's text verbatim and count as confirmed; to reject one set "
-           f"`confirmed: false` with a `note` in the JSON.", ""]
+           f"`confirmed: false` with a `note` in the JSON. Kind (decision / scope / procedural) is the model's tag: correct "
+           f"`kind` in the JSON.", ""]
     topic = None
     for s in truth["statements"]:
         if s["topic"] != topic:
             topic = s["topic"]
             out += ["", f"## {topic or '(no sub-topic)'}", ""]
-        flags = ", ".join(f for f in (("WA" if s["status"] == "working_assumption" else ""), ("FFS" if s["ffs"] else "")) if f)
+        flags = ", ".join(f for f in (s.get("kind") or "", ("WA" if s["status"] == "working_assumption" else ""),
+                                      ("FFS" if s["ffs"] else "")) if f)
         out.append(f"- **{s['id'].rsplit('/', 1)[1]}**{' (' + flags + ')' if flags else ''}: {s['text']}")
         out += [f"  - {x}" for x in s["subitems"]]
         out.append(f"  - <sub>line {s['line']}; after {', '.join(s['context_tdocs']) or '-'}</sub>")
@@ -185,6 +228,16 @@ def review_sheet(truth: dict, source: str) -> str:
 
 
 def main():
+    import sys
+    if len(sys.argv) > 1 and sys.argv[1] == "tag":
+        for f in sys.argv[2:]:
+            path = pathlib.Path(f)
+            truth = json.loads(path.read_text())
+            n = tag(truth)
+            path.write_text(json.dumps(truth, ensure_ascii=False, indent=1) + "\n")
+            path.with_suffix(".md").write_text(review_sheet(truth, truth.get("source", "")))
+            print(f"{f}: tagged {n}; " + ", ".join(f"{k} {sum(s.get('kind') == k for s in truth['statements'])}" for k in KINDS))
+        return
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("md"); ap.add_argument("ai"); ap.add_argument("--meeting", required=True)
     ap.add_argument("--bullets", action="store_true", help="report format: unescaped top-level bullets are decisions")
@@ -200,6 +253,7 @@ def main():
         for s in truth["statements"]:
             if s["text"] in old:
                 s["confirmed"], s["note"] = old[s["text"]]["confirmed"], old[s["text"]]["note"]
+                s["kind"] = old[s["text"]].get("kind")
     js.write_text(json.dumps(truth, ensure_ascii=False, indent=1) + "\n")
     (folder / f"{a.ai}.md").write_text(review_sheet(truth, truth["source"]))
     print(f"{len(truth['statements'])} statements, {len(truth['tdoc_dispositions'])} Tdoc dispositions -> {js}")

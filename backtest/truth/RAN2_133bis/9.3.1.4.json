@@ -1,0 +1,230 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.4",
+ "statements": [
+  {
+   "id": "RAN2#133bis/9.3.1.4/A1",
+   "agenda_item": "9.3.1.4",
+   "topic": "DL FARQ",
+   "status": "agreed",
+   "ffs": false,
+   "text": "From RAN2 point of view, an ACK indication in the DCI is beneficial for a given HARQ process success. RAN1 can be kindly asked to consider this benefit when designing the NACK.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602599",
+    "R2-2601661",
+    "R2-2601575",
+    "R2-2601625",
+    "R2-2601715",
+    "R2-2601779",
+    "R2-2601467",
+    "R2-2602042"
+   ],
+   "line": 10501,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.4/A2",
+   "agenda_item": "9.3.1.4",
+   "topic": "DL FARQ",
+   "status": "agreed",
+   "ffs": false,
+   "text": "The assumption is that there is no network requirement on when it is sent.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602599",
+    "R2-2601661",
+    "R2-2601575",
+    "R2-2601625",
+    "R2-2601715",
+    "R2-2601779",
+    "R2-2601467",
+    "R2-2602042"
+   ],
+   "line": 10503,
+   "confirmed": true,
+   "note": "",
+   "kind": "decision"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.4/A3",
+   "agenda_item": "9.3.1.4",
+   "topic": "DL FARQ",
+   "status": "agreed",
+   "ffs": true,
+   "text": "Upon reception of ACK, the correspond HARQ buffer can be cleared. FFS on if and what enhancements can be considered once we see the RAN1 design and have an understanding on the reliability of the feedback.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602599",
+    "R2-2601661",
+    "R2-2601575",
+    "R2-2601625",
+    "R2-2601715",
+    "R2-2601779",
+    "R2-2601467",
+    "R2-2602042"
+   ],
+   "line": 10505,
+   "confirmed": true,
+   "note": "",
+   "kind": "decision"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.4/A4",
+   "agenda_item": "9.3.1.4",
+   "topic": "DL FARQ",
+   "status": "agreed",
+   "ffs": false,
+   "text": "For DL FARQ, can revisit the discussion for need of any enhancement after RAN1 final design.",
+   "subitems": [],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602599",
+    "R2-2601661",
+    "R2-2601575",
+    "R2-2601625",
+    "R2-2601715",
+    "R2-2601779",
+    "R2-2601467",
+    "R2-2602042"
+   ],
+   "line": 10507,
+   "confirmed": true,
+   "note": "",
+   "kind": "procedural"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.4/A5",
+   "agenda_item": "9.3.1.4",
+   "topic": "DL FARQ",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Inform RAN1 about agreements from RAN2#133 and 133bis for both UL and DL FARQ. Provide RAN1 a few lines about the fact that some concerns were raised about DCI overhead and some companies though it comes for free with the NACK design, however it is up to RAN1 how to design it. Also indicate that from RAN2 point of view it would be beneficial to have a high reliability.",
+   "subitems": [
+    "\\[AT133bis\\]\\[008\\]\\[6G UP\\] FARQ LS (Mediatek)"
+   ],
+   "header": "Agreements",
+   "context_tdocs": [
+    "R2-2602599",
+    "R2-2601661",
+    "R2-2601575",
+    "R2-2601625",
+    "R2-2601715",
+    "R2-2601779",
+    "R2-2601467",
+    "R2-2602042"
+   ],
+   "line": 10509,
+   "confirmed": true,
+   "note": "",
+   "kind": "procedural"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.4/A6",
+   "agenda_item": "9.3.1.4",
+   "topic": "Higher layer HOL blocking",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study will not consider multiple PDCP sequence number spaces within the DRB.",
+   "subitems": [],
+   "header": "Agreements on HOL",
+   "context_tdocs": [
+    "R2-2602806",
+    "R2-2601625",
+    "R2-2601661",
+    "R2-2601833",
+    "R2-2601503",
+    "R2-2601769",
+    "R2-2601467"
+   ],
+   "line": 10641,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.4/A7",
+   "agenda_item": "9.3.1.4",
+   "topic": "Higher layer HOL blocking",
+   "status": "agreed",
+   "ffs": false,
+   "text": "For HOL blocking at the receiver, study selective treatment of some PDCP SDUs (e.g. packets like TCP ACK or services). This should be discussed together with QoS and differentiated treatment discussion.",
+   "subitems": [],
+   "header": "Agreements on HOL",
+   "context_tdocs": [
+    "R2-2602806",
+    "R2-2601625",
+    "R2-2601661",
+    "R2-2601833",
+    "R2-2601503",
+    "R2-2601769",
+    "R2-2601467"
+   ],
+   "line": 10643,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  },
+  {
+   "id": "RAN2#133bis/9.3.1.4/A8",
+   "agenda_item": "9.3.1.4",
+   "topic": "Higher layer HOL blocking",
+   "status": "agreed",
+   "ffs": false,
+   "text": "Study Type 3 (Intra-DRB HOL blocking of PDCP control PDU by PDCP data PDU at RLC Tx side) and Type 4 (Inter DRB HOL blocking between control PDU and data PDU at Tx side).",
+   "subitems": [],
+   "header": "Agreements on HOL",
+   "context_tdocs": [
+    "R2-2602806",
+    "R2-2601625",
+    "R2-2601661",
+    "R2-2601833",
+    "R2-2601503",
+    "R2-2601769",
+    "R2-2601467"
+   ],
+   "line": 10645,
+   "confirmed": true,
+   "note": "",
+   "kind": "scope"
+  }
+ ],
+ "tdoc_dispositions": {
+  "R2-2602599": [
+   "Noted"
+  ],
+  "R2-2601661": [
+   "Noted"
+  ],
+  "R2-2601575": [
+   "Noted"
+  ],
+  "R2-2601715": [
+   "Noted"
+  ],
+  "R2-2601779": [
+   "Noted"
+  ],
+  "R2-2601467": [
+   "Noted"
+  ],
+  "R2-2602042": [
+   "Noted"
+  ],
+  "R2-2601503": [
+   "Noted"
+  ],
+  "R2-2601769": [
+   "Noted"
+  ],
+  "R2-2602347": [
+   "Noted"
+  ]
+ },
+ "source": "report - R2-2602902.md"
+}
