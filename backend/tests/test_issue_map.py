@@ -125,3 +125,11 @@ def test_proposal_stances_keep_only_own_cited_items(tmp_path):
     assert "COMPANY CATT:\n[X P1] single SN" in seen[0] and "Ericsson" not in seen[0].split("TARGET")[1].split("\n\n", 1)[1]
     IM.tally_checked(m, ["B"], "Ericsson", tmp_path, llm)
     assert len(seen) == 1                                                  # cached
+
+
+def test_carry_forward_keeps_only_clear_valid_answers():
+    prior = [{"id": "M0/A1", "text": "Single SN"}, {"id": "M0/A2", "text": "Separate SN is not pursued"}]
+    raw = {"settled": {"I1.a": [1], "I9.z": [1], "I1.b": [5]}, "excluded": {"I1.a": [2], "I1.b": [2, "x"]}}
+    out = IM.carry_forward(ISSUES, prior, lambda *a, **k: raw)
+    assert out == {"settled": {}, "excluded": {"I1.b": ["M0/A2"]}}     # I1.a both -> dropped; unknown ids/numbers dropped
+    assert IM.carry_forward(ISSUES, prior, lambda *a, **k: ["junk"]) == {"settled": {}, "excluded": {}}

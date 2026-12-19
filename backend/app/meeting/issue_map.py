@@ -1,6 +1,7 @@
 """Issue map of one agenda item: what is argued, by whom, with which pros and cons (plan phase 2).
 
   python -m backend.app.meeting.issue_map <md dir> --ai 9.3.1.1 --meeting RAN2#136 [--out backtest/issue_map] [--fresh]
+      [--prior <earlier truth.json>...]
   python -m backend.app.meeting.issue_map tally <issue_map.json> --tdocs R2-2608686,R2-2609212 --company Ericsson
 
 1. Code: every available Tdoc's numbered proposals/observations (tdocs.py).
@@ -11,6 +12,10 @@
 4. Code: quotes not found in the Tdoc are dropped (counted), reported companies must be named in the Tdoc, company
    positions per issue (a rapporteur's report takes precedence over a company's own items, as the plan's "feature
    lead tallies"). Model answers are cached per Tdoc, keyed by the issue list: a rerun only redoes what changed.
+5. With --prior (carry-forward, plan phase 4): earlier meetings' agreements (truth format, e.g. backtest/truth/RAN2_135/
+   *.json: the chair's decisions, known before the next meeting) -> model, one call: options an earlier agreement
+   already states ("settled") or rules out ("excluded"). The engine and baseline (c) do not decide those again
+   (open_issue). Positions and compromise proposals between meetings come from the new meeting's own Tdocs.
 The graph is not touched: later phases read issue_map.json.
 """
 import argparse
@@ -66,6 +71,15 @@ Tasks:
 Answer JSON: {{"links": [{{"item": "P1", "issue": "I1", "option": "I1.a", "stance": "for"}}], "ledger": [{{"issue": "I1",
 "option": "I1.a", "criterion": "technical", "polarity": "pro", "claim": "...", "quote": "..."}}],
 "reported": [{{"companies": ["..."], "issue": "I1", "option": "I1.a", "stance": "for", "quote": "..."}}]}}"""
+
+
+PRIOR_PROMPT = """A 3GPP agenda item continues from earlier meetings. Below are the ISSUES of the coming meeting (each with its
+options) and the AGREEMENTS earlier meetings already made (numbered). For each option decide, only in clear cases:
+"settled": an earlier agreement already states this option (same content and direction; the meeting would not agree it
+again), "excluded": an earlier agreement rules this option out (agreeing it would reverse that agreement). A related
+but narrower, broader or merely compatible agreement is neither; an agreement to study, discuss further or consider
+something (FFS, study scenario) settles nothing. Most options are neither: leave them out.
+Answer JSON: {"settled": {"I1.a": [3]}, "excluded": {"I2.b": [1]}}"""
 
 
 STANCE_PROMPT = """A 3GPP proposal or observation (TARGET) and, per company, that company's own numbered items on the
@@ -180,7 +194,43 @@ def positions(docs: List[dict], per_doc: Dict[str, dict], issues: List[dict]) ->
     return dict(out)
 
 
-def build(md_dir, ai: str, meeting: str, out_dir: pathlib.Path, fresh=False, llm: Callable = _llm, workers=4) -> dict:
+def load_prior(files) -> List[dict]:
+    """Agreements from earlier meetings' truth files (statements a reviewer rejected are left out)."""
+    return [{"id": s["id"], "text": " ".join([s["text"]] + s.get("subitems", []))}
+            for f in files for s in json.loads(pathlib.Path(f).read_text())["statements"] if s.get("confirmed") is not False]
+
+
+def carry_forward(issues: List[dict], prior: List[dict], llm: Callable = _llm) -> dict:
+    """option id -> earlier agreements (ids) that settle or exclude it; ambiguous answers (both) and unknown ids dropped."""
+    opts = {o["id"] for i in issues for o in i["options"]}
+    raw = llm([{"role": "system", "content": PRIOR_PROMPT},
+               {"role": "user", "content": "ISSUES:\n" + _issue_text(issues) + "\n\nAGREEMENTS:\n" +
+                "\n".join(f"[{n}] {p['text']}" for n, p in enumerate(prior, 1))}])
+    out = {}
+    for kind in ("settled", "excluded"):
+        got = raw.get(kind) if isinstance(raw, dict) else None
+        out[kind] = {o: [prior[n - 1]["id"] for n in ns if isinstance(n, int) and 1 <= n <= len(prior)]
+                     for o, ns in (got.items() if isinstance(got, dict) else []) if o in opts and isinstance(ns, list)}
+        out[kind] = {o: ids for o, ids in out[kind].items() if ids}
+    for o in set(out["settled"]) & set(out["excluded"]):
+        del out["settled"][o], out["excluded"][o]
+    return out
+
+
+def open_issue(m: dict, issue: dict) -> Optional[dict]:
+    """The issue as the meeting still has to decide it: options earlier agreements settled or excluded removed (m
+    "prior"); None when nothing is left to decide (an exclusive issue with a settled option or one option left)."""
+    pr = m.get("prior") or {}
+    done = set(pr.get("settled", {})) | set(pr.get("excluded", {}))
+    left = [o for o in issue["options"] if o["id"] not in done]
+    if not left or issue.get("exclusive", True) and (set(pr.get("settled", {})) & {o["id"] for o in issue["options"]}
+                                                     or len(left) == 1 < len(issue["options"])):
+        return None
+    return issue if len(left) == len(issue["options"]) else {**issue, "options": left}
+
+
+def build(md_dir, ai: str, meeting: str, out_dir: pathlib.Path, fresh=False, llm: Callable = _llm, workers=4,
+          prior: Optional[List[dict]] = None) -> dict:
     docs = T.load(md_dir, ai)
     out_dir.mkdir(parents=True, exist_ok=True)
     issues_file = out_dir / f"{ai}.issues.json"
@@ -211,6 +261,11 @@ def build(md_dir, ai: str, meeting: str, out_dir: pathlib.Path, fresh=False, llm
          "ledger": [e for r in per_doc.values() for e in r["ledger"]],
          "reported": [e for r in per_doc.values() for e in r["reported"]],
          "positions": positions(docs, per_doc, issues), "dropped": dict(dropped)}
+    if prior:
+        f = cache / f"prior.{hashlib.sha256(json.dumps([PRIOR_PROMPT, _issue_text(issues), prior]).encode()).hexdigest()[:12]}.json"
+        if fresh or not f.exists():
+            f.write_text(json.dumps(carry_forward(issues, prior, llm), ensure_ascii=False, indent=1))
+        m["prior"] = {"agreements": prior} | json.loads(f.read_text())
     return m
 
 
@@ -335,13 +390,16 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("md_dir"); ap.add_argument("--ai", required=True); ap.add_argument("--meeting", required=True)
     ap.add_argument("--out", default=str(ROOT / "backtest" / "issue_map")); ap.add_argument("--fresh", action="store_true")
+    ap.add_argument("--prior", nargs="*", default=[], help="earlier meetings' truth files (their agreements carry forward)")
     a = ap.parse_args()
     out_dir = pathlib.Path(a.out) / re.sub(r"[^\w.-]", "_", a.meeting)
-    m = build(a.md_dir, a.ai, a.meeting, out_dir, a.fresh)
+    m = build(a.md_dir, a.ai, a.meeting, out_dir, a.fresh, prior=load_prior(a.prior))
     path = out_dir / f"{a.ai}.json"
     path.write_text(json.dumps(m, ensure_ascii=False, indent=1) + "\n")
     print(f"{len(m['issues'])} issues, {len(m['links'])} links of {len(m['items'])} items, {len(m['ledger'])} ledger entries, "
-          f"{len(m['reported'])} reported views, dropped {m['dropped']} -> {path}")
+          f"{len(m['reported'])} reported views, dropped {m['dropped']}" +
+          (f", carried forward: {len(m['prior']['settled'])} options settled, {len(m['prior']['excluded'])} excluded"
+           if "prior" in m else "") + f" -> {path}")
 
 
 if __name__ == "__main__":

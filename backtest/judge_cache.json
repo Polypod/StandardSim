@@ -3232,5 +3232,413 @@
    ],
    "reason": "Candidate 28 states that lower-layer HOL blocking work should not be pursued now and further work may be postponed until RAN1 progress, which matches the TRUTH decision to postpone pending understanding of RAN1 design."
   }
+ },
+ "638b02faedb3d9fbc565841b": {
+  "matches": [
+   "c-I1.a"
+  ],
+  "reason": "Candidate 1 explicitly agrees to adopt separate PDCP and RLC layers as the baseline for 6G, which directly matches the TRUTH decision that PDCP and RLC layers are kept separated in 6GR.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 explicitly agrees to adopt separate PDCP and RLC layers as the baseline for 6G, which directly matches the TRUTH decision that PDCP and RLC layers are kept separated in 6GR."
+  }
+ },
+ "341d1ccfe2e36b4df4a5d3e5": {
+  "matches": [
+   "c-I2.a"
+  ],
+  "reason": "Candidate 4 supports adopting a single SN across PDCP and RLC, which aligns with TRUTH's direction of continuing study toward agreeing on a single SN solution.",
+  "raw": {
+   "matches": [
+    4
+   ],
+   "reason": "Candidate 4 supports adopting a single SN across PDCP and RLC, which aligns with TRUTH's direction of continuing study toward agreeing on a single SN solution."
+  }
+ },
+ "bb443a36cd0ff563f4e8dc88": {
+  "matches": [
+   "c-I13.a"
+  ],
+  "reason": "Candidate 29 supports selective out-of-order delivery based on per-SDU/per-flow requirements, which aligns with the TRUTH's decision to support selective out-of-order delivery at PDCP receiver to avoid HOL.",
+  "raw": {
+   "matches": [
+    29
+   ],
+   "reason": "Candidate 29 supports selective out-of-order delivery based on per-SDU/per-flow requirements, which aligns with the TRUTH's decision to support selective out-of-order delivery at PDCP receiver to avoid HOL."
+  }
+ },
+ "538a86b2cbd4d57adfb67cd4": {
+  "matches": [
+   "c-I6.a"
+  ],
+  "reason": "Candidate 12 directly states that Type 1 burst information can be reported by the existing BSR/DSR procedure without additional BIR, which matches TRUTH's statement that type 1 burst reporting is realized by BSR/DSR.",
+  "raw": {
+   "matches": [
+    12
+   ],
+   "reason": "Candidate 12 directly states that Type 1 burst information can be reported by the existing BSR/DSR procedure without additional BIR, which matches TRUTH's statement that type 1 burst reporting is realized by BSR/DSR."
+  }
+ },
+ "23157a76ec240d8390e49ffd": {
+  "matches": [
+   "c-I5.a"
+  ],
+  "reason": "Candidate 10 matches the TRUTH by stating that a separate dedicated BIR MAC CE and procedure is used for Type 2/3 data, distinct from the BSR/DSR framework.",
+  "raw": {
+   "matches": [
+    10
+   ],
+   "reason": "Candidate 10 matches the TRUTH by stating that a separate dedicated BIR MAC CE and procedure is used for Type 2/3 data, distinct from the BSR/DSR framework."
+  }
+ },
+ "a675faaa9a4f2219e9a3f463": {
+  "matches": [
+   "c-I2.a"
+  ],
+  "reason": "Candidate 3 states that delay status (timing information) is conditionally included only for configured delay-critical LCGs, which aligns with the TRUTH that the UE may not always be able to report both timing/size information even if configured.",
+  "raw": {
+   "matches": [
+    3
+   ],
+   "reason": "Candidate 3 states that delay status (timing information) is conditionally included only for configured delay-critical LCGs, which aligns with the TRUTH that the UE may not always be able to report both timing/size information even if configured."
+  }
+ },
+ "4d098aa6859e9d1c79ae0bd8": {
+  "matches": [
+   "c-I11.c"
+  ],
+  "reason": "Candidate 26 matches the TRUTH decision that timing information in BIR uses a time interval relative to the transmission time of the report, which is equivalent to indicating the estimated time interval between the first transmission of the BIR and the expected arrival time of the first packet.",
+  "raw": {
+   "matches": [
+    26
+   ],
+   "reason": "Candidate 26 matches the TRUTH decision that timing information in BIR uses a time interval relative to the transmission time of the report, which is equivalent to indicating the estimated time interval between the first transmission of the BIR and the expected arrival time of the first packet."
+  }
+ },
+ "226ce470f0b1930294b7df4b": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision to defer discussion of BIR triggers to the normative phase; they all propose concrete triggering conditions or mechanisms rather than deferring the topic.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision to defer discussion of BIR triggers to the normative phase; they all propose concrete triggering conditions or mechanisms rather than deferring the topic."
+  }
+ },
+ "8c28bbd5511a11189468535f": {
+  "matches": [
+   "c-I4.a"
+  ],
+  "reason": "Candidate 10 discusses a random backoff mechanism for CB-PUSCH re-attempts, which aligns with TRUTH's statement that configuration flexibility is needed to control collision probability and that backoff may be network-indicated (similar to RACH).",
+  "raw": {
+   "matches": [
+    10
+   ],
+   "reason": "Candidate 10 discusses a random backoff mechanism for CB-PUSCH re-attempts, which aligns with TRUTH's statement that configuration flexibility is needed to control collision probability and that backoff may be network-indicated (similar to RACH)."
+  }
+ },
+ "31a9d30cc3d876a5c283816e": {
+  "matches": [
+   "c-I5.a"
+  ],
+  "reason": "Candidate 12 directly states studying differentiation of CB-BSR/CB-PUSCH operation according to the priority of the service/traffic triggering it, which matches the TRUTH's decision to study differentiation of CB-PUSCH configuration considering characteristics like priority of the triggering service/traffic.",
+  "raw": {
+   "matches": [
+    12
+   ],
+   "reason": "Candidate 12 directly states studying differentiation of CB-BSR/CB-PUSCH operation according to the priority of the service/traffic triggering it, which matches the TRUTH's decision to study differentiation of CB-PUSCH configuration considering characteristics like priority of the triggering service/traffic."
+  }
+ },
+ "2a8b27597020c760230391e1": {
+  "matches": [
+   "c-I14.c"
+  ],
+  "reason": "Candidate 37 states FFS on whether CB-PUSCH is limited to BSR or can carry data, dependent on RAN1 feasibility of available CB-PUSCH resources, which aligns with the TRUTH's decision to keep FFS how CB-PUSCH is configured considering current RACH/CG configuration resources and whether they can be used for CB-PUSCH.",
+  "raw": {
+   "matches": [
+    37
+   ],
+   "reason": "Candidate 37 states FFS on whether CB-PUSCH is limited to BSR or can carry data, dependent on RAN1 feasibility of available CB-PUSCH resources, which aligns with the TRUTH's decision to keep FFS how CB-PUSCH is configured considering current RACH/CG configuration resources and whether they can be used for CB-PUSCH."
+  }
+ },
+ "79476be68acb22ef67578f65": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that UE detects transmission failure via timer expiry and that failure handling is FFS; they cover other topics like fallback mechanisms, framework selection, or backoff without mentioning timer-based detection.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision that UE detects transmission failure via timer expiry and that failure handling is FFS; they cover other topics like fallback mechanisms, framework selection, or backoff without mentioning timer-based detection."
+  }
+ },
+ "7ab2fc25b8829412a15052b5": {
+  "matches": [
+   "c-I9.b"
+  ],
+  "reason": "Candidate 19 captures the same decision as TRUTH: introducing an UL grant enhancement to indicate allowed LCHs/LCGs for service differentiation, with the specific use (restriction vs. prioritization) left open for study.",
+  "raw": {
+   "matches": [
+    19
+   ],
+   "reason": "Candidate 19 captures the same decision as TRUTH: introducing an UL grant enhancement to indicate allowed LCHs/LCGs for service differentiation, with the specific use (restriction vs. prioritization) left open for study."
+  }
+ },
+ "881e6fddf654214d3d576d28": {
+  "matches": [
+   "c-I10.a"
+  ],
+  "reason": "Candidate 21 discusses the mechanism for indicating service differentiation in dynamic grants with a bit field (1-bit or multi-bit) left to RAN1, which aligns with TRUTH's decision that at least one bit and no more than 3 bits can be considered and that RAN2 will further discuss the required size in the normative phase taking into account RAN1 response.",
+  "raw": {
+   "matches": [
+    21
+   ],
+   "reason": "Candidate 21 discusses the mechanism for indicating service differentiation in dynamic grants with a bit field (1-bit or multi-bit) left to RAN1, which aligns with TRUTH's decision that at least one bit and no more than 3 bits can be considered and that RAN2 will further discuss the required size in the normative phase taking into account RAN1 response."
+  }
+ },
+ "2248ca03fd44a8e68b2af1ba": {
+  "matches": [],
+  "reason": "None of the candidates address sending an LS to RAN1 about agreements including motivation/use case for an additional field in UL DCI and asking whether it is feasible; candidate 37 mentions consulting RAN1 about CB-PUSCH payload feasibility, which is a different topic.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address sending an LS to RAN1 about agreements including motivation/use case for an additional field in UL DCI and asking whether it is feasible; candidate 37 mentions consulting RAN1 about CB-PUSCH payload feasibility, which is a different topic."
+  }
+ },
+ "da0325cdd19c6efaa41b3e53": {
+  "matches": [
+   "c-I16.a"
+  ],
+  "reason": "Candidate 40 uses NR/5G SDU discard mechanisms (including timer-based discard) as the baseline for 6G RLC, which aligns with TRUTH's decision that 6G RLC AM offers 'RLC SDU discard' among its functions (i.e., retaining the existing mechanism).",
+  "raw": {
+   "matches": [
+    40
+   ],
+   "reason": "Candidate 40 uses NR/5G SDU discard mechanisms (including timer-based discard) as the baseline for 6G RLC, which aligns with TRUTH's decision that 6G RLC AM offers 'RLC SDU discard' among its functions (i.e., retaining the existing mechanism)."
+  }
+ },
+ "a7a730947ce74e560e836dc2": {
+  "matches": [],
+  "reason": "None of the candidates address protocol error detection in AM mode or triggering FFS for its normative phase; all candidates concern other topics such as SN schemes, transfer modes, window management, and status reports.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address protocol error detection in AM mode or triggering FFS for its normative phase; all candidates concern other topics such as SN schemes, transfer modes, window management, and status reports."
+  }
+ },
+ "67012ad2ef33e504e3b15879": {
+  "matches": [
+   "c-I6.a"
+  ],
+  "reason": "Candidate 12 states that the maximum window size is bounded and known to both ends, which directly implies an unambiguous SN between transmitter and receiver — the same technical content as TRUTH's requirement for ARQ.",
+  "raw": {
+   "matches": [
+    12
+   ],
+   "reason": "Candidate 12 states that the maximum window size is bounded and known to both ends, which directly implies an unambiguous SN between transmitter and receiver — the same technical content as TRUTH's requirement for ARQ."
+  }
+ },
+ "32b3ccf2bf47aee5a0528957": {
+  "matches": [
+   "c-I6.b"
+  ],
+  "reason": "Candidate 13 mentions Tx-managed window with polling for status reports based on defined triggers, which encompasses the TRUTH decision that 6G RLC supports polling (with details deferred to normative phase), as part of a broader ARQ window management design.",
+  "raw": {
+   "matches": [
+    13
+   ],
+   "reason": "Candidate 13 mentions Tx-managed window with polling for status reports based on defined triggers, which encompasses the TRUTH decision that 6G RLC supports polling (with details deferred to normative phase), as part of a broader ARQ window management design."
+  }
+ },
+ "879ce76a0429584d661fd20e": {
+  "matches": [
+   "c-I6.a"
+  ],
+  "reason": "Candidate 12 describes a windowing mechanism with bounded maximum window size mandatory and known to both ends, which aligns with TRUTH's decision that ARQ relies on a windowing mechanism to bound receiver memory and status report overhead, while leaving the specific window model (NR-style vs. other) as FFS.",
+  "raw": {
+   "matches": [
+    12
+   ],
+   "reason": "Candidate 12 describes a windowing mechanism with bounded maximum window size mandatory and known to both ends, which aligns with TRUTH's decision that ARQ relies on a windowing mechanism to bound receiver memory and status report overhead, while leaving the specific window model (NR-style vs. other) as FFS."
+  }
+ },
+ "9171e08be92ac3df991dbe16": {
+  "matches": [
+   "c-I7.c"
+  ],
+  "reason": "Candidate 17 matches the TRUTH decision to leave the handling of SN gaps caused by transmitter stop/discard as FFS, deferring the decision until the overall ARQ design is settled.",
+  "raw": {
+   "matches": [
+    17
+   ],
+   "reason": "Candidate 17 matches the TRUTH decision to leave the handling of SN gaps caused by transmitter stop/discard as FFS, deferring the decision until the overall ARQ design is settled."
+  }
+ },
+ "2552a4e4c78f69a001c89430": {
+  "matches": [],
+  "reason": "No candidate addresses the specific decision that the 6G RLC receiver supports out-of-sequence reception (e.g. due to HARQ) and delivers reassembled SDUs to upper layers without reordering; candidates discuss related topics like selective out-of-order delivery scope or reordering timer design but none state this particular RLC-level decision.",
+  "raw": {
+   "matches": [],
+   "reason": "No candidate addresses the specific decision that the 6G RLC receiver supports out-of-sequence reception (e.g. due to HARQ) and delivers reassembled SDUs to upper layers without reordering; candidates discuss related topics like selective out-of-order delivery scope or reordering timer design but none state this particular RLC-level decision."
+  }
+ },
+ "97f7d06e5d7ede07aedda31b": {
+  "matches": [
+   "c-I7.c"
+  ],
+  "reason": "Candidate 17 matches the TRUTH by deferring the decision (leave FFS / decide once ARQ design is settled), which aligns with the TRUTH's statement that the RLC status report content will be decided in normative phase once the ARQ design understanding improves.",
+  "raw": {
+   "matches": [
+    17
+   ],
+   "reason": "Candidate 17 matches the TRUTH by deferring the decision (leave FFS / decide once ARQ design is settled), which aligns with the TRUTH's statement that the RLC status report content will be decided in normative phase once the ARQ design understanding improves."
+  }
+ },
+ "95250b3227fe90cdff418fd3": {
+  "matches": [
+   "c-I7.b"
+  ],
+  "reason": "Candidate 16 explicitly includes 'not continuing re-transmission of already discarded data in the transmitter' as a design principle, which directly matches TRUTH's decision that the transmitting RLC entity may stop (re)transmission of individual RLC SDUs or segments early when PDCP discards them.",
+  "raw": {
+   "matches": [
+    16
+   ],
+   "reason": "Candidate 16 explicitly includes 'not continuing re-transmission of already discarded data in the transmitter' as a design principle, which directly matches TRUTH's decision that the transmitting RLC entity may stop (re)transmission of individual RLC SDUs or segments early when PDCP discards them."
+  }
+ },
+ "b09e529f4ea9b4ffe751ae13": {
+  "matches": [
+   "c-I7.c"
+  ],
+  "reason": "Candidate 17 leaves SN gap interpretation and window operation as FFS pending further ARQ design, which aligns with the TRUTH's decision to defer (FFS) how retransmission prioritisation and RLC control PDUs are handled.",
+  "raw": {
+   "matches": [
+    17
+   ],
+   "reason": "Candidate 17 leaves SN gap interpretation and window operation as FFS pending further ARQ design, which aligns with the TRUTH's decision to defer (FFS) how retransmission prioritisation and RLC control PDUs are handled."
+  }
+ },
+ "b5f90623d96cf7b7da941f0c": {
+  "matches": [
+   "c-I8.a"
+  ],
+  "reason": "Candidate 18 explicitly states that separate retransmission mechanisms are kept in PDCP and RLC, which directly matches the TRUTH decision that ARQ retransmission and mobility/data-recovery retransmission remain as separate procedures.",
+  "raw": {
+   "matches": [
+    18
+   ],
+   "reason": "Candidate 18 explicitly states that separate retransmission mechanisms are kept in PDCP and RLC, which directly matches the TRUTH decision that ARQ retransmission and mobility/data-recovery retransmission remain as separate procedures."
+  }
+ },
+ "deab2ba7c797938cf65b8156": {
+  "matches": [],
+  "reason": "None of the candidates addresses the decision to not study per-packet marking mechanisms for L2 queue management; candidate 44 discusses per-packet congestion marking but in the context of studying it (the opposite direction).",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates addresses the decision to not study per-packet marking mechanisms for L2 queue management; candidate 44 discusses per-packet congestion marking but in the context of studying it (the opposite direction)."
+  }
+ },
+ "b847950648c5ad082b11f5d5": {
+  "matches": [
+   "c-I17.b"
+  ],
+  "reason": "Candidate 44 covers per-packet congestion marking/AQM signalling in L2 including queue management indications, which encompasses the TRUTH's decision to study queue management assistance indication in L2 from aNB to UE via AS signaling for faster DL/UL L2 queue management.",
+  "raw": {
+   "matches": [
+    44
+   ],
+   "reason": "Candidate 44 covers per-packet congestion marking/AQM signalling in L2 including queue management indications, which encompasses the TRUTH's decision to study queue management assistance indication in L2 from aNB to UE via AS signaling for faster DL/UL L2 queue management."
+  }
+ },
+ "ba710e42eb1683d75f8157ae": {
+  "matches": [
+   "c-I17.a"
+  ],
+  "reason": "Candidate 43 covers the decision that at least rate control information is considered (using Rel-19 UL rate control as baseline) while leaving additional information like marking to further discussion, aligning with TRUTH's statement about rate control being considered and additional information being FFS.",
+  "raw": {
+   "matches": [
+    43
+   ],
+   "reason": "Candidate 43 covers the decision that at least rate control information is considered (using Rel-19 UL rate control as baseline) while leaving additional information like marking to further discussion, aligning with TRUTH's statement about rate control being considered and additional information being FFS."
+  }
+ },
+ "00856cf260768a3182a14432": {
+  "matches": [
+   "c-I7.a"
+  ],
+  "reason": "Candidate 15 explicitly supports an explicit indication from the transmitter (including SN gap report) for handling SN gaps, which matches TRUTH's decision that PDCP SN gap indication is supported.",
+  "raw": {
+   "matches": [
+    15
+   ],
+   "reason": "Candidate 15 explicitly supports an explicit indication from the transmitter (including SN gap report) for handling SN gaps, which matches TRUTH's decision that PDCP SN gap indication is supported."
+  }
+ },
+ "3c01f1805f9dad5b72455391": {
+  "matches": [
+   "c-I3.a"
+  ],
+  "reason": "Candidate 6 limits CB-PUSCH payload scope to BSR/MAC CE only, which aligns with the TRUTH decision that CB-PUSCH applies to BSR/DSR and that broader use cases (data, BIR) should be deferred pending further study.",
+  "raw": {
+   "matches": [
+    6
+   ],
+   "reason": "Candidate 6 limits CB-PUSCH payload scope to BSR/MAC CE only, which aligns with the TRUTH decision that CB-PUSCH applies to BSR/DSR and that broader use cases (data, BIR) should be deferred pending further study."
+  }
+ },
+ "c10287b18e4af2c0ba816738": {
+  "matches": [],
+  "reason": "None of the candidates address the decision that detailed discussion on the framework can take place at least in RAN2#137bis; they all concern specific technical aspects of CB-PUSCH, LCP, or SR design rather than the meeting scheduling/timeline decision.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the decision that detailed discussion on the framework can take place at least in RAN2#137bis; they all concern specific technical aspects of CB-PUSCH, LCP, or SR design rather than the meeting scheduling/timeline decision."
+  }
+ },
+ "6be90f395f8bdee26aff0f65": {
+  "matches": [
+   "c-I6.a"
+  ],
+  "reason": "Candidate 14 matches the TRUTH by stating that an implicit positive acknowledgment via a UL grant addressed to the UE's C-RNTI serves as contention resolution confirmation for CB-PUSCH, which aligns with the decision that positive feedback from NW (an uplink grant addressed to UE identity) is needed before the timer expires.",
+  "raw": {
+   "matches": [
+    14
+   ],
+   "reason": "Candidate 14 matches the TRUTH by stating that an implicit positive acknowledgment via a UL grant addressed to the UE's C-RNTI serves as contention resolution confirmation for CB-PUSCH, which aligns with the decision that positive feedback from NW (an uplink grant addressed to UE identity) is needed before the timer expires."
+  }
+ },
+ "542dc668be6b0a52379df838": {
+  "matches": [
+   "c-I8.a"
+  ],
+  "reason": "Candidate 20 describes per-LCH/LCG CB-PUSCH resource configuration, which aligns with the TRUTH's decision that the network can configure usage eligibility for CB-PUSCH resources per LCH or LCG, and its example mentions FFS on other granularity aspects.",
+  "raw": {
+   "matches": [
+    20
+   ],
+   "reason": "Candidate 20 describes per-LCH/LCG CB-PUSCH resource configuration, which aligns with the TRUTH's decision that the network can configure usage eligibility for CB-PUSCH resources per LCH or LCG, and its example mentions FFS on other granularity aspects."
+  }
+ },
+ "4f76875cdf62a71779eb048a": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision about further studying resource selection options between SR and CB-PUSCH resources for initial transmission when dedicated PUSCH resources are not available; they cover other aspects such as framework definition, payload scope, HARQ, failure handling, etc.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision about further studying resource selection options between SR and CB-PUSCH resources for initial transmission when dedicated PUSCH resources are not available; they cover other aspects such as framework definition, payload scope, HARQ, failure handling, etc."
+  }
+ },
+ "a886e1c3316b86274177c0c5": {
+  "matches": [
+   "c-I11.b"
+  ],
+  "reason": "Candidate 27 discusses the token-bucket based mechanism with PBR parameters as a basis for LCP adaptation, which aligns with TRUTH's decision to use token bucket and PBR as a baseline for LCP while leaving further enhancements FFS.",
+  "raw": {
+   "matches": [
+    27
+   ],
+   "reason": "Candidate 27 discusses the token-bucket based mechanism with PBR parameters as a basis for LCP adaptation, which aligns with TRUTH's decision to use token bucket and PBR as a baseline for LCP while leaving further enhancements FFS."
+  }
+ },
+ "bf3d9ba3b87d9e06179deed2": {
+  "matches": [],
+  "reason": "None of the candidates address LCP adaptation considering DCI and service differentiation as a study item with TP update after RAN#137; the closest LCP-related candidates focus on different aspects such as parameter dynamic adaptation or granularity.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address LCP adaptation considering DCI and service differentiation as a study item with TP update after RAN#137; the closest LCP-related candidates focus on different aspects such as parameter dynamic adaptation or granularity."
+  }
  }
 }

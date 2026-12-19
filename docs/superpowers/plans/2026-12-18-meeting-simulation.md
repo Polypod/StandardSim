@@ -187,8 +187,17 @@ the recorded runs, pooled F1 / Brier with the effect off): persuasion 0.25 / 0.2
 0.29 / 0.255 (keep all three on); info_spread 0.33 / 0.254 (worsens F1: off, delegates read the whole thread);
 coalitions 0.30 / 0.249 and bandwagon 0.30 / 0.249 (no effect: off). Runs: 26-36 min for 5 runs, max RSS 181 MB.
 Limits: the defaults were chosen on both meetings, so the next meeting is the honest held-out; ablation replays the
-acts, a live run with an effect off could differ. Open in phase 4: carry-forward between meetings, runs in their own
-scope (the engine is a CLI today).
+acts, a live run with an effect off could differ. Open in phase 4: runs in their own scope (the engine is a CLI today).
+
+**Carry-forward result (2026-12-19), off by default.** `issue_map --prior <earlier truth files>`: one model call marks
+options an earlier meeting's agreements settle or exclude; the engine and (c) do not decide them again (settled
+exclusive issue: no thread, outside the time budget; the FL opening names the agreements); `engine --replay` re-scores
+recorded runs. Replay over the 6 gate cases: engine F1 0.33 -> 0.33, (c) 0.26 -> 0.25. Upper bound small: 6 of the
+engine's false positives restate an earlier agreement (~+0.02-0.03 F1). The one-call mapping on the local model is
+mostly wrong on inspection (e.g. a UDC agreement "excludes" a split-bearer option) and misses the real repeats.
+Judge noise: a changed candidate list changes verdicts on untouched statements (about +-3 of 48, +-0.03 F1), so (c)
+keeps carried options at p 0. Before turning it on: a reviewed mapping (Henrik confirms, like the truth files) or the
+scoring judge per earlier agreement (settled only; partly circular).
 
 ## Phase 5: trend channel (external influence)
 

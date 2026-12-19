@@ -13,6 +13,8 @@ import pathlib
 import re
 from typing import Dict, Iterable, Optional
 
+from .issue_map import open_issue
+
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 # Defaults, tuned on one meeting only (plan); editable per run in the engine config.
 CRITERIA = {"technical": 1.0, "complexity": 0.8, "market": 0.6}        # RAN2: complexity/backward compatibility weigh
@@ -64,9 +66,11 @@ def baseline_c(m: dict) -> dict:
         sc = merit([e for e in m["ledger"] if e["issue"] == iss["id"]], opts, w)
         if not any(sc.values()):
             continue
-        for o in iss["options"]:
+        left = {o["id"] for o in (open_issue(m, iss) or {"options": []})["options"]}   # carry-forward: as the engine
+        sh = shares({o: sc[o] for o in opts if o in left}) if left else {}
+        for o in iss["options"]:      # carried options stay listed with p 0 (same candidates for the judge)
             preds.append({"id": f"c-{o['id']}", "text": statement(m, iss, o["id"]), "status": "agreed",
-                          "p": round(shares(sc)[o["id"]], 3), "issue": iss["id"], "option": o["id"]})
+                          "p": round(sh.get(o["id"], 0.0), 3), "issue": iss["id"], "option": o["id"]})
     return {"meeting": m["meeting"], "agenda_item": m["agenda_item"], "method": "merit-rule", "predictions": preds}
 
 
