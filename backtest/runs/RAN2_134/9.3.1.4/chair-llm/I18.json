@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I18.a": 0.25
+ },
+ "reason": "No option has majority support (41%/34%/24%), Qualcomm objects to both b and c, and the issue depends on how Fast ARQ is ultimately specified in Rel-19, making it likely that RAN2#134 defers further study or adopts a narrow working assumption toward I18.a while keeping details FFS."
+}

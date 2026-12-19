@@ -1,0 +1,2473 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.3.1",
+ "issues": [
+  {
+   "id": "I1",
+   "title": "KPIs for evaluation of CB-PUSCH",
+   "question": "Which KPIs should be included in the RAN2 evaluation of contention-based PUSCH?",
+   "options": [
+    {
+     "id": "I1.a",
+     "label": "Latency only (data burst latency and/or BSR latency)"
+    },
+    {
+     "id": "I1.b",
+     "label": "Resource efficiency only (UL PRB utilization)"
+    },
+    {
+     "id": "I1.c",
+     "label": "Both latency and resource efficiency"
+    },
+    {
+     "id": "I1.d",
+     "label": "Latency, resource efficiency, and collision ratio"
+    },
+    {
+     "id": "I1.e",
+     "label": "All KPIs including latency, resource efficiency, collision ratio, max satisfactory UEs per cell, number of SRs/CB-PUSCH transmissions per occasion, SR failure/false positive rate"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I2",
+   "title": "Latency KPI definition",
+   "question": "Which latency metric(s) should be used as the starting point for evaluating CB-PUSCH?",
+   "options": [
+    {
+     "id": "I2.a",
+     "label": "Data burst latency (time from data arrival until MAC PDU received by aNB)"
+    },
+    {
+     "id": "I2.b",
+     "label": "BSR latency (time from data arrival until BSR correctly received by aNB)"
+    },
+    {
+     "id": "I2.c",
+     "label": "Both data burst latency and BSR latency"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I3",
+   "title": "CB-PUSCH payload size / Msg3 assumption",
+   "question": "Should the typical Msg3 configuration (e.g. 56 bits, QPSK, 1-2 PRBs) be used as the starting-point assumption for CB-PUSCH carrying BSR?",
+   "options": [
+    {
+     "id": "I3.a",
+     "label": "Use Msg3-like configuration (56 bits, QPSK, 1-2 PRBs) as starting point"
+    },
+    {
+     "id": "I3.b",
+     "label": "Do not assume Msg3 configuration; allow flexible TB size"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I4",
+   "title": "DMRS scheme for CB-PUSCH",
+   "question": "What DMRS approach should be assumed or evaluated for contention-based PUSCH?",
+   "options": [
+    {
+     "id": "I4.a",
+     "label": "UE-dedicated DMRS"
+    },
+    {
+     "id": "I4.b",
+     "label": "Shared DMRS among contending UEs"
+    },
+    {
+     "id": "I4.c",
+     "label": "Either dedicated or shared DMRS (no restriction for evaluation)"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I5",
+   "title": "RNTI for CB-PUSCH",
+   "question": "Which RNTI should be used for contention-based PUSCH?",
+   "options": [
+    {
+     "id": "I5.a",
+     "label": "C-RNTI (UE-dedicated)"
+    },
+    {
+     "id": "I5.b",
+     "label": "Common RNTI"
+    },
+    {
+     "id": "I5.c",
+     "label": "Either C-RNTI or common RNTI (no restriction for evaluation)"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I6",
+   "title": "UE identification in CB-PUSCH",
+   "question": "How should the UE be identified during contention-based PUSCH transmission?",
+   "options": [
+    {
+     "id": "I6.a",
+     "label": "UE ID included in CB-PUSCH payload"
+    },
+    {
+     "id": "I6.b",
+     "label": "UE identified via DMRS/scrambling sequence without payload ID"
+    },
+    {
+     "id": "I6.c",
+     "label": "No restriction on UE identification method for evaluation"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I7",
+   "title": "Beam information usage for CB-PUSCH",
+   "question": "How should beam information be handled for CB-PUSCH?",
+   "options": [
+    {
+     "id": "I7.a",
+     "label": "No beam (omni-directional)"
+    },
+    {
+     "id": "I7.b",
+     "label": "NW-indicated beam"
+    },
+    {
+     "id": "I7.c",
+     "label": "UE-selected beam"
+    },
+    {
+     "id": "I7.d",
+     "label": "No restriction on beam usage for evaluation"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I8",
+   "title": "Contention resolution mechanism",
+   "question": "What contention resolution procedure should be assumed for CB-PUSCH?",
+   "options": [
+    {
+     "id": "I8.a",
+     "label": "Positive NW response within timer indicates success; UE re-attempts on failure"
+    },
+    {
+     "id": "I8.b",
+     "label": "No restriction; other solutions for contention resolution failure are not excluded"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I9",
+   "title": "HARQ for CB-PUSCH",
+   "question": "Should HARQ retransmission be used for CB-PUSCH after contention resolution failure?",
+   "options": [
+    {
+     "id": "I9.a",
+     "label": "No HARQ retransmission; UE uses HARQ new transmission after failure"
+    },
+    {
+     "id": "I9.b",
+     "label": "Allow HARQ retransmission for CB-PUSCH"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I10",
+   "title": "False positive SR in evaluation",
+   "question": "Should false positive SR be considered in the RAN2 evaluation of CB-PUSCH?",
+   "options": [
+    {
+     "id": "I10.a",
+     "label": "Not mandated / not included in evaluation"
+    },
+    {
+     "id": "I10.b",
+     "label": "Include false positive SR rate as a KPI"
+    },
+    {
+     "id": "I10.c",
+     "label": "Ask RAN1 whether false positive SR needs to be considered and what the expected error rate is"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I11",
+   "title": "Questions to RAN1 on multiplexing and UE identification",
+   "question": "What questions should RAN2 provide to RAN1 regarding CB-PUSCH physical layer design?",
+   "options": [
+    {
+     "id": "I11.a",
+     "label": "Ask about DMRS/RNTI multiplexing options and UE identification methods"
+    },
+    {
+     "id": "I11.b",
+     "label": "Also ask about feasibility of detecting payload under collision and blind decoding complexity"
+    },
+    {
+     "id": "I11.c",
+     "label": "Do not send questions to RAN1 at this stage"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I12",
+   "title": "Traffic models for evaluation",
+   "question": "Should traffic models be restricted for the CB-PUSCH evaluation?",
+   "options": [
+    {
+     "id": "I12.a",
+     "label": "No restriction on traffic models (FTP3, XR, bursty eMBB, etc.)"
+    },
+    {
+     "id": "I12.b",
+     "label": "Restrict to specific traffic models"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I13",
+   "title": "Scenario for evaluation",
+   "question": "Should the TN (terrestrial narrowband) scenario be the starting point for CB-PUSCH evaluation?",
+   "options": [
+    {
+     "id": "I13.a",
+     "label": "Yes, TN scenario as starting point"
+    },
+    {
+     "id": "I13.b",
+     "label": "Other scenarios preferred or additional scenarios needed"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I14",
+   "title": "Collision handling assumption",
+   "question": "How should collisions be treated in the evaluation?",
+   "options": [
+    {
+     "id": "I14.a",
+     "label": "All colliding PUSCHs fail when collision occurs (per TR 36.881 definition)"
+    },
+    {
+     "id": "I14.b",
+     "label": "Allow partial detection of payload even under collision (collision resistance)"
+    },
+    {
+     "id": "I14.c",
+     "label": "No restriction; both approaches evaluated"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I15",
+   "title": "TR capture of scheduling comparison results",
+   "question": "Should RAN2 agree to capture protocol differences and evaluation results of various scheduling solutions (including CB BSR vs SR/BSR) in the TR?",
+   "options": [
+    {
+     "id": "I15.a",
+     "label": "Yes, capture both protocol differences and evaluation results in TR"
+    },
+    {
+     "id": "I15.b",
+     "label": "Capture evaluation results only"
+    },
+    {
+     "id": "I15.c",
+     "label": "Do not capture in TR at this time"
+    }
+   ],
+   "exclusive": true
+  }
+ ],
+ "documents": [
+  {
+   "tdoc": "R2-2601558",
+   "source": "OPPO",
+   "companies": [
+    "OPPO"
+   ],
+   "title": "Report of [POST133][013][6G] Assumptions (Oppo)",
+   "agenda_item": "9.3.1.3.1",
+   "summary": true
+  },
+  {
+   "tdoc": "R2-2602024",
+   "source": "Ericsson, LG Electronics Inc, OPPO, T-Mobile USA, Turkcell, Kyocera, Verizon, Sharp, WILUS Inc.",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ],
+   "title": "System simulation for contention based BSR",
+   "agenda_item": "9.3.1.3.1",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602808",
+   "source": "OPPO",
+   "companies": [
+    "OPPO"
+   ],
+   "title": "[Draft] LS on uplink scheduling enhancements",
+   "agenda_item": "9.3.1.3.1",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602810",
+   "source": "OPPO",
+   "companies": [
+    "OPPO"
+   ],
+   "title": "Report of [AT133bis][006][6G UP] CB-BSR assumption (Oppo)",
+   "agenda_item": "9.3.1.3.1",
+   "summary": true
+  },
+  {
+   "tdoc": "R2-2602815",
+   "source": "RAN2",
+   "companies": [
+    "RAN2"
+   ],
+   "title": "LS on evaluation assumptions for contention based PUSCH transmission",
+   "agenda_item": "9.3.1.3.1",
+   "summary": false
+  }
+ ],
+ "items": [
+  {
+   "ref": "R2-2601558 P1.3",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "RAN2 considers that the blind decoding complexity (e.g. DMRS and scrambling sequence) for the shared resource at the aNB should be analyzed by RAN1."
+  },
+  {
+   "ref": "R2-2601558 P4.1",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "The characteristics of the CB solutions and the results/observations captured in the TR 36.881 are used as a reference from the evaluation CB solution in 6G."
+  },
+  {
+   "ref": "R2-2601558 P6.1",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "For RAN2 evaluation purpose, either dedicated or shared DMRS for CB PUSCH can be used."
+  },
+  {
+   "ref": "R2-2601558 P6.2",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "For RAN2 evaluation purpose, either C-RNTI or common RNTI for CB PUSCH can be used."
+  },
+  {
+   "ref": "R2-2601558 P6.3",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "For RAN2 evaluation purpose, there is no restriction on how beam information is used for CB-PUSCH."
+  },
+  {
+   "ref": "R2-2601558 P6.4",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "For RAN2 evaluation purpose, UE ID is included in CB-PUSCH payload."
+  },
+  {
+   "ref": "R2-2601558 P6.5",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "For the RAN2 evaluation purpose of CB-PUSCH of BSR, HARQ retransmission is not used, i.e. the UE uses HARQ new transmission after contention resolution failure."
+  },
+  {
+   "ref": "R2-2601558 P6.6.1",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "If a positive NW response is received within a timer after CB-UL transmission, the contention resolution is considered as successful."
+  },
+  {
+   "ref": "R2-2601558 P6.6.2",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "For the evaluation purpose, the UE re-attempts CB-UL transmission when contention resolution fails. Other solutions for contention resolution failure are not excluded."
+  },
+  {
+   "ref": "R2-2601558 P6.7.1",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "False positive SR is not included in the RAN2 evaluation."
+  },
+  {
+   "ref": "R2-2601558 P1.1.2",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "To discuss in phase-2 whether to use the Msg3 evaluation assumption (e.g. 56bits for QPSK) for CB-PUSCH of BSR, since most companies consider that CB-PUSCH for BSR is the starting point for evaluation."
+  },
+  {
+   "ref": "R2-2601558 P1.2",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "To discuss in phase-2 whether the KPI(s) of latency include: - Data burst latency: time between arrival of data into the UEs UL buffer until the burst (e.g. MAC PDU) has been received by aNB. - BSR latency: time between arrival of data into the UEs UL buffer until the BSR has been correctly received by the aNB."
+  },
+  {
+   "ref": "R2-2601558 P1.4",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "To discuss in phase-2 whether any of the following KPIs needs to be included in the evaluation. - Collision ratio (4) - Maximum number of satisfactory UEs per cell or system capacity as defined in 38.835 (3) - number of SRs / CB-PUSCH transmissions per UL occasion (1) - number of CB-PUSCH collisions per UL occasion (TBD what constitutes a collision) (1) - SR failure/false positive rate (1) - overall PRB utilization (1) - total load (1) - number of active vs connected UEs (1) - The percentage of packets whose PDB is satisfied (1) - aNB energy consumption (1) - UE energy consumption (1) - Throughput (1)"
+  },
+  {
+   "ref": "R2-2601558 P4.2",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "To discuss in phase-2 whether any of the following observation from LTE evaluation is still applicable for 6G: - The TR 36.881 observation on latency that CB-based solutions can reduce latency only when collision probability is low is applicable for 6G. - The TR 36.881 observation on resource efficiency that contention based PUSCH transmission allows more efficient PUSCH resource utilization compared to the pre-scheduling scheme, but with increased uplink latency if collision occurs is applicable for 6G. - The TR 36.881 observation on UE ID that it would be beneficial if the NB can identify the UE that performed the PUSCH transmission even when collision happens, e.g. by different DMRS Cyclic Shift is applicable for 6G."
+  },
+  {
+   "ref": "R2-2601558 P6.7.2",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "To discuss in phase-2 whether to ask RAN1 whether false positive SR needs to be considered in the evaluation and what the expected error rate is."
+  },
+  {
+   "ref": "R2-2601558 P8.2",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "To discuss in phase-2 whether any of the following questions is provided to RAN1: - Q6: Whether there is any feasibility of detecting the payload even in case of collision (e.g. based on different DMRS etc.) - Q7: Whether false positive SR needs to be considered in the evaluation and what the expected error rate is. (The proposal is covered also by Proposal 6.7.2)"
+  },
+  {
+   "ref": "R2-2601558 P8.3",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "To discuss in phase-2 on the typical TB size for the transmission of BSR (e.g. alike Msg3 of 56bits) in CB-PUSCH. (The proposal is covered also by Proposal 1.1.2)"
+  },
+  {
+   "ref": "R2-2601558 P1.1.1",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "The KPI for resource efficiency at least includes UL PRB utilization, which includes the following two types:</strong></p> <p><strong>- Type 1: the ratio of total used UL PRBs by SR/CB-PUSCH procedures (including PUCCH/PUSCH) to the total UL PRBs in the system;</strong></p> <p><strong>- Type 2: the ratio of total used SR/CB-PUSCH resources compared to the total configured SR/CB-PUSCH resources in the system.</strong></p></td> </tr> <tr> <td>Pengcheng Laboratory(PCL)</td> <td>Agree with comments</td> <td><p><strong>Proposal 1.1.1</strong> (UL PRB utilization): We support Xiaomi’s proposal to distinguish two types of PRB utilization:</p> <ul> <li><p>Type 1: Ratio of total UL PRBs used by SR/CB‑PUSCH procedures (including PUCCH/PUSCH) to total system UL PRBs.</p></li> <li><p>Type 2: Ratio of used SR/CB‑PUSCH resources to total configured SR/CB‑PUSCH resources.</p></li> </ul> <p>This distinction is critical for contention‑based schemes where resources are statically reserved; Type‑2 directly reflects the waste of reserved resources.</p> <p><strong>Proposal 6.4.1</strong> (UE ID in CB‑PUSCH payload): This is a key assumption for UE identification. We suggest clarifying:</p> <p>The size/format of the UE ID (e.g., 16‑24 bits).</p> <p>Whether additional identification mechanisms (DMRS, scrambling) are still needed as backup.</p> <p><strong>Proposal 6.5</strong> (No HARQ retransmission for CB‑PUSCH of BSR): This simplification is acceptable for initial evaluation, but the fallback procedure after contention‑resolution failure (e.g., fallback to legacy SR) should be explicitly described.</p> <p><strong>Proposal 6.6/6.7</strong> (Contention‑resolution mechanism): Timer‑based success detection and re‑attempt are reasonable baselines. The timer value should be defined (e.g., based on RTT).</p></td> </tr> <tr> <td>Nokia</td> <td>Agree with changes in the Comments</td> <td><ul> <li><p><strong>Proposal 1.1.1 should be Proposal 1.1</strong> and in our view is overcomplicated. UL PRB utilization is fine assuming only the comparison between PRBs assigned for SR vs CB PUSCH. There is no need to bring other channels (ex PRB for DCI) into consideration. We suggest this proposal to be only: The KPI for resource efficiency at least includes UL PRB utilization</p></li> </ul> <p>[Rapp] Fine to simplify/remove the detailed calculation of the KPI, as there could be many sub-KPIs related UL PRB utilization. I will simplify the Proposal a bit, and companies can decide the detailed sub-KPIs to be used. I will make a suggestion that when companies provide a KPI, and the calculation of the KPI should also be provided so that other can understand the meaning of the KPI</p> <ul> <li><p><strong>Proposal 4.1:</strong> What does it mean to “use LTE results as a reference”? Does it mean instead of simulations? The target for this proposal is unclear to us. We suggest removing it from the list. (see also our comment to Q14).</p></li> </ul> <p>[Rapp] Yes, it seems the proposal does not help any evaluation assumption. I will make this as an observation, so that companies can keep it in mind.</p> <ul> <li><p><strong>Proposal 8.1 Question 1</strong>: Question shall be amended with RAN2 assumption on the payload size if agreed based on Q10. We propose original question “…, given X bits assumed in the CB PUSCH payload.”</p></li> </ul> <p>[Rapp<strong>] We can refer to Proposal for Q10.</strong></p> <ul> <li><p><strong>Proposal 8.1 Question 2</strong>: Is this question still relevant since we agreed in phase 1 to append UE ID in the message payload? Perhaps we can postpone this question and only ask RAN1 w.r.t. the final CB PUSCH design once (based on concluded simulations) RAN2 agrees to support CB PUSCH.</p></li> </ul> <p><strong>[Rapp] Q2 is removed.</strong></p></td> </tr> <tr> <td>ZTE</td> <td>See comment</td> <td><ul> <li><p>For Proposal 1.1.1, we agree with Nokia comment to simplify the metric.</p></li> </ul> <p>[Rapp] Fine</p> <ul> <li><p>For P3: NTN considerations can be reported simply by adding the larger RTT into the calculations by companies. May be this can be captured – and the simulations can then focus on TN</p></li> </ul> <p>[Rapp] Not sure if simply adding the larger RTT into the calculations is sufficient as the link budget would also be different. Probably, we can discuss the NTN simulation in the next step. Anyway, companies are also free to bring any NTN simulations with their assumptions so that we can see if any specific change is needed for the simulation.</p> <ul> <li><p>For 6.1 and 6.2, the assumption is fine, but we need an understanding of what happens when there is a collision:</p> <ul> <li><p>Are all colliding transmissions assumed to be lost? Or can network decode one or more transmissions even if they collide? This assumption needs to be clarified in the simulations. Can we capture this.</p></li> </ul></li> </ul> <p>[Rapp] According to TR 36.881, a collision occurs when more than one UE choose the same time/frequency resource and the same DMRS sequence, and all colliding PUSCHs will fail when collision occurs. I will make this as an observation so that companies can keep this in mind.</p> <ul> <li><p>For 6.7, there should be some assumption on backoff mechanism/backoff window. Otherwise colliding UEs will always collide. We propose to use RACH like backoff mechanism to be used.</p></li> </ul> <p>[Rapp] The details on the backoff window can be up to companies’ own decision as there could be many ways regarding the backoff window details. Or it should also be fine if some company consider no backoff window so that we can compare the performance with each other.</p></td> </tr> <tr> <td>Huawei, HiSilicon</td> <td>See comments</td> <td><ul> <li><p>For proposal 6.1/6.2, we think that the only thing visible to RAN2 is the transport block delivered to the MAC layer from the phisical layer. The DMRS and RNTI used for PUSCH transmission still can be considered as transparent to MAC. Not sure why DMRS and RNTI would be part of the assumption for RAN2 evaluation. For discusion related to DMRS and RNTI, we could leave this to RAN1.</p></li> </ul> <p>[Rapp] This is for evaluation assumption purpose in RAN2. The corresponding question will be sent to RAN1.</p> <ul> <li><p>For proposal 6.3, this is related to the RRC state of the UE, if the UE is already in RRC_CONNECTED, there is no need for initial beam indication by the association between PUSCH occasion and SSB, as this is already handled by beam managment procedure. If the evaluation also applies for RRC_IDLE like IOT-NTN, beam issues need to be considered</p></li> </ul> <p>[Rapp] Yes, we can leave this to each company’s own decision. It is also good to see if there is any difference for different solutions.</p> <ul> <li><p>Proposal 6.6., not sure what does it mean by a positive NW response. Does it mean the network schedules UL grant to the UE?</p></li> </ul> <p>[Rapp] Since companies are having different solutions in mind for the positive NW response, it is up to company to decide. Yes, using a UL grant is a good way. Not sure how this will impact the evaluation results.</p> <ul> <li><p>Proposal 8.1, For the question to RAN1, it is important to understand what is the collision probability for different mulplexing design (e.g., by different DMRS design or RNTI for srambling) in our evaluation. Maybe we should make taht clear in our LS; For us, the two bullets in the qustion have some overlap. If dedicated UE ID/DMRS is used as the multipelxing solution, the NW is able to ientify the UE.</p></li> </ul> <p>[Rapp] I will split the question to two sub-bullets, i.e. one for DMRS and one for RNTI. RAN1 may anyway need to provide their considerations for DMRS and RNTI, and UE ID is probably just one aspect which can be considered by RAN1 when designing DMRS and RNTI.</p></td> </tr> <tr> <td>vivo</td> <td>See comments</td> <td><ul> <li><p>For P4.1, suggest to remove this one, since the detailed conclusions that can be reused are discussed in Q14.</p></li> </ul> <p>[Rapp] The proposal is changed to an observation</p> <ul> <li><p>For P6.2, which RNTI is in use does not impact the simulation of CB-BSR in RAN2, we should not touch this so early during evaluation phase.</p></li> </ul> <p>[Rapp] This is for evaluation purpose, and RAN1 will be asked.</p> <ul> <li><p>For P6.4.1, for CB-BSR evaluation purpose, it is enough to set an assumption that the gNB can identify the UE sending the CB-BSR once aNB receives the BSR without collision. The detailed design can be left for the later phase, i.e., when evaluation results illustrate CB-BSR is beneficial.</p></li> <li><p>For P8.1, these is regarding the detailed solutions about CB-BSR, which is too early to ask RAN1 at this evaluation stage. These questions can be raised when the solution is justified to be useful afterwards.</p></li> </ul> <p>[Rapp] It is probably fine to ask RAN1 as suggested by many companies.</p> <blockquote> <p>Overall, according to comments in Phase-1, one question can be raised is that: “for latency reduction and resource efficiency improvement, what solutions has RAN1 identified and can be compared together?”</p> </blockquote></td> </tr> <tr> <td>CMCC</td> <td>Agree with comments</td> <td><ul> <li><p>For P1.1.1, we agree with Nokia to only consider PRB only assigned for SR and CB-PUSCH</p></li> </ul> <p>[Rapp] I will simplify the proposal.</p> <ul> <li><p>For P6.7, Similar to ZTE’s comment, the re-attenpt mechanism should be clairfied, i.e., whether UE should re-attempt immediatly after timer in P6.6 expires, or there can be any other backoff mechanism?</p></li> </ul> <p>[Rapp] This can be left to company’s own decision.</p></td> </tr> <tr> <td>LGE</td> <td>Agree with comments</td> <td><p>For 8.1, it should be specifically asked on DMRS-related aspects and scrambling sequece-related aspects, e.g.,</p> <ul> <li><p>Questions on DMRS, e.g., how the multiple DMRS can be configured, the maximum number of orthogonal DMRS sequence, whether UE-dedicated / shared DMRS / DMRS random selection can be used and gNB complexity, and how the UE can be idenfied when there are multiple transmission in the same PUSCH resource, etc.</p></li> <li><p>Questions on scrambling sequence, e.g., how to identify the UE and gNB complexity for scrambling seqeunce (e.g., UE-dedicated RNTI and common RNTI)</p></li> </ul> <p>[Rapp] I will provide two sub-bullets</p> <p>For UE ID in payload, it is related to the scrambling sequence (e.g., UE-dedicated RNTI and common RNTI) and no separated question is needed.</p> <p>[Rapp] Q2 is removed</p></td> </tr> <tr> <td>Qualcomm</td> <td>See comments</td> <td><p>Proposal 5: We’d suggest the following editorial change:</p> <p>“To compared with the legacy [-SR-BSR-]{+mechanisms+}, the evaluation for the CB-PUSCH …”</p> <p>[Rapp] This is to align with the previous RAN2 agreement that “Baseline for comparison is at least the normal SR/BSR functionality”.</p> <p>Proposal 6.1 and 6.2 and 6.4: For RAN2 evaluation purpose, what matters to RAN2 is whether UEs can be identified even in the case of contention. How to implement that identification (e.g. through dedicated DMRS or use of C-RNTI or some other options) can be left to RAN1 to decide.</p> <p>[Rapp] The corresponding question will be asked for RAN1.</p></td> </tr> <tr> <td>Ericsson</td> <td>Agree with comments</td> <td><p>A general comment to all proposals. We suggest to use <strong>CB BSR or CB transmission</strong> as a common term to replace <strong>CB PUSCH</strong>, since the nature of CB solution is to conduct transmission using CB resources, however, the form of CB resources will be defined by RAN1, i.e., PUSCH like, PUCCH like or a new physical channel.</p> <p>[Rapp] In section 3.1.6, it seems the evaluation assumptions are for PUSCH. I guess the term is based on 5G and LTE. Otherwise, it is probably difficult for companies to find a converged term. As this term is only used for evaluation, maybe we can keep PUSCH as it is.</p> <p>For P 1.1.1, we agree with the current wording, the proposal itself indicates that companies‘ evaluation shall at least evaluate UL PRB utilization, however, other resource utilization KPI (e.g., PDCCH load etc) is not excluded. It shall be up to company own choice.</p> <p>[Rapp] Yes, other KPIs are not excluded.</p> <p>P 4.1: RAN2 referes to LTE results including on identifying <strong>similarities and differences between LTE evaluation and the evaluation in 6G.</strong></p> <p>Therefore, we suggest rewording the proposal as</p> <p><strong>The characteristics of the CB solutions and the results/observations captured in the TR 36.881 are used as a reference from the evaluation CB solution in 6G inclduing identifying similarities and differences of evaluation assumptions.</strong></p> <p>[Rapp] If LTE results are only used as a reference, it seems RAN2 does not need any specific agreement on this. Probably, we can make it as an observation so that companies can keep this in mind.</p> <p>For P 6.7.1, again, RAN2 can only agree that: false positive SR is not required/mandated in the RAN2 evaluation, but it is still ok to consider it up to company own choice, therefore, we suggest rewording of the below proposal</p> <p><strong>Proposal 6.7.1: False positive SR is not <del>included</del> mandated in the RAN2 evaluation.</strong></p> <p>[Rapp] The modification seems fine to me.</p> <p>For P 8.1, agree with LG’s suggestion, RAN2 shall make the questions specifically for DMRS and scrambling separately to avoid confusion. In addition, all the options are boiled down to gNB processing complexity. RAN1 needs to consider/evaluate gNB processing complexity when providing answers to RAN2 on the questions. Also agree with LG that, the question on how to identify the UE is not needed, the question itself is related to scarmbling.</p> <p>[Rapp] I will make two sub-bullets, i.e. one for DMRS and one for RNTI. Agree that the second question seems a duplicate for the first one.</p> <p>In addition, regarding ZTE comments on collision</p> <ul> <li><p><em>but we need an understanding of what happens when there is a collision:</em></p> <ul> <li><p><em>Are all colliding transmissions assumed to be lost? Or can network decode one or more transmissions even if they collide? This assumption needs to be clarified in the simulations. Can we capture this.</em></p></li> </ul></li> </ul> <p>We agree that this is an important aspect.</p> <p>in our view, a collision occurs when more than one UE choose the same time/freqency resource and the same DMRS sequence</p> <p>to simplify RAN2 evaluation, it is suffcient to assume all colliding UE will fail when collision occurs.</p> <p>[Rapp] Yes, this is also LTE assumption for collision. I will probably provide the LTE assumption as an observation in the summary. Not sure if RAN2 needs to make a specific agreement on this.</p></td> </tr> <tr> <td>CATT</td> <td>See comments</td> <td><p>For Proposal 6.1 to 6.3, we share the same view as Huawei, the DRMS and RNTI design should be left to RAN1 and beam information is not considered.</p> <p>[Rapp] This is for evaluation purpose in RAN2, and corresponding questions will be provided to RAN1.</p> <p>For Proposal 6.4, it had better clarify which UE ID is used, C-RNTI?</p> <p>[Rapp] Yes, C-RNTI is used.</p> <p>For Proposal 6.7, if contention resolution fails, when to perform the new CB-PUSCH transission? Immediately when there is CB-PUSCH resources?</p> <p>[Rapp] This is up to company to decide whether/how to use a backoff window.</p></td> </tr> <tr> <td>Lenovo</td> <td>See comments</td> <td><p>For Proposal 6.2 this is not important for the simulation. Can be decided later.</p> <p>[Rapp] It seem the proposal already provide freedom for companies to decide. If companies think this is not needed, we can just remove it.</p> <p>For Proposal 6.1: This can be left to RAN1. See Question for 8.1</p> <p>[Rapp] This is for RAN2 evaluation purpose, e.g. to identify an PUSCH resource and collision. Corresponding question will be provided to RAN1.</p></td> </tr> <tr> <td>Sony</td> <td>See comments</td> <td><ul> <li><p>For Proposal 1.1.1, we agree with Nokia comment to simplify the metric.</p></li> </ul> <p>[Rapp] Fine</p> <ul> <li><p>Agree with ZTE and CMCC, for P6.7, the re-attenpt mechanism should be clairfied, i.e., whether UE should re-attempt immediatly after timer in P6.6 expires, or can there be any other backoff mechanism?</p></li> </ul> <p>[Rapp] This is up to company to decide whether/how to use a backoff window.</p></td> </tr> <tr> <td>InterDigital</td> <td></td> <td><p>Regarding propsal 6.2, it is proposed that RAN2 decides whether a shared or dedicated DMRS is used, though that is something that should be evaluated by RAN1. This evaluation assumption impacts the collision rate, and thus the latency. It is therefore imperative to have the correct assumption for the evaluation. This assumption needs to be part of the LS to RAN1.</p> <p>[Rapp] Yes, we should probably provide all assumptions to RAN1.</p></td> </tr> <tr> <td>Samsung</td> <td>See comments</td> <td><p>P1.1.1: Can evaluate UL PRB utilization. But RAN2 alone cannot determine number of UL PRBs. PUCCH format used in SR transmission, how PUSCH is transmitted from physical layer, to which extent PUCCH/PUSCH can be successfully decoded, require RAN1 input.</p> <p>P1.1.1: \"UL PRBs consumed\" should also incorporate all UL resource reserved for CB-PUSCH even if it is not used by UE(s).</p> <p>[Rapp] I will simplify the proposal a bit, and leave more freedom for companies to provide the calculation details of the KPI.</p> <p>P4.1: see no real value to have this proposal.</p> <p>[Rapp] This is changed to an observation.</p> <p>P6.1/6.2: see no value to have these proposals discussed in RAN2 before having RAN1 answers for P8.1.</p> <p>[Rapp] This is for RAN2 evaluation purpose, e.g. to identify an PUSCH resource and collision. Corresponding question will be provided to RAN1.</p> <p>P6.6: not clear what positive response indicates.</p> <p>[Rapp] It is up to company to decide, as companies are having different solutions in mind. An uplink grant indication should be fine.</p> <p>P6.7: how to cope with contention resolution failure is part of the CB scheme, rather than evaluation assumption. Companies can have their own approaches in their evaluation.</p> <p>[Rapp] Yes.</p> <p>P8.1: how to multiplex/identify UE is part of CB scheme, rather than evaluation assumption, and we can't ask RAN1 for how to develop the scheme. The questions should be in the form of: whether XX is a valid assumption from RAN1 point of view.</p> <p>[Rapp] I will modify the quesiton a bit.</p></td> </tr> <tr> <td>MediaTek</td> <td>See comments</td> <td><p>For Proposal 1.1.1, UL PRB utilization definiction should be further clarified as pointed by Xiaomi and PCL.</p> <p>[Rapp] It seems there could be many sub-KPIs. I will simplify the propsal a bit, so that companies can have more freedom to choose the sub-KPIs.</p> <p>For Proposal 6.7.1, how about the case when UE send SR, but aNB doesn't detect?</p> <p>[Rapp] Yes, but this should be probably evaluated by RAN1.</p></td> </tr> <tr> <td>Futurewei</td> <td>See comment</td> <td><p>For Proposal 8.1, if UE ID is already included in the CB PUSCH, from RAN2’s perspective, it would be more straightforward to use UE ID to identify the UE.</p> <p>[Rapp] For RAN2, yes. For RAN1, as the PUSCH decoding would anyway need DMRS and RNTI, which impacts the complexity of both UE and aNB. This is more for the RAN1 consideration.</p></td> </tr> </tbody> </table>"
+  },
+  {
+   "ref": "R2-2601558 P8.1",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "Provide the following questions to RAN1: - How to multiplex the PUSCHs from multiple UEs on the same time-frequency resources (e.g. via UE-dedicated or shared DMRS and via UE-dedicated RNTI or common RNT) - How to identify the UE (e.g. via UE ID in CB-PUSCH payload, scrambling sequence, DMRS and so on)"
+  },
+  {
+   "ref": "R2-2601558 P11",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "For the evaluation of latency, the following options are used as the starting point: - Option 1: Data burst latency (12/19) - Option 2: BSR latency (10/19)"
+  },
+  {
+   "ref": "R2-2601558 P12",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "(15/19): Collision ratio should be considered in the evaluation."
+  },
+  {
+   "ref": "R2-2601558 P13",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "(10/19): No restriction on the traffic models (e.g. FTP3, XR and bursty eMBB) for the evaluation."
+  },
+  {
+   "ref": "R2-2601558 O1",
+   "tdoc": "R2-2601558",
+   "kind": "observation",
+   "text": "For each evaluation result provided by company, it is recommended to provide the details of the configuration parameters/values and KPI calculations."
+  },
+  {
+   "ref": "R2-2601558 O2",
+   "tdoc": "R2-2601558",
+   "kind": "observation",
+   "text": "The characteristics of the CB solutions and the results/observations captured in the TR 36.881 can be a reference considered for the evaluation of CB solution in 6G."
+  },
+  {
+   "ref": "R2-2601558 O3",
+   "tdoc": "R2-2601558",
+   "kind": "observation",
+   "text": "According to TR 36.881, a collision occurs when more than one UE choose the same time/frequency resource and the same DMRS sequence, and all colliding PUSCHs will fail when collision occurs."
+  },
+  {
+   "ref": "R2-2601558 P1",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "The KPI for resource efficiency at least includes UL PRB utilization."
+  },
+  {
+   "ref": "R2-2601558 P2",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "The KPIs for latency include data burst latency and/or BSR latency."
+  },
+  {
+   "ref": "R2-2601558 P3",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "Collision ratio should be considered in the evaluation."
+  },
+  {
+   "ref": "R2-2601558 P4",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "The TN scenario is considered as the starting point for evaluation."
+  },
+  {
+   "ref": "R2-2601558 P5",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "No restriction on the traffic models (e.g. FTP3, XR and bursty eMBB) for the evaluation."
+  },
+  {
+   "ref": "R2-2601558 P7",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "RAN2 considers that the blind decoding complexity (e.g. DMRS and scrambling sequence) for the shared resource at the aNB should be analyzed by RAN1."
+  },
+  {
+   "ref": "R2-2601558 P6",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "For the RAN2 evaluation purpose for CB PUSCH of BSR, the followings are assumed for the CB PUSCH configuration: - 1) Either dedicated or shared DMRS can be used. - 2) Either C-RNTI or common RNTI can be used. - 3) The typical Msg3 configuration (i.e. 1 or 2 PRBs and QPSK) is used - 4) No restriction on how beam information (i.e. no beam or NW-indicated or UE-selected) is used for CB-PUSCH. - 5) UE ID (e.g. C-RNTI MAC CE) is included in CB-PUSCH payload. - 6) If a positive NW response is received within a timer after CB-UL transmission, the contention resolution is considered as successful. - 7) The UE re-attempts CB-UL transmission when contention resolution fails. - 8) HARQ retransmission is not used, i.e. the UE uses HARQ new transmission after contention resolution failure."
+  },
+  {
+   "ref": "R2-2601558 P9",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "Provide the following question to RAN1: - Regarding how to multiplex the PUSCHs from multiple UEs on the same time-frequency resources: - Whether to use UE-dedicated or shared DMRS - Whether to use UE-dedicated RNTI or common RNT"
+  },
+  {
+   "ref": "R2-2601558 P10",
+   "tdoc": "R2-2601558",
+   "kind": "proposal",
+   "text": "False positive SR is not mandated in the RAN2 evaluation."
+  },
+  {
+   "ref": "R2-2602024 O1",
+   "tdoc": "R2-2602024",
+   "kind": "observation",
+   "text": "There is a need for a low complexity and scalable solution where several hundreds of connected UEs are enabled to request fine grained UL resources every slot."
+  },
+  {
+   "ref": "R2-2602024 O2",
+   "tdoc": "R2-2602024",
+   "kind": "observation",
+   "text": "The SR enhancements are not scalable among other issues thus suboptimal to a CB solution"
+  },
+  {
+   "ref": "R2-2602024 O3",
+   "tdoc": "R2-2602024",
+   "kind": "observation",
+   "text": "CG based solution increases resource consumption."
+  },
+  {
+   "ref": "R2-2602024 O4",
+   "tdoc": "R2-2602024",
+   "kind": "observation",
+   "text": "A pure DMRS based solution is not scalable and introduce high complexity that increases with number of UEs."
+  },
+  {
+   "ref": "R2-2602024 O5",
+   "tdoc": "R2-2602024",
+   "kind": "observation",
+   "text": "CG does not natively support required functionalities that is needed for the CB BSR."
+  },
+  {
+   "ref": "R2-2602024 O6",
+   "tdoc": "R2-2602024",
+   "kind": "observation",
+   "text": "Randomization of DMRS selection at each CB attempt results in a better contention resolution"
+  },
+  {
+   "ref": "R2-2602024 O7",
+   "tdoc": "R2-2602024",
+   "kind": "observation",
+   "text": "Limiting the number of DMRS and including the UE identity in the payload keeps the number of blind-decoding attempts to minimum"
+  },
+  {
+   "ref": "R2-2602024 O8",
+   "tdoc": "R2-2602024",
+   "kind": "observation",
+   "text": "The number of transmissions per CB occasion—and consequently the collision rate—remains low because usage is limited to BSRs and only when no dedicated UL‑SCH resources are available."
+  },
+  {
+   "ref": "R2-2602024 O9",
+   "tdoc": "R2-2602024",
+   "kind": "observation",
+   "text": "When combining the application performance for both FDD and TDD, at all load points the CB BSR scheme is by far superior to any of the SR configurations."
+  },
+  {
+   "ref": "R2-2602024 O10",
+   "tdoc": "R2-2602024",
+   "kind": "observation",
+   "text": "The CB BSR substantially improves application performance without increasing overall uplink resource utilization, and—compared with SR—reduces PDCCH load in nearly all cases."
+  },
+  {
+   "ref": "R2-2602024 P1",
+   "tdoc": "R2-2602024",
+   "kind": "proposal",
+   "text": "RAN2 to agree and capture the protocol differences of various scheduling solutions in the above table in the TR."
+  },
+  {
+   "ref": "R2-2602024 P2",
+   "tdoc": "R2-2602024",
+   "kind": "proposal",
+   "text": "RAN2 to discuss the evaluation results of various scheduling solutions including CB BSR and the SR/BSR functionality and capture them in the TR."
+  },
+  {
+   "ref": "R2-2602810 O1",
+   "tdoc": "R2-2602810",
+   "kind": "observation",
+   "text": "For each evaluation result provided by company, it is recommended to provide the details of the configuration parameters/values and KPI calculations."
+  },
+  {
+   "ref": "R2-2602810 O2",
+   "tdoc": "R2-2602810",
+   "kind": "observation",
+   "text": "The characteristics of the CB solutions and the results/observations captured in the TR 36.881 can be a reference considered for the evaluation of CB solution in 6G."
+  },
+  {
+   "ref": "R2-2602810 O3",
+   "tdoc": "R2-2602810",
+   "kind": "observation",
+   "text": "According to TR 36.881, a collision occurs when more than one UE choose the same time/frequency resource and the same DMRS sequence, and all colliding PUSCHs will fail when collision occurs."
+  },
+  {
+   "ref": "R2-2602810 P1",
+   "tdoc": "R2-2602810",
+   "kind": "proposal",
+   "text": "RAN2 asks the following questions to RAN1 from the evaluation point of view:"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "tdoc": "R2-2602810",
+   "kind": "proposal",
+   "text": "Assumptions for evaluation as the starting point in RAN2:"
+  }
+ ],
+ "links": [
+  {
+   "ref": "R2-2601558 P1.3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P4.1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601558 P6.1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P6.2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P6.3",
+   "issue": "I7",
+   "option": "I7.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P6.4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P6.5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P6.6.1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P6.6.2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P6.7.1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P1.1.2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601558 P1.2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P1.4",
+   "issue": "I1",
+   "option": "I1.e",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601558 P4.2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601558 P6.7.2",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P8.2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P8.3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601558 P11",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P12",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P13",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 O1",
+   "issue": "I1",
+   "option": "I1.e",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 O3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P3",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P9",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601558 P10",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602024 O1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602024 O2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602024 O3",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602024 O4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2602024 O4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2602024 O5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602024 O6",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602024 O7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602024 O7",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602024 O8",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602024 O9",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602024 O10",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602024 P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602024 P2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 O2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 O3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I7",
+   "option": "I7.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602810 P2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL PRB utilization is agreed by 17 companies as a key resource efficiency metric for CB-PUSCH evaluation.",
+   "quote": "Uplink PRB utilization (17): the total number of UL PRBs consumed in the complete process of successfully delivering MAC PDU including all UL channels (e.g. PUCCH/PUSCH) / the total number of UL PRBs",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "BSR latency simplifies evaluation since scheduling delay between BSR and first MAC PDU is fixed, while data burst latency captures user-perceived delay.",
+   "quote": "We can probably choose \"BSR latency\" to simplify the evaluation (i.e. no need to include the scheduling latency between the BSR and the first MAC PDU, as the latency can be anyway a fixed value.). Data burst latency reflecting the user-perceived delay can be evaluated separately.",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Most companies consider CB-PUSCH for BSR as the starting point, making Msg3-like configuration a natural assumption.",
+   "quote": "since most companies consider that CB-PUSCH for BSR is the starting point for evaluation",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "It is unclear how to measure blind decoding complexity with different DMRS configurations, so leaving it open avoids premature restriction.",
+   "quote": "It seems unclear for companies how to measure the blind decoding complexity in the evaluation, e.g. by a fixed number of DMRS and/or scrambling sequence.",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Either DMRS or RNTI type can be used freely in evaluation without restricting comparison.",
+   "quote": "companies can keep this in mind and feel free to use either common/dedicated DMRS/scrambling sequence for the evaluation",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including UE ID in payload allows the gNB to identify the transmitting UE even under collision conditions.",
+   "quote": "For each contention-based resource, the gNB needs to understand which UE performed the transmission (e.g. which may mean that the gNB needs to perform blind decoding).",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Timer-based success detection with re-attempt provides a simple baseline for contention resolution.",
+   "quote": "If a positive NW response is received within a timer after CB-UL transmission, the contention resolution is considered as successful.",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No HARQ retransmission simplifies the evaluation by avoiding additional retransmission assumptions.",
+   "quote": "HARQ retransmission is not used, i.e. the UE uses HARQ new transmission after contention resolution failure.",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "False positive SR is not mandated but companies may still consider it at their own discretion.",
+   "quote": "False positive SR is not mandated in the RAN2 evaluation.",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Blind decoding complexity related to DMRS and scrambling is beyond RAN2 expertise and should be analyzed by RAN1.",
+   "quote": "RAN2 considers that the blind decoding complexity (e.g. DMRS and scrambling sequence) for the shared resource at the aNB should be analyzed by RAN1.",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing multiple traffic models helps identify which solutions are more applicable to which traffic scenarios.",
+   "quote": "Companies can bring their evaluations based on different traffic models, so that RAN2 can have a better understanding on which solution is more applicable to which traffic/scenario.",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The LTE TR 36.881 assumption that all colliding PUSCHs fail provides a clear and consistent baseline for evaluation.",
+   "quote": "According to TR 36.881, a collision occurs when more than one UE choose the same time/frequency resource and the same DMRS sequence, and all colliding PUSCHs will fail when collision occurs.",
+   "tdoc": "R2-2601558",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Including UE identity in payload keeps blind-decoding attempts minimal at the gNB",
+   "quote": "Limiting the number of DMRS and including the UE identity in the payload keeps the number of blind-decoding attempts to minimum",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Pure DMRS-based identification does not scale and introduces complexity that grows with the number of UEs",
+   "quote": "A pure DMRS based solution is not scalable and introduce high complexity that increases with number of UEs.",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Randomizing DMRS selection at each attempt improves contention resolution among colliding UEs",
+   "quote": "Randomization of DMRS selection at each CB attempt results in a better contention resolution",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB BSR is far superior to all SR configurations across both FDD and TDD at every load point tested",
+   "quote": "When combining the application performance for both FDD and TDD, at all load points the CB BSR scheme is by far superior to any of the SR configurations.",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB BSR improves application performance without increasing UL resource utilization while reducing PDCCH load compared to SR",
+   "quote": "The CB BSR substantially improves application performance without increasing overall uplink resource utilization, and—compared with SR—reduces PDCCH load in nearly all cases.",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Collision rate remains low because CB usage is restricted to BSRs only when no dedicated UL-SCH resources are available",
+   "quote": "The number of transmissions per CB occasion—and consequently the collision rate—remains low because usage is limited to BSRs and only when no dedicated UL‑SCH resources are available.",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent SR allocations consume prohibitively many UL resources reducing capacity",
+   "quote": "Frequent allocations cost prohibitively many UL resources that could not be used for user data, thus effectively reducing the uplink capacity.",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SR false positive rate triggers unnecessary grants wasting PDCCH and UL resources",
+   "quote": "Given the non-negligible false positive rate of NR's SR, frequent PUCCH-SR allocations also trigger many unnecessary grants and thereby waste more PDCCH and uplink resource.",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Capturing protocol differences and evaluation results in TR enables informed comparison of scheduling solutions",
+   "quote": "RAN2 to agree and capture the protocol differences of various scheduling solutions in the above table in the TR.",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG-based solutions increase resource consumption compared to CB approach",
+   "quote": "CG based solution increases resource consumption.",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Positive NW response within timer indicates success; reattempt on failure without backoff improved latency",
+   "quote": "Due to the CB restriction leading to low activity and the use of DMRS randomization, no negative impact on performance was observed.",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB BSR halves average response time versus 0.5ms SR period and yields three times lower response time than 5ms SR in FDD",
+   "quote": "CB BSR delivers substantially lower response times than SR-based uplink in both FDD and TDD.",
+   "tdoc": "R2-2602024",
+   "companies": [
+    "Ericsson",
+    "LG Electronics",
+    "OPPO",
+    "T-Mobile USA",
+    "Turkcell",
+    "Kyocera",
+    "Verizon",
+    "Sharp",
+    "WILUS"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Blind decoding complexity and DMRS miss detection probability for shared resources should be decided by RAN1, leaving the DMRS scheme open.",
+   "quote": "RAN2 considers that the blind decoding complexity (e.g. DMRS and scrambling sequence) and DMRS miss detection probability for the shared resource at the aNB can be decided by RAN1.",
+   "tdoc": "R2-2602808",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN2 needs to understand multiplexing options (shared/dedicated DMRS, scrambling code) and UE identification methods from RAN1 before finalizing CB-PUSCH design.",
+   "quote": "How to multiplex the PUSCHs from multiple UEs on the same time-frequency resources and how to identify the UE, via any of the followings?",
+   "tdoc": "R2-2602808",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Feasibility of detecting payload under collision conditions is unknown and must be clarified by RAN1.",
+   "quote": "What is the probability of aNB to successfully decode the payload/DMRS in case of collision (e.g. based on same/different DMRS etc.)",
+   "tdoc": "R2-2602808",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Collision definition follows existing TR 36.881 baseline where all colliding PUSCHs fail.",
+   "quote": "According to TR 36.881, a collision occurs when more than one UE choose the same time/frequency resource and the same DMRS sequence, and all colliding PUSCHs will fail when collision occurs.",
+   "tdoc": "R2-2602810",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN2 needs RAN1 input on DMRS/RNTI multiplexing and blind decoding complexity for proper evaluation.",
+   "quote": "Blind decoding complexity (e.g. DMRS and scrambling sequence) and DMRS miss detection probability for the shared resource at the aNB can be decided by RAN1",
+   "tdoc": "R2-2602810",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Understanding collision decode probability is needed for evaluation.",
+   "quote": "The probability of aNB to successfully decode the payload/DMRS in case of collision (e.g. based on same/different DMRS etc.)",
+   "tdoc": "R2-2602810",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "TCP slow start modeling with different parameters could cause simulation issues.",
+   "quote": "ZTE thinks that the simulation could go wrong when TCP slow starts modeling is in different parameters.",
+   "tdoc": "R2-2602810",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TCP slow start shapes the data burst arrival pattern relevant to BSR evaluation.",
+   "quote": "Xiaomi thinks that TCP slow start shapes the data burst arrival.",
+   "tdoc": "R2-2602810",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Simulation takes multiple meetings if configurations vary, so RAN1 inputs should be fixed first.",
+   "quote": "Nokia thinks that simulation can take several meetings, e.g. using the inputs from RAN1, to avoid variable configurations.",
+   "tdoc": "R2-2602810",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN2 agreed to evaluate CB-PUSCH against legacy SR/BSR using resource efficiency, latency, and collision ratio as KPIs.",
+   "quote": "agreed to evaluate this solution against legacy procedures such as 5G SR/BSR in terms of resource efficiency and latency reduction for 6G",
+   "tdoc": "R2-2602815",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both data burst latency and BSR latency are included as evaluation metrics.",
+   "quote": "data burst latency or/and successful-BSR latency",
+   "tdoc": "R2-2602815",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Using the typical Msg3 configuration provides a well-defined starting point with known parameters.",
+   "quote": "The typical Msg3 configuration (i.e. 1 or 2 PRBs and QPSK) is used",
+   "tdoc": "R2-2602815",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Allowing either dedicated or shared DMRS avoids prematurely restricting RAN1 design choices.",
+   "quote": "Either dedicated or shared DMRS can be used",
+   "tdoc": "R2-2602815",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Allowing either C-RNTI or common RNTI leaves flexibility for RAN1 decisions.",
+   "quote": "Either C-RNTI or common RNTI can be used",
+   "tdoc": "R2-2602815",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No restriction on beam usage keeps the evaluation open to all beam options.",
+   "quote": "No restriction on how beam information (i.e. no beam or NW-indicated or UE-selected) is used for CB-PUSCH",
+   "tdoc": "R2-2602815",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Not using HARQ retransmission simplifies the CB-PUSCH procedure by relying on new transmissions after failure.",
+   "quote": "HARQ retransmission is not used, i.e. the UE uses HARQ new transmission after contention resolution failure",
+   "tdoc": "R2-2602815",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Assuming all colliding PUSCHs fail provides a clear baseline consistent with TR 36.881 definition.",
+   "quote": "all colliding PUSCHs will fail when collision occurs",
+   "tdoc": "R2-2602815",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN2 needs to understand whether partial payload decoding under collision is feasible before finalizing assumptions.",
+   "quote": "would like to understand probability of differentiating the UE and decoding of the payload when there is a collision",
+   "tdoc": "R2-2602815",
+   "companies": [
+    "RAN2"
+   ]
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "Nokia"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "CB scheme has been proposed as a solution to lower the scheduling latency. Thus, we propose the PRB utilization to be fixed/equalized between legacy SR and CB-PUSCH schemes and focus on the latency reduction.",
+   "tdoc": "R2-2601558"
+  },
+  {
+   "companies": [
+    "Samsung"
+   ],
+   "issue": "I1",
+   "option": "I1.e",
+   "stance": "for",
+   "quote": "'maximum number of satisfactory UEs per cell' or similarly 'system capacity' (defined in TR 38.838) pertaining to both resource utilization and latency requirement should be considered a metric for system level evaluation.",
+   "tdoc": "R2-2601558"
+  },
+  {
+   "companies": [
+    "Huawei, HiSilicon"
+   ],
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against",
+   "quote": "The DMRS and RNTI used for PUSCH transmission still can be considered as transparent to MAC. Not sure why DMRS and RNTI would be part of the assumption for RAN2 evaluation.",
+   "tdoc": "R2-2601558"
+  },
+  {
+   "companies": [
+    "vivo"
+   ],
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against",
+   "quote": "which RNTI is in use does not impact the simulation of CB-BSR in RAN2, we should not touch this so early during evaluation phase.",
+   "tdoc": "R2-2601558"
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for",
+   "quote": "Are all colliding transmissions assumed to be lost? Or can network decode one or more transmissions even if they collide? This assumption needs to be clarified in the simulations.",
+   "tdoc": "R2-2601558"
+  },
+  {
+   "companies": [
+    "Qualcomm"
+   ],
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for",
+   "quote": "For RAN2 evaluation purpose, what matters to RAN2 is whether UEs can be identified even in the case of contention. How to implement that identification (e.g. through dedicated DMRS or use of C-RNTI or some other options) can be left to RAN1 to decide.",
+   "tdoc": "R2-2601558"
+  },
+  {
+   "companies": [
+    "InterDigital"
+   ],
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for",
+   "quote": "This evaluation assumption impacts the collision rate, and thus the latency. It is therefore imperative to have the correct assumption for the evaluation.",
+   "tdoc": "R2-2601558"
+  },
+  {
+   "companies": [
+    "Ericsson"
+   ],
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for",
+   "quote": "false positive SR is not required/mandated in the RAN2 evaluation, but it is still ok to consider it up to company own choice",
+   "tdoc": "R2-2601558"
+  },
+  {
+   "companies": [
+    "Lenovo"
+   ],
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against",
+   "quote": "For Proposal 6.2 this is not important for the simulation. Can be decided later.",
+   "tdoc": "R2-2601558"
+  },
+  {
+   "companies": [
+    "Samsung"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against",
+   "quote": "how to multiplex/identify UE is part of CB scheme, rather than evaluation assumption, and we can't ask RAN1 for how to develop the scheme.",
+   "tdoc": "R2-2601558"
+  },
+  {
+   "companies": [
+    "Samsung"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against",
+   "quote": "Samsung thinks RAN1 already know all issues.",
+   "tdoc": "R2-2602810"
+  },
+  {
+   "companies": [
+    "Ericsson"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "Ericsson thinks that RAN2 is the leading group, and should provide the whole picture, and there is no restriction on the RAN1 study.",
+   "tdoc": "R2-2602810"
+  },
+  {
+   "companies": [
+    "Samsung"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against",
+   "quote": "Samsung thinks that RAN1 can study first.",
+   "tdoc": "R2-2602810"
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "ZTE considers that RAN1 should provide the answers based on the RAN2 questions, for the RAN2 evaluation.",
+   "tdoc": "R2-2602810"
+  },
+  {
+   "companies": [
+    "vivo"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against",
+   "quote": "Vivo agree with Samsung.",
+   "tdoc": "R2-2602810"
+  },
+  {
+   "companies": [
+    "Nokia"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "Nokia thinks that simulation can take several meetings, e.g. using the inputs from RAN1, to avoid variable configurations.",
+   "tdoc": "R2-2602810"
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against",
+   "quote": "ZTE asks why TCP is needed, as each packet will trigger BSR.",
+   "tdoc": "R2-2602810"
+  },
+  {
+   "companies": [
+    "Xiaomi"
+   ],
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for",
+   "quote": "Xiaomi thinks that TCP slow start shapes the data burst arrival.",
+   "tdoc": "R2-2602810"
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against",
+   "quote": "ZTE thinks that the simulation could go wrong when TCP slow starts modeling is in different parameters.",
+   "tdoc": "R2-2602810"
+  }
+ ],
+ "positions": {
+  "I11": {
+   "OPPO": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P1.3",
+     "R2-2601558 P7",
+     "R2-2601558 P8.2",
+     "R2-2601558 P9",
+     "R2-2602810 P1"
+    ]
+   },
+   "Samsung": {
+    "option": "I11.a",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2601558 (report)",
+     "R2-2602810 (report)"
+    ]
+   },
+   "Ericsson": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602810 (report)"
+    ]
+   },
+   "ZTE": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602810 (report)"
+    ]
+   },
+   "vivo": {
+    "option": "I11.a",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2602810 (report)"
+    ]
+   },
+   "Nokia": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602810 (report)"
+    ]
+   }
+  },
+  "I15": {
+   "OPPO": {
+    "option": "I15.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P4.1",
+     "R2-2601558 P4.2",
+     "R2-2602024 P1",
+     "R2-2602024 P2",
+     "R2-2602810 O2"
+    ]
+   },
+   "Ericsson": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 P1",
+     "R2-2602024 P2"
+    ]
+   },
+   "LG Electronics": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 P1",
+     "R2-2602024 P2"
+    ]
+   },
+   "T-Mobile USA": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 P1",
+     "R2-2602024 P2"
+    ]
+   },
+   "Turkcell": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 P1",
+     "R2-2602024 P2"
+    ]
+   },
+   "Kyocera": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 P1",
+     "R2-2602024 P2"
+    ]
+   },
+   "Verizon": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 P1",
+     "R2-2602024 P2"
+    ]
+   },
+   "Sharp": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 P1",
+     "R2-2602024 P2"
+    ]
+   },
+   "WILUS": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 P1",
+     "R2-2602024 P2"
+    ]
+   }
+  },
+  "I4": {
+   "OPPO": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P6.1",
+     "R2-2602024 O4",
+     "R2-2602024 O6",
+     "R2-2602024 O7",
+     "R2-2602810 P2"
+    ]
+   },
+   "Huawei, HiSilicon": {
+    "option": "I4.c",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2601558 (report)"
+    ]
+   },
+   "Ericsson": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O6",
+     "R2-2602024 O7"
+    ]
+   },
+   "LG Electronics": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O6",
+     "R2-2602024 O7"
+    ]
+   },
+   "T-Mobile USA": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O6",
+     "R2-2602024 O7"
+    ]
+   },
+   "Turkcell": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O6",
+     "R2-2602024 O7"
+    ]
+   },
+   "Kyocera": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O6",
+     "R2-2602024 O7"
+    ]
+   },
+   "Verizon": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O6",
+     "R2-2602024 O7"
+    ]
+   },
+   "Sharp": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O6",
+     "R2-2602024 O7"
+    ]
+   },
+   "WILUS": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O6",
+     "R2-2602024 O7"
+    ]
+   }
+  },
+  "I5": {
+   "OPPO": {
+    "option": "I5.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P6.2",
+     "R2-2602810 P2"
+    ]
+   },
+   "vivo": {
+    "option": "I5.c",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2601558 (report)"
+    ]
+   },
+   "InterDigital": {
+    "option": "I5.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 (report)"
+    ]
+   },
+   "Lenovo": {
+    "option": "I5.c",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2601558 (report)"
+    ]
+   }
+  },
+  "I7": {
+   "OPPO": {
+    "option": "I7.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P6.3",
+     "R2-2602810 P2"
+    ]
+   }
+  },
+  "I6": {
+   "OPPO": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P6.4",
+     "R2-2602024 O4",
+     "R2-2602024 O7",
+     "R2-2602810 P2"
+    ]
+   },
+   "Qualcomm": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 (report)"
+    ]
+   },
+   "Ericsson": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O7"
+    ]
+   },
+   "LG Electronics": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O7"
+    ]
+   },
+   "T-Mobile USA": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O7"
+    ]
+   },
+   "Turkcell": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O7"
+    ]
+   },
+   "Kyocera": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O7"
+    ]
+   },
+   "Verizon": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O7"
+    ]
+   },
+   "Sharp": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O7"
+    ]
+   },
+   "WILUS": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O4",
+     "R2-2602024 O7"
+    ]
+   }
+  },
+  "I9": {
+   "OPPO": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P6.5",
+     "R2-2602810 P2"
+    ]
+   }
+  },
+  "I8": {
+   "OPPO": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P6.6.1",
+     "R2-2601558 P6.6.2",
+     "R2-2602024 O5",
+     "R2-2602810 P2"
+    ]
+   },
+   "Ericsson": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O5"
+    ]
+   },
+   "LG Electronics": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O5"
+    ]
+   },
+   "T-Mobile USA": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O5"
+    ]
+   },
+   "Turkcell": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O5"
+    ]
+   },
+   "Kyocera": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O5"
+    ]
+   },
+   "Verizon": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O5"
+    ]
+   },
+   "Sharp": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O5"
+    ]
+   },
+   "WILUS": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O5"
+    ]
+   }
+  },
+  "I10": {
+   "OPPO": {
+    "option": "I10.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P10",
+     "R2-2601558 P6.7.1",
+     "R2-2601558 P6.7.2",
+     "R2-2602810 P2"
+    ]
+   },
+   "Ericsson": {
+    "option": "I10.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 (report)"
+    ]
+   }
+  },
+  "I3": {
+   "OPPO": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P1.1.2",
+     "R2-2601558 P8.3",
+     "R2-2602810 P2"
+    ]
+   }
+  },
+  "I2": {
+   "OPPO": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P1.2",
+     "R2-2601558 P11",
+     "R2-2601558 P2",
+     "R2-2602810 P2"
+    ]
+   }
+  },
+  "I1": {
+   "OPPO": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 O1",
+     "R2-2601558 P1",
+     "R2-2601558 P1.4",
+     "R2-2601558 P12",
+     "R2-2601558 P3",
+     "R2-2602024 O1",
+     "R2-2602024 O10",
+     "R2-2602024 O2",
+     "R2-2602024 O3",
+     "R2-2602024 O8",
+     "R2-2602024 O9",
+     "R2-2602810 P2"
+    ]
+   },
+   "Nokia": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 (report)"
+    ]
+   },
+   "Samsung": {
+    "option": "I1.e",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 (report)"
+    ]
+   },
+   "Ericsson": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O1",
+     "R2-2602024 O10",
+     "R2-2602024 O2",
+     "R2-2602024 O3",
+     "R2-2602024 O8",
+     "R2-2602024 O9"
+    ]
+   },
+   "LG Electronics": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O1",
+     "R2-2602024 O10",
+     "R2-2602024 O2",
+     "R2-2602024 O3",
+     "R2-2602024 O8",
+     "R2-2602024 O9"
+    ]
+   },
+   "T-Mobile USA": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O1",
+     "R2-2602024 O10",
+     "R2-2602024 O2",
+     "R2-2602024 O3",
+     "R2-2602024 O8",
+     "R2-2602024 O9"
+    ]
+   },
+   "Turkcell": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O1",
+     "R2-2602024 O10",
+     "R2-2602024 O2",
+     "R2-2602024 O3",
+     "R2-2602024 O8",
+     "R2-2602024 O9"
+    ]
+   },
+   "Kyocera": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O1",
+     "R2-2602024 O10",
+     "R2-2602024 O2",
+     "R2-2602024 O3",
+     "R2-2602024 O8",
+     "R2-2602024 O9"
+    ]
+   },
+   "Verizon": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O1",
+     "R2-2602024 O10",
+     "R2-2602024 O2",
+     "R2-2602024 O3",
+     "R2-2602024 O8",
+     "R2-2602024 O9"
+    ]
+   },
+   "Sharp": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O1",
+     "R2-2602024 O10",
+     "R2-2602024 O2",
+     "R2-2602024 O3",
+     "R2-2602024 O8",
+     "R2-2602024 O9"
+    ]
+   },
+   "WILUS": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602024 O1",
+     "R2-2602024 O10",
+     "R2-2602024 O2",
+     "R2-2602024 O3",
+     "R2-2602024 O8",
+     "R2-2602024 O9"
+    ]
+   }
+  },
+  "I12": {
+   "OPPO": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P13",
+     "R2-2601558 P5",
+     "R2-2602810 P2"
+    ]
+   },
+   "ZTE": {
+    "option": "I12.b",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2602810 (report)"
+    ]
+   },
+   "Xiaomi": {
+    "option": "I12.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2602810 (report)"
+    ]
+   }
+  },
+  "I14": {
+   "OPPO": {
+    "option": "I14.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 O3",
+     "R2-2602810 O3",
+     "R2-2602810 P2"
+    ]
+   },
+   "ZTE": {
+    "option": "I14.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 (report)"
+    ]
+   }
+  },
+  "I13": {
+   "OPPO": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601558 P4",
+     "R2-2602810 P2"
+    ]
+   }
+  }
+ },
+ "dropped": {
+  "quote_not_found": 3,
+  "bad_option": 1
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I4.c": 0.55
+ },
+ "reason": "CCCH segmentation has the strongest backing (50% from ZTE, Sanechips, Ofinno) with no major objectors and addresses flexible payload sizing without coverage compromise, making it the most likely working assumption, though Xiaomi's complexity concerns and lack of broad consensus across all companies leave substantial room for FFS or partial agreement only."
+}

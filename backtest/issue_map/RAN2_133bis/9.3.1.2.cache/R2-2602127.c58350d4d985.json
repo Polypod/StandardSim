@@ -1,0 +1,183 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Release-18/19 finer-grained QoS differentiation mechanisms (PDU sets, data bursts, MMSID) are proven and should be carried forward as 6G Day 1 features.",
+   "quote": "It makes sense to support the Release-18 and Release-19 enhancements to support finer granularity of QoS differentiation than QoS flow at the 6G Day1."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SA4/SA2 must define multi-modality service requirements before RAN2 can meaningfully discuss corresponding enhancements.",
+   "quote": "Before discussing enhancements in RAN2, SA4/SA2 need to first study potential enhancements required for the sufficient support of multi-modality services, e.g. for downlink."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed guaranteed QoS leads to overprovisioning where reserved resources cannot be reused when traffic is not actively sending.",
+   "quote": "When such application do not send (e.g. a burst of traffic) the resources that the RAN reserved cannot be used for other service flows and/or other UEs."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reconfiguring QoS via existing 5G procedures is too slow to leverage application adaptation needs.",
+   "quote": "Reconfiguration of guaranteed QoS using the 5G procedure is simply not fast enough to leverage application adaption."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A range of QoS parameter values per flow enables dynamic adaptation without full reconfiguration signalling.",
+   "quote": "Option 1a: A range of values for QoS parameters (e.g., a min–max PDB range) for a QoS flow."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple QoS profiles per flow allow the RAN to adjust QoS based on traffic characteristics or content type indicated by UE or UPF.",
+   "quote": "Option 1b: Multiple QoS profiles, each with different QoS requirements associated with the same QoS flow."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer-grained multi-modal awareness including packet/PDU set dependence assists RAN nodes in optimizing scheduling beyond what MMSID alone provides.",
+   "quote": "finer-grained multi-modal service awareness and dependent transmission (e.g. synchronization transmission requirements awareness, packet or PDU set based dependence) can assist RAN nodes in optimizing scheduling"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet importance-related buffer status information enables the scheduler to make better UL resource allocation decisions.",
+   "quote": "UE may also provide finer-grained assistance information such as per packet importance related buffer status information to the scheduler."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic QoS adaptation is needed because 5G guaranteed QoS framework only works well for applications with relatively constant traffic characteristics.",
+   "quote": "Such guaranteed QoS framework works well with applications whose traffic characteristics remain relatively constant (such as real time voice, time-sensitive related applications)."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing 5G QoS adaptation requires end-to-end NAS and PDU session management signalling which is too heavy for dynamic adaptation.",
+   "quote": "The 5G QoS adaptation needs end to end signalling via NAS and PDU session management related signalling."
+  }
+ ],
+ "reported": []
+}

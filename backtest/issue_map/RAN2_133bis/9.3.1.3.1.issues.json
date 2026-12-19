@@ -1,0 +1,294 @@
+[
+ {
+  "id": "I1",
+  "title": "KPIs for evaluation of CB-PUSCH",
+  "question": "Which KPIs should be included in the RAN2 evaluation of contention-based PUSCH?",
+  "options": [
+   {
+    "id": "I1.a",
+    "label": "Latency only (data burst latency and/or BSR latency)"
+   },
+   {
+    "id": "I1.b",
+    "label": "Resource efficiency only (UL PRB utilization)"
+   },
+   {
+    "id": "I1.c",
+    "label": "Both latency and resource efficiency"
+   },
+   {
+    "id": "I1.d",
+    "label": "Latency, resource efficiency, and collision ratio"
+   },
+   {
+    "id": "I1.e",
+    "label": "All KPIs including latency, resource efficiency, collision ratio, max satisfactory UEs per cell, number of SRs/CB-PUSCH transmissions per occasion, SR failure/false positive rate"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I2",
+  "title": "Latency KPI definition",
+  "question": "Which latency metric(s) should be used as the starting point for evaluating CB-PUSCH?",
+  "options": [
+   {
+    "id": "I2.a",
+    "label": "Data burst latency (time from data arrival until MAC PDU received by aNB)"
+   },
+   {
+    "id": "I2.b",
+    "label": "BSR latency (time from data arrival until BSR correctly received by aNB)"
+   },
+   {
+    "id": "I2.c",
+    "label": "Both data burst latency and BSR latency"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I3",
+  "title": "CB-PUSCH payload size / Msg3 assumption",
+  "question": "Should the typical Msg3 configuration (e.g. 56 bits, QPSK, 1-2 PRBs) be used as the starting-point assumption for CB-PUSCH carrying BSR?",
+  "options": [
+   {
+    "id": "I3.a",
+    "label": "Use Msg3-like configuration (56 bits, QPSK, 1-2 PRBs) as starting point"
+   },
+   {
+    "id": "I3.b",
+    "label": "Do not assume Msg3 configuration; allow flexible TB size"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I4",
+  "title": "DMRS scheme for CB-PUSCH",
+  "question": "What DMRS approach should be assumed or evaluated for contention-based PUSCH?",
+  "options": [
+   {
+    "id": "I4.a",
+    "label": "UE-dedicated DMRS"
+   },
+   {
+    "id": "I4.b",
+    "label": "Shared DMRS among contending UEs"
+   },
+   {
+    "id": "I4.c",
+    "label": "Either dedicated or shared DMRS (no restriction for evaluation)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I5",
+  "title": "RNTI for CB-PUSCH",
+  "question": "Which RNTI should be used for contention-based PUSCH?",
+  "options": [
+   {
+    "id": "I5.a",
+    "label": "C-RNTI (UE-dedicated)"
+   },
+   {
+    "id": "I5.b",
+    "label": "Common RNTI"
+   },
+   {
+    "id": "I5.c",
+    "label": "Either C-RNTI or common RNTI (no restriction for evaluation)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I6",
+  "title": "UE identification in CB-PUSCH",
+  "question": "How should the UE be identified during contention-based PUSCH transmission?",
+  "options": [
+   {
+    "id": "I6.a",
+    "label": "UE ID included in CB-PUSCH payload"
+   },
+   {
+    "id": "I6.b",
+    "label": "UE identified via DMRS/scrambling sequence without payload ID"
+   },
+   {
+    "id": "I6.c",
+    "label": "No restriction on UE identification method for evaluation"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I7",
+  "title": "Beam information usage for CB-PUSCH",
+  "question": "How should beam information be handled for CB-PUSCH?",
+  "options": [
+   {
+    "id": "I7.a",
+    "label": "No beam (omni-directional)"
+   },
+   {
+    "id": "I7.b",
+    "label": "NW-indicated beam"
+   },
+   {
+    "id": "I7.c",
+    "label": "UE-selected beam"
+   },
+   {
+    "id": "I7.d",
+    "label": "No restriction on beam usage for evaluation"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I8",
+  "title": "Contention resolution mechanism",
+  "question": "What contention resolution procedure should be assumed for CB-PUSCH?",
+  "options": [
+   {
+    "id": "I8.a",
+    "label": "Positive NW response within timer indicates success; UE re-attempts on failure"
+   },
+   {
+    "id": "I8.b",
+    "label": "No restriction; other solutions for contention resolution failure are not excluded"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I9",
+  "title": "HARQ for CB-PUSCH",
+  "question": "Should HARQ retransmission be used for CB-PUSCH after contention resolution failure?",
+  "options": [
+   {
+    "id": "I9.a",
+    "label": "No HARQ retransmission; UE uses HARQ new transmission after failure"
+   },
+   {
+    "id": "I9.b",
+    "label": "Allow HARQ retransmission for CB-PUSCH"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I10",
+  "title": "False positive SR in evaluation",
+  "question": "Should false positive SR be considered in the RAN2 evaluation of CB-PUSCH?",
+  "options": [
+   {
+    "id": "I10.a",
+    "label": "Not mandated / not included in evaluation"
+   },
+   {
+    "id": "I10.b",
+    "label": "Include false positive SR rate as a KPI"
+   },
+   {
+    "id": "I10.c",
+    "label": "Ask RAN1 whether false positive SR needs to be considered and what the expected error rate is"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I11",
+  "title": "Questions to RAN1 on multiplexing and UE identification",
+  "question": "What questions should RAN2 provide to RAN1 regarding CB-PUSCH physical layer design?",
+  "options": [
+   {
+    "id": "I11.a",
+    "label": "Ask about DMRS/RNTI multiplexing options and UE identification methods"
+   },
+   {
+    "id": "I11.b",
+    "label": "Also ask about feasibility of detecting payload under collision and blind decoding complexity"
+   },
+   {
+    "id": "I11.c",
+    "label": "Do not send questions to RAN1 at this stage"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I12",
+  "title": "Traffic models for evaluation",
+  "question": "Should traffic models be restricted for the CB-PUSCH evaluation?",
+  "options": [
+   {
+    "id": "I12.a",
+    "label": "No restriction on traffic models (FTP3, XR, bursty eMBB, etc.)"
+   },
+   {
+    "id": "I12.b",
+    "label": "Restrict to specific traffic models"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I13",
+  "title": "Scenario for evaluation",
+  "question": "Should the TN (terrestrial narrowband) scenario be the starting point for CB-PUSCH evaluation?",
+  "options": [
+   {
+    "id": "I13.a",
+    "label": "Yes, TN scenario as starting point"
+   },
+   {
+    "id": "I13.b",
+    "label": "Other scenarios preferred or additional scenarios needed"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I14",
+  "title": "Collision handling assumption",
+  "question": "How should collisions be treated in the evaluation?",
+  "options": [
+   {
+    "id": "I14.a",
+    "label": "All colliding PUSCHs fail when collision occurs (per TR 36.881 definition)"
+   },
+   {
+    "id": "I14.b",
+    "label": "Allow partial detection of payload even under collision (collision resistance)"
+   },
+   {
+    "id": "I14.c",
+    "label": "No restriction; both approaches evaluated"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I15",
+  "title": "TR capture of scheduling comparison results",
+  "question": "Should RAN2 agree to capture protocol differences and evaluation results of various scheduling solutions (including CB BSR vs SR/BSR) in the TR?",
+  "options": [
+   {
+    "id": "I15.a",
+    "label": "Yes, capture both protocol differences and evaluation results in TR"
+   },
+   {
+    "id": "I15.b",
+    "label": "Capture evaluation results only"
+   },
+   {
+    "id": "I15.c",
+    "label": "Do not capture in TR at this time"
+   }
+  ],
+  "exclusive": true
+ }
+]

@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, constructive tone, framing its position around scalability and complexity trade-offs supported by simulation results across both FDD and TDD at various load points; presents comparisons systematically rather than confrontationally, and is willing to acknowledge that certain approaches have native limitations while steering toward solutions that balance performance gains against resource overhead. When the group converges on a direction with strong evaluation backing, it shifts from advocating alternatives to proposing documentation of agreed protocol differences and evaluation outcomes in a TR, signalling readiness to move forward."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG-level reporting as primary mode reduces overhead and processing complexity while achieving favorable balance between signalling efficiency and scheduling visibility",
+   "quote": "reporting buffer and delay status per LCG, as a reasonable baseline inherited from LTE and NR, can effectively reduce uplink signalling overhead and processing complexity, while achieving a favorable balance between signalling efficiency and scheduling visibility"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LC-level supplement provides more accurate and fine-grained status for critical logical flows in extreme services",
+   "quote": "LC-level reporting is necessary as a supplement to provide more accurate and fine-grained status information for critical logical flows"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR semi-static PBR and BSD cannot flexibly adapt to dynamically changing QoS requirements",
+   "quote": "parameters such as PBR (Prioritized Bit Rate) and BSD (Bucket Size Duration) in NR are semi-statically configured and cannot flexibly adapt to the dynamically changing QoS service requirements"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic LCP parameters improve QoS guarantee accuracy, resource utilization, and network flexibility",
+   "quote": "6G should support the dynamic configuration and adjustment of LCP parameters to improve QoS guarantee accuracy, resource utilization, and network flexibility"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PHR information is critical for guaranteeing uplink transmission performance and optimizing network resource scheduling",
+   "quote": "Such information is critical for guaranteeing uplink transmission performance and optimizing network resource scheduling"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A contention-based resource pool needs to be designed and configured before CB-PUSCH can operate smoothly",
+   "quote": "To ensure the smooth operation of CB-based schemes, a contention-based resource pool needs to be designed and configured by the gNB to UEs first"
+  }
+ ],
+ "reported": []
+}

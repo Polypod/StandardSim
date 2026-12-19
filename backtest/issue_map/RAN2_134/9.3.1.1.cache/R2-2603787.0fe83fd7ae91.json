@@ -1,0 +1,99 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Keeping segmentation close to MAC ensures optimal utilization of available radio resources through proper scheduling and multiplexing.",
+   "quote": "Because the resource scheduling, LCP, and multiplexing functions are performed at the MAC layer, it is desire to keep the segmentation function close to the MAC layer as much as possible."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Segmentation without integrity protection creates a vulnerability where faked segments can contaminate authentic data and corrupt RLC state variables irreparably.",
+   "quote": "the state variables at the receiving side of the AM RLC entity have been modified by the faked RLC segment and remain unrepaired even if the PDCP layer detects the integrity failure event"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Attacks on SRBs via segmentation vulnerability can trigger persistent RRC re-establishment causing denial of service.",
+   "quote": "integrity failure of a PDCP PDU on the SRBs can immediately trigger RRC re-establishment procedure, causing service interruption, and when performed persistently, effectively causing denial of services (DoS)"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Eliminating segmentation avoids the security vulnerability entirely; sufficient DL scheduling can ensure SDUs fit in a single TB.",
+   "quote": "on the DL, the aNB, through proper scheduling, can ensure sufficient radio resources are allocated so that Layer 2 SDUs above the MAC layer are always transmitted entirely in a TB"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Wi-Fi 802.11 demonstrates that performing reassembly only after per-fragment integrity verification prevents fragment preemption attacks.",
+   "quote": "The motivation there is to ensure that reassembly is done securely to prevent attacks such as preempting, overwriting, or contaminating the legitimate fragments by a malicious attacker sending faked or replayed fragment(s)."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Moving segmentation to PDCP conflicts with the design principle of keeping segmentation close to MAC for resource efficiency.",
+   "quote": "this conflicts with the desire to keep the segmentation function close to the MAC layer as much as possible"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Moving AS security functions to MAC may require significant coordination with SA3, adding complexity to standardization.",
+   "quote": "Moving AS security-related functions to the MAC layer may have significant impacts to the work of SA3."
+  }
+ ],
+ "reported": []
+}

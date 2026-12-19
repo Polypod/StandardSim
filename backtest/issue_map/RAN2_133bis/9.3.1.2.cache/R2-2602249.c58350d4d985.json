@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing SA4/RAN1 studies for XR and RAN2 AI traffic characteristics provide a comprehensive baseline covering diverse 6G use cases.",
+   "quote": "NR traffic characteristics studies performed in SA4/RAN1 for XR as well as AI traffic characteristics assumed by RAN2 can be considered as the most relevant baseline for discussions in 6G."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Providing UL burst size and transport protocol information to the scheduler significantly reduces file transfer delay during TCP slow start.",
+   "quote": "Providing UL burst size and protocol information to the network scheduler can significantly reduce AI data burst delays."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Knowledge of total burst size enables smarter scheduling by estimating needed grants considering transport protocol limitations.",
+   "quote": "If network has the total AI burst size information (e.g. the application PDU Set size or AI request size) provided up front – it can do smarter scheduling, e.g., estimating how much data that need to be scheduled considering the limitations of the transport protocol."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Standard SR/BSR procedure introduces significant scheduling delay that prevents timely ramp-up of transmission rate.",
+   "quote": "By providing timely and suitable grants during the TCP slow start phase the delay of the ramp up can be significantly reduced, i.e., by reducing the scheduling delay that originates from SR/BSR procedures."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static LCP configuration cannot adapt to dynamic radio link conditions and varying traffic characteristics, leading to suboptimal QoS.",
+   "quote": "The static nature of the NR LCP mechanism is unable to handle dynamic traffic characteristics and the dynamic nature of the radio link."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With legacy LCP, parameters can only avoid starvation rather than optimizing quality of service for a given application.",
+   "quote": "with the legacy LCP framework, the LCP parameters can only be configured to avoid starvation rather than optimizing the quality of service for a given application."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SA2 has not reached agreements on dynamic QoS solutions, making it impossible to determine RAN impact or needed functionality.",
+   "quote": "SA2 has not yet reached any agreements with regards to the solution or solutions and, therefore, it is not possible to determine the impact in RAN or determine functionality needed in RAN."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Current multi-layer delay measurement approach introduces considerable complexity and estimation errors.",
+   "quote": "This introduces considerable complexity and may lead to estimation errors across protocol layers."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Introducing timestamps at higher RAN layers enables simpler e2e packet delay observation from UPF to UE in both directions.",
+   "quote": "This will enable observing the packet delay in e2e manner from UPF to UE in both directions."
+  }
+ ],
+ "reported": []
+}

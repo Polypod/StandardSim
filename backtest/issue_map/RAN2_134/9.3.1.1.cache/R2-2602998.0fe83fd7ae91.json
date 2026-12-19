@@ -1,0 +1,133 @@
+{
+ "links": [
+  {
+   "item": "O6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "New services exhibit mixed QoS characteristics that neither pure UM nor pure AM can adequately support, motivating a unified framework with enhanced AM as baseline.",
+   "quote": "New services such as XR and AI exhibit mixed QoS characteristics that neither pure RLC UM nor pure RLC AM can adequately support."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Enhanced RLC AM is already evolving toward intermediate reliability-latency behavior in Rel-19, making it a natural starting point for unification.",
+   "quote": "Functionally, these enhancements move enhanced RLC AM toward a middle ground between legacy UM and AM behaviours."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Neither pure UM nor pure AM can adequately support the mixed QoS characteristics of emerging services like XR and AI.",
+   "quote": "neither pure RLC UM nor pure RLC AM can adequately support"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Duplicated status report functionality exists in both PDCP and RLC layers, creating unnecessary redundancy in L2.",
+   "quote": "one of (a kind of) duplicated functionalities is the status report in both RLC and PDCP"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The two status reports serve fundamentally different purposes: RLC handles frequent air-interface errors while PDCP handles event-triggered re-establishment scenarios.",
+   "quote": "Intentions of two status report in RLC and PDCP are different each other."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified status report should only support SDU-level ACK/NACK, with segment-level retransmission handled by fast ARQ instead.",
+   "quote": "The unified status report only support SDU level ACK/NACK, i.e., do not support SDU segment level ACK/NACK."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "R18 XR PDU Set based discard mechanism provides a good foundation for 6G L2 SDU discarding.",
+   "quote": "In 6G, the PDCP SDU discarding introduced in R18 XR can be baseline."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Segmentation is indispensable for NR's diverse QoS support but comes at the cost of receiver complexity and protocol overhead.",
+   "quote": "RLC segmentation represents a fundamental architectural trade-off where enhanced spectral efficiency and transmission flexibility are achieved at the expense of increased receiver processing complexity and protocol overhead, yet remains indispensable for NR's support of heterogeneous services with disparate QoS requirements."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Inter-layer indication to MAC can reduce segmentation probability and allow periods of high data throughput under certain conditions.",
+   "quote": "It should allow higher protocol layer to give inter-layer indication to MAC to reduce the possibility that PDU segmentation happens, so that to allow a certain duration with high data throughput, under certain condition."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,235 @@
+{
+ "links": [
+  {
+   "item": "O1-1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1-2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2-1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2-2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3-1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3-2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3-3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3-4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4-1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6-1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6-2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6-3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7-1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7-2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RACH partitioning avoids duplicated RACH configuration parameters across features",
+   "quote": "Avoid duplicated parameters of RACH configuration for different features"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RACH partitioning eases co-configuration when multiple features combine (e.g., SDT+RedCap)",
+   "quote": "Ease of co-configuration for features combination (e.g., SDT+ RedCap)"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Current NR RACH resource set selection procedure introduces substantial complexity in protocol interpretation and UE implementation",
+   "quote": "the above selection procedure introduces substantial complexity in both protocol interpretation and UE implementation"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate RNTIs and redundant fallback RAR definitions in NR introduce unnecessary spec complexity",
+   "quote": "the payload of fallback RAR for msgB is same as the payload for RAR, which introduced redundant definitions in the spec"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating 2-step and 4-step RA resources avoids NW blindly detecting all PUSCH occasions",
+   "quote": "RACH partition for 2-step RA can avoid NW blindly detecting all the configured PUSCH occasion"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy preamble-to-PUSCH mapping fragments PUSCH resources leading to low efficiency",
+   "quote": "The mapping between preamble and PUSCH occasion/DMRS id in legacy 2-step RACH fragments the PUSCH resources, which led to low resource efficiency"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple CG configurations enable support for immersive services with non-integer periodicities",
+   "quote": "Providing the UE with multiple active CG configurations may thus seem to be a beneficial approach from RAN2 perspective such that immersive communications service with non-integer periodicities could be supported"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment based on UE traffic knowledge improves resource and energy efficiency over overprovisioning",
+   "quote": "Rather than aNB overprovisioning of CG resources, dynamic adjustment should be employed based on the UE's knowledge of UL traffic and/or its ability to predict forthcoming traffic volume/arrival time"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without UE indication gNB must blind-decode all CG TOs increasing energy consumption",
+   "quote": "the gNB needs to keep monitoring all of these CG TOs and perform BD unless an indication is provided by some UEs. This results in increased energy consumption at the network side and less opportunities for the gNB to switch to a sleep mode"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Including L field in all MAC subheaders simplifies processing despite small overhead cost",
+   "quote": "not including the L field in the MAC subheader for the fixed-sized MAC CE saves only a small bit of air-interface overhead but significantly increases the processing and implementation complexity"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR LCID design lacked forward scalability forcing patch-based fixes that increase overhead and complexity",
+   "quote": "The 5G LCID design lacked forward scalability, forcing incremental fixes (e.g., eLCID field or LX field) that increased overhead and complexity"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LS to RAN1 needed to obtain PHY-layer solutions for agreed CG requirements",
+   "quote": "Send an LS to RAN1 for informing of the RAN2 agreements on CG and asking potential RAN1 solutions for satisfying the list of requirements agreed in RAN2"
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,57 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UM and AM share common functions (SN, segmentation, reassembly, discard) making a unified design natural",
+   "quote": "UM and AM share the same functions in the aspects of sequence numbering, segmentation, reassembly and RLC SDU discard."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Differences between AM and UM can be eliminated by configurable settings in a unified entity",
+   "quote": "the difference between AM and UM could be eliminated by a configurable setting of a unified RLC entity"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging into a single layer makes it more complicated to consider all scenarios",
+   "quote": "If we combine them into a single layer, it will be more complicated to consider all scenarios which is a burden for one layer."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC ARQ and PDCP retransmission serve different purposes and complement each other",
+   "quote": "We think the retransmission of different layers could complement each other."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,143 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified SN with separate layers reduces header overhead compared to separate SNs",
+   "quote": "Lower header overhead"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Segmenting PDCP control PDUs is challenging when layers are separate but share a unified SN",
+   "quote": "Challenge to segment PDCP control PDU"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging PDCP and RLC requires entirely new procedures for mobility, security key exchange, etc.",
+   "quote": "More spec complexity to introduce completely new procedures for mobility, security key exchange, etc."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer enables reliability benefits by retransmitting on different carriers at ARQ level",
+   "quote": "Some reliability benefits by retransmitting on different carriers at ARQ level"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "With CU-DU split and DC, unified SN with separate layers is likely infeasible without significant performance degradation",
+   "quote": "Likely infeasible without significant performance degradation"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer is infeasible under CU-DU split since PDCP and RLC cannot be physically or logically separated",
+   "quote": "Infeasible: PDCP and RLC cannot be physically or logically separated under this option."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate SNs inherit directly from 5G reducing specification complexity",
+   "quote": "Lower Spec complexity as it inherits directly from 5G."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Two sequence numbers incur additional header overhead and create redundancy",
+   "quote": "Two sequence numbers incur header overhead & create some redundancy in this case."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common framework allows dynamic discarding tailored to specific use case latency-reliability trade-offs and solves Tx HOL blocking",
+   "quote": "a dynamic discarding mechanism at the transmitter built into RLC AM from day 1 can enable more discarding policies tailored to specific use case needs in terms of latency and reliability trade-offs and can solve Tx Head-of-line blocking"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static per-packet discard timer discards application bursts without considering QoE impact",
+   "quote": "Per-packet discard timer leads to discarding of application bursts without considering if this leads to improvement of degradation of QoE."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current PDCP reordering causes high Rx memory requirements at DL peak throughput",
+   "quote": "5G PDCP reordering mechanism causes high Rx memory requirements at DL peak throughput and lacks ability to adapt to QoE."
+  }
+ ],
+ "reported": []
+}

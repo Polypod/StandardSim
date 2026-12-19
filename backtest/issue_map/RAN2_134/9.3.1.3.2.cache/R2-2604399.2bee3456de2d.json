@@ -1,0 +1,79 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Immediate activation after configuration supports delay-critical services",
+   "quote": "CG resource immediately activated (e.g. for delay critical service) after configuration"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic activation/deactivation provides flexibility for traffic adaptation",
+   "quote": "Dynamic activation/deactivation"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment of MCS, TBS and start time enables better resource efficiency",
+   "quote": "Dynamic adjustment of resource allocation (e.g. MCS, TBS and start time)"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple CG configurations allow UE to be ready for different traffic types with higher resource efficiency",
+   "quote": "Higher resource efficiency"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple CG configurations support different traffic types simultaneously",
+   "quote": "Support different traffic types"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN1 needs RAN2 agreements as input for L1 design",
+   "quote": "RAN2 kindly requests RAN1 to take the RAN2 agreement into account for the L1 design."
+  }
+ ],
+ "reported": []
+}

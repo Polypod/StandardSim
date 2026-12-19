@@ -1,0 +1,101 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adding subheaders at CBG boundaries enables delivery of successfully decoded subPDUs from successful CBGs without waiting for failed CBGs, eliminating HOL blocking.",
+   "quote": "The benefit is that if the first CBG fails and the second CBG succeeds, the subPDUs in the second CBG can be easily determined and passed to higher layer without waiting for the failed CBG"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No wasted resources such as unnecessary padding bits are needed with this approach since subPDUs are mapped sequentially across CBGs.",
+   "quote": "The benefit of this approach is that MAC subPDUs are mapped sequentially across CBGs, and there are no wasted resources (i.e., no padding bits needed unnecessarily)."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delivering successfully decoded MAC subPDUs from a TB to upper layers is a RAN2 domain decision, so RAN2 should take ownership and send LS to RAN1.",
+   "quote": "delivering successfully decoded MAC subPDUs from a TB to upper layers is a RAN2 domain and decision should be made in RAN2"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Enabling faster STATUS report generation by bypassing timers reduces the time gap between initial transmission and ARQ retransmission for delay-critical SDUs.",
+   "quote": "the receiver can provide STATUS report immediately for any SDU or segments of SDU by bypassing the timers such as t-Reassembly and or t-StatusProhibit timers"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Relying on Rx feedback before starting ARQ retransmissions is more efficient than blind autonomous retransmission because it avoids unnecessary retransmissions.",
+   "quote": "as the Tx side relies on feedback from Rx side before starting ARQ retransmissions, it is more efficient and avoids unnecessary retransmissions"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current NR polling parameter minimum values are already small and cannot realistically be reduced further through timer tuning alone.",
+   "quote": "these values are already small values and is not achievable to be enhanced further"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Setting t-Reassembly to zero causes HARQ retransmissions to be abandoned early, degrading radio link performance and causing premature NACKs.",
+   "quote": "it will cause HARQ retransmissions from the lower layers to be abandoned early, hence resulting degraded radio link performance, and premature NACKs to be reported in the status report"
+  },
+  {
+   "issue": "I18",
+   "option": "I18.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Autonomous ARQ retransmission without waiting for feedback is inefficient due to unnecessary retransmissions impacting system capacity.",
+   "quote": "Autonomous ARQ retransmission, where the Tx side determines that the remaining lifetime of an SDU is very short and start retransmitting blindly without waiting feedback from Rx side is not efficient due to unnecessary retransmissions."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,43 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst sequence information enables better RAN decisions such as keeping UE active or scheduling subsequent bursts",
+   "quote": "RAN behavior may depend on the relationship between successive bursts."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mobile AI generates correlated burst sequences rather than isolated bursts, so studying only individual bursts is insufficient",
+   "quote": "Conversational GenAI and agentic AI services often generate correlated burst sequences rather than isolated bursts."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic QoS mechanisms must be evaluated against multiple efficiency dimensions beyond just QoS performance",
+   "quote": "Potential sources of RAN inefficiency include loss in spectral efficiency due to over-provisioning, PDCCH or grant overhead for frequent small packets, and increased UE active time due to repeated short transactions characteristic of agentic AI traffic."
+  }
+ ],
+ "reported": []
+}

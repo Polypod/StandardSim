@@ -1,0 +1,193 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Accelerating slow-start reduces end-to-end latency for short TCP/QUIC flows beyond what link-rate increases can achieve.",
+   "quote": "For TCP/QUIC flows with short durations, accelerating the slow-start phase is an effective way to reduce the end-to-end response time."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Simply increasing link rate has diminishing returns once transmission time becomes insignificant compared to other round-trip delay sources.",
+   "quote": "Increasing the link rate beyond this point offers only marginal reduction in end-to-end latency."
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst latency is a distinct KPI from per-packet latency and requires dedicated Layer-2 procedures because AI servers cannot process until all burst packets arrive.",
+   "quote": "the design of Layer 2 procedures focused on the use of per-packet latency. But the burst latency is more important to mobile AI applications because an AI server cannot process a request until it has received all packet in the request (data burst)"
+  },
+  {
+   "issue": "I19",
+   "option": "I19.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic bandwidth allocation on demand is needed rather than persistent fixed bandwidth for bursty non-real-time traffic.",
+   "quote": "It is not resource efficient to commit a persistent, fixed amount of bandwidth for such flows. Instead, bandwidth for such traffic needs to be allocated on demand, i.e. it is made available only when there is active traffic."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy LCP based on weighted fair queueing is insufficient for diverse 6G traffic mixes including real-time XR and IC.",
+   "quote": "The legacy LCP procedure may not be sufficient in supporting more diverse traffic in 6G, due to increased presence of real time traffic such as XR and IC."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Integrating well-known scheduling algorithms for different objectives into one unified LCP procedure can natively support diverse traffic.",
+   "quote": "RAN2's study can focus on how to integrate well-known scheduling algorithms tailored for different performance objectives (e.g. maximizing throughput vs guaranteeing delay) in a cohesive way."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-19 dynamic LCP priority helps but is not a native solution; parameters should be dynamically adjustable for 6G use cases.",
+   "quote": "While this enhancement helps address the shortcoming with delay critical data to some extent, it is not a native solution to the problem."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate HARQ processes for different QoS flow types improve efficiency: delay-sensitive flows benefit from HARQ-only reliability while throughput flows benefit from fewer retransmissions.",
+   "quote": "for flows with strict delay requirements, it is more efficient to rely on HARQ alone to achieve both delay and reliability requirements, because a HARQ retransmission has much lower latency than a RLC ARQ"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "HARQ separation by logical channel subset is straightforward to implement via DCI indication and LCP restriction.",
+   "quote": "This separation is not difficult to implementation. For example, a scheduling DCI can indicate which subset of logical channels the UL grant is intended for."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR resources need efficient utilization in 6G due to many more UEs running delay-sensitive applications like mobile AI in a cell.",
+   "quote": "in 6G, there can be many more UEs in a serving cell running delay sensitive application such as mobile AI. In order to provide low-latency UL access to as many users in a cell as possible, SR resources need to be used efficiently so they can be configured with short periodicity."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Hard partitioning of SR resources among triggers is inefficient and should be avoided; multi-bit SR payload can indicate trigger type instead.",
+   "quote": "As we know that hard partitioning is a very inefficient use of resources, it should be avoided as much as possible in 6G."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Coupling remaining time to PDCP discard timer is inappropriate for non-real-time traffic where early discards reduce throughput.",
+   "quote": "In fact, for traffic using protocols such as TCP or QUIC, preemptive discard of data packets can cripple the throughput."
+  }
+ ],
+ "reported": []
+}

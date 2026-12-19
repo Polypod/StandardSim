@@ -1,0 +1,3214 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.1",
+ "issues": [
+  {
+   "id": "I1",
+   "title": "PDCP/RLC layer structure for single SN",
+   "question": "Should PDCP and RLC be merged into a single layer or remain as separate layers for 6G?",
+   "options": [
+    {
+     "id": "I1.a",
+     "label": "Merge PDCP and RLC into a single layer"
+    },
+    {
+     "id": "I1.b",
+     "label": "Keep PDCP and RLC as separate layers with unified SN"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I2",
+   "title": "SN assignment location under separate layers",
+   "question": "If PDCP and RLC remain separate, where should the unified SN be assigned and carried?",
+   "options": [
+    {
+     "id": "I2.a",
+     "label": "SN assigned by PDCP, carried in PDCP header (reused by RLC internally)"
+    },
+    {
+     "id": "I2.b",
+     "label": "SN assigned by PDCP, carried in RLC header"
+    },
+    {
+     "id": "I2.c",
+     "label": "Separate SNs per layer (retain 5G design)"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I3",
+   "title": "L2 ARQ scope expansion",
+   "question": "Should L2 retransmission functionality integrate RLC ARQ and PDCP retransmissions into a single mechanism?",
+   "options": [
+    {
+     "id": "I3.a",
+     "label": "Integrate RLC ARQ and PDCP retransmission into a single L2 retransmission mechanism"
+    },
+    {
+     "id": "I3.b",
+     "label": "Retain separate retransmission mechanisms at PDCP and RLC"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I4",
+   "title": "PDCP control PDU handling under single SN",
+   "question": "How should PDCP control PDUs be handled when a single SN is used?",
+   "options": [
+    {
+     "id": "I4.a",
+     "label": "Assign SN to PDCP control PDUs from the same sequence space"
+    },
+    {
+     "id": "I4.b",
+     "label": "Assign separate SN space for PDCP control PDUs"
+    },
+    {
+     "id": "I4.c",
+     "label": "Transmit PDCP control PDUs on SRB instead of DRB"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I5",
+   "title": "SN gap handling under single SN",
+   "question": "What mechanism should handle SN gaps caused by SDU discard or duplication activation/deactivation?",
+   "options": [
+    {
+     "id": "I5.a",
+     "label": "SN gap report from PDCP to RLC to advance receive window"
+    },
+    {
+     "id": "I5.b",
+     "label": "Reset RLC receiving window based on PDCP state variables"
+    },
+    {
+     "id": "I5.c",
+     "label": "Other mechanism (to be studied)"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I6",
+   "title": "RLC mode unification",
+   "question": "Should 6G adopt a common framework unifying RLC AM and UM modes?",
+   "options": [
+    {
+     "id": "I6.a",
+     "label": "Common configurable framework replacing separate AM and UM modes"
+    },
+    {
+     "id": "I6.b",
+     "label": "Retain separate AM and UM modes as in 5G"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I7",
+   "title": "SDU discard enhancement",
+   "question": "How should SDU discard be enhanced for diverse QoS requirements in 6G?",
+   "options": [
+    {
+     "id": "I7.a",
+     "label": "Enhanced dynamic discard adapting to application QoE and path latency variations"
+    },
+    {
+     "id": "I7.b",
+     "label": "Retain 5G baseline discard (timer-based, PDU Set, PSI) pending SA service requirements"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I8",
+   "title": "Reordering enhancement",
+   "question": "How should reordering be enhanced for 6G to address memory and QoE needs?",
+   "options": [
+    {
+     "id": "I8.a",
+     "label": "Enhanced adaptive reordering reducing memory usage and supporting multiple flows with different requirements"
+    },
+    {
+     "id": "I8.b",
+     "label": "Retain 5G PDCP reordering mechanism as baseline"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I9",
+   "title": "Pre-processing support",
+   "question": "Should pre-processing functionality be supported in 6G L2?",
+   "options": [
+    {
+     "id": "I9.a",
+     "label": "Support pre-processing in 6G L2"
+    },
+    {
+     "id": "I9.b",
+     "label": "Do not introduce pre-processing / not needed now"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I10",
+   "title": "RLC segmentation approach",
+   "question": "Should 6G introduce an atomic RLC mode disabling segmentation for high data rates?",
+   "options": [
+    {
+     "id": "I10.a",
+     "label": "Introduce atomic RLC mode where segmentation is disabled and IP packets are delivered whole"
+    },
+    {
+     "id": "I10.b",
+     "label": "Retain existing RLC segmentation as in 5G"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I11",
+   "title": "L2 multiplexing architecture",
+   "question": "Should L2 multiplexing be split into MAC-level inter-LCH and upper-layer intra-LCH multiplexing?",
+   "options": [
+    {
+     "id": "I11.a",
+     "label": "Split multiplexing: MAC handles inter-LCH, upper layer handles intra-LCH"
+    },
+    {
+     "id": "I11.b",
+     "label": "Retain current single-layer multiplexing approach"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I12",
+   "title": "Intra-UE prioritization for 6G",
+   "question": "Should 6G support intra-UE prioritization across logical channels?",
+   "options": [
+    {
+     "id": "I12.a",
+     "label": "Support intra-UE prioritization in 6G"
+    },
+    {
+     "id": "I12.b",
+     "label": "Do not support intra-UE prioritization"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I13",
+   "title": "QoS flow to DRB remapping",
+   "question": "Should 6G enable dynamic QoS flow to DRB remapping in a simpler way than reflective QoS?",
+   "options": [
+    {
+     "id": "I13.a",
+     "label": "Study simplified QoS flow to DRB remapping mechanism"
+    },
+    {
+     "id": "I13.b",
+     "label": "Do not support dynamic QoS flow to DRB remapping"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I14",
+   "title": "Packet duplication for 6G",
+   "question": "Should packet duplication be supported for 6G use cases requiring high reliability/low latency?",
+   "options": [
+    {
+     "id": "I14.a",
+     "label": "Support packet duplication (at least over 2 legs) in 6G"
+    },
+    {
+     "id": "I14.b",
+     "label": "Defer decision pending further use case analysis"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I15",
+   "title": "Queue management and congestion notification in L2",
+   "question": "Should 6G L2 support faster queue management via SN gap indication and congestion notification in the L2 header?",
+   "options": [
+    {
+     "id": "I15.a",
+     "label": "Support SN gap indication and congestion notification in L2 header"
+    },
+    {
+     "id": "I15.b",
+     "label": "Do not add congestion notification to L2 header"
+    }
+   ],
+   "exclusive": false
+  },
+  {
+   "id": "I16",
+   "title": "Flexible routing within a QoS flow to separate LCHs",
+   "question": "Should upper UP support routing packets within a QoS flow to separate LCHs based on varying delay/reliability/importance?",
+   "options": [
+    {
+     "id": "I16.a",
+     "label": "Support flexible intra-QoS-flow routing to separate LCHs"
+    },
+    {
+     "id": "I16.b",
+     "label": "Do not support intra-QoS-flow routing to separate LCHs"
+    }
+   ],
+   "exclusive": true
+  }
+ ],
+ "documents": [
+  {
+   "tdoc": "R2-2601444",
+   "source": "vivo",
+   "companies": [
+    "vivo"
+   ],
+   "title": "Considerations on User Plane functionalities",
+   "agenda_item": "9.3.1.1",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601463",
+   "source": "Qualcomm Incorporated",
+   "companies": [
+    "Qualcomm"
+   ],
+   "title": "Discussion on functionalities for upper user plane",
+   "agenda_item": "9.3.1.1",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601556",
+   "source": "OPPO",
+   "companies": [
+    "OPPO"
+   ],
+   "title": "Discussion on single SN solutions",
+   "agenda_item": "9.3.1.1",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601622",
+   "source": "Huawei, HiSilicon",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ],
+   "title": "Discussion for upper user plane functionalities",
+   "agenda_item": "9.3.1.1",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601829",
+   "source": "Apple",
+   "companies": [
+    "Apple"
+   ],
+   "title": "Views on 6G User Plane: L2 Functionalities",
+   "agenda_item": "9.3.1.1",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601894",
+   "source": "Nokia",
+   "companies": [
+    "Nokia"
+   ],
+   "title": "Upper UP functionalities",
+   "agenda_item": "9.3.1.1",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602039",
+   "source": "LG Electronics Inc.",
+   "companies": [
+    "LG Electronics"
+   ],
+   "title": "Discussion on support for L4S in 6G radio protocol",
+   "agenda_item": "9.3.1.1",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602041",
+   "source": "Lenovo",
+   "companies": [
+    "Lenovo"
+   ],
+   "title": "Further Discussion of upper User Plane Functionalities",
+   "agenda_item": "9.3.1.1",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602178",
+   "source": "Ericsson",
+   "companies": [
+    "Ericsson"
+   ],
+   "title": "6G UP Functionality",
+   "agenda_item": "9.3.1.1",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602557",
+   "source": "Fraunhofer IIS, Fraunhofer HHI",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ],
+   "title": "Atomic transfer mode for RLC",
+   "agenda_item": "9.3.1.1",
+   "summary": false
+  }
+ ],
+ "items": [
+  {
+   "ref": "R2-2601444 O1",
+   "tdoc": "R2-2601444",
+   "kind": "observation",
+   "text": "No ARQ retransmission for PDCP control PDUs will not lead to functional problems, but may incur resource inefficiency and degrade user experience."
+  },
+  {
+   "ref": "R2-2601444 O2",
+   "tdoc": "R2-2601444",
+   "kind": "observation",
+   "text": "If PDCP control PDU does not have an L2 SN, it cannot support (re-)segmentation and delay or reorganization may be inevitable."
+  },
+  {
+   "ref": "R2-2601444 O3",
+   "tdoc": "R2-2601444",
+   "kind": "observation",
+   "text": "Dynamic activation/deactivation of CA PDCP duplcation will result in non-consecutive SNs in RLC, which affects ARQ function. A possible solution is to migrate ARQ function to PDCP layer."
+  },
+  {
+   "ref": "R2-2601444 O4",
+   "tdoc": "R2-2601444",
+   "kind": "observation",
+   "text": "A potential robustness issue for separate layer design is observed that fake PDCP PDUs may update RLC variables deliberately and block authentic packets to be processed later."
+  },
+  {
+   "ref": "R2-2601444 O5",
+   "tdoc": "R2-2601444",
+   "kind": "observation",
+   "text": "The duplicated functions, such as re-ordering, window maintenance, status report and SDU discard, can be designed in a more efficient manner by merging PDCP and RLC."
+  },
+  {
+   "ref": "R2-2601444 O6",
+   "tdoc": "R2-2601444",
+   "kind": "observation",
+   "text": "In merged layer, fake PDUs could be idenfitied by security function and will not update ARQ state and SN status variables deliberately. Authentic packets can still be processed when received later."
+  },
+  {
+   "ref": "R2-2601444 O7",
+   "tdoc": "R2-2601444",
+   "kind": "observation",
+   "text": "Merged layer with a single sequence numbering functionality is feasible even in function split scenarios."
+  },
+  {
+   "ref": "R2-2601444 P1",
+   "tdoc": "R2-2601444",
+   "kind": "proposal",
+   "text": "RAN2 to further study whether L2 SN needs to be allocated to a PDCP control PDU in a single sequence numbering functionality for 6GR."
+  },
+  {
+   "ref": "R2-2601444 P2",
+   "tdoc": "R2-2601444",
+   "kind": "proposal",
+   "text": "RAN2 to further investigate a single sequence numbering functionality on the basis of merging the PDCP and RLC layers into one layer. Otherwise, two sub-layers with two separate SNs will be retained."
+  },
+  {
+   "ref": "R2-2601444 P3",
+   "tdoc": "R2-2601444",
+   "kind": "proposal",
+   "text": "5G SDU discarding mechanism can be a baseline for 6GR, i.e. including timer based SDU discard, PDU Set discard and PSI based SDU discard. Further enhancement and more granular discarding and congestion control are FFS and waiting for 6G service or QoS requirements, e.g. from SA4 or SA2."
+  },
+  {
+   "ref": "R2-2601444 O8",
+   "tdoc": "R2-2601444",
+   "kind": "observation",
+   "text": "The legacy L2 protocol with 1 DRB-to-1 LCH mapping design is not efficient for future mobile AI traffic with varying characteristics and requirements."
+  },
+  {
+   "ref": "R2-2601444 P4",
+   "tdoc": "R2-2601444",
+   "kind": "proposal",
+   "text": "Upper UP supports a function to route packets within a QoS flow to separate LCHs flexibly, based on at least varying delay requirement, variable reliability requirement or dynamic PDU set importance. FFS how to implement such function to L2 protocol layers."
+  },
+  {
+   "ref": "R2-2601444 O9",
+   "tdoc": "R2-2601444",
+   "kind": "observation",
+   "text": "Removing RLC concatenation function in NR enables RLC pre-processing, which can reduce the processing complexity of TB generation after grant reception. One side effect is increased L2 header overhead, e.g., more LCID fields."
+  },
+  {
+   "ref": "R2-2601444 O10",
+   "tdoc": "R2-2601444",
+   "kind": "observation",
+   "text": "RLC layer could perform pre-processing if subheader of a RLC SDU is interlaced with the SDU part in the PDU format."
+  },
+  {
+   "ref": "R2-2601444 O11",
+   "tdoc": "R2-2601444",
+   "kind": "observation",
+   "text": "Layer 2 header overhead could be reduced if multiple RLC SDUs can be multiplexed into a single RLC PDU."
+  },
+  {
+   "ref": "R2-2601444 P5",
+   "tdoc": "R2-2601444",
+   "kind": "proposal",
+   "text": "RAN2 to study splitting L2 multiplexing function into a MAC-level inter-LCH multiplexing and an upper layer intra-LCH multiplexing for 6GR, for the sake of both pre-processing and reduced L2 header overhead. 4. Reference"
+  },
+  {
+   "ref": "R2-2601463 O1",
+   "tdoc": "R2-2601463",
+   "kind": "observation",
+   "text": "SN related study should consider which functionalities require interaction with the lower layers as those impact system latency and resource efficiency."
+  },
+  {
+   "ref": "R2-2601463 P1",
+   "tdoc": "R2-2601463",
+   "kind": "proposal",
+   "text": "For SN-dependent functionalities, (Re)segmentation/reassembly and ARQ should be performed by RLC due to their real-time low-latency requirements."
+  },
+  {
+   "ref": "R2-2601463 O2",
+   "tdoc": "R2-2601463",
+   "kind": "observation",
+   "text": "RAN2 should study the issue of single sequence numbers for the following scenarios: - Scenario 1: Assuming no CU-DU split (or equivalent) and no Dual Connectivity. - Scenario 2: Assuming CU-DU split (or equivalent) and no Dual Connectivity. - Scenario 3: Assuming CU-DU split (or equivalent) and possible Dual Connectivity, e.g., for FR1/FR2 non-collocated deployments discussed by RANP."
+  },
+  {
+   "ref": "R2-2601463 P2",
+   "tdoc": "R2-2601463",
+   "kind": "proposal",
+   "text": "RAN2 to take Table 1 as a starting point for the unified Sequence number study considering the following three options based on the deployment scenario: - Option 1: PDCP and RLC operate with separate sequence numbers, like 5G. - Option 2: Unified Sequence numbers between PDCP and RLC, but separate layers. - Option 3: Merge PDCP and RLC into a single layer. > The study can be concluded based on RANP decision on HLS and 6G-6G aggregation."
+  },
+  {
+   "ref": "R2-2601463 O3",
+   "tdoc": "R2-2601463",
+   "kind": "observation",
+   "text": "5G mandates that an RLC status report must be transmitted into a single TB, leading to excessive delay in retransmission and waste in UL resources."
+  },
+  {
+   "ref": "R2-2601463 O4",
+   "tdoc": "R2-2601463",
+   "kind": "observation",
+   "text": "Field data shows that the issue of truncation of RLC Status PDU is common for NACK-carrying RLC status PDUs."
+  },
+  {
+   "ref": "R2-2601463 P3",
+   "tdoc": "R2-2601463",
+   "kind": "proposal",
+   "text": "RAN2 to study how RLC Status control PDU can be efficiently adapted to small grants."
+  },
+  {
+   "ref": "R2-2601463 O5",
+   "tdoc": "R2-2601463",
+   "kind": "observation",
+   "text": "Up to Rel-18, RLC for DRBs operated in two modes: 1) RLC UM: Minimized latency with no reliability guarantees at RLC level. 2) RLC AM: Operates at a 100% reliability with unbounded RLC latency (except for PDCP discard timer)."
+  },
+  {
+   "ref": "R2-2601463 P4",
+   "tdoc": "R2-2601463",
+   "kind": "proposal",
+   "text": "RAN2 to study how RLC AM (ARQ) can operate at different reliability and latency targets depending on diverse QoS requirements, e.g., by introducing Tx-discard/move window signaling to Rx."
+  },
+  {
+   "ref": "R2-2601463 O6",
+   "tdoc": "R2-2601463",
+   "kind": "observation",
+   "text": "5G static PDCP discard timer mechanism leads to the following issues: - Per-packet discard timer leads to discarding of application bursts without considering if this leads to improvement of degradation of QoE. - Single Static timer that does not adapt to path latency variations provide a very coarse tool for controlling application delay."
+  },
+  {
+   "ref": "R2-2601463 P5",
+   "tdoc": "R2-2601463",
+   "kind": "proposal",
+   "text": "RAN2 to study how to enhance PDCP/RLC discarding mechanisms in 6G to achieve the following goals, if possible - Adapt to application QoE and path latency variations in determining what to discard. - Support multiple flows in a DRB with different discard requirements."
+  },
+  {
+   "ref": "R2-2601463 O7",
+   "tdoc": "R2-2601463",
+   "kind": "observation",
+   "text": "5G PDCP reordering mechanism causes high Rx memory requirements at DL peak throughput and lacks ability to adapt to QoE."
+  },
+  {
+   "ref": "R2-2601463 P6",
+   "tdoc": "R2-2601463",
+   "kind": "proposal",
+   "text": "RAN2 to study how to enhance PDCP reordering in 6G to achieve the following goals, if possible: - Adapt to application QoE needs. - Reduce memory usage at high DL throughput. - Support multiple flows in a DRB with different reordering requirements."
+  },
+  {
+   "ref": "R2-2601556 O1",
+   "tdoc": "R2-2601556",
+   "kind": "observation",
+   "text": "For the single-SN Option with separate PDCP and RLC, PDCP entity should be responsible for allocating the SN, as the PDCP SN is used to construct PDCP COUNT which is used as the input for integrity protection and cyphering."
+  },
+  {
+   "ref": "R2-2601556 O2",
+   "tdoc": "R2-2601556",
+   "kind": "observation",
+   "text": "Compared with Option 2 (separate layers with SN added in RLC header), Option 3 (separate layers with SN added in RLC header) has difficulty to support lossless handover based on PDCP status report."
+  },
+  {
+   "ref": "R2-2601556 O3",
+   "tdoc": "R2-2601556",
+   "kind": "observation",
+   "text": "If the PDCP SN is removed from the PDCP header as Option 3, 6G is more vulnerable to security attack, compared with 5G for which the PDCP header including PDCP SN is integrity protected."
+  },
+  {
+   "ref": "R2-2601556 P1",
+   "tdoc": "R2-2601556",
+   "kind": "proposal",
+   "text": "RAN2 is kindly requested to consider the following options to achieve single SN: - Option 1: PDCP and RLC are merged into a single layer. - Option 2: PDCP and RLC are separate layers with SN added in PDCP header. Namely, Option 3 that PDCP and RLC are separate layers with SN added in RLC header is excluded."
+  },
+  {
+   "ref": "R2-2601556 O4",
+   "tdoc": "R2-2601556",
+   "kind": "observation",
+   "text": "Merging PDCP and RLC simplifies transmission/reception procedures, e.g. removal of cross-layer interactions, a single Tx window, single Rx window, single duplication detection, single SDU discard procedure and single retransmission procedure for SDU/segments."
+  },
+  {
+   "ref": "R2-2601556 O5",
+   "tdoc": "R2-2601556",
+   "kind": "observation",
+   "text": "Merging PDCP and RLC requires redesign of transmission and reception mechanism that imposes standardization effort and creates implementation challenges in CU/DU split architecture."
+  },
+  {
+   "ref": "R2-2601556 O6",
+   "tdoc": "R2-2601556",
+   "kind": "observation",
+   "text": "Option 2 (separate layers with SN in PDCP header) retains the PDCP and RLC functions alike 5G."
+  },
+  {
+   "ref": "R2-2601556 O7",
+   "tdoc": "R2-2601556",
+   "kind": "observation",
+   "text": "Option 2 of separate layers with SN in PDCP header causes extra implementation complexities/issues, including PDCP SN visibility to RLC, the PDCP reordering window blocking for data due to the transmission loss/delay of PDCP Control PDU with SN, the SN gap caused by the PDCP discard and the differentiated handling of RLC state variable initialization at RLC reestablishment."
+  },
+  {
+   "ref": "R2-2601556 P2",
+   "tdoc": "R2-2601556",
+   "kind": "proposal",
+   "text": "RAN2 is kindly requested to capture the following benefits and drawbacks of Option 1 (merged PDCP+RLC) and Option 2 (separate PDCP/RLC) in the RAN2 6G TR 38.760-2."
+  },
+  {
+   "ref": "R2-2601622 O1-1",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "Merged PDCP and RLC layer would impose multiple functionality difficulties for various dual connectivity options."
+  },
+  {
+   "ref": "R2-2601622 O1-2",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "Merging PDCP and RLC would complicate the CU-DU split functionality under RAN3 discussion."
+  },
+  {
+   "ref": "R2-2601622 O1-3",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "Merging PDCP and RLC into one layer will impact the handover procedure."
+  },
+  {
+   "ref": "R2-2601622 O1-4",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "It is unclear how to support data duplication when PDCP and RLC are merged."
+  },
+  {
+   "ref": "R2-2601622 P1",
+   "tdoc": "R2-2601622",
+   "kind": "proposal",
+   "text": "Postpone the study on merged PDCP/RLC layer for single SN after progress made for migration options and CU-DU split. For now, assume separate RLC and PDCP layer for single SN."
+  },
+  {
+   "ref": "R2-2601622 O2-1",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "Single SN can simplify the per packet processing."
+  },
+  {
+   "ref": "R2-2601622 O2-2",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "Single SN can enable synchronized reception window for PDCP and RLC layers."
+  },
+  {
+   "ref": "R2-2601622 O2-3",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "Single SN reduces the L2 header overhead."
+  },
+  {
+   "ref": "R2-2601622 P2",
+   "tdoc": "R2-2601622",
+   "kind": "proposal",
+   "text": "Confirm the main benefits of single PDCP and RLC SN as reduced processing complexity, synchronized PDCP and RLC SN, and reduced overhead."
+  },
+  {
+   "ref": "R2-2601622 O3-1",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "If the SN is exclusively contained in the PDCP header, the RLC layer may not be able to correctly reassemble segmented SDUs."
+  },
+  {
+   "ref": "R2-2601622 O4-1",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "SN gap issues should be resolved under the single SN mechanism."
+  },
+  {
+   "ref": "R2-2601622 O4-2",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "Dynamic activation of PDCP duplication introduces SN gaps at the RLC layer of secondary path(s)."
+  },
+  {
+   "ref": "R2-2601622 O5-1",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "RAN2 should consider how to handle the PDCP control PDUs under the single SN mechanism."
+  },
+  {
+   "ref": "R2-2601622 O6-1",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "Single SN will cause SN gap at the RLC layer for AM DRB after handover."
+  },
+  {
+   "ref": "R2-2601622 P3",
+   "tdoc": "R2-2601622",
+   "kind": "proposal",
+   "text": "The single SN is assigned by PDCP and carried in the RLC header."
+  },
+  {
+   "ref": "R2-2601622 P4",
+   "tdoc": "R2-2601622",
+   "kind": "proposal",
+   "text": "SN gap report is supported in RLC layer for SN gap report when PDCP SDU discard or PDCP duplication activation is performed."
+  },
+  {
+   "ref": "R2-2601622 P5",
+   "tdoc": "R2-2601622",
+   "kind": "proposal",
+   "text": "RAN2 to handle the issue of PDCP control PDU under the single SN by the following: - Option 1: Assign PDCP SNs for PDCP control PDUs and trigger SN gap report to indicate discard of PDCP control PDUs; - Option 2: Assign separate PDCP SN to PDCP control PDUs; - Option 3: Transmit the control PDUs on SRB."
+  },
+  {
+   "ref": "R2-2601622 P6",
+   "tdoc": "R2-2601622",
+   "kind": "proposal",
+   "text": "The RLC receiving window is reset based on PDCP state variables during handover for AM DRB."
+  },
+  {
+   "ref": "R2-2601622 O7-1",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "The following functions can remain in the PDCP layer: - PDCP supports performs security protection and header compression; - PDCP at the transmitting side controls SDU discard and provides indications to RLC; - PDCP at the receiving side performs duplicate detection and discard."
+  },
+  {
+   "ref": "R2-2601622 O7-2",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "The receiving PDCP cannot perform pre-processing when RLC performs reordering."
+  },
+  {
+   "ref": "R2-2601622 O7-3",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "Supporting reordering at RLC will cause critical issues to the handover procedure."
+  },
+  {
+   "ref": "R2-2601622 O7-4",
+   "tdoc": "R2-2601622",
+   "kind": "observation",
+   "text": "RLC status report is sufficient and there is no need to support PDCP status report under single SN."
+  },
+  {
+   "ref": "R2-2601622 P7",
+   "tdoc": "R2-2601622",
+   "kind": "proposal",
+   "text": "PDCP and RLC support the following functionalities respectively: - PDCP: SN assignment, security protection, header compression, SDU discard, duplicate detection and discard, reordering, PDCP re-establishment; - RLC: segmentation and reassembly, SN gap report, ARQ operations (for RLC AM), status report, RLC re-establishment."
+  },
+  {
+   "ref": "R2-2601829 P1",
+   "tdoc": "R2-2601829",
+   "kind": "proposal",
+   "text": "Reflective QoS is complicated for UE implementation, while dynamic remapping between QoS flows and DRBs may still be useful in certain situations (e.g. to handle congestion). RAN2 should study how to enable QoS flow to DRB remapping in a simpler way."
+  },
+  {
+   "ref": "R2-2601829 P2",
+   "tdoc": "R2-2601829",
+   "kind": "proposal",
+   "text": "RAN2 can further discuss if packet duplication should be employed to meet the latency/reliability requirement of certain 6G use cases."
+  },
+  {
+   "ref": "R2-2601829 P3",
+   "tdoc": "R2-2601829",
+   "kind": "proposal",
+   "text": "RAN2 can de-prioritize the discussions about whether PDU Set handling is supported in 6GR, until more progress is made by SA2/SA4."
+  },
+  {
+   "ref": "R2-2601829 P4",
+   "tdoc": "R2-2601829",
+   "kind": "proposal",
+   "text": "6GR does not need to support intra-UE prioritization."
+  },
+  {
+   "ref": "R2-2601829 P5",
+   "tdoc": "R2-2601829",
+   "kind": "proposal",
+   "text": "With single SN design, we can assume that lower layer can parse SN information assigned in higher layer, to enable procedures that require SN information (e.g. RLC segmentation)."
+  },
+  {
+   "ref": "R2-2601829 P6",
+   "tdoc": "R2-2601829",
+   "kind": "proposal",
+   "text": "With single SN design, SN should also be assigned to Control PDUs."
+  },
+  {
+   "ref": "R2-2601829 P7",
+   "tdoc": "R2-2601829",
+   "kind": "proposal",
+   "text": "Regardless of whether PDCP and RLC should be merged into one single layer, L2 retransmission functionality across different layers (for L2 ARQ and RRC procedures) can be integrated into a single functionality."
+  },
+  {
+   "ref": "R2-2601894 P1",
+   "tdoc": "R2-2601894",
+   "kind": "proposal",
+   "text": "Packet Duplication, at least with duplication over for 2 legs, at transmission side is supported for 6G."
+  },
+  {
+   "ref": "R2-2601894 P2",
+   "tdoc": "R2-2601894",
+   "kind": "proposal",
+   "text": "Address the potential issues with single SN approach, e.g., on handling of PDCP control PDU, scenarios where RLC SN starts with non-zero after RLC and PDCP re-establishment, and SN gap for secondary RLC entity after"
+  },
+  {
+   "ref": "R2-2601894 P3",
+   "tdoc": "R2-2601894",
+   "kind": "proposal",
+   "text": "RAN2 consider one non-transparent RLC mode for 6G, where retransmissions and acknowledgements are configurable with a common framework for RLC AM and UM."
+  },
+  {
+   "ref": "R2-2602041 P1",
+   "tdoc": "R2-2602041",
+   "kind": "proposal",
+   "text": "The Layer 2 PDU format/header design philosophy largely aimed at optimizing overhead “down to the last bit”. While this approach minimizes signaling overhead, it has resulted in complex and fragmented format/header structures in the specifications. For 6G, such complexity should be avoided."
+  },
+  {
+   "ref": "R2-2602041 P2",
+   "tdoc": "R2-2602041",
+   "kind": "proposal",
+   "text": "RAN2 should study solutions which enable UE to adapt NW parameter/configurations, e.g. RLC timer or LCH priority, intelligently within some limited ranges which are under network control."
+  },
+  {
+   "ref": "R2-2602041 P3",
+   "tdoc": "R2-2602041",
+   "kind": "proposal",
+   "text": "RAN2 to study PDCP discard mechanism and reordering procedure in 6G considering that packets of a radio bearer have different latency/reliability requirements."
+  },
+  {
+   "ref": "R2-2602041 P4",
+   "tdoc": "R2-2602041",
+   "kind": "proposal",
+   "text": "Pre-processing functionality is supported in 6G."
+  },
+  {
+   "ref": "R2-2602041 P5",
+   "tdoc": "R2-2602041",
+   "kind": "proposal",
+   "text": "For the case of separate PDCP and RLC protocol layer, PDCP assigns the SN. SN is reused in RLC layer for the corresponding operations. The SN is signalled within the RLC header."
+  },
+  {
+   "ref": "R2-2602041 P6",
+   "tdoc": "R2-2602041",
+   "kind": "proposal",
+   "text": "RAN2 to further study whether PDCP control PDU is associated with a SN. Furthermore, RAN2 should discuss whether PDCP/RLC control PDUs are sent within the same LCH as the data PDUs or whether there are sent on a separate LCH in order to enable a different treatment over the air interface."
+  },
+  {
+   "ref": "R2-2602041 P7",
+   "tdoc": "R2-2602041",
+   "kind": "proposal",
+   "text": "RAN2 to study potential L2 protocol simplification by considering a common retransmission mechanism at L2 covering RLC ARQ and PDCP retransmissions."
+  },
+  {
+   "ref": "R2-2602041 P8",
+   "tdoc": "R2-2602041",
+   "kind": "proposal",
+   "text": "RAN2 to discuss enhancements for the Uplink prioritization /LCP procedure compared to NR LCP, e.g. adjust to the changing significance of a data packet from the perspective of user experience"
+  },
+  {
+   "ref": "R2-2602178 O1",
+   "tdoc": "R2-2602178",
+   "kind": "observation",
+   "text": "Complexities in 5G’s protocol stack stem from separated state variables, packet queues, retransmission schemes and reordering mechanisms among protocol layers, affecting both transmitter and receiver side."
+  },
+  {
+   "ref": "R2-2602178 O2",
+   "tdoc": "R2-2602178",
+   "kind": "observation",
+   "text": "For combined protocol, SN reuse is straight forward in the combined protocol. Simplification is achieved as it enables maintaining single window state, single protocol header, reduced state variables and timers."
+  },
+  {
+   "ref": "R2-2602178 O3",
+   "tdoc": "R2-2602178",
+   "kind": "observation",
+   "text": "For separate protocols, SN reuse requires inter-layer interactions to synchronize state variables. Overhead advantages can be achieved if only a single header is transmitted over air."
+  },
+  {
+   "ref": "R2-2602178 O4",
+   "tdoc": "R2-2602178",
+   "kind": "observation",
+   "text": "Pre-processing implementations may include at least SN assignment, encryption, integrity protection, and preparing of protocol headers."
+  },
+  {
+   "ref": "R2-2602178 O5",
+   "tdoc": "R2-2602178",
+   "kind": "observation",
+   "text": "Pre-processing capability on transmitter side is essential to achieve the 6G target of minimizing processing and memory transfers."
+  },
+  {
+   "ref": "R2-2602178 O6",
+   "tdoc": "R2-2602178",
+   "kind": "observation",
+   "text": "Indications to manage queueing latency in RAN to transport layer are essential to reduce overall end-to-end latency and are subject to delays considering 5G’s need for pre-processing."
+  },
+  {
+   "ref": "R2-2602178 P1",
+   "tdoc": "R2-2602178",
+   "kind": "proposal",
+   "text": "RAN2 studies protocols and their functionalities for the air interface, optimizing for Uu and from UE point of view, while RAN3 can consider potential disaggregation of RAN functionalities."
+  },
+  {
+   "ref": "R2-2602178 P2",
+   "tdoc": "R2-2602178",
+   "kind": "proposal",
+   "text": "Capture above analysis for SN reuse on combined and separate RLC/PDCP protocols in the TR."
+  },
+  {
+   "ref": "R2-2602178 P3",
+   "tdoc": "R2-2602178",
+   "kind": "proposal",
+   "text": "Study common framework in 6G RLC for AM and UM operation."
+  },
+  {
+   "ref": "R2-2602178 P4",
+   "tdoc": "R2-2602178",
+   "kind": "proposal",
+   "text": "To achieve lower end-to-end latencies for general services (e.g. eMBB), study support for faster queue management as an integral component of 6G RAN, i.e. support SN gap indication & congestion notification in L2 header."
+  },
+  {
+   "ref": "R2-2602557 O1",
+   "tdoc": "R2-2602557",
+   "kind": "observation",
+   "text": "Internet protocols are designed as such that at least 1280 octets payload must be supported without IPv6 fragmentation. 1500 octets MTU is preferred."
+  },
+  {
+   "ref": "R2-2602557 O2",
+   "tdoc": "R2-2602557",
+   "kind": "observation",
+   "text": "Internet end-to-end MTUs (1280-1500 octets) will remain for 6G era. As a consequence, 6G will have to handle more IP packets"
+  },
+  {
+   "ref": "R2-2602557 O3",
+   "tdoc": "R2-2602557",
+   "kind": "observation",
+   "text": "RLC segmentation creates a bottleneck of processing both at transmitter and receiver. The transmitter cannot apply pre-processing. The receiver gets blocked at reassembly."
+  },
+  {
+   "ref": "R2-2602557 O4",
+   "tdoc": "R2-2602557",
+   "kind": "observation",
+   "text": "RLC segmentation does not add any benefit at high data rates as TBs can already carry hundreds of IP packets in one piece."
+  },
+  {
+   "ref": "R2-2602557 O5",
+   "tdoc": "R2-2602557",
+   "kind": "observation",
+   "text": "RLC segmentation is only needed for low data rate links"
+  },
+  {
+   "ref": "R2-2602557 P1",
+   "tdoc": "R2-2602557",
+   "kind": "proposal",
+   "text": "6G can deliver packets of 1500 octets, at IP level, without causing any fragmentation."
+  },
+  {
+   "ref": "R2-2602557 P2",
+   "tdoc": "R2-2602557",
+   "kind": "proposal",
+   "text": "6G shall adopt all possible measures to optimize per-packet processing."
+  },
+  {
+   "ref": "R2-2602557 P3",
+   "tdoc": "R2-2602557",
+   "kind": "proposal",
+   "text": "RAN2 to study an atomic RLC mode, where RLC segmentation is disabled and IP packets are only delivered in one piece."
+  }
+ ],
+ "links": [
+  {
+   "ref": "R2-2601444 O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601444 O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601444 O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 O6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 O7",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601444 P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601444 P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 O8",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 P4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 O9",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 O10",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 O11",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601444 P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601463 P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601463 P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601463 P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601463 P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601463 P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601463 P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601463 P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601463 P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601556 O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601556 O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601556 O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601556 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601556 P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601556 P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601556 P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601556 O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601556 O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601556 O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601556 O7",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601556 O7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601556 P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601556 P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 O1-1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601622 O1-2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601622 O1-3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601622 O1-4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601622 P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601622 O2-1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 O2-2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 O2-3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 O3-1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601622 P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601622 P3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601622 O4-1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 O4-2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 O5-1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601622 O5-1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601622 O5-1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601622 O6-1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 P6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 O7-2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601622 O7-3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601622 O7-4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601622 P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601622 P7",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601829 P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601829 P2",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601829 P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601829 P4",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601829 P5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601829 P6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601829 P7",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601894 P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601894 P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601894 P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602041 P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602041 P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602041 P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602041 P5",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602041 P6",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602041 P7",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602041 P8",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602178 O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602178 O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602178 O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602178 O5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602178 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602178 P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602178 P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602178 P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602178 P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602557 O1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602557 O2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602557 O3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602557 O4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602557 O5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602557 P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602557 P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602557 P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate layers with shared SN face difficulty supporting ARQ retransmission and segmentation for PDCP control PDUs.",
+   "quote": "Difficulty to support ARQ retransmission and RLC segmentation for PDCP control PDUs.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic CA duplication causes non-consecutive SNs in RLC, breaking ARQ function.",
+   "quote": "Dynamic activation/deactivation of CA PDCP duplcation will result in non-consecutive SNs in RLC, which affects ARQ function.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fake PDCP PDUs can update RLC variables deliberately and block authentic packets in separate layer design.",
+   "quote": "A potential robustness issue for separate layer design is observed that fake PDCP PDUs may update RLC variables deliberately and block authentic packets to be processed later.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merging PDCP and RLC eliminates duplicated functions like reordering, window maintenance, status report and SDU discard.",
+   "quote": "The duplicated functions, such as re-ordering, window maintenance, status report and SDU discard, can be designed in a more efficient manner by merging PDCP and RLC.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer provides higher robustness against fake base station attacks via security verification before ARQ state updates.",
+   "quote": "In merged layer, fake PDUs could be idenfitied by security function and will not update ARQ state and SN status variables deliberately. Authentic packets can still be processed when received later.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer with single SN is feasible even with CU-DU functional split.",
+   "quote": "Merged layer with a single sequence numbering functionality is feasible even in function split scenarios.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer achieves the most significant overhead reduction through header savings and byte-alignment.",
+   "quote": "Merging into one layer, not only saving one SN field but also common byte-alignment can lead to the most significant reduction in header overhead.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two layers with shared SN reduce L2 header overhead by saving one SN field compared to NR.",
+   "quote": "Reduced L2 header overhead, e.g., saving one SN field in most cases.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Assigning L2 SN to PDCP control PDUs enables unified receive operations without distinguishing control from data PDUs.",
+   "quote": "Assigning an L2 SN to PDCP control PDUs helps enable unified receive operations at the RLC receive side, since L2 SN can be allocated uniformly without distinguishing between PDCP control and data PDUs.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Detailed QoS framework and service requirements should wait for other working groups before enhancing discard mechanisms.",
+   "quote": "The detailed QoS framework and service requirements being discussed can be waited from other working groups, e.g. SA4 and SA2.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Splitting multiplexing into MAC-level inter-LCH and upper-layer intra-LCH enables both pre-processing and reduced L2 header overhead.",
+   "quote": "RAN2 to study splitting L2 multiplexing function into a MAC-level inter-LCH multiplexing and an upper layer intra-LCH multiplexing for 6GR, for the sake of both pre-processing and reduced L2 header overhead.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy 1 DRB-to-1 LCH mapping cannot provide variable QoS within a QoS flow for diverse mobile AI traffic.",
+   "quote": "Through one DRB with one RLC/LCH, it would be difficult for RAN to provide variable QoS for a QoS flow.",
+   "tdoc": "R2-2601444",
+   "companies": [
+    "vivo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified SN with separate layers reduces header overhead compared to separate SNs",
+   "quote": "Lower header overhead",
+   "tdoc": "R2-2601463",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Segmenting PDCP control PDUs is challenging when layers are separate but share a unified SN",
+   "quote": "Challenge to segment PDCP control PDU",
+   "tdoc": "R2-2601463",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging PDCP and RLC requires entirely new procedures for mobility, security key exchange, etc.",
+   "quote": "More spec complexity to introduce completely new procedures for mobility, security key exchange, etc.",
+   "tdoc": "R2-2601463",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer enables reliability benefits by retransmitting on different carriers at ARQ level",
+   "quote": "Some reliability benefits by retransmitting on different carriers at ARQ level",
+   "tdoc": "R2-2601463",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "With CU-DU split and DC, unified SN with separate layers is likely infeasible without significant performance degradation",
+   "quote": "Likely infeasible without significant performance degradation",
+   "tdoc": "R2-2601463",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer is infeasible under CU-DU split since PDCP and RLC cannot be physically or logically separated",
+   "quote": "Infeasible: PDCP and RLC cannot be physically or logically separated under this option.",
+   "tdoc": "R2-2601463",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate SNs inherit directly from 5G reducing specification complexity",
+   "quote": "Lower Spec complexity as it inherits directly from 5G.",
+   "tdoc": "R2-2601463",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common framework allows dynamic discarding tailored to specific use case latency-reliability trade-offs and solves Tx HOL blocking",
+   "quote": "a dynamic discarding mechanism at the transmitter built into RLC AM from day 1 can enable more discarding policies tailored to specific use case needs in terms of latency and reliability trade-offs and can solve Tx Head-of-line blocking",
+   "tdoc": "R2-2601463",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static per-packet discard timer discards application bursts without considering QoE impact",
+   "quote": "Per-packet discard timer leads to discarding of application bursts without considering if this leads to improvement of degradation of QoE.",
+   "tdoc": "R2-2601463",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current PDCP reordering causes high Rx memory requirements at DL peak throughput",
+   "quote": "5G PDCP reordering mechanism causes high Rx memory requirements at DL peak throughput and lacks ability to adapt to QoE.",
+   "tdoc": "R2-2601463",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Option 3 (SN in RLC header) cannot support lossless handover via PDCP status report because the SN is absent from the PDCP header.",
+   "quote": "As Option 3 has no SN added in the PDCP header, it is difficult to support the lossless handover based on the PDCP status report for Option 3.",
+   "tdoc": "R2-2601556",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Moving PDCP SN to RLC header weakens security because the SN is no longer integrity protected.",
+   "quote": "If the PDCP SN (which is used for integrity protection and cyphering) is moved to the RLC header (as in Option 3), the security function in 6G would be more vulnerable to security attack compared with 5G, as the SN is not integrity protected.",
+   "tdoc": "R2-2601556",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merging PDCP and RLC simplifies procedures by eliminating cross-layer interactions and redundant windows, timers, and retransmission mechanisms.",
+   "quote": "Merging PDCP and RLC simplifies transmission/reception procedures, e.g. removal of cross-layer interactions, a single Tx window, single Rx window, single duplication detection, single SDU discard procedure and single retransmission procedure for SDU/segments.",
+   "tdoc": "R2-2601556",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Dual state variable management between PDCP and RLC creates unnecessary parallel tracking; merging reduces state variables.",
+   "quote": "This dual bookkeeping creates parallel tracking systems for the same data flow, increasing the implementation complexity and the processing load.",
+   "tdoc": "R2-2601556",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging requires redesigning transmission/reception mechanisms, imposing standardization effort and creating CU/DU split challenges.",
+   "quote": "Merging PDCP and RLC requires redesign of transmission and reception mechanism that imposes standardization effort and creates implementation challenges in CU/DU split architecture.",
+   "tdoc": "R2-2601556",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Developers of both UE and gNB need more effort to develop and test an entirely new protocol layer.",
+   "quote": "the developers of both UE and aNB would need more efforts to develop a new protocol layer and define new test cases for the new protocol layer.",
+   "tdoc": "R2-2601556",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate layers retain established 5G functional boundaries, reducing implementation and standardization effort.",
+   "quote": "Option 2 (separate layers with SN in PDCP header) retains the PDCP and RLC functions alike 5G.",
+   "tdoc": "R2-2601556",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate layers with shared SN cause extra complexities including cross-layer visibility, control PDU blocking, SN gaps from discard, and RLC re-establishment issues.",
+   "quote": "Option 2 of separate layers with SN in PDCP header causes extra implementation complexities/issues, including PDCP SN visibility to RLC, the PDCP reordering window blocking for data due to the transmission loss/delay of PDCP Control PDU with SN, the SN gap caused by the PDCP discard and the differentiated handling of RLC state variable initialization at RLC reestablishment.",
+   "tdoc": "R2-2601556",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP must allocate the SN because PDCP COUNT derived from the SN is required for integrity protection and ciphering.",
+   "quote": "PDCP entity should be responsible for allocating the SN, as the PDCP SN is used to construct PDCP COUNT which is used as the input for integrity protection and cyphering.",
+   "tdoc": "R2-2601556",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer creates difficulties for various dual connectivity options including data splitting across nodes.",
+   "quote": "Merged PDCP and RLC layer would impose multiple functionality difficulties for various dual connectivity options.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging complicates the CU-DU split architecture under RAN3 discussion.",
+   "quote": "Merging PDCP and RLC would complicate the CU-DU split functionality under RAN3 discussion.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer impacts handover procedure as unified reception window cannot be directly reset.",
+   "quote": "Merging PDCP and RLC into one layer will impact the handover procedure.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "It is unclear how to support data duplication when layers are merged.",
+   "quote": "It is unclear how to support data duplication when PDCP and RLC are merged.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single SN with separate layers simplifies per-packet processing by requiring only one SN assignment.",
+   "quote": "Single SN can simplify the per packet processing.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN enables synchronized reception windows between PDCP and RLC, avoiding operational misalignment.",
+   "quote": "Single SN can enable synchronized reception window for PDCP and RLC layers.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reduces L2 header overhead by eliminating redundant SN fields.",
+   "quote": "Single SN reduces the L2 header overhead.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Carrying SN in RLC header naturally supports segmentation and reassembly since all segments inherit the identical SN.",
+   "quote": "Option 2 supports segmentation and reassembly naturally.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "If SN is in PDCP header only, RLC cannot correctly reassemble segmented SDUs because subsequent segments lack SN information.",
+   "quote": "If the SN is exclusively contained in the PDCP header, the RLC layer may not be able to correctly reassemble segmented SDUs.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC-level SN gap report allows both PDCP and RLC receivers to update their windows and avoid reordering delay.",
+   "quote": "SN gap report is supported in RLC layer for SN gap report when PDCP SDU discard or PDCP duplication activation is performed.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Moving reordering to RLC causes critical issues during handover as received SDUs cannot be correctly processed by re-established PDCP.",
+   "quote": "Supporting reordering at RLC will cause critical issues to the handover procedure.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Receiving PDCP cannot perform pre-processing if RLC performs reordering due to sudden influx of SDUs.",
+   "quote": "The receiving PDCP cannot perform pre-processing when RLC performs reordering.",
+   "tdoc": "R2-2601622",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reflective QoS is complicated for UE implementation, so a simpler remapping mechanism should be studied.",
+   "quote": "This feature requires the UE to monitor each downlink packet to generate the corresponding mapping rule, which can be quite complicated for UE implementation.",
+   "tdoc": "R2-2601829",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Reflective QoS is not widely deployed in the field.",
+   "quote": "Furthermore, it is not widely deployed in the field.",
+   "tdoc": "R2-2601829",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic remapping helps prevent less important flows from blocking more important ones during congestion.",
+   "quote": "When congestion is present on this DRB, it may be desirable to move some of these QoS flows to another DRB in order to make sure the more important QoS flow will not be delayed due to potential blocking by another less important QoS flow.",
+   "tdoc": "R2-2601829",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet duplication could help reduce latency even for eMBB traffic in 6G.",
+   "quote": "Considering that we have already agreed that 6G user plane should aim to reduce latency even for eMBB traffic, packet duplication could be useful from this point of view.",
+   "tdoc": "R2-2601829",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Packet duplication was not widely used in the field in 5G.",
+   "quote": "However, in 5G this feature was not used much in the field, so this is also questionable if it will be more widely used in 6G.",
+   "tdoc": "R2-2601829",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Intra-UE prioritization caused significant complications in specifications and implementations.",
+   "quote": "the feature resulted in a lot of complications in the specifications and implementations",
+   "tdoc": "R2-2601829",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A proper network scheduler should avoid overlapping grants, making intra-UE prioritization unnecessary.",
+   "quote": "We believe this is not a common scenario for a UE to receive multiple grants overlapping in time, as a properly implemented network scheduler should be able to avoid such case as much possible.",
+   "tdoc": "R2-2601829",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP SN is suitable as the unified SN because many PDCP functionalities require it.",
+   "quote": "This is very reasonable as many PDCP functionalities such as security procedures require the SN information.",
+   "tdoc": "R2-2601829",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Assigning SN to Control PDUs from the same space is simpler and more consistent than alternatives.",
+   "quote": "We think Option 1 is much simpler and straightforward than the others, as we can have a more unified and consistent handling for both data and control PDUs.",
+   "tdoc": "R2-2601829",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Integrating retransmission into one functionality means only one window needs to be maintained.",
+   "quote": "it seems the retransmission mechanism across the two protocol layers become redundant",
+   "tdoc": "R2-2601829",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merging retransmission does not require merging layers, reducing architectural impact.",
+   "quote": "Note that merging the L2 retransmission mechanism does not mean PDCP and RLC should be combined into a single layer.",
+   "tdoc": "R2-2601829",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "6G should not provide worse performance than 5G, and PDCP duplication has been proven for URLLC since Rel-15.",
+   "quote": "Considering 6G should not provide worse performance than 5G and there are no other features under discussion replacing PDCP duplication, it makes sense to at least support the basic feature of duplication.",
+   "tdoc": "R2-2601894",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining independent SNs at PDCP and RLC introduces redundancy in overhead and processing.",
+   "quote": "Maintaining independent sequence numbers at the PDCP and RLC layers as in 5G introduces redundancy, resulting in increased radio interface overhead and header processing overhead.",
+   "tdoc": "R2-2601894",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single SN can be utilized by multiple functions including ciphering, window management, ARQ, reordering, and reassembly.",
+   "quote": "This single sequence number can be utilized by multiple functions like ciphering, transmission and reception window management, ARQ, reordering, and reassembly, etc.",
+   "tdoc": "R2-2601894",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Without an SN at RLC, segmentation or ARQ cannot be applied to PDCP control PDUs under single SN approach.",
+   "quote": "Without an SN at RLC, segmentation or ARQ cannot be applied to PDCP control PDUs.",
+   "tdoc": "R2-2601894",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "With single SN approach, a secondary RLC entity observes a gap in received SNs between duplication deactivation and reactivation.",
+   "quote": "With single SN approach, this may impact the RLC operation since a secondary RLC will observe a gap in received SNs between duplication deactivation and reactivation.",
+   "tdoc": "R2-2601894",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Two different window handling mechanisms depending on data transfer mode increase specification and implementation complexity.",
+   "quote": "legacy RLC specifies two different window handling mechanisms depending on the data transfer mode, which increases specification and implementation complexity.",
+   "tdoc": "R2-2601894",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Mode-dependent RLC operation reflects a rigid separation between reliable and non-reliable delivery that does not match dynamic requirements.",
+   "quote": "This mode-dependent RLC operation reflects a rigid separation between reliable and non-reliable delivery, since an RB is bound to either AM or UM for its entire lifetime",
+   "tdoc": "R2-2601894",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common framework enables adaptive retransmission controlled by configuring maximum retransmissions including zero.",
+   "quote": "retransmission can be controlled in a more adaptive manner by configuring the maximum number of retransmissions, including a possibility of setting it to zero (like UM).",
+   "tdoc": "R2-2601894",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework provides simplified RLC while still enabling differentiated retransmission behavior.",
+   "quote": "Such an approach could provide a common and simplified RLC framework, while still enabling differentiated retransmission behavior tailored to radio conditions and traffic characteristics, where needed.",
+   "tdoc": "R2-2601894",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating L4S and non-L4S traffic at L2 is essential because multiplexing them into a single MAC PDU destroys the L4S gain.",
+   "quote": "even if they are mapped to different DRBs, they can be multiplexed into a single MAC PDU by LCP procedure, and separation of two flows cannot be achieved, which may lead to decrease of L4S gain.",
+   "tdoc": "R2-2602039",
+   "companies": [
+    "LG Electronics"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ECN marking in the L2 header is needed to correctly reflect radio interface congestion conditions for L4S support.",
+   "quote": "ECN marking may also be considered in L2 header to correctly reflect the radio interface situation.",
+   "tdoc": "R2-2602039",
+   "companies": [
+    "LG Electronics"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current 5G tail-drop mechanism causes bufferbloat, TCP global synchronization, and frequent RTO.",
+   "quote": "There are well-known problems in \"tail drop\" mechanism, e.g. bufferbloat, TCP global synchronization, and frequent RTO (Retransmission Time Out) in TCP application.",
+   "tdoc": "R2-2602039",
+   "companies": [
+    "LG Electronics"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Carrying the SN in the RLC header allows the receiving RLC entity to directly use it for operations and inform PDCP via interface primitives.",
+   "quote": "it would be beneficial to carry the SN in the RLC header, e.g. receiving RLC entity can directly use the signalled SN for the corresponding operations and inform PDCP layer of the SN when delivering the SDUs to PDCP layer",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The single SN approach works well with the CU-DU split architecture where CU assigns SN and DU includes it in the RLC header.",
+   "quote": "The single sequence numbering can work well in the CU-DU split architecture.",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining separate state variables, timers and windows at both PDCP and RLC adds processing complexity.",
+   "quote": "both PDCP and RLC receivers need to maintain some state variables, timers and windows which adds to the processing complexity",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A unified retransmission mechanism in one layer could reduce UP protocol complexity.",
+   "quote": "One possible investigation area is study whether to have a retransmission functionality in one layer which covers all the purposes. This may reduce the complexity of UP protocol.",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "There is still a practical need for both retransmission mechanisms currently standardized separately in RLC and PDCP.",
+   "quote": "In our understanding there is a need for having both retransmission mechanisms which are currently standardized in RLC and PDCP.",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Assigning an SN to PDCP control PDUs simplifies parsing/processing at the receiver by avoiding distinction between data and control PDUs.",
+   "quote": "assigning an SN to the PDCP control PDU seems to be beneficial for unified parsing/processing of received RLC PDUs, e.g. the RLC receiving side does not need to distinguish between PDCP data and control PDUs",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP control PDUs may require segmentation/reassembly and ARQ handling, making SN assignment necessary.",
+   "quote": "the PDCP control PDU may also require segmentation/reassembly and ARQ related handling, in which cases SN are necessary",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The current static discard timer per DRB is suboptimal when packets on the same DRB have different reliability/latency requirements.",
+   "quote": "In 5G NR there is a single static PDCP discard timer configuration per DRB/PDCP entity applied, even though packets of the DRB may have different reliability/latency requirements.",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A single reordering timer applied regardless of packet urgency degrades user experience/QoE for delay-critical packets.",
+   "quote": "Currently there is a single reordering timer value configured and applied regardless of the urgency of the received packets. For delay-critical packets it might be better for the user experience/QoE when PDCP delivers the packets higher layer even though t-reordering might be still running.",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing reduces processing complexity at UL grant arrival time by allowing early channel coding.",
+   "quote": "This can reduce the processing complexity at the time of MAC PDU generation when the UL grant arrives, e.g. the channel coding of certain CB(s) can already start early.",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "6G demands significantly greater data rates and support for diverse services such as immersive communications and AI-native networks, necessitating pre-processing.",
+   "quote": "6G not only demands significantly greater data rates but also necessitates support for a much wider variety of services, including e.g. immersive communications, AI-native networks, sensing related data. To meet these requirements, we think that pre-processing should be supported also in 6G.",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current LCP treats all packets in an LCH uniformly, causing delay-critical or high-importance packets to be delayed behind lower-importance ones.",
+   "quote": "delay-critical or high-importance packets may be delayed behind lower-importance packets from the same LCH, or resources may be allocated inefficiently because static LCH priorities do not reflect packet-level urgency",
+   "tdoc": "R2-2602041",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Combined protocol reduces complexity by eliminating redundant state variables and timers across layers.",
+   "quote": "Simplification is achieved as it enables maintaining single window state, single protocol header, reduced state variables and timers.",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reuse is straightforward in a combined protocol without needing inter-layer synchronization.",
+   "quote": "For combined protocol, SN reuse is straight forward in the combined protocol.",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A combined layer avoids redundant PDCP/RLC state variable definitions with clear correspondences between them.",
+   "quote": "there are clear correspondences between RLC and PDCP state variables",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Avoids need to synchronize states between separate RLC and PDCP via cross-protocol indications.",
+   "quote": "To avoid these redundant definitions and avoid the need to synchronize states between RLC and PDCP e.g. based on cross-protocol indications a combined protocol layer could be envisaged",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate protocols require inter-layer interactions to synchronize state variables for SN reuse.",
+   "quote": "For separate protocols, SN reuse requires inter-layer interactions to synchronize state variables.",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Complexities in 5G stem from separated state variables, queues, retransmission schemes and reordering among layers.",
+   "quote": "Complexities in 5G's protocol stack stem from separated state variables, packet queues, retransmission schemes and reordering mechanisms among protocol layers, affecting both transmitter and receiver side.",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combined protocol uses only one PDU header including the common SN versus separate protocols needing SN in multiple headers.",
+   "quote": "One PDU header including the common SN.",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "AM and UM modes specify algorithms separately but undergo the same common receiver algorithm, suggesting consolidation is possible.",
+   "quote": "RLC specifies their algorithms separately, however, in the receiver both undergo the same common PDCP algorithm that eventually determines the behaviour of how packets are delivered to higher layers.",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Modes would differ only by configuration parameters rather than entirely separate algorithms.",
+   "quote": "where AM and UM modes would differ only by configuring support for polling, status reports, and retransmissions, but not in their algorithms",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing is essential to achieve the 6G target of minimizing processing and memory transfers.",
+   "quote": "Pre-processing capability on transmitter side is essential to achieve the 6G target of minimizing processing and memory transfers.",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing reduces processing burden during the time-critical scheduling loop.",
+   "quote": "protocol stacks and implementations supporting pre-processing essentially helps to reduce processing burden during the time-critical scheduling loop",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Faster queue management with L2 header indications is needed to reduce end-to-end latency for general services.",
+   "quote": "To achieve lower end-to-end latencies for general services (e.g. eMBB), study support for faster queue management as an integral component of 6G RAN, i.e. support SN gap indication & congestion notification in L2 header.",
+   "tdoc": "R2-2602178",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC segmentation creates a processing bottleneck at both transmitter and receiver sides",
+   "quote": "RLC segmentation creates a bottleneck of processing both at transmitter and receiver.",
+   "tdoc": "R2-2602557",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Segmentation prevents the transmitter from applying pre-processing on complete packets",
+   "quote": "The transmitter cannot apply pre-processing.",
+   "tdoc": "R2-2602557",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Receiver reassembly is blocked when waiting for segments, delaying processing",
+   "quote": "The receiver gets blocked at reassembly.",
+   "tdoc": "R2-2602557",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "At high data rates transport blocks already carry hundreds of IP packets so segmentation adds no benefit",
+   "quote": "RLC segmentation does not add any benefit at high data rates as TBs can already carry hundreds of IP packets in one piece.",
+   "tdoc": "R2-2602557",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Segmentation remains necessary for low data rate links where packets exceed grant size",
+   "quote": "RLC segmentation is only needed for low data rate links",
+   "tdoc": "R2-2602557",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "6G can deliver full-size Internet MTU packets without fragmentation within a single TB",
+   "quote": "6G can deliver many fully sized packets (of Internet MTU size) at once, in one piece.",
+   "tdoc": "R2-2602557",
+   "companies": [
+    "Fraunhofer IIS",
+    "Fraunhofer HHI"
+   ]
+  }
+ ],
+ "reported": [],
+ "positions": {
+  "I4": {
+   "vivo": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601444 O1",
+     "R2-2601444 O2",
+     "R2-2601444 P1"
+    ]
+   },
+   "Huawei": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601622 O5-1"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601622 O5-1"
+    ]
+   },
+   "Apple": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601829 P6"
+    ]
+   },
+   "Lenovo": {
+    "option": "I4.c",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2602041 P6"
+    ]
+   }
+  },
+  "I1": {
+   "vivo": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601444 O3",
+     "R2-2601444 O4",
+     "R2-2601444 O5",
+     "R2-2601444 O6",
+     "R2-2601444 O7",
+     "R2-2601444 P2"
+    ]
+   },
+   "Qualcomm": {
+    "option": "I1.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601463 P2"
+    ]
+   },
+   "OPPO": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601556 O4",
+     "R2-2601556 O5",
+     "R2-2601556 O6",
+     "R2-2601556 O7",
+     "R2-2601556 P1",
+     "R2-2601556 P2"
+    ]
+   },
+   "Huawei": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601622 O1-1",
+     "R2-2601622 O1-2",
+     "R2-2601622 O1-3",
+     "R2-2601622 O1-4",
+     "R2-2601622 O2-1",
+     "R2-2601622 O2-2",
+     "R2-2601622 O2-3",
+     "R2-2601622 P1",
+     "R2-2601622 P2"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601622 O1-1",
+     "R2-2601622 O1-2",
+     "R2-2601622 O1-3",
+     "R2-2601622 O1-4",
+     "R2-2601622 O2-1",
+     "R2-2601622 O2-2",
+     "R2-2601622 O2-3",
+     "R2-2601622 P1",
+     "R2-2601622 P2"
+    ]
+   },
+   "Ericsson": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602178 O1",
+     "R2-2602178 O2",
+     "R2-2602178 O3",
+     "R2-2602178 P1",
+     "R2-2602178 P2"
+    ]
+   }
+  },
+  "I3": {
+   "vivo": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601444 O3"
+    ]
+   },
+   "Huawei": {
+    "option": "I3.b",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2601622 O7-4"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I3.b",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2601622 O7-4"
+    ]
+   },
+   "Apple": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601829 P7"
+    ]
+   },
+   "Lenovo": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602041 P7"
+    ]
+   }
+  },
+  "I7": {
+   "vivo": {
+    "option": "I7.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601444 P3"
+    ]
+   },
+   "Qualcomm": {
+    "option": "I7.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601463 P5"
+    ]
+   },
+   "Apple": {
+    "option": "I7.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601829 P3"
+    ]
+   },
+   "Lenovo": {
+    "option": "I7.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602041 P3"
+    ]
+   }
+  },
+  "I16": {
+   "vivo": {
+    "option": "I16.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601444 O8",
+     "R2-2601444 P4"
+    ]
+   }
+  },
+  "I9": {
+   "vivo": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601444 O10",
+     "R2-2601444 O9",
+     "R2-2601444 P5"
+    ]
+   },
+   "Huawei": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601622 O7-2",
+     "R2-2601622 P7"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601622 O7-2",
+     "R2-2601622 P7"
+    ]
+   },
+   "Lenovo": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602041 P4"
+    ]
+   },
+   "Ericsson": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602178 O5"
+    ]
+   }
+  },
+  "I11": {
+   "vivo": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601444 O11",
+     "R2-2601444 P5"
+    ]
+   }
+  },
+  "I2": {
+   "Qualcomm": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601463 P1",
+     "R2-2601463 P2"
+    ]
+   },
+   "OPPO": {
+    "option": "I2.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601556 O1",
+     "R2-2601556 O2",
+     "R2-2601556 O3",
+     "R2-2601556 O7",
+     "R2-2601556 P1"
+    ]
+   },
+   "Huawei": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601622 O3-1",
+     "R2-2601622 P3"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601622 O3-1",
+     "R2-2601622 P3"
+    ]
+   },
+   "Apple": {
+    "option": "I2.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601829 P5"
+    ]
+   },
+   "Lenovo": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2602041 P5"
+    ]
+   }
+  },
+  "I6": {
+   "Qualcomm": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601463 P3",
+     "R2-2601463 P4"
+    ]
+   },
+   "Nokia": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601894 P3"
+    ]
+   },
+   "Ericsson": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602178 P3"
+    ]
+   }
+  },
+  "I8": {
+   "Qualcomm": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601463 P6"
+    ]
+   },
+   "Huawei": {
+    "option": "I8.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601622 O7-3",
+     "R2-2601622 P7"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I8.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601622 O7-3",
+     "R2-2601622 P7"
+    ]
+   },
+   "Lenovo": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602041 P3"
+    ]
+   }
+  },
+  "I5": {
+   "Huawei": {
+    "option": "I5.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601622 O4-1",
+     "R2-2601622 O4-2",
+     "R2-2601622 O6-1",
+     "R2-2601622 P4",
+     "R2-2601622 P6"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I5.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601622 O4-1",
+     "R2-2601622 O4-2",
+     "R2-2601622 O6-1",
+     "R2-2601622 P4",
+     "R2-2601622 P6"
+    ]
+   },
+   "Nokia": {
+    "option": "I5.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601894 P2"
+    ]
+   }
+  },
+  "I13": {
+   "Apple": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601829 P1"
+    ]
+   }
+  },
+  "I14": {
+   "Apple": {
+    "option": "I14.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601829 P2"
+    ]
+   },
+   "Nokia": {
+    "option": "I14.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601894 P1"
+    ]
+   }
+  },
+  "I12": {
+   "Apple": {
+    "option": "I12.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601829 P4"
+    ]
+   },
+   "Lenovo": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602041 P8"
+    ]
+   }
+  },
+  "I15": {
+   "Ericsson": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602178 P4"
+    ]
+   }
+  },
+  "I10": {
+   "Fraunhofer IIS": {
+    "option": "I10.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602557 O1",
+     "R2-2602557 O2",
+     "R2-2602557 O3",
+     "R2-2602557 O4",
+     "R2-2602557 O5",
+     "R2-2602557 P1",
+     "R2-2602557 P2",
+     "R2-2602557 P3"
+    ]
+   },
+   "Fraunhofer HHI": {
+    "option": "I10.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602557 O1",
+     "R2-2602557 O2",
+     "R2-2602557 O3",
+     "R2-2602557 O4",
+     "R2-2602557 O5",
+     "R2-2602557 P1",
+     "R2-2602557 P2",
+     "R2-2602557 P3"
+    ]
+   }
+  }
+ },
+ "dropped": {
+  "quote_not_found": 1,
+  "bad_option": 3
+ }
+}

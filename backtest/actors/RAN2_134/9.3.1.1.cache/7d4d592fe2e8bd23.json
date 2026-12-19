@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues with a measured, authoritative tone grounded in deployment maturity and system-level requirements, repeatedly citing real-world feature necessity and implementation constraints (e.g., shared buffers, inter-layer interactions) as evidence. Does not soften positions easily; when pushing a proposal it frames the argument around concrete operational gaps or inefficiencies and returns to those same points across contributions rather than offering alternative framings."
+  }
+ ]
+}

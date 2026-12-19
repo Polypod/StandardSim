@@ -1,0 +1,311 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.3.2",
+ "method": "chair-fit",
+ "predictions": [
+  {
+   "id": "e-I1.a",
+   "text": "2-step and 4-step RACH baseline support: Support both 2-step RACH and 4-step RACH as baseline (e.g. In 6G, both 4-step RACH and 2-step RACH should be supported as a baseline.)",
+   "p": 0.089,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "e-I1.b",
+   "text": "2-step and 4-step RACH baseline support: Only 4-step RACH as baseline; defer 2-step decision (e.g. 4-step contention-based Random-Access procedure is supported as the baseline.)",
+   "p": 0.054,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "e-I2.a",
+   "text": "Unified RACH framework combining RA types and CB-PUSCH: Full unified framework covering preamble-only, preamble+payload, and payload-only (CB-PUSCH) transmissions (e.g. 6GR should support a unified framework for RACH where the UE may transmit: - Only preamble and wait for RAR before transmitting the payload part in MSG3 – similar to 4-step RACH in NR) - Preamble + pa)",
+   "p": 0.069,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "e-I2.b",
+   "text": "Unified RACH framework combining RA types and CB-PUSCH: Unify at least 2-step and 4-step CBRA (e.g., common RACH resource configuration), but not include CB-PUSCH (e.g. For 6G RACH, RAN2 to study whether and how to solve the following problems identified from 5G RACH: - Limitation in multiplexing the RA responses across different RA types, e.g., RAR and MsgB share si)",
+   "p": 0.119,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "e-I2.c",
+   "text": "Unified RACH framework combining RA types and CB-PUSCH: Keep 2-step and 4-step RACH as separate procedures without unification",
+   "p": 0.035,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.c"
+  },
+  {
+   "id": "e-I3.a",
+   "text": "RACH partitioning approach for feature indication: Partition RACH only for features requiring fundamental PRACH-detection-level differentiation (e.g., Msg1 repetition, OD-SIB1); use common configuration otherwise (e.g. In 6G, RACH partitioning should be limited to features that require early identification at PRACH detection to ensure correct procedure execution (e.g., OD-SIB1). For other features such as RedCap, eR)",
+   "p": 0.269,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "e-I3.b",
+   "text": "RACH partitioning approach for feature indication: Use RACH partitioning broadly for multiple features (RedCap, SDT, slicing, repetitions, etc.) with priority-based selection (e.g. Confirm the following benefits of using RACH partitioning for RACH configuration from RAN2 point of view: - Avoid duplicated parameters of RACH configuration for different features - Ease of co-config)",
+   "p": 0.148,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "e-I3.c",
+   "text": "RACH partitioning approach for feature indication: Defer partitioning design until RAN1 determines which features are supported and their physical-layer requirements",
+   "p": 0.098,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.c"
+  },
+  {
+   "id": "e-I4.a",
+   "text": "Msg1 early indication necessity: Msg1 indication only for features affecting RAR/Msg3 scheduling (e.g., Msg1/Msg3 repetitions); other features via Msg3 or not indicated in RA (e.g. In 6G, RACH partitioning should be limited to features that require early identification at PRACH detection to ensure correct procedure execution (e.g., OD-SIB1). For other features such as RedCap, eR)",
+   "p": 0.283,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "e-I4.b",
+   "text": "Msg1 early indication necessity: Msg1 indication needed for Msg1/Msg3 repetitions, RedCap/eRedCap, and potentially slicing",
+   "p": 0.099,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "e-I4.c",
+   "text": "Msg1 early indication necessity: No Msg1 indication needed for any feature; all identification deferred to Msg3 or later",
+   "p": 0.1,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.c"
+  },
+  {
+   "id": "e-I5.a",
+   "text": "RACH procedure simplification: Yes, study simplification of both RACH resource set selection (reduce multi-round filtering/priority-based fallback) and fallback procedures (e.g. RAN2 to study the following directions for the simplification of RACH procedure. - Simplification of the RACH resource set selection procedure - Simplification of the RACH fallback procedure)",
+   "p": 0.13,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "e-I5.b",
+   "text": "RACH procedure simplification: Defer simplification discussion until basic 6G RACH design is determined",
+   "p": 0.02,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "e-I6.a",
+   "text": "RACH resource adaptation domain: Spatial domain (uneven RACH resources per SSB) and time domain (RO clustering for energy saving) (e.g. RAN2 consider to study RACH adaptation in spatial domain, e.g., uneven RACH resource.)",
+   "p": 0.041,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "e-I6.b",
+   "text": "RACH resource adaptation domain: Time/spatial domain only (energy-saving focus)",
+   "p": 0.015,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "e-I6.c",
+   "text": "RACH resource adaptation domain: Follow Rel-19 PRACH resource adaptation as starting point with per-set level adaptation (e.g. RAN2 to agree the PRACH resource adaptation mechanism with Rel-19 PRACH resource adaptation as the starting point and to study per set level PRACH resource adaptation.)",
+   "p": 0.024,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.c"
+  },
+  {
+   "id": "e-I6.d",
+   "text": "RACH resource adaptation domain: Multiple domains including spatial, time, and carrier/BWP switching (e.g. For 6G RACH, RAN2 to study whether and how to solve the following problems identified from 5G RACH: - Limitation in multiplexing the RA responses across different RA types, e.g., RAR and MsgB share si)",
+   "p": 0.025,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.d"
+  },
+  {
+   "id": "e-I7.a",
+   "text": "UL CCCH segmentation to avoid RACH partitioning: Study hard segmentation (network decodes after all segments received) (e.g. Study solutions to enable larger UL CCCH message size without impacting coverage, by supporting segmentation for UL CCCH channel to avoid RACH partitioning (for MSG3/MSGA payload size indication or fo)",
+   "p": 0.075,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "e-I7.b",
+   "text": "UL CCCH segmentation to avoid RACH partitioning: Study soft segmentation (each segment self-contained and independently decodable) (e.g. Study solutions to enable larger UL CCCH message size without impacting coverage, by supporting segmentation for UL CCCH channel to avoid RACH partitioning (for MSG3/MSGA payload size indication or fo)",
+   "p": 0.011,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "e-I7.c",
+   "text": "UL CCCH segmentation to avoid RACH partitioning: Do not pursue CCCH segmentation; rely on other mechanisms instead",
+   "p": 0.011,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.c"
+  },
+  {
+   "id": "e-I8.a",
+   "text": "CG type(s) supported in 6G: Both Type 1 and Type 2 CG as baseline (as in NR) (e.g. For the configured grant, RAN2 considers both CG type 1 and CG type 2 as the starting point.)",
+   "p": 0.076,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "e-I8.b",
+   "text": "CG type(s) supported in 6G: Single unified CG framework replacing the separate Type 1 / Type 2 distinction (e.g. 6G CG shall support following requirements: - RRC-based configuration of all or only selected parameters, - both immediate and DCI-based activation/deactivation, - flexible transmission format modific)",
+   "p": 0.057,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "e-I8.c",
+   "text": "CG type(s) supported in 6G: Define requirements and use cases first before deciding on CG type architecture (e.g. RAN2 to discuss and agree on requirements and use cases for 6G CG.)",
+   "p": 0.026,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.c"
+  },
+  {
+   "id": "e-I9.a",
+   "text": "CG dynamic adaptation: Support dynamic activation/deactivation by DCI plus flexible modification of transmission parameters (MCS, TPMI, resource allocation, timing offset) without RRC reconfiguration (e.g. 6G CG configuration should be able to allow:)",
+   "p": 0.35,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "e-I9.b",
+   "text": "CG dynamic adaptation: Support DCI-based activation/deactivation only; keep parameter configuration static via RRC",
+   "p": 0.068,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "e-I9.c",
+   "text": "CG dynamic adaptation: Keep NR-style semi-static configuration (Type 1 fixed, Type 2 activation only)",
+   "p": 0.068,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.c"
+  },
+  {
+   "id": "e-I10.a",
+   "text": "CG handling of bursty traffic and unused occasions: Allow multiple CG occasions per period, UE reporting of unused occasions, and improved granularity (e.g., per-LCH indications) (e.g. 6G CG configuration should be able to allow:)",
+   "p": 0.056,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "e-I10.b",
+   "text": "CG handling of bursty traffic and unused occasions: Allow autonomous retransmission on CG resources to reduce wastage from failed transmissions (e.g. RAN2 to discuss and agree on below issues faced in NR CG • Indeterministic receiver behaviour and resource wastage due to skip uplink, • Complexity posed by multiple CG frameworks. • In-adaptive to tr)",
+   "p": 0.044,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "e-I10.c",
+   "text": "CG handling of bursty traffic and unused occasions: Define use cases and requirements first before selecting specific mechanisms (e.g. RAN2 confirms that the CG issues in 5G include the following: poor resource efficiency and energy efficiency as the number of UEs increases.)",
+   "p": 0.08,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.c"
+  },
+  {
+   "id": "e-I11.a",
+   "text": "CG periodicity alignment with diverse traffic patterns: Yes, explicitly support non-integer periodicity, multiple periodicities within same service, and mitigate jitter-related waste (e.g. RAN2 consider the following traffic characteristics for CG:\\ • Periodic w/wo jitter, latency sensitivity, fixed or variable payload)",
+   "p": 0.203,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "e-I11.b",
+   "text": "CG periodicity alignment with diverse traffic patterns: Not needed now; focus on basic CG functionality first",
+   "p": 0.032,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "e-I12.a",
+   "text": "MAC PDU format enhancements: Adopt front-loaded fixed-size subheaders interleaved with data/control units for pipeline processing; redesign LCID for forward scalability (e.g. For MAC CEs, we aim at reducing inefficiency and overhead caused by the static reservation of LCID/eLCID values, given the increasing number of UE-specific features in 6G.)",
+   "p": 0.139,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "e-I12.b",
+   "text": "MAC PDU format enhancements: Study potential enhancements for L field and LCID design without committing to a specific approach (e.g. RAN2 to study the potential enhancements for MAC PDU format, e.g., for the L field and LCID design.)",
+   "p": 0.022,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "e-I12.c",
+   "text": "MAC PDU format enhancements: Retain NR-style MAC PDU format",
+   "p": 0.022,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.c"
+  },
+  {
+   "id": "e-I13.a",
+   "text": "LCP enhancements for 6G: Yes, enhance LCP considering GBR assurance, priority level, PDB, fairness between logical channels, and dynamic priority/HoL-blocking avoidance (e.g. 6G LCP should consider at least the following aspects: - QoS requirement in QoS flow, such as: GBR assurance, Priority level, PDB - Fairness between different logical channels. - Dynamic changes to pr)",
+   "p": 0.071,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "e-I13.b",
+   "text": "LCP enhancements for 6G: Retain NR LCP framework without additional enhancements",
+   "p": 0.009,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "e-I14.a",
+   "text": "RACH scope for 6G Day 1: Comprehensive: various triggering events, both 2-step/4-step RACH, both CBRA/CFRA, carrying RRC signaling and UL data via MsgA/Msg3 (e.g. 6GR should support a unified framework for RACH where the UE may transmit: - Only preamble and wait for RAR before transmitting the payload part in MSG3 – similar to 4-step RACH in NR) - Preamble + pa)",
+   "p": 0.082,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "e-I14.b",
+   "text": "RACH scope for 6G Day 1: Focus on core initial access with 4-step CBRA baseline; extend scope incrementally",
+   "p": 0.012,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.b"
+  }
+ ]
+}

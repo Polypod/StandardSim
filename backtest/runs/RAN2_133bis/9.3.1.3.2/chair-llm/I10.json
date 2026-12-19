@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I10.a": 0.25,
+  "I10.b": 0.35,
+  "I10.c": 0.65
+ },
+ "reason": "Huawei/HiSilicon/InterDigital (51%) push for use-case and requirement definition first (I10.c) before committing to specific mechanisms, making it the most likely agreed direction; Ericsson's autonomous retransmission proposal (I10.b) is simple, low-controversy, and has no major objectors so can be adopted as a working assumption; OPPO/Xiaomi's multiple-occasion approach (I10.a) faces technical concerns about blind decoding energy and signalling complexity without sufficient support to carry agreement."
+}

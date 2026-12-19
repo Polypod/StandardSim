@@ -1,0 +1,87 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early indication of selected RACH resource set allows network to repurpose unused resources, improving utilization efficiency.",
+   "quote": "If indication is not received, network can reuse those resources for other purposes."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "In NR, significant resources are reserved for multiple RACH configurations that are not always used.",
+   "quote": "Significant amount of resources needs to be reserved which are not used all the time."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adaptation of dense RO set during ongoing RA procedure can expedite the procedure by allowing UE to switch from sparse to dense ROs.",
+   "quote": "dynamic adaptation for UEs with ongoing random access procedure can expedite the ongoing random access procedure as UE can switch from sparse RO set to dense RO set."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR activation of second (dense) RO set is slow because it operates at paging DRX cycle or SI modification period granularity.",
+   "quote": "This activation of second set is at cell level applicable to all UEs and is slow as activation can be done at the granularity of paging DRX cycle or SI modification period."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including UL grant in RAR for both 2-step and 4-step RA unifies the response format and is beneficial.",
+   "quote": "It would be beneficial to include UL grant in random access response irrespective of whether it is 4 step RA or 2 step RA."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Using C-RNTI monitoring for CFRA avoids unnecessary processing of PDCCH/PDSCH for RAR that may not be intended for the UE.",
+   "quote": "PDCCH addressed to RA-RNTI is not UE specific. It's possible that RAR received by the UE is not intended for it and will be discarded upon checking the preamble identity in RAR. This leads to unnecessary processing of PDCCH and PDSCH for RAR."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Applying same approach for both 2-step and 4-step RA avoids having different behaviours.",
+   "quote": "Instead of having different behaviour for 2 step RA and 4 step RA, same approach as 2 step RA can be applied for both the cases."
+  }
+ ],
+ "reported": []
+}

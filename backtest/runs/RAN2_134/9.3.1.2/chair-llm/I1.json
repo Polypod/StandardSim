@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I1.c": 0.35
+ },
+ "reason": "Option I1.c has the strongest weighted backing (39%) and avoids the out-of-order delivery problem of I1.b, but faces sustained objections from major players (NTT DOCOMO, NEC, Nokia, Samsung, ZTE) who favor keeping existing mappings or waiting for SA2 clarity on whether intra-flow differentiation is even needed in 6G; given RAN2's tendency to avoid premature commitments on fundamental mapping architecture before SA2 requirements are finalized, the most likely outcome is no agreement with the issue deferred."
+}

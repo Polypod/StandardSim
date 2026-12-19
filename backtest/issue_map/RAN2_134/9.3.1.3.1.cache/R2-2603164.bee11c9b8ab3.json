@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RTGs eliminate SR/BSR cycles for DL-triggered UL traffic, reducing E2E latency",
+   "quote": "With the usage of RTGs most SR/BSR/Tx cycles which occur on the field today can be avoided."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RTGs cut control plane overhead and CORESETs by half, improving PDCCH capacity",
+   "quote": "control plane overhead for DL-oriented data can be cut by half, CORESETs can be reduced by half and peak data rates can be increased accordingly"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RTGs reduce UE power consumption by eliminating unnecessary UL transmissions",
+   "quote": "Reduced number of UL transmissions – improved UE power consumption"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DL-triggered SR generation is the dominant source (66%) and is deterministic/predictable",
+   "quote": "the main source of SR triggering. [...] 66% of SRs are generated because of DL data"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Most dedicated PUCCH SR resources are wasted due to long traffic gaps",
+   "quote": "Out of the 600 intervals analyzed 58% of them (350) were estimated to not having any SR at all."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PUCCH inactivity timer allows network to reclaim idle resources while maintaining frequent access during peaks",
+   "quote": "If the UE stops using PUCCH (as the large gaps in Figure 3), then the PUCCH can be de-activated."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR resource efficiency improvements complement CB-PUSCH by reducing collisions",
+   "quote": "Round-trip grants (RTG), Low-resolution Buffer Status Report (LBSR) and PUCCH with inactivity timer can greatly reduce the amount of BSRs that would need to be carried over CB-PUSCH, effectively improving CB-PUSCH by minimizing the number of collisions."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Low-resolution BSR on PUCCH eliminates one radio RTT of signaling latency for UL scheduling",
+   "quote": "That is enough for the aNB to figure out how many resources it should allocate on the first UL grant and to reduce latency significantly as the signaling is reduced by one radio RTT (two steps less)."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Simple statistical simulation models fail to reproduce real traffic characteristics like SR generation patterns",
+   "quote": "These characteristics cannot be fully reproduced on the simple statistical simulation models often used for analysis and comparison of protocols."
+  }
+ ],
+ "reported": []
+}

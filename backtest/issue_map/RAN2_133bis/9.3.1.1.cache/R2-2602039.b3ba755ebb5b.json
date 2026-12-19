@@ -1,0 +1,42 @@
+{
+ "links": [
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating L4S and non-L4S traffic at L2 is essential because multiplexing them into a single MAC PDU destroys the L4S gain.",
+   "quote": "even if they are mapped to different DRBs, they can be multiplexed into a single MAC PDU by LCP procedure, and separation of two flows cannot be achieved, which may lead to decrease of L4S gain."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ECN marking in the L2 header is needed to correctly reflect radio interface congestion conditions for L4S support.",
+   "quote": "ECN marking may also be considered in L2 header to correctly reflect the radio interface situation."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current 5G tail-drop mechanism causes bufferbloat, TCP global synchronization, and frequent RTO.",
+   "quote": "There are well-known problems in \"tail drop\" mechanism, e.g. bufferbloat, TCP global synchronization, and frequent RTO (Retransmission Time Out) in TCP application."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "links": [
+  {
+   "item": "S1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "S1",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "S1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "S1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Blind decoding complexity and DMRS miss detection probability for shared resources should be decided by RAN1, leaving the DMRS scheme open.",
+   "quote": "RAN2 considers that the blind decoding complexity (e.g. DMRS and scrambling sequence) and DMRS miss detection probability for the shared resource at the aNB can be decided by RAN1."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN2 needs to understand multiplexing options (shared/dedicated DMRS, scrambling code) and UE identification methods from RAN1 before finalizing CB-PUSCH design.",
+   "quote": "How to multiplex the PUSCHs from multiple UEs on the same time-frequency resources and how to identify the UE, via any of the followings?"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Feasibility of detecting payload under collision conditions is unknown and must be clarified by RAN1.",
+   "quote": "What is the probability of aNB to successfully decode the payload/DMRS in case of collision (e.g. based on same/different DMRS etc.)"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "conditional",
+   "claim": "Whether partial detection under collision is feasible depends on RAN1's answer about decoding probability in collision scenarios.",
+   "quote": "What is the probability of aNB to successfully decode the payload/DMRS in case of collision (e.g. based on same/different DMRS etc.)"
+  }
+ ]
+}

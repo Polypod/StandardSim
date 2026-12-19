@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I5.a": 0.03,
+  "I5.b": 0.12,
+  "I5.c": 0.78
+ },
+ "reason": "Option I5.c has the strongest backing (31% weighted) from major companies Ericsson, Huawei, and Sony with compelling arguments that existing mechanisms (DRB mapping, transport-layer dejitter, QUIC) already address HOL blocking; option I5.b has more backers by weight but faces sustained objections from both Xiaomi and Ericsson on fundamental feasibility grounds (in-order guarantee within SDF impossible, DPI dependency), while I5.a is weakly supported and opposed by two major players."
+}

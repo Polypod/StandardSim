@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Simpler header design improves protocol clarity, ease of implementation, and long-term maintainability.",
+   "quote": "This would improve protocol clarity, ease of implementation, and long-term maintainability of the specifications."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The NR bit-level overhead optimization approach has resulted in complex and fragmented header structures.",
+   "quote": "While this approach minimizes signaling overhead, it has resulted in complex and fragmented format/header structures in the specifications."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A marginal increase in overhead is acceptable for simplicity and extensibility.",
+   "quote": "Layer 2 header formats should be designed with simplicity, extensibility, and implementation efficiency in mind, even if this entails a marginal increase in overhead."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR uses a single static discard timer per DRB regardless of differing packet requirements within the bearer.",
+   "quote": "In 5G NR there is a single static PDCP discard timer configuration per DRB/PDCP entity applied, even though packets of the DRB may have different reliability/latency requirements."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR applies a single reordering timer regardless of packet urgency, which is suboptimal for delay-critical packets.",
+   "quote": "Currently there is a single reordering timer value configured and applied regardless of the urgency of the received packets."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-order delivery for delay-critical packets avoids waiting for missing SDUs and improves user experience.",
+   "quote": "Also, for delay-critical packets, out-of-order delivery could be performed, and these packets could be delivered directly without waiting for missing SDU."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing reduces processing complexity at MAC PDU generation time by allowing early channel coding before grant reception.",
+   "quote": "Upon arrival of an PDCP SDU the SDU can be processed straight down to the RLC PDU before the reception of an UL grant. This can reduce the processing complexity at the time of MAC PDU generation when the UL grant arrives, e.g. the channel coding of certain CB(s) can already start early."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "6G demands significantly greater data rates and supports a wider variety of services that require pre-processing support.",
+   "quote": "6G not only demands significantly greater data rates but also necessitates support for a much wider variety of services, including e.g. immersive communications, AI-native networks, sensing related data."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Assigning SNs to control PDUs simplifies unified parsing at the receiver without needing to distinguish data from control PDUs.",
+   "quote": "assigning an SN to the PDCP control PDU seems to be beneficial for unified parsing/processing of received RLC PDUs, e.g. the RLC receiving side does not need to distinguish between PDCP data and control PDUs."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Consolidating L2 retransmission into a single status report reduces overall UP protocol complexity.",
+   "quote": "One possible investigation area is study whether to have a retransmission functionality in one layer which covers all the purposes. This may reduce the complexity of UP protocol."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining separate state variables, timers, and windows at both PDCP and RLC adds unnecessary processing complexity.",
+   "quote": "both PDCP and RLC receivers need to maintain some state variables, timers and windows which adds to the processing complexity."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Under a common single SN framework, consolidating retransmission via a single status report is more efficient.",
+   "quote": "Given that PDCP and RLC may share a common Sequence Number, it would be more efficient for such a case to also consolidate the Layer 2 retransmission mechanisms by e.g. using a single status report."
+  }
+ ],
+ "reported": []
+}

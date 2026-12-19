@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I7.a": 0.1,
+  "I7.b": 0.35,
+  "I7.c": 0.02
+ },
+ "reason": "Option I7.b has clear majority support (57%) and a pragmatic per-bearer/per-packet configurable approach that addresses multiple concerns, but Huawei/MediaKit/HiSilicon's sustained objection and the fact that detailed design choices (signaling of ordering policy, interaction with multi-flow DRBs, buffer management) are non-trivial suggest partial agreement at best—likely agreed as a working assumption for 6G study with details FFS rather than fully settled."
+}

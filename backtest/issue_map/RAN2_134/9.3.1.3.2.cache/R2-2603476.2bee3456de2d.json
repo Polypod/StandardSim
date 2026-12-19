@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified RA allows UE to select the most suitable RA type per attempt rather than being locked into one type",
+   "quote": "This mechanism is inflexible and UE is not able to select the most suitable RA type for each RA attempt."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate RA types require duplicate consideration of every enhancement in future releases, increasing specification effort",
+   "quote": "defining two separate RA types is not beneficial for further extensions in later releases"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Two separate RA types cause inflexible selection that increases latency when channel conditions change mid-procedure",
+   "quote": "the UE may move to the cell center but still has to perform 4-step RA, which increase the RA latency"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Carrying activation state in configuration enables immediate CG activation for delay-critical services",
+   "quote": "to ensure that CG resources can be activated immediately, the activation/deactivation state should be carried in the CG configuration message"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DCI-based control enables dynamic activation, deactivation, and resource modification",
+   "quote": "to support dynamic activation/deactivation and dynamic adjustment of resource allocation, DCI can be adopted for such control"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple CG configurations are needed because different traffic types have distinct periodicities, packet sizes, and arrival times",
+   "quote": "multiple sets of CG configurations should be supported, since different traffic may exhibit distinct periodicities, packet sizes and arrival times"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-PUSCH CG addresses jitter issues inherent in immersive communication traffic expected in 6G",
+   "quote": "In 6G, immersive communication serves as a typical traffic service, where jitter issue also exists. Therefore, support of multiple-PUSCH CG is required."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UTO-UCI inherited from 5G improves resource efficiency by indicating unused CG occasions",
+   "quote": "To improve the resource efficiency, UTO-UCI can be inherited from 5G to indicate the unused CG PUSCH occasion(s)."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "RAN2 agreements on CG requirements should be communicated to RAN1 as agreed in prior meeting",
+   "quote": "as agreed in RAN2#133bis meeting, RAN2 should inform RAN1 about our agreements and any further agreements in May meeting"
+  }
+ ],
+ "reported": []
+}

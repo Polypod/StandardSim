@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4-1",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Discarding remaining RLC SDU segments on HARQ NACK avoids unnecessary resource waste in UM as well.",
+   "quote": "if UE can discard the other RLC SDU segments of the corresponding MAC PDU based on UL HARQ process status of NACK, unnecessary resource waste can be avoided."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Re-triggering MAC CEs and RLC control PDUs upon HARQ NACK reduces latency compared to waiting for next trigger condition.",
+   "quote": "If UE can directly re-trigger MAC CE and RLC control PDU in the corresponding MAC PDU based on UL HARQ process status of NACK, MAC CE and RLC control PDU can be sent as soon as possible, which is beneficial to communication."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Lifting priority of PDCP control PDU deviates from logical channel priority and existing starvation avoidance suffices.",
+   "quote": "lifting the priority of PDCP control PDU, while deviating from the logical channel priority, is unreasonable, and no enhancements are needed for Type 4 HOL blockage"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping QoS flows with in-order delivery requirements into separate DRBs alleviates QoS-flow level HOL blocking.",
+   "quote": "The issue of QoS-flow level HOL blockage issue could be alleviated by mapping different QoS flow with in-order delivery requirements into different DRBs."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB set-level delivery significantly reduces latency compared to TB-level delivery when only a few CBs fail.",
+   "quote": "the expected latency for CB set-level delivery is almost just one RTT, since within the initial transmission, only 1 CB fails."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TB-level delivery forces waiting multiple HARQ RTTs due to a single failed CB blocking all successful CBs.",
+   "quote": "For CB level HOL blockage, the performance improvement compared with TB-level delivery is the multiple HARQ RTT latency that the failed CB blocks the successful CBs."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Chain-like sequential decoding at TB granularity prevents parallel demultiplexing of CBs.",
+   "quote": "Chain-like decoding of MAC PDU in the TB granularity forbids parallel demultiplexing/disassembly of CBs."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB set-level delivery enables parallel processing of MAC PDU disassembly and demultiplexing.",
+   "quote": "Confirm the following benefits of the CB set-level delivery: (a) latency reduction; (b) enabling parallel processing of the MAC PDU disassembly and demultiplexing."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Aligning MAC subPDU boundaries with individual CB boundaries causes excessive segmentation overhead given typical RLC SDU sizes.",
+   "quote": "each RLC SDU would need to be segmented in this way, which would result in excessive overhead in the header indication of the segmentation offset and storage overhead."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB set-level alignment allows receiver to determine MAC subPDU boundaries without cross-CB dependency.",
+   "quote": "we can consider aligning the boundaries of MAC subPDUs with the boundaries of CB sets, which is a configurable number of CBs"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Individual CB-level delivery is insufficient because delivered CBs still cannot be demultiplexed if preceding CBs within the same set fail.",
+   "quote": "If the CB-level delivery, there might be CBs still failing the CB CRC check and de-assembly still could not be well performed in the MAC layer."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,61 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UDC is cost-effective and mature, aligning with 6G core requirements including IMS support, power saving, and coverage enhancement.",
+   "quote": "UDC is a cost-effective and mature feature that aligns with 6G's core requirements: IMS service support including TN/NTN, UE power saving, and uplink coverage enhancement."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "UDC is necessary for 6G Day-1 deployment.",
+   "quote": "UDC constitutes a necessary feature for 6G Day‑1 deployment."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Over 80% of IMS SIP signaling can be compressed, extending UL coverage.",
+   "quote": "over 80% signaling can be compressed and UL coverage is extended"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Compression reduces PUSCH transmission duration and PA duty cycle, lowering UE power consumption.",
+   "quote": "Data compression effectively reduces PUSCH transmission duration and the operating duty cycle of the power amplifier (PA), which directly lowers UE power consumption and extends battery life, especially for devices with stringent power constraints."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Smaller compressed PDUs improve link robustness under low SINR conditions, benefiting cell-edge users and NTN scenarios.",
+   "quote": "Smaller compressed PDUs enhance link robustness under low SINR conditions, improving transmission reliability and success rate. This brings significant performance gains, particularly for cell-edge users and non-terrestrial network (NTN) scenarios where link budget is limited."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For NTN, UDC reduces transmission overhead and time consumption by minimizing payload size, enabling more efficient and reliable uplink.",
+   "quote": "By minimizing payload size, UDC reduces transmission overhead and time consumption, enabling more efficient and reliable NTN uplink transmission."
+  }
+ ],
+ "reported": []
+}

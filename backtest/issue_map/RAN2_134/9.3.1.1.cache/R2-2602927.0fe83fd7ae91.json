@@ -1,0 +1,241 @@
+{
+ "links": [
+  {
+   "item": "P1a",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1b",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P9",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P10",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P11",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P11",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P11",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reduces L2 header overhead by up to 2 bytes for the first segment of a PDU.",
+   "quote": "Header reduction by up to 2 bytes in the combined L2 header (for the first segment of the PDU)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate layers with single SN require increased inter-layer interaction between PDCP and RLC.",
+   "quote": "For separate PDCP and RLC, some increased inter-layer interaction is expected."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Single SN adds complexity for supporting 6G-6G split bearer dual connectivity.",
+   "quote": "single SN requires additional complexity to support 6G-6G split bearer DC."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN may simplify window management compared to maintaining separate windows at each layer.",
+   "quote": "Single SN may simplify PDCP/RLC window management."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A new RLC window initialization procedure at handover is needed when using single SN.",
+   "quote": "new RLC window initialization procedure at HO is needed to align with the continuing PDCP SN."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Inter-RAT dual connectivity would require separate SNs per RAT, making separate SN architecture necessary for such scenarios.",
+   "quote": "inter-RAT 5G-6G or 6G-5G DC, if agreed by plenary, would require separate PDCP and RLC SNs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer can reduce processing complexity depending on header design.",
+   "quote": "Depending on layering (e.g., merged layers) and header design, packet processing may also be simplified."
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "NEC"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "Based on the above, we think that keeping RLC and PDCP separate is the best choice for futureproof design."
+  },
+  {
+   "companies": [
+    "Qualcomm"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "HLS if agreed by RAN/RAN3 may completely preclude merging PDCP and RLC, e.g., if an F1 interface is going to be agreed."
+  },
+  {
+   "companies": [
+    "vivo",
+    "Xiaomi",
+    "CMCC"
+   ],
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for",
+   "quote": "It is more appropriate to analyze the pros and cons of different options under various architecture scenarios."
+  },
+  {
+   "companies": [
+    "Samsung"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "we have yet to observe any substantial benefits or compelling reasons to adopt a single SN, aside from a minor reduction in header overhead"
+  },
+  {
+   "companies": [
+    "LGE"
+   ],
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for",
+   "quote": "merged layer approach for single SN functionality would be simpler than separate layer approach"
+  },
+  {
+   "companies": [
+    "Ericsson"
+   ],
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for",
+   "quote": "RAN2 should aim at an optimized Uu protocol interface design, including single SN and evaluate merge of protocols, independent of RAN3."
+  },
+  {
+   "companies": [
+    "OPPO"
+   ],
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for",
+   "quote": "when the network uses single SN, the two separate layers solution also causes issues for CU-DU split"
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "we think that keeping RLC and PDCP separate is the best choice for futureproof design. We think we could also try to have one agreement for this already as an output of this email if possible."
+  },
+  {
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ],
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional",
+   "quote": "the email discussion should discuss whether the merged layer with single SN can work in different migration options."
+  },
+  {
+   "companies": [
+    "Nokia"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "more meaningful discussion would be to discuss how single SN could work while keeping the PDCP and RLC layers separate."
+  },
+  {
+   "companies": [
+    "Charter"
+   ],
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for",
+   "quote": "RAN2 should study both single-SN for separate layers and wait for RAN3 progress on HLS before deciding on merging RLC/PDCP into a single layer."
+  },
+  {
+   "companies": [
+    "Panasonic"
+   ],
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for",
+   "quote": "it is too premature to make such an assumption. The agreements captured so far do not preclude the option of a merged layer."
+  }
+ ]
+}

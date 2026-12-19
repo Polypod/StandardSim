@@ -1,0 +1,290 @@
+[
+ {
+  "id": "I1",
+  "title": "Unified RACH framework for 2-step and 4-step RA",
+  "question": "Should 6G adopt a unified RACH framework combining 2-step and 4-step RA procedures, or keep them as separate NR-like procedures?",
+  "options": [
+   {
+    "id": "I1.a",
+    "label": "Unified RACH framework with common configuration, response format, and RNTI"
+   },
+   {
+    "id": "I1.b",
+    "label": "Separate 2-step and 4-step RA procedures as in NR (separate RNTIs, formats, windows)"
+   },
+   {
+    "id": "I1.c",
+    "label": "Keep NR 4-step/2-step baseline; defer unification pending RAN1 progress"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I2",
+  "title": "Shared PRACH resources between 2-step and 4-step RA",
+  "question": "Should PRACH resources be shared between 2-step and 4-step RA to reduce fragmentation?",
+  "options": [
+   {
+    "id": "I2.a",
+    "label": "Shared PRACH resources (common pool) for both RA types"
+   },
+   {
+    "id": "I2.b",
+    "label": "Separate PRACH resources per RA type as in NR"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I3",
+  "title": "RACH resource partitioning for features",
+  "question": "Should RACH resources be partitioned for different UE features (RedCap, SDT, slicing, etc.) in 6G day one?",
+  "options": [
+   {
+    "id": "I3.a",
+    "label": "Support feature-based RACH partitioning in 6G day one"
+   },
+   {
+    "id": "I3.b",
+    "label": "Avoid feature-based partitioning; use early indication in Msg3/payload instead"
+   },
+   {
+    "id": "I3.c",
+    "label": "Postpone decision until further progress on related features"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I4",
+  "title": "Msg3 size support",
+  "question": "What Msg3/MsgA payload size should be assumed for 6G RACH design?",
+  "options": [
+   {
+    "id": "I4.a",
+    "label": "72-bit Msg3 size supported in all cells from day one"
+   },
+   {
+    "id": "I4.b",
+    "label": "Flexible Msg3 size via preamble partitioning (as in NR)"
+   },
+   {
+    "id": "I4.c",
+    "label": "Flexible Msg3 size via CCCH segmentation"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I5",
+  "title": "Early indication location",
+  "question": "Where should early UE feature/indication information be carried during RA?",
+  "options": [
+   {
+    "id": "I5.a",
+    "label": "In Msg1 (preamble-based indication) for critical features"
+   },
+   {
+    "id": "I5.b",
+    "label": "In Msg3/PUSCH payload for most features"
+   },
+   {
+    "id": "I5.c",
+    "label": "Split: some in Msg1 (RA type, repetitions), rest in Msg3"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I6",
+  "title": "Dynamic RACH resource adaptation",
+  "question": "Should dynamic adaptation of RACH resources (time/frequency/spatial domains) be studied for 6G?",
+  "options": [
+   {
+    "id": "I6.a",
+    "label": "Study dynamic RACH resource adaptation across time, frequency, and spatial domains"
+   },
+   {
+    "id": "I6.b",
+    "label": "Use Rel-19 PRACH adaptation as starting point; study per-set level only"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I7",
+  "title": "CG activation mechanism",
+  "question": "How should CG be activated/deactivated in 6G?",
+  "options": [
+   {
+    "id": "I7.a",
+    "label": "Unified CG scheme supporting immediate activation after config plus dynamic DCI/MAC CE activation/deactivation"
+   },
+   {
+    "id": "I7.b",
+    "label": "Keep Type 1 (RRC-only) and Type 2 (DCI-only) as separate baselines"
+   },
+   {
+    "id": "I7.c",
+    "label": "UE-initiated activation after initial RRC configuration"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I8",
+  "title": "Multiple CG configurations",
+  "question": "Should multiple CG configurations be simultaneously supported per UE/serving cell?",
+  "options": [
+   {
+    "id": "I8.a",
+    "label": "Support multiple simultaneous active CG configurations per BWP/cell"
+   },
+   {
+    "id": "I8.b",
+    "label": "Single active CG at a time; reconfigure for different traffic"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I9",
+  "title": "Multi-PUSCH CG occasions per period",
+  "question": "Should multiple PUSCH transmission occasions within a single CG period be supported?",
+  "options": [
+   {
+    "id": "I9.a",
+    "label": "Support multi-PUSCH CG as baseline"
+   },
+   {
+    "id": "I9.b",
+    "label": "Do not support multi-PUSCH; use multiple CG configs or dynamic grant instead"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I10",
+  "title": "CG unused occasion reporting (UTO-UCI)",
+  "question": "Should UEs report used/unused CG transmission occasions to improve resource efficiency?",
+  "options": [
+   {
+    "id": "I10.a",
+    "label": "Support UTO-UCI (NR Rel-18 style) as baseline"
+   },
+   {
+    "id": "I10.b",
+    "label": "Study new/enhanced indication mechanisms beyond NR UTO-UCI"
+   },
+   {
+    "id": "I10.c",
+    "label": "Not needed; rely on other mechanisms (e.g., UL skipping, dynamic reallocation)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I11",
+  "title": "Dynamic CG parameter adjustment",
+  "question": "Should CG parameters (MCS, TBS, periodicity, etc.) be dynamically adjustable after initial configuration?",
+  "options": [
+   {
+    "id": "I11.a",
+    "label": "Support dynamic adjustment of CG parameters via L1/L2 signaling"
+   },
+   {
+    "id": "I11.b",
+    "label": "Parameters fixed by RRC; require full reconfiguration to change"
+   },
+   {
+    "id": "I11.c",
+    "label": "Study UE-triggered or network-triggered parameter adaptation"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I12",
+  "title": "MAC CE / MAC PDU format enhancements",
+  "question": "What MAC PDU/MAC CE format design direction should 6G pursue?",
+  "options": [
+   {
+    "id": "I12.a",
+    "label": "Unified, scalable LCID/subheader design with parallel-processing-friendly structure"
+   },
+   {
+    "id": "I12.b",
+    "label": "Enhance existing NR MAC subheader design incrementally"
+   },
+   {
+    "id": "I12.c",
+    "label": "Introduce MAC slot-based subdivision for parallel processing"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I13",
+  "title": "PDCP layer functionality for 6G",
+  "question": "Which PDCP functionalities should be supported in 6G?",
+  "options": [
+   {
+    "id": "I13.a",
+    "label": "Support PDU duplication, timer-based discard, duplicate detection, PDU-set discard, and AIML data compression/segmentation"
+   },
+   {
+    "id": "I13.b",
+    "label": "Support only legacy NR PDCP functions (duplication, discard, duplicate detection)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I14",
+  "title": "RLC SN for segment retransmission",
+  "question": "Should RLC include PDCP SN bits in the header to support segment retransmission?",
+  "options": [
+   {
+    "id": "I14.a",
+    "label": "Include N LSBs of PDCP SN in RLC header for middle/last segments (N configurable)"
+   },
+   {
+    "id": "I14.b",
+    "label": "Do not add PDCP SN to RLC header"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I15",
+  "title": "HARQ entity to serving cell mapping",
+  "question": "Should one HARQ entity serve one serving cell including multi-carrier cells?",
+  "options": [
+   {
+    "id": "I15.a",
+    "label": "One HARQ entity per serving cell (including multi-carrier cell)"
+   },
+   {
+    "id": "I15.b",
+    "label": "Defer to RAN1/RAN4 multicarrier progress"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I16",
+  "title": "LS to RAN1 on CG requirements",
+  "question": "Should RAN2 send an LS to RAN1 informing about CG agreements and requesting PHY-layer solutions?",
+  "options": [
+   {
+    "id": "I16.a",
+    "label": "Send LS to RAN1 on CG requirements"
+   },
+   {
+    "id": "I16.b",
+    "label": "Do not send LS yet; wait for more RAN2 agreements"
+   }
+  ],
+  "exclusive": true
+ }
+]

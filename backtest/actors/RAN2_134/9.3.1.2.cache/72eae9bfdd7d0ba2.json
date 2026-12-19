@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from practical deployment experience and established protocol principles, framing positions as necessary consequences of long-standing Internet architecture rather than novel proposals; uses measured language to acknowledge constraints while firmly restating its reasoning when challenged, and is willing to accept clarified wording or scoping adjustments that preserve the underlying design goal."
+  },
+  {
+   "how": "Relies on specification-level analysis and cross-layer consistency arguments to support its points, citing existing agreements and architectural boundaries as evidence; maintains a steady, persistent tone across multiple contributions to reinforce its position, and concedes on minor definitional details when counterparties provide concrete clarification without undermining the broader principle."
+  }
+ ]
+}

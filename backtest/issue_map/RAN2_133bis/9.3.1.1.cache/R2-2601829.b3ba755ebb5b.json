@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reflective QoS is complicated for UE implementation, so a simpler remapping mechanism should be studied.",
+   "quote": "This feature requires the UE to monitor each downlink packet to generate the corresponding mapping rule, which can be quite complicated for UE implementation."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Reflective QoS is not widely deployed in the field.",
+   "quote": "Furthermore, it is not widely deployed in the field."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic remapping helps prevent less important flows from blocking more important ones during congestion.",
+   "quote": "When congestion is present on this DRB, it may be desirable to move some of these QoS flows to another DRB in order to make sure the more important QoS flow will not be delayed due to potential blocking by another less important QoS flow."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet duplication could help reduce latency even for eMBB traffic in 6G.",
+   "quote": "Considering that we have already agreed that 6G user plane should aim to reduce latency even for eMBB traffic, packet duplication could be useful from this point of view."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Packet duplication was not widely used in the field in 5G.",
+   "quote": "However, in 5G this feature was not used much in the field, so this is also questionable if it will be more widely used in 6G."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Intra-UE prioritization caused significant complications in specifications and implementations.",
+   "quote": "the feature resulted in a lot of complications in the specifications and implementations"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A proper network scheduler should avoid overlapping grants, making intra-UE prioritization unnecessary.",
+   "quote": "We believe this is not a common scenario for a UE to receive multiple grants overlapping in time, as a properly implemented network scheduler should be able to avoid such case as much possible."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP SN is suitable as the unified SN because many PDCP functionalities require it.",
+   "quote": "This is very reasonable as many PDCP functionalities such as security procedures require the SN information."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Assigning SN to Control PDUs from the same space is simpler and more consistent than alternatives.",
+   "quote": "We think Option 1 is much simpler and straightforward than the others, as we can have a more unified and consistent handling for both data and control PDUs."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Integrating retransmission into one functionality means only one window needs to be maintained.",
+   "quote": "it seems the retransmission mechanism across the two protocol layers become redundant"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merging retransmission does not require merging layers, reducing architectural impact.",
+   "quote": "Note that merging the L2 retransmission mechanism does not mean PDCP and RLC should be combined into a single layer."
+  }
+ ],
+ "reported": []
+}

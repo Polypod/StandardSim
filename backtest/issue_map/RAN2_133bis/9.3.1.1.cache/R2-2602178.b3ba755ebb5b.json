@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Combined protocol reduces complexity by eliminating redundant state variables and timers across layers.",
+   "quote": "Simplification is achieved as it enables maintaining single window state, single protocol header, reduced state variables and timers."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reuse is straightforward in a combined protocol without needing inter-layer synchronization.",
+   "quote": "For combined protocol, SN reuse is straight forward in the combined protocol."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A combined layer avoids redundant PDCP/RLC state variable definitions with clear correspondences between them.",
+   "quote": "there are clear correspondences between RLC and PDCP state variables"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Avoids need to synchronize states between separate RLC and PDCP via cross-protocol indications.",
+   "quote": "To avoid these redundant definitions and avoid the need to synchronize states between RLC and PDCP e.g. based on cross-protocol indications a combined protocol layer could be envisaged"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate protocols require inter-layer interactions to synchronize state variables for SN reuse.",
+   "quote": "For separate protocols, SN reuse requires inter-layer interactions to synchronize state variables."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Complexities in 5G stem from separated state variables, queues, retransmission schemes and reordering among layers.",
+   "quote": "Complexities in 5G's protocol stack stem from separated state variables, packet queues, retransmission schemes and reordering mechanisms among protocol layers, affecting both transmitter and receiver side."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combined protocol uses only one PDU header including the common SN versus separate protocols needing SN in multiple headers.",
+   "quote": "One PDU header including the common SN."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "AM and UM modes specify algorithms separately but undergo the same common receiver algorithm, suggesting consolidation is possible.",
+   "quote": "RLC specifies their algorithms separately, however, in the receiver both undergo the same common PDCP algorithm that eventually determines the behaviour of how packets are delivered to higher layers."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Modes would differ only by configuration parameters rather than entirely separate algorithms.",
+   "quote": "where AM and UM modes would differ only by configuring support for polling, status reports, and retransmissions, but not in their algorithms"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing is essential to achieve the 6G target of minimizing processing and memory transfers.",
+   "quote": "Pre-processing capability on transmitter side is essential to achieve the 6G target of minimizing processing and memory transfers."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing reduces processing burden during the time-critical scheduling loop.",
+   "quote": "protocol stacks and implementations supporting pre-processing essentially helps to reduce processing burden during the time-critical scheduling loop"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Faster queue management with L2 header indications is needed to reduce end-to-end latency for general services.",
+   "quote": "To achieve lower end-to-end latencies for general services (e.g. eMBB), study support for faster queue management as an integral component of 6G RAN, i.e. support SN gap indication & congestion notification in L2 header."
+  }
+ ],
+ "reported": []
+}

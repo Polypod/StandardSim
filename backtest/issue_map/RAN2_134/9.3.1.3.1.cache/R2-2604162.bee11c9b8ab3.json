@@ -1,0 +1,35 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current semi-static LCP parameters are too slow for dynamic traffic conditions requiring short-timescale adaptation",
+   "quote": "Logical Channel Prioritization (LCP) [3] parameters (Priority, PBR, BSD) are semi-statically configured via RRC. Thus, LCP updates require reconfiguration, which is too slow for dynamic traffic."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic parameter adjustment allows UE to react to burst arrivals and urgency on short timescales",
+   "quote": "UE monitors traffic dynamics (e.g., burst arrival, urgency), Dynamically adjusts parameters such as: Priority, Prioritized Bit Rate (PBR), Adjustments occur on short timescales."
+  }
+ ],
+ "reported": []
+}

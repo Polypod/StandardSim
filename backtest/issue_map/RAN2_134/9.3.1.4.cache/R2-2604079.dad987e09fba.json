@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Successfully received portions of MAC PDU cause increased latency when not processed until full TB reception",
+   "quote": "Successfully received portions of the MAC PDU are not processed at the receiver's MAC until all portions of the MAC PDU are successfully received. This leads to an increased latency to the MAC Sub PDUs included in the successfully received portions of the MAC PDU."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sequential MAC header demultiplexing prevents parallel processing and causes increased latency",
+   "quote": "MAC header fields enforce the MAC demultiplexing operation to be done sequentially from the beginning of the MAC PDU. This stops the receiver MAC to initiate parallel processing for MAC demultiplexing, causing increased latency."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-CBG/CB LCP introduces questionable overhead on header bytes",
+   "quote": "It is questionable whether to accept such overhead on header bytes to solve the HoL problem at MAC layer."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Metadata at MAC PDU beginning enables parallel demultiplexing without sequential reading",
+   "quote": "This enables the parallel processing for MAC PDU demultiplexing operation"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dedicated header byte per CBG/CB avoids additional RLC segmentation headers and higher-layer reassembly processing",
+   "quote": "Having a dedicated MAC header byte at the beginning of each CBG/CB can solve the HoL with added advantage of reduced segmentation related header field addition."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Minimal header redesign enables parallel processing while limiting overhead",
+   "quote": "it is a better option to redesign the MAC headers such that minimal header bytes overhead is created, and parallel processing is enabled for MAC PDU demultiplexing."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unused successfully received portions lead to wasteful ARQ retransmission of same data",
+   "quote": "Information contained in the successfully received portions of the MAC TB is not utilized at the receiver when HARQ gives up on further retransmissions. This leads to ARQ based retransmission of the same information leading to wireless resource wastage."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Service-aware HARQ continuation utilizes soft combining gains for packets needing higher reliability",
+   "quote": "It is beneficial to decide on continuing the HARQ retransmissions based on the requirements of the packets included in the MAC PDU to utilize the soft combining gains."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE has better knowledge of retransmission requirements than gNB",
+   "quote": "The transmitter is in a better position of knowledge about the retransmission requirements of the MAC Sub PDUs included in the MAC PDU that failed to receive."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dedicating HARQ Process IDs to radio bearers enables different retransmission configurations without dedicated feedback",
+   "quote": "One alternative method to achieve variable number of HARQ retransmissions for packets from different radio bearers is by dedicating HARQ Process IDs to a radio bearer (or to a set of radio bearers)."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Study must account for segmentation overhead and processing complexity introduced by sub-TB level design",
+   "quote": "Study should consider segmentation overhead and processing complexity."
+  }
+ ],
+ "reported": []
+}

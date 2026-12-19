@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues with a measured, authoritative tone grounded in concrete protocol-level observations of failure modes and their downstream consequences; repeats the same concerns across multiple contributions until acknowledged, framing each point as an operational risk that must be resolved before proceeding. Yields only when a proposed text directly addresses the identified inconsistency or side-effect, and even then flags residual concerns for future study items."
+  }
+ ]
+}

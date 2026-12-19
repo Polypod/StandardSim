@@ -1,0 +1,123 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-SDF selective delivery with per-PDU indication solves Type 1 HOL blocking without multiple PDCP SN spaces",
+   "quote": "By applying different delivery strategies per SDF within the same DRB, Type 1 HOL blocking can be solved without introducing multiple PDCP SN spaces."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Adding a small SDF_ID or TrafficCategory field in PDCP header is lightweight and does not significantly increase overhead",
+   "quote": "This is a lightweight extension that does not change the SN space or significantly increase header overhead."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple SN spaces would make one DRB as complex as multiple DRBs, negating multiplexing advantage",
+   "quote": "Supporting multiple SN spaces within a DRB would make one DRB as complex as multiple DRBs from a hardware perspective, thus losing the advantage of multiplexing different flows into a single DRB."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Control PDU Queue at RLC with highest priority effectively solves Type 3 HOL blocking",
+   "quote": "By introducing a Control PDU Queue at RLC that serves both RLC and PDCP control PDUs with the highest priority, Type 3 HOL blocking can be effectively solved."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delaying PDCP status reports causes unnecessary retransmissions and increased latency",
+   "quote": "Delaying a PDCP status report can cause unnecessary PDCP retransmissions, delayed window advancement and increased end-to-end latency."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-TrafficCategory queuing at RLC ensures high-priority data is never blocked by low-priority data",
+   "quote": "By maintaining multiple per-TrafficCategory queues at RLC with strict priority scheduling, high-priority data (whether new transmission or retransmission) is never blocked by low-priority data."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current RLC rule ignores QoS importance causing Type 2 HOL blocking",
+   "quote": "The current RLC priority rule (retransmissions always before new transmissions) does not consider the QoS importance of the data."
+  }
+ ],
+ "reported": []
+}

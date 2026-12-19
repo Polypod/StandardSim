@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues methodically by laying out concrete latency and overhead trade-offs derived from existing protocol architecture, then holds firmly to its position that legacy designs should serve as baselines unless clear benefits are demonstrated; repeats the burden-of-proof argument across multiple items without conceding on design philosophy, though it acknowledges open issues when deferring to other working groups for requirements."
+  }
+ ]
+}

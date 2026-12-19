@@ -1,0 +1,205 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Contention-based resources cannot simultaneously achieve low latency and low overhead due to collision probability trade-off.",
+   "quote": "Contention based uplink resource cannot achieve low latency because of contention. To reduce latency, contention probability needs to be reduced. To reduce contention probability, more uplink resources needs to be configured which results in resource overhead."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CB-PUSCH requires a new procedure with many unresolved aspects (power control, backoff, acknowledgment, etc.).",
+   "quote": "Contention-based periodic uplink resources for BSR requires a new procedure and discussion on several aspects such as how to configure PUSCH resources, how to map them to SSBs, power control for initial transmission and retransmission, UE identity to be used, backoff mechanism in case of collision, acknowledgment for transmission etc."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing 2-step RACH avoids defining an entirely new mechanism since the procedure already exists in NR.",
+   "quote": "2-step RACH has less steps and simple enhancements can be considered to 2-step RACH to support contention-based BSR instead of defining a new mechanism."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple SSBs/beams require separate CB resources causing significant overhead.",
+   "quote": "In a cell supporting multiple transmitted SSBs/beams, contention-based uplink resources are needed for all transmitted SSBs leading to significant resource overhead."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Including C-RNTI alongside BSR in CB resources increases payload size and overhead.",
+   "quote": "UE identity such as C-RNTI needs to be transmitted together with BSR in contention-based uplink resource leading to more resource overhead."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate preamble assignment per UE enables network identification even when PUSCH collides, avoiding retransmission.",
+   "quote": "even if there is PUSCH collision (i.e. MsgA MAC PDU is not received by network), network can identify the UE based on preamble and provide UL grant in response. So, there is no need of retransmission using contention-based resource."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Configured grants waste resources for variable/irregular data patterns.",
+   "quote": "For applications generating variable amount of data and/or generating data at irregular intervals, configured grants are not efficient (e.g. leads to wastage of radio resources)."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current exponential quantization causes mismatch between grant size and actual buffer, wasting resources or adding latency.",
+   "quote": "more grant than actual buffer size will result in resource waste, while, less grant than the actual buffer size will increase latency caused by additional grant for residual data."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting pending MAC CE sizes in BSR helps network allocate appropriate UL grant sizes.",
+   "quote": "It is beneficial to trigger BSR and include information to indicate the pending MAC CE(s) and their potential size."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multi-entry DSR imposes excessive complexity on UE implementation and specification without clear scheduling benefit.",
+   "quote": "this feature overwhelmingly complicates the buffer size calculation procedure of DSR, and also sacrificing the legibility of the specification."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Finer delay reporting from multi-entry DSR does not clearly improve UL scheduling outcomes.",
+   "quote": "how the finer delay status reported by multi-entry DSR will benefit UL scheduling is not clear/convincing"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Associating SR configuration with buffer/delay range allows network to provision grants that include latency-sensitive data immediately.",
+   "quote": "It is beneficial to enhance the SR to include information related to coarse buffer size and/or delay associated with data so that network can allocate a grant which not only accommodates the BSR/DSR but can also include latency sensitive data."
+  }
+ ],
+ "reported": []
+}

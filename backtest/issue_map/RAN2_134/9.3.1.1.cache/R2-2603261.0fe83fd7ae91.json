@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Keeping PDCP and RLC as separate layers provides a good foundation of understanding among companies and makes meaningful progress easier.",
+   "quote": "this is safer for RAN2 to first consider 5G NR protocol stack as the baseline (i.e. PDCP and RLC are still separate layers) for the time being, which provides a good foundation of understanding among companies and hence easier for RAN2 to make meaningful progress."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN design saves significant overhead by eliminating the need for a separate RLC SN in the L2 header.",
+   "quote": "As there is no need to include RLC SN in the L2 header, we can save e.g. 12bits or 18bits per AMD PDU as compared to 5G NR."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fast RLC-AM mechanisms (Rel-19 enhancements and 6G Fast ARQ) achieve reliability more efficiently than blind packet duplication because retransmission is only triggered when needed.",
+   "quote": "the fast RLC-AM mechanisms conceived in both Rel-19 and 6G can be much more efficient, as additional transmission of a packet is performed in a rapid and on-demand manner (i.e. retransmission is only triggered when needed), rather than always duplicating every packet blindly."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "PDCP duplication has not been commonly implemented in the field due to limited real-world URLLC use cases over cellular.",
+   "quote": "we have also observed that PDCP duplication has not been commonly implemented in the field mainly because there are not many URLLC use cases relying on cellular connectivity that have such stringent requirement in the real world."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Larger radio bandwidth in 6G enables higher reliability through proper PHY configurations alone.",
+   "quote": "since the radio bandwidth can be much larger in 6G, we believe a much higher reliability can be attained via proper PHY configurations (e.g. MCS) as well."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "It is questionable whether practical use cases with URLLC-level requirements will exist in 6G.",
+   "quote": "It is therefore questionable how likely we will have practical use cases with requirement as harsh as URLLC in 6G."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The current timer-based discard is static and unsuitable for dynamic applications whose packet importance varies based on application status and user intention.",
+   "quote": "currently the discarding operation is solely controlled by the discard timer in PDCP layer, which is rather static and hence not suitable to deal with dynamic nature of certain Applications."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Application-related knowledge at AS layer enables adaptive discarding beyond what PDU Set-level differentiation provides.",
+   "quote": "some Application-related knowledge at AS layer could be utilized to facilitate more adaptive discarding"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Strict coupling of discarding behavior to discard timer expiry is unnecessary and limits flexibility.",
+   "quote": "we think there is no need to strictly couple discarding behavior to discard timer expiry."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early congestion detection and fast L2-level congestion control are paramount given the expected diversity of delay-sensitive services in 6G.",
+   "quote": "effective congestion management hinges on early detection of queue build-up to enable prompt mitigation and prevent excessive queue lengths."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Assigning SN to both Data and Control PDUs keeps the specification simple with unified handling.",
+   "quote": "Option 1 seems to be much more straightforward than the others, as in this approach we can have a more unified and consistent handling for both data and control PDUs."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SN placement in L2 header is a critical aspect that should be confirmed early to understand how Single SN works.",
+   "quote": "we tend to think this is a critical aspect that RAN2 should try to confirm as early as possible, in order to understand how Single SN would work in 6G."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,163 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Retransmission should only apply to AM data since the purpose of Fast ARQ is reducing latency for RLC-AM",
+   "quote": "the intention of using HARQ feedback for L2 operations is mainly to reduce latency for RLC-AM, so obviously L2 retransmission should only be applicable to data that is associated to radio bearers configured in AM"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UM and TM bearer data should not trigger L2 retransmission on HARQ NACK",
+   "quote": "The data associated to either UM or TM bearers in a TB should not be retransmitted, when the HARQ NACK for this TB is received."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Less-urgent background traffic SDUs need not be retransmitted if they do not cause HOL blocking",
+   "quote": "for the SDUs that are e.g. associated to less-urgent background traffic, we think the UE does not have to retransmit them as long as they are not causing head-of-line blocking issues"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Full scope of which SDUs to retransmit beyond minimum can be left to UE implementation",
+   "quote": "whether other SDUs should be retransmitted may be leave to UE implementation to decide"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SDU at lower edge of TX window should be prioritized for retransmission to advance window quickly",
+   "quote": "if the SN of a SDU multiplexed in this TB happens to be corresponding to the lower edge of the transmitting window, then definitely the UE should trigger retransmission of this SDU in a hope to advance the TX window as quickly as possible"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping one QoS flow to multiple DRBs separates in-sequence from out-of-order packets, resolving HOL blocking",
+   "quote": "we can avoid the situations where the packets that can be delivered out of order, are mixed together with the packets that have to be delivered in sequence, thereby the higher HoL issue can be resolved"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Same framework also enables QoS adaptation",
+   "quote": "The same framework could be employed to enable QoS adaptation as well."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current NR already leaves TX-side packet allocation to UE implementation without restrictions",
+   "quote": "Currently in 5G NR specification, there is no restrictions about which packets should be allocated to the resource first, it can be left to UE implementation."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "6G comprehensive scheduling information (BSR/DSR) will enable network to allocate sufficient resources for control and data PDUs",
+   "quote": "in 6G we expect to have more comprehensive scheduling information feedback (e.g. BSR/DSR), which should enable the network to allocate the resource that large enough to accommodate all control and data PDUs most of the time"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Large TB sizes in 6G due to wider bandwidth make MAC-layer HOL blocking potentially severe",
+   "quote": "considering in 6GR we can expect to see some very large TB sizes due to much wider bandwidth, potentially the HoL blocking issue in MAC layer can indeed result in some undesirable performance"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CB/CBG boundary alignment details are premature before RAN1 decides how early delivery works",
+   "quote": "there is no need for RAN2 to make any assumption about CB or CBG operation"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Multiple independent TBs eliminates CB/CBG boundary alignment problem entirely",
+   "quote": "from both MAC and PHY point of view it is much simpler if the PDSCH is split into multiple TBs that can be processed independently. In this case, there is no need to worry CB/CBG boundary alignment issue at all."
+  }
+ ],
+ "reported": []
+}

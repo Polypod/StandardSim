@@ -1,0 +1,136 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network already has fast DL ARQ retransmission via UL HARQ feedback, making L2 control PDU retransmission unnecessary",
+   "quote": "network can already perform fast DL ARQ retransmission based on UL HARQ feedback, there is no need for early triggering retransmission of UL RLC status report."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Existing MAC CE retriggering mechanisms may suffice, so case-by-case discussion avoids premature standardization",
+   "quote": "In NR, there are already retransmission/retriggering mechanisms defined for some MAC CEs. Whether MAC CE retransmission can be triggered based on HARQ failure indication should be discussed case by case."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Deciding relative priority between different PDCP control PDU types and data PDUs is too implementation-specific for standardization",
+   "quote": "Depending on the contents of the PDCP control PDU, it would be difficult to decide which data PDU should be transmitted with higher priority than which control PDU."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 4 HOL blocking is not a valid issue because high-priority LCH already gets priority over low-priority LCH",
+   "quote": "L2 control/data PDU of high priority LCH should always have higher priority than L2 data/control PDU of low priority LCH."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CEs are infrequent and already prioritized over data, so further optimization yields trivial gain",
+   "quote": "MAC CEs are not transmitted often, and most MAC CEs should have higher priority than data, the gain to further optimize this is trivial."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delivering MAC SDUs from successfully decoded CBs/CBGs without waiting for full TB decoding reduces Rx HOL blocking",
+   "quote": "If the TB is not successfully decoded, MAC SDUs mapped to successfully decoded CBs/CBGs can still be delivered to upper layer."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-CB/CBG LCP significantly increases processing time, latency, and RLC segmentation overhead",
+   "quote": "Per CB/CBG LCP will significantly increase UE LCP processing time, leading to increased UL transmission latency and increased RLC segmentation."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "UCI-based position indication avoids MAC PDU format changes, simplifying design",
+   "quote": "This solution doesn't require any MAC PDU format change, so simplifying RAN2 design."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ECN marking in L2 is needed because congestion varies more rapidly on radio interface than network interface, and existing ECN marking alone is insufficient for L4S support.",
+   "quote": "it is likely that the congestion situation varies more rapidly on a radio interface than on a network interface due to varying radio environment. Then, it is worth to consider efficient mechanism to support L4S even in radio protocol"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Prioritizing TCP ACK with ECE flag prevents delay in rate control feedback, avoiding packet loss and throughput degradation.",
+   "quote": "If the ECE flag is delayed, the rate control in the sender is delayed, which may lead to packet loss, and it will degrade overall TCP throughput."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating L4S and non-L4S traffic throughout L2 (separate LCH, MAC PDU, HARQ) is essential because multiplexing into a single MAC PDU destroys L4S gain.",
+   "quote": "even if they are mapped to different DRBs, they can be multiplexed into a single MAC PDU by LCP procedure, and separation of two flows cannot be achieved, which may lead to decrease of L4S gain"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AQM at L2 buffer is necessary because L2 buffer is large (20-50 ms queueing delay) relative to low-latency service requirements (<200 ms), and transport-layer AQM may be too late.",
+   "quote": "The queueing delay of 20-50 ms at a single link is not small compared to the end-to-end latency requirements of low latency services (e.g., < 200 ms). Therefore, AQM needs to be considered in L2 buffer."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current 5G tail-drop mechanism causes bufferbloat, TCP global synchronization, and frequent RTO problems.",
+   "quote": "There are well-known problems in \"tail drop\" mechanism, e.g. bufferbloat, TCP global synchronization, and frequent RTO (Retransmission Time Out) in TCP application."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing PSI-based discard only applies to newly received packets and does not address current buffer overflow situation.",
+   "quote": "even if the PSI based discard is activated, the current UE buffer situation is not changed because shorter discard timer value is applied only for newly received packets"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dual-Q (separate queues for L4S and classic traffic) is essential per RFC9332; mixing them causes L4S to operate as classic TCP losing its benefit.",
+   "quote": "if they are mixed together into a single queue, the L4S operates as classic TCP, and the L4S gain disappears"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Transport-layer AQM alone may be too late because upper-layer buffer accumulates after L2 buffer becomes full, leaving no opportunity for congestion management.",
+   "quote": "it may be too late, or there may be no opportunity, to perform congestion management for low‑latency traffic because the upper-layer buffer (e.g., the TCP socket buffer) may start to accumulate after the L2 buffer becomes full"
+  }
+ ],
+ "reported": []
+}

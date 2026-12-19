@@ -1,0 +1,101 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Rel-16 2-step RACH already exists as a framework and can be leveraged with limited enhancements rather than designing a new mechanism from scratch.",
+   "quote": "the Rel-16 2-step RACH procedure already exists as a framework for faster access and could be leveraged to carry control information, such as buffer/uplink data status, to the aNodeB without requiring the UE to go through the legacy multi-step SR/BSR procedure."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Small enhancements to existing 2-step RACH provide a practical basis for contention-based BSR in 6G.",
+   "quote": "relatively small enhancements to the existing 5G NR 2-step RACH procedure could provide a practical basis for a contention-based BSR transmission procedure for 6G."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A new CB-PUSCH mechanism raises many open technical questions that are avoided by leveraging 2-step RACH.",
+   "quote": "the design of a new contention-based uplink transmission mechanism for BSR raises a number of open technical questions, including, but not limited to, configuration of the PUSCH resources, mapping of those resources to SSBs, power control aspects, selection of UE identity as well as contention resolution and backoff/acknowledgment behavior."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UEs initiating contention-based UL transmission are assumed to be already timing-aligned, so TA computation is unnecessary.",
+   "quote": "Since computation of TA is not necessary for the contention-based UL transmission, i.e. assumption is that UEs initiating a contention-based UL transmission is (already) uplink timing aligned"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified reporting framework gives the scheduler a complete and consistent view of UE uplink status, improving scheduling decisions.",
+   "quote": "a unified UL data status reporting procedure could include not only the buffer occupancy information (as in BSR) but also delay-related information associated with the data awaiting transmission."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Keeping reports independent leads to situations where the gNB lacks a timely or complete view of UE uplink status.",
+   "quote": "their independence may lead to situations where the gNB does not have a complete or timely view of the UE's uplink status, as these reports are often triggered by different events or at different time instances."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate BSR and DSR was appropriate for 5G because integrating them would have added complexity at that stage.",
+   "quote": "integrating DSR into the BSR framework would have added unnecessary complexity at that stage of specification development."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including importance information enables the scheduler to optimize resource allocation per data packet importance level.",
+   "quote": "to enable efficient resource allocation considering the difference importance level of the data packets (e.g., to guarantee the target reliability for each importance level), it would be beneficial to also provide some application layer information, e.g. importance related information for the buffered data, within the uplink data status."
+  }
+ ],
+ "reported": []
+}

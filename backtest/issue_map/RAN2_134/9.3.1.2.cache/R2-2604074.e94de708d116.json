@@ -1,0 +1,61 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current 3GPP traffic models assume static bitrates and do not reflect real application behavior of reducing bitrate upon packet drops, making evaluations unrealistic.",
+   "quote": "3GPP's video traffic models used so far, and described in TR 38.838 [2], assume that the video streams run at high static bitrates e.g. 30 or 45 Mbit/s"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without modeling congestion control, RAN2 may wrongly conclude there is benefit to dropping packets or PDU Sets when real applications would simply adapt their rate.",
+   "quote": "Had congestion control been considered, RAN2 likely would have noticed that there is no need or benefit to drop a significant percentage of IP packets or entire video frames (PDU Sets) from a real-time video stream to trim its media rate to the available link."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TCP interprets all losses as congestion and halves its congestion window, so any radio-level packet loss has outsized impact on throughput that must be captured in evaluation.",
+   "quote": "TCP senders interpret all packet losses as sign of congestion, all other losses should be avoided."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "End-to-end RTT significantly affects TCP performance during slow-start phase, which current FTP traffic models neglect.",
+   "quote": "the so-called FTP traffic models (see [3] and [4]) neglect that the performance not only depends on the data rate that the underlying link offers but also on the end-to-end RTT."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Real-time applications back off more conservatively than VOD, leading to different competitive dynamics that must be modeled for fair evaluation.",
+   "quote": "these applications are typically cautious and back-off their media rate more conservatively than VOD applications would do."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Radio-level-only metrics miss the critical interaction between packet loss and application-layer rate adaptation that determines actual user experience.",
+   "quote": "To assess and optimize 6G's end-to-end performance it is therefore necessary to take end-to-end application- and transport protocol behaviour into account."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,199 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ARQ is only beneficial for AM mode PDUs, so Fast ARQ should be limited to those",
+   "quote": "ARQ is only beneficial for AM mode PDUs. So, FARQ should be applied only for AM mode PDUs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "MAC CEs require case-by-case analysis and some need reconstruction before retransmission, making blanket inclusion impractical",
+   "quote": "Since this needs case-by-case analysis for each MAC CE, we propose to postpone the detailed discussion to the WI phase once the MAC CEs and their contents are finalized."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Having MAC notify RLC of failed SDUs is cleaner since RLC involvement in retransmission is needed anyway",
+   "quote": "Given that segmentation and re-segmentation is anyway likely to be specified in an upper layer similar to RLC layer, it seems both options would require the RLC layer to be involved in retransmission. Given this, option B might be the cleaner option."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Inter-QoS-flow HOL blocking is already mitigated because QoS flows with conflicting PDBs are mapped to separate DRBs",
+   "quote": "Multiple QoS flows will be mapped to a single DRB only when the PDB of these QoS flows allows such mapping and hence reordering delay within PDB is not an issue – hence, the inter-QoS-flow HoL blocking issue can be solved by implementation"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Operators already map voice and data to different DRBs due to clear monetization incentives",
+   "quote": "A classic example here is the voice and data. Operators have identified a clear use case to distinguish data from voice and hence it is almost certain that in the field data and voice are mapped to different DRBs."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Standards already allow enough flexibility in number of DRBs to support solutions without new mechanisms",
+   "quote": "If there is a strong motivation to solve inter-QoS-flow HoL blocking issues in the field, the standards allow enough flexibility (in terms of number of DRBs) to support solutions for this issue."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN cannot solve intra-QoS-flow HOL blocking without SA2 providing identification mechanisms first",
+   "quote": "This depends on both SA2 and CT1 decisions on how the end-to-end QoS works for 6G."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Aligning CB boundaries with subPDU boundaries enables immediate consumption of decoded SDUs without waiting",
+   "quote": "Once decoded, each CB/CBG maps directly to one or more complete MAC subPDUs, so upper layers can immediately consume successfully decoded SDUs/MAC CEs without waiting."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Enforcing alignment requires padding that wastes spectral efficiency",
+   "quote": "Padding overhead — enforcing alignment likely requires padding within CB/CBGs or MAC subPDUs to match sizes, wasting spectral efficiency particularly when subPDU sizes are small or variable."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Boundary indication approach preserves existing CB size rules and has lower spec impact",
+   "quote": "Does not change existing CB size rules or padding behaviour, preserving the separation between MAC and phy."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Pointer information consumes data bits and risks error propagation if the pointer CB itself fails",
+   "quote": "Error propagation risk: if the CBG carrying the pointer is itself erroneously decoded, the location information is lost, potentially negating the benefit."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-carrier HARQ significantly improves link performance through frequency diversity when carrier quality deteriorates",
+   "quote": "Supporting cross carrier retransmissions using HARQ will significantly improve the link performance as the HARQ retransmissions benefit from the frequency diversity."
+  }
+ ],
+ "reported": []
+}

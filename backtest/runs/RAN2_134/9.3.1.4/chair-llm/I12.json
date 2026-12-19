@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I12.a": 0.55
+ },
+ "reason": "Overwhelming weighted support (79%) from major companies with strong latency arguments, but Ericsson's sustained objection and the fundamental dependency on RAN1 PHY design decisions (whether CB-level delivery is even feasible without TB-CRC) make full agreement unlikely; the most probable outcome is a working assumption toward option I12.a with an LS to RAN1 sent while acknowledging that detailed MAC-side mechanisms remain FFS pending RAN1 outcomes."
+}

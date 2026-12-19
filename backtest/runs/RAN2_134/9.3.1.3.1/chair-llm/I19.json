@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I19.a": 0.5
+ },
+ "reason": "Burst latency is a well-motivated 6G KPI with full backer support from Qualcomm and InterDigital and no major objections, but RAN2#134 is still early in the 6G study phase and Layer-2 design details (dynamic BW allocation mechanisms, burst time indication format) are likely too detailed for immediate agreement, so the meeting will probably agree to study the concept as a working assumption while leaving key procedures FFS."
+}

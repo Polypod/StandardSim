@@ -1,0 +1,351 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.3.1",
+ "method": "candidates",
+ "predictions": [
+  {
+   "id": "e-I1.a",
+   "text": "KPIs for evaluation of CB-PUSCH: Latency only (data burst latency and/or BSR latency)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "e-I1.b",
+   "text": "KPIs for evaluation of CB-PUSCH: Resource efficiency only (UL PRB utilization) (e.g. The KPI for resource efficiency at least includes UL PRB utilization.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "e-I1.c",
+   "text": "KPIs for evaluation of CB-PUSCH: Both latency and resource efficiency",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.c"
+  },
+  {
+   "id": "e-I1.d",
+   "text": "KPIs for evaluation of CB-PUSCH: Latency, resource efficiency, and collision ratio (e.g. (15/19): Collision ratio should be considered in the evaluation.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.d"
+  },
+  {
+   "id": "e-I1.e",
+   "text": "KPIs for evaluation of CB-PUSCH: All KPIs including latency, resource efficiency, collision ratio, max satisfactory UEs per cell, number of SRs/CB-PUSCH transmissions per occasion, SR failure/false positive rate",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.e"
+  },
+  {
+   "id": "e-I2.a",
+   "text": "Latency KPI definition: Data burst latency (time from data arrival until MAC PDU received by aNB)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "e-I2.b",
+   "text": "Latency KPI definition: BSR latency (time from data arrival until BSR correctly received by aNB)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "e-I2.c",
+   "text": "Latency KPI definition: Both data burst latency and BSR latency (e.g. To discuss in phase-2 whether the KPI(s) of latency include: - Data burst latency: time between arrival of data into the UEs UL buffer until the burst (e.g. MAC PDU) has been received by aNB. - BSR la)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.c"
+  },
+  {
+   "id": "e-I3.a",
+   "text": "CB-PUSCH payload size / Msg3 assumption: Use Msg3-like configuration (56 bits, QPSK, 1-2 PRBs) as starting point (e.g. Assumptions for evaluation as the starting point in RAN2:)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "e-I3.b",
+   "text": "CB-PUSCH payload size / Msg3 assumption: Do not assume Msg3 configuration; allow flexible TB size",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "e-I4.a",
+   "text": "DMRS scheme for CB-PUSCH: UE-dedicated DMRS",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "e-I4.b",
+   "text": "DMRS scheme for CB-PUSCH: Shared DMRS among contending UEs",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "e-I4.c",
+   "text": "DMRS scheme for CB-PUSCH: Either dedicated or shared DMRS (no restriction for evaluation) (e.g. For RAN2 evaluation purpose, either dedicated or shared DMRS for CB PUSCH can be used.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.c"
+  },
+  {
+   "id": "e-I5.a",
+   "text": "RNTI for CB-PUSCH: C-RNTI (UE-dedicated)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "e-I5.b",
+   "text": "RNTI for CB-PUSCH: Common RNTI",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "e-I5.c",
+   "text": "RNTI for CB-PUSCH: Either C-RNTI or common RNTI (no restriction for evaluation) (e.g. For RAN2 evaluation purpose, either C-RNTI or common RNTI for CB PUSCH can be used.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.c"
+  },
+  {
+   "id": "e-I6.a",
+   "text": "UE identification in CB-PUSCH: UE ID included in CB-PUSCH payload (e.g. For RAN2 evaluation purpose, UE ID is included in CB-PUSCH payload.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "e-I6.b",
+   "text": "UE identification in CB-PUSCH: UE identified via DMRS/scrambling sequence without payload ID",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "e-I6.c",
+   "text": "UE identification in CB-PUSCH: No restriction on UE identification method for evaluation",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.c"
+  },
+  {
+   "id": "e-I7.a",
+   "text": "Beam information usage for CB-PUSCH: No beam (omni-directional)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "e-I7.b",
+   "text": "Beam information usage for CB-PUSCH: NW-indicated beam",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "e-I7.c",
+   "text": "Beam information usage for CB-PUSCH: UE-selected beam",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.c"
+  },
+  {
+   "id": "e-I7.d",
+   "text": "Beam information usage for CB-PUSCH: No restriction on beam usage for evaluation (e.g. For RAN2 evaluation purpose, there is no restriction on how beam information is used for CB-PUSCH.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.d"
+  },
+  {
+   "id": "e-I8.a",
+   "text": "Contention resolution mechanism: Positive NW response within timer indicates success; UE re-attempts on failure (e.g. If a positive NW response is received within a timer after CB-UL transmission, the contention resolution is considered as successful.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "e-I8.b",
+   "text": "Contention resolution mechanism: No restriction; other solutions for contention resolution failure are not excluded (e.g. For the evaluation purpose, the UE re-attempts CB-UL transmission when contention resolution fails. Other solutions for contention resolution failure are not excluded.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "e-I9.a",
+   "text": "HARQ for CB-PUSCH: No HARQ retransmission; UE uses HARQ new transmission after failure (e.g. For the RAN2 evaluation purpose of CB-PUSCH of BSR, HARQ retransmission is not used, i.e. the UE uses HARQ new transmission after contention resolution failure.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "e-I9.b",
+   "text": "HARQ for CB-PUSCH: Allow HARQ retransmission for CB-PUSCH",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "e-I10.a",
+   "text": "False positive SR in evaluation: Not mandated / not included in evaluation (e.g. False positive SR is not included in the RAN2 evaluation.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "e-I10.b",
+   "text": "False positive SR in evaluation: Include false positive SR rate as a KPI",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "e-I10.c",
+   "text": "False positive SR in evaluation: Ask RAN1 whether false positive SR needs to be considered and what the expected error rate is (e.g. To discuss in phase-2 whether to ask RAN1 whether false positive SR needs to be considered in the evaluation and what the expected error rate is.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.c"
+  },
+  {
+   "id": "e-I11.a",
+   "text": "Questions to RAN1 on multiplexing and UE identification: Ask about DMRS/RNTI multiplexing options and UE identification methods (e.g. RAN2 considers that the blind decoding complexity (e.g. DMRS and scrambling sequence) for the shared resource at the aNB should be analyzed by RAN1.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "e-I11.b",
+   "text": "Questions to RAN1 on multiplexing and UE identification: Also ask about feasibility of detecting payload under collision and blind decoding complexity (e.g. To discuss in phase-2 whether any of the following questions is provided to RAN1: - Q6: Whether there is any feasibility of detecting the payload even in case of collision (e.g. based on different DMR)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "e-I11.c",
+   "text": "Questions to RAN1 on multiplexing and UE identification: Do not send questions to RAN1 at this stage",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.c"
+  },
+  {
+   "id": "e-I12.a",
+   "text": "Traffic models for evaluation: No restriction on traffic models (FTP3, XR, bursty eMBB, etc.) (e.g. (10/19): No restriction on the traffic models (e.g. FTP3, XR and bursty eMBB) for the evaluation.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "e-I12.b",
+   "text": "Traffic models for evaluation: Restrict to specific traffic models (e.g. Assumptions for evaluation as the starting point in RAN2:)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "e-I13.a",
+   "text": "Scenario for evaluation: Yes, TN scenario as starting point (e.g. The TN scenario is considered as the starting point for evaluation.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "e-I13.b",
+   "text": "Scenario for evaluation: Other scenarios preferred or additional scenarios needed",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "e-I14.a",
+   "text": "Collision handling assumption: All colliding PUSCHs fail when collision occurs (per TR 36.881 definition) (e.g. Assumptions for evaluation as the starting point in RAN2:)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "e-I14.b",
+   "text": "Collision handling assumption: Allow partial detection of payload even under collision (collision resistance)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.b"
+  },
+  {
+   "id": "e-I14.c",
+   "text": "Collision handling assumption: No restriction; both approaches evaluated",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.c"
+  },
+  {
+   "id": "e-I15.a",
+   "text": "TR capture of scheduling comparison results: Yes, capture both protocol differences and evaluation results in TR (e.g. RAN2 to agree and capture the protocol differences of various scheduling solutions in the above table in the TR.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.a"
+  },
+  {
+   "id": "e-I15.b",
+   "text": "TR capture of scheduling comparison results: Capture evaluation results only",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.b"
+  },
+  {
+   "id": "e-I15.c",
+   "text": "TR capture of scheduling comparison results: Do not capture in TR at this time",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.c"
+  }
+ ]
+}

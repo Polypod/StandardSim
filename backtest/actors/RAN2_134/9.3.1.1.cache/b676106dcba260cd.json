@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, compromise-oriented tone, grounding its position in the effort already invested in existing specification structures and in deployment experience with current protocol layering. It frames its contributions as natural continuations of established design boundaries rather than radical proposals, and is willing to yield on implementation-level details when strong counter-arguments emerge, provided the overall architectural separation it advocates is preserved."
+  }
+ ]
+}

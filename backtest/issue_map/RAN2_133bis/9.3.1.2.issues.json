@@ -1,0 +1,314 @@
+[
+ {
+  "id": "I1",
+  "title": "Baseline QoS framework for 6G",
+  "question": "What is the baseline QoS granularity and flow-to-DRB mapping for the 6G study?",
+  "options": [
+   {
+    "id": "I1.a",
+    "label": "QoS flow remains finest granularity with one QoS flow mapped to a single DRB (5G NR baseline)"
+   },
+   {
+    "id": "I1.b",
+    "label": "QoS flow remains finest granularity but with flexible mapping to RBs (1:1 and N:1) plus enhanced QoS-flow-level handling in RAN"
+   },
+   {
+    "id": "I1.c",
+    "label": "Finer-than-QoS-flow granularity (e.g., PDU set, packet/burst level) adopted as baseline"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I2",
+  "title": "Prioritized use cases / traffic types",
+  "question": "Which application scenarios should RAN2 prioritize for service-awareness and dynamic QoS enhancements?",
+  "options": [
+   {
+    "id": "I2.a",
+    "label": "AI/ML traffic only"
+   },
+   {
+    "id": "I2.b",
+    "label": "AI/ML traffic and immersive communication/XR"
+   },
+   {
+    "id": "I2.c",
+    "label": "All diverse applications including AI/ML, immersive/XR, tethering, and general dynamic services"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I3",
+  "title": "Adopt Rel-18/19 XR enhancements as Day 1 features",
+  "question": "Should existing Release-18/19 finer-grained QoS differentiation mechanisms (PDU sets, data bursts, MMSID awareness) be adopted as Day 1 features for 6G?",
+  "options": [
+   {
+    "id": "I3.a",
+    "label": "Adopt Rel-18/19 XR enhancements as Day 1 features"
+   },
+   {
+    "id": "I3.b",
+    "label": "Do not adopt now; revisit after SA2 conclusions on QoS framework"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I4",
+  "title": "Multi-modal service enhancement dependency on SA work",
+  "question": "Should RAN2 proceed with multi-modal service enhancements independently or wait for SA4/SA2 to first define the service-level requirements?",
+  "options": [
+   {
+    "id": "I4.a",
+    "label": "Wait for SA4/SA2 to study potential enhancements before discussing multi-modal services in RAN2"
+   },
+   {
+    "id": "I4.b",
+    "label": "Proceed with RAN2 study of multi-modal support without waiting for SA conclusions"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I5",
+  "title": "Service-awareness information exposure scope",
+  "question": "What granularity and direction of service-relevant information should be exposed to the RAN?",
+  "options": [
+   {
+    "id": "I5.a",
+    "label": "QoS-flow-level differentiated QoS requirement only"
+   },
+   {
+    "id": "I5.b",
+    "label": "Both QoS-flow-level and packet/burst-level differentiated QoS requirement within a QoS flow"
+   },
+   {
+    "id": "I5.c",
+    "label": "Packet/PDU-set-level importance and inter-dependency information (including reliability level) within a QoS flow"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I6",
+  "title": "Mechanism for intra-flow per-packet differentiated treatment",
+  "question": "How should packets within the same QoS flow receive different radio treatments?",
+  "options": [
+   {
+    "id": "I6.a",
+    "label": "Map one QoS flow to multiple DRBs with transmitter selecting DRB per packet"
+   },
+   {
+    "id": "I6.b",
+    "label": "Configure multiple RLC entities/LCHs per DRB with per-packet LCH selection"
+   },
+   {
+    "id": "I6.c",
+    "label": "Carry per-packet QoS information directly in User Plane (e.g., MAC-level signaling) to bypass RRC reconfiguration delay"
+   },
+   {
+    "id": "I6.d",
+    "label": "Dynamic mapping of each PDU to one of pre-configured QoS configurations based on classification outcome"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I7",
+  "title": "RAN-based packet classification function",
+  "question": "Should RAN2 study a RAN-based packet classification function for intra-flow differentiation beyond explicit CN markings?",
+  "options": [
+   {
+    "id": "I7.a",
+    "label": "Study both enhanced packet filters/explicit markings and a configurable RAN-based classification function"
+   },
+   {
+    "id": "I7.b",
+    "label": "Only rely on explicit markings/filters from CN without RAN-based classification"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I8",
+  "title": "Dynamic QoS adaptation mechanism",
+  "question": "What mechanism should enable fast adaptation of QoS parameters to time-varying traffic conditions?",
+  "options": [
+   {
+    "id": "I8.a",
+    "label": "Pre-configured range of QoS parameter values with network-controlled or UE-autonomous selection within the range"
+   },
+   {
+    "id": "I8.b",
+    "label": "Multiple QoS profiles per QoS flow with dynamic switching via new AS signaling"
+   },
+   {
+    "id": "I8.c",
+    "label": "Wait for SA2-defined dynamic QoS solutions (e.g., pre-authorization) before deciding RAN approach"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I9",
+  "title": "AL-FEC aware L2 handling",
+  "question": "Should RAN2 study an AL-FEC aware L2 protocol stack to enable differentiated handling of source and repair packets?",
+  "options": [
+   {
+    "id": "I9.a",
+    "label": "Study AL-FEC aware L2 enhancements including proactive discard of redundant PDUs and cross-PDU multiplexing"
+   },
+   {
+    "id": "I9.b",
+    "label": "Do not study AL-FEC awareness at this stage"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I10",
+  "title": "Semantic integrity for AI/ML traffic",
+  "question": "Should RAN2 transition toward semantic-integrity-based resource management for error-resilient AI/ML traffic?",
+  "options": [
+   {
+    "id": "I10.a",
+    "label": "Study proactive PDU Set discarding and adaptive retransmission thresholds based on semantic integrity"
+   },
+   {
+    "id": "I10.b",
+    "label": "Retain traditional bit-level reliability metrics; do not pursue semantic integrity approach"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I11",
+  "title": "Selective out-of-order delivery in PDCP",
+  "question": "Should RAN2 study a hybrid SDU delivery mechanism where out-of-order delivery is selectively applied (e.g., for TCP ACKs) while maintaining in-order delivery for other SDUs on the same DRB?",
+  "options": [
+   {
+    "id": "I11.a",
+    "label": "Study hybrid/selective OOD delivery mechanism"
+   },
+   {
+    "id": "I11.b",
+    "label": "Maintain strict in-order delivery for all SDUs on a DRB"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I12",
+  "title": "Enhanced uplink scheduling assistance",
+  "question": "Should RAN2 study enhanced uplink scheduling information that includes packet-level traffic characteristics (e.g., burst size, timing)?",
+  "options": [
+   {
+    "id": "I12.a",
+    "label": "Study enhanced UL scheduling information including burst-related and packet-level characteristics"
+   },
+   {
+    "id": "I12.b",
+    "label": "Existing BSR/mechanisms are sufficient; no enhancement needed"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I13",
+  "title": "QoE-aware QoS adaptation",
+  "question": "Should RAN2 leverage QoE-related metrics for QoS adaptation and service-aware resource management?",
+  "options": [
+   {
+    "id": "I13.a",
+    "label": "Study QoE-aware QoS adaptation using observed/reported QoE metrics and reuse QoE measurement collection framework"
+   },
+   {
+    "id": "I13.b",
+    "label": "Rely solely on QoS metrics; do not incorporate QoE information into RAN decisions"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I14",
+  "title": "Per-PDU PDCP duplication",
+  "question": "Should RAN2 consider supporting selective PDCP duplication on a per-PDU basis based on reliability awareness?",
+  "options": [
+   {
+    "id": "I14.a",
+    "label": "Study per-PDU selective PDCP duplication"
+   },
+   {
+    "id": "I14.b",
+    "label": "Keep per-DRB or per-radio-bearer duplication only"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I15",
+  "title": "Congestion control and rate adaptiveness",
+  "question": "Should RAN2 consider congestion control and rate adaptiveness when designing QoS and scheduling enhancements?",
+  "options": [
+   {
+    "id": "I15.a",
+    "label": "Include congestion control and rate adaptiveness as part of the study scope"
+   },
+   {
+    "id": "I15.b",
+    "label": "Leave congestion/rate control to upper layers; not a RAN2 concern"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I16",
+  "title": "LCP enhancement for MFBR enforcement",
+  "question": "Should RAN2 enhance the LCP procedure to enforce a RAN-configurable upper bound enabling direct MFBR enforcement at the UE side?",
+  "options": [
+   {
+    "id": "I16.a",
+    "label": "Enhance LCP with RAN-configurable MFBR upper bound enforcement"
+   },
+   {
+    "id": "I16.b",
+    "label": "Do not add MFBR enforcement to LCP"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I17",
+  "title": "UL C-DRX interaction for interactive DL services",
+  "question": "Should RAN2 study how DL transmission for interactive services can be scheduled with considerations of C-DRX to minimize end-to-end round-trip delay?",
+  "options": [
+   {
+    "id": "I17.a",
+    "label": "Study C-DRX-aware DL scheduling for interactive services"
+   },
+   {
+    "id": "I17.b",
+    "label": "Not needed; existing C-DRX operation is sufficient"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I18",
+  "title": "LS to SA2 on service-awareness framework and out-of-order delivery",
+  "question": "Should RAN2 send an LS to SA2 clarifying its understanding of the generic service-awareness framework and asking about out-of-order delivery solutions when multiple QoS flows serve the same application?",
+  "options": [
+   {
+    "id": "I18.a",
+    "label": "Send LS to SA2 covering service-awareness framework understanding and out-of-order delivery issue"
+   },
+   {
+    "id": "I18.b",
+    "label": "Do not send LS; resolve within RAN2 independently"
+   }
+  ],
+  "exclusive": true
+ }
+]

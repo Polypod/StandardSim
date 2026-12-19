@@ -1,0 +1,113 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combining in-order and out-of-order delivery avoids HOL blocking for critical packets by allowing urgent packets to bypass reordering.",
+   "quote": "The urgent data packet could be delivered to upper layer immediately, bypassing the ongoing reordering procedure. This strategy combines in-order delivery with out-of-order delivery mechanisms."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Transmitter-indicated direct delivery effectively avoids HOL blocking for delay-sensitive packets.",
+   "quote": "Effectively avoids HOL blocking for critical packets, ensuring transmission efficiency for delay-sensitive packets."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Transmitter must obtain per-PDU service characteristic information, requiring additional interaction and processing capabilities.",
+   "quote": "The transmitter must obtain service characteristic information for each PDU and determine direct delivery, requiring certain interaction and processing capabilities."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A shorter timer constrains maximum buffering time without excessive complexity, suitable for low-latency services tolerating minor out-of-order delivery.",
+   "quote": "No per-PDU operation is required, reducing stored SDU waiting time and alleviating HOL blocking without excessive processing complexity. It is suitable for 6G delay-sensitive services that require low latency but can tolerate minor out-of-order delivery."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Cannot guarantee in-order delivery for every QoS flow.",
+   "quote": "Cannot guarantee in-order delivery for every QoS flow."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "HOL blocking increases latency of subsequent packets due to queue head blocking, hindering support for strict latency requirements.",
+   "quote": "It can increase the latency of subsequent packets due to queue head packet blocking, hindering the support of 6G services with strict latency requirements (e.g., real-time mobile AI inference, immersive XR)."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "1:1 mapping between QoS flow and DRB directly avoids HOL blocking between different QoS flows with no protocol modifications.",
+   "quote": "No protocol modifications, low implementation complexity, and easy deployment, and can directly reuse existing 5G mechanisms while avoiding HOL blocking between different QoS flows."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "1:1 mapping may increase equipment costs due to maintaining a large number of PDCP/RLC entities.",
+   "quote": "May increase equipment costs due to the need to maintain a large number of PDCP/RLC entities, which may not be optimal for 6G scenarios with massive QoS flows."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,92 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fast ARQ should not be configured for all AM RLC entities since it impacts DCI size and introduces more interaction between RLC and MAC, and only benefits low latency services.",
+   "quote": "fast ARQ will impact the DCI size and introduce more interaction between RLC entity and MAC entity. Fast ARQ will be benefit for low latency service data transmission. So we think it is not necessary to configure fast ARQ function for all AM RLC entity in one UE."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Delivering all RLC PDUs to the RLC entity allows reusing the existing de-multiplexing function rather than decoding each RLC PDU at MAC to extract SNs.",
+   "quote": "For option 2, the UE MAC will only obtain the RLC PDU and UE MAC can reuse de-multiplexing function."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Updating the TX window early based on HARQ ACK could cause new data to fall outside the reception window, creating a problem without clear benefit.",
+   "quote": "if the transmission window is update earlier than reception window, the new data transmission may be considered as outside of the reception window. Furthermore, we cannot see more benefit to do the transmission window update earlier."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CEs in a failed TB may be outdated by the time retransmission would occur, making retransmission unnecessary.",
+   "quote": "The MAC CE may be out date."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TB failure after 8 transmissions/retransmissions is already unlikely, so additional MAC CE retransmission is not needed.",
+   "quote": "The possibility of TB failure after 8 transmission/retransmission is lower."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "All UL MAC CEs are for network reference and missing them is not a critical issue.",
+   "quote": "All UL MAC CE are for network reference, no big issue if missing."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing MAC control mechanisms will naturally trigger retransmission of applicable MAC CEs when needed.",
+   "quote": "The MAC in transmitter side will trigger transmission of this kind of MAC CE again under MAC control."
+  }
+ ]
+}

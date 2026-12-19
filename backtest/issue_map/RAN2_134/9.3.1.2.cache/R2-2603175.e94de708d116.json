@@ -1,0 +1,123 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-modality awareness at UE side enables QoS flow coordination and synchronization beyond what NR provides.",
+   "quote": "In 6G, multi-modality awareness can be implemented at UE side as well, to support UE QoS flow coordination and synchronization."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "NR XR enhancements lacked commercialization due to UE complexity and uncertain usefulness.",
+   "quote": "the complexity on UE implementation and uncertainty of the usefulness lead to lack of commercialization of these features."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "PDU Set handling should be a Day 1 feature because modern application traffic patterns resemble XR traffic.",
+   "quote": "The traffic patterns of these modern applications have some similarities with XR traffic, such as video frames with high data rate and different importance, burst data arrival, low latency, etc."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static QoS mechanisms cannot adapt to dynamic service requirements in 6G.",
+   "quote": "The existing static QoS mechanism is inherently incapable of adapting to such dynamicity."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoE measurement feedback enables more efficient network resource use by aligning QoS with end-user needs.",
+   "quote": "By utilizing feedback of QoE measurement, QoS handling can be adapted to end-user needs, leading to more efficient use of network resources."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE autonomous adaptation of QoS parameters enables faster QoS adaptation than network-only approaches.",
+   "quote": "the UE may adapt its QoS parameters/configurations autonomously for fast QoS adaptation."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-QoS-flow in-order delivery configuration within a DRB mitigates HOL blocking between flows mapped to the same DRB.",
+   "quote": "some QoS flows can be configured to allow out of order delivery, i.e., without waiting for SDUs for lower SN to be received."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TCP ACKs are urgent for congestion control and PDU Sets with high PSI do not need to wait for discarded ones.",
+   "quote": "TCP ACK packets are important and more urgent for transport layer congestion control so they may be treated differently to allow out of order delivery."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Splitting one PDCP entity into multiple RLC bearers allows differentiation of QoS flows or packet types to address HOL blocking.",
+   "quote": "one PDCP entity can split into multiple RLC bearers to carry different QoS flows or different type of data packets."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Keeping the NR QoS framework as baseline avoids unnecessary redesign while enabling incremental enhancement.",
+   "quote": "NR QoS profile and QoS rules are considered as baseline."
+  }
+ ],
+ "reported": []
+}

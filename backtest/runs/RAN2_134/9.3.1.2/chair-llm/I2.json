@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I2.a": 0.45
+ },
+ "reason": "Strong unified backing from four companies with no major objectors and compelling technical arguments (50%+ latency reduction, simplicity), but RAN2 is cautious about modifying default DRB semantics in Release 18/19 timelines and may prefer to defer the decision pending further evaluation or seek broader industry consensus."
+}

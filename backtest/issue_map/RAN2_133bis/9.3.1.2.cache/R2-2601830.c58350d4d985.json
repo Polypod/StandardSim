@@ -1,0 +1,131 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packets within the same QoS flow have different importance levels that require differentiated reliability treatment, which cannot be achieved under uniform per-flow handling.",
+   "quote": "it is desirable to make sure high importance packets can be delivered with a higher reliability target"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RRC reconfiguration of DRB settings is too slow for real-time dynamic QoS adaptation.",
+   "quote": "the RRC re-configuration for the radio bearer will not be agile enough to cope with such dynamic nature in real-time"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE AS has faster access to instantaneous UL traffic status than the network due to closer interactions with the application layer.",
+   "quote": "it is reasonable to presume that the UE AS can more rapidly get a better knowledge about instantaneous status of UL traffic based on closer interactions with UE APP"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-configured multiple radio treatment settings enable swift switching without signaling delay.",
+   "quote": "we think it is the best if at least two radio treatment settings pre-configured for one traffic flow. Hence, the UE can switch radio treatment swiftly based on the need and/or characteristics of packets arriving at the buffer."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Network-driven RRC reconfiguration cannot keep up with real-time QoS changes within a flow.",
+   "quote": "the RRC re-configuration for the radio bearer will not be agile enough to cope with such dynamic nature in real-time"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Rel-18 UAI indicating average jitter is insufficient for dynamically varying tethering conditions.",
+   "quote": "Rel-18 UAI that indicates an average jitter may be insufficient to facilitate end-to-end latency performance"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE awareness of foreground vs background applications can improve perceived user experience by adjusting DL priority.",
+   "quote": "if the UE is aware that the traffic on particular flow(s) are not so critical or urgent based on the user's ongoing activities, it may send a message to recommend (temporary) QoS flow priority adjustment at the RAN side"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "C-DRX OFF duration introduces additional delay for DL responses to interactive services, degrading user experience below the Doherty Threshold.",
+   "quote": "if the response cannot be delivered to the user timely due to this delay caused by C-DRX behavior, the user experience would be degraded"
+  }
+ ],
+ "reported": []
+}

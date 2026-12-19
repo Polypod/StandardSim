@@ -1,0 +1,186 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I18",
+   "option": "I18.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-carrier scenarios where HARQ is stopped on one carrier but Fast ARQ retransmission occurs on another must be considered for DCI design to avoid forcing UE to continue transmitting on an unreliable carrier.",
+   "quote": "providing fast ARQ indication via UL scheduling DCI is suboptimal, as it would force UE to continue transmitting on the current carrier until success."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC control PDU transmission failure would further delay DL data retransmission since subsequent status reports rely solely on polling or t-Reassembly expiry.",
+   "quote": "a transmission failure of a status report would further delay DL data retransmission, since subsequent status reports would then rely solely on polling or the expiry of the next t-Reassembly timer."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "High-priority UM PDUs for emerging applications like immersive and mobile AI need both high reliability and low latency, which Fast ARQ can provide.",
+   "quote": "By leveraging fast ARQ retransmission, services with stringent PDB can achieve enhanced reliability while maintaining latency constraints."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Fast ARQ for AM RLC introduces processing overhead for TB-to-RLC mapping and inter-layer interaction, so it should be configurable per RB rather than mandatory.",
+   "quote": "accounting for the processing overhead of TB-to-RLC mapping and inter-layer interaction"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Due to 1% PDCCH miss-detection rate, relying solely on Fast ARQ indication without SN-based ARQ would cause missed retransmissions; sequence number-based RLC status reporting must remain configured.",
+   "quote": "UE RLC cannot trigger retransmission properly if ARQ retransmission only triggered by fast ARQ indication, when considering DCI miss-detection."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Timer-based RLC retransmission (as in Rel-19 XR) operates without awareness of actual lower-layer transmission status and may introduce redundant retransmissions, making it unnecessary when Fast ARQ is available.",
+   "quote": "such mechanism operates without awareness of the actual transmission status in lower layer, which may introduce redundant retransmission over the radio interface"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FIFO LCH scheduling causes HOL blocking for mobile AI traffic where later packets have more stringent delay requirements than earlier ones within the same QoS flow.",
+   "quote": "later arriving packets with stringent delay demands could be scheduled only after previously arrived packets with less urgent delay requirements have already sent out."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A general solution of routing PDUs with different QoS attributes or control/data PDUs to different RLC entities/LCHs based on varying delay requirements resolves HOL blocking.",
+   "quote": "A DRB could route PDUs, e.g., PDUs with different QoS attributes, or control/data PDUs, to different RLC entities/LCHs based on at least varying delay requirement."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 4 HOL blocking is a normal phenomenon caused by logical channel prioritization handling and proper network configuration should balance prioritization and starvation avoidance.",
+   "quote": "Proper network configuration should be responsible for a good balance between prioritization handling and starvation avoidance."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Enabling delivery of CBs/CBGs passing CB-level CRC verification to MAC partially solves PHY layer HOL blocking by preventing error CBs from blocking successfully decoded CBs before them.",
+   "quote": "The PHY layer HOL blocking issue could be partially solved by enabling delivery of CBs/CBGs passing CB-level CRC verification to MAC, i.e., CBs/CBGs before an error CB/CBG will not be blocked."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Matching each MAC subPDU with CB size would cause excessive RLC segmentations and much more L2 header overhead due to small CB sizes in NR.",
+   "quote": "it may cause a lot of RLC segmentations and incur much more L2 header overhead"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Introducing CB-level rather than TB-level interaction between MAC and PHY adds complexity to both layers, especially if thousands of individual CBs are delivered per TB.",
+   "quote": "if we introduce CB-level interaction rather than TB-level interaction between MAC and PHY, additional complexities to both MAC and PHY should be carefully evaluated"
+  }
+ ]
+}

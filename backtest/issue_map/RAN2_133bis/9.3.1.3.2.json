@@ -1,0 +1,3511 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.3.2",
+ "issues": [
+  {
+   "id": "I1",
+   "title": "2-step and 4-step RACH baseline support",
+   "question": "Should both 2-step RACH and 4-step RACH be supported as baseline in 6G?",
+   "options": [
+    {
+     "id": "I1.a",
+     "label": "Support both 2-step RACH and 4-step RACH as baseline"
+    },
+    {
+     "id": "I1.b",
+     "label": "Only 4-step RACH as baseline; defer 2-step decision"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I2",
+   "title": "Unified RACH framework combining RA types and CB-PUSCH",
+   "question": "Should a unified RACH framework be studied that combines 2-step RACH, 4-step RACH, and contention-based PUSCH (e.g., common resource configuration for 2-step/4-step)?",
+   "options": [
+    {
+     "id": "I2.a",
+     "label": "Full unified framework covering preamble-only, preamble+payload, and payload-only (CB-PUSCH) transmissions"
+    },
+    {
+     "id": "I2.b",
+     "label": "Unify at least 2-step and 4-step CBRA (e.g., common RACH resource configuration), but not include CB-PUSCH"
+    },
+    {
+     "id": "I2.c",
+     "label": "Keep 2-step and 4-step RACH as separate procedures without unification"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I3",
+   "title": "RACH partitioning approach for feature indication",
+   "question": "How should RACH resources be organized to handle different UE features and capabilities?",
+   "options": [
+    {
+     "id": "I3.a",
+     "label": "Partition RACH only for features requiring fundamental PRACH-detection-level differentiation (e.g., Msg1 repetition, OD-SIB1); use common configuration otherwise"
+    },
+    {
+     "id": "I3.b",
+     "label": "Use RACH partitioning broadly for multiple features (RedCap, SDT, slicing, repetitions, etc.) with priority-based selection"
+    },
+    {
+     "id": "I3.c",
+     "label": "Defer partitioning design until RAN1 determines which features are supported and their physical-layer requirements"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I4",
+   "title": "Msg1 early indication necessity",
+   "question": "Which features require early indication via Msg1 (preamble partitioning) versus can wait for Msg3 or need no RA indication?",
+   "options": [
+    {
+     "id": "I4.a",
+     "label": "Msg1 indication only for features affecting RAR/Msg3 scheduling (e.g., Msg1/Msg3 repetitions); other features via Msg3 or not indicated in RA"
+    },
+    {
+     "id": "I4.b",
+     "label": "Msg1 indication needed for Msg1/Msg3 repetitions, RedCap/eRedCap, and potentially slicing"
+    },
+    {
+     "id": "I4.c",
+     "label": "No Msg1 indication needed for any feature; all identification deferred to Msg3 or later"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I5",
+   "title": "RACH procedure simplification",
+   "question": "Should RAN2 study simplification of the RACH resource set selection and fallback procedures for 6G?",
+   "options": [
+    {
+     "id": "I5.a",
+     "label": "Yes, study simplification of both RACH resource set selection (reduce multi-round filtering/priority-based fallback) and fallback procedures"
+    },
+    {
+     "id": "I5.b",
+     "label": "Defer simplification discussion until basic 6G RACH design is determined"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I6",
+   "title": "RACH resource adaptation domain",
+   "question": "In which domains should RACH resource adaptation be studied for 6G?",
+   "options": [
+    {
+     "id": "I6.a",
+     "label": "Spatial domain (uneven RACH resources per SSB) and time domain (RO clustering for energy saving)"
+    },
+    {
+     "id": "I6.b",
+     "label": "Time/spatial domain only (energy-saving focus)"
+    },
+    {
+     "id": "I6.c",
+     "label": "Follow Rel-19 PRACH resource adaptation as starting point with per-set level adaptation"
+    },
+    {
+     "id": "I6.d",
+     "label": "Multiple domains including spatial, time, and carrier/BWP switching"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I7",
+   "title": "UL CCCH segmentation to avoid RACH partitioning",
+   "question": "Should UL CCCH segmentation be studied as an alternative to RACH partitioning for larger Msg3/MsgA payloads or early feature indication?",
+   "options": [
+    {
+     "id": "I7.a",
+     "label": "Study hard segmentation (network decodes after all segments received)"
+    },
+    {
+     "id": "I7.b",
+     "label": "Study soft segmentation (each segment self-contained and independently decodable)"
+    },
+    {
+     "id": "I7.c",
+     "label": "Do not pursue CCCH segmentation; rely on other mechanisms instead"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I8",
+   "title": "CG type(s) supported in 6G",
+   "question": "Which configured grant type(s) should be supported in 6G?",
+   "options": [
+    {
+     "id": "I8.a",
+     "label": "Both Type 1 and Type 2 CG as baseline (as in NR)"
+    },
+    {
+     "id": "I8.b",
+     "label": "Single unified CG framework replacing the separate Type 1 / Type 2 distinction"
+    },
+    {
+     "id": "I8.c",
+     "label": "Define requirements and use cases first before deciding on CG type architecture"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I9",
+   "title": "CG dynamic adaptation",
+   "question": "Should 6G CG support dynamic adaptation of transmission parameters without requiring RRC reconfiguration?",
+   "options": [
+    {
+     "id": "I9.a",
+     "label": "Support dynamic activation/deactivation by DCI plus flexible modification of transmission parameters (MCS, TPMI, resource allocation, timing offset) without RRC reconfiguration"
+    },
+    {
+     "id": "I9.b",
+     "label": "Support DCI-based activation/deactivation only; keep parameter configuration static via RRC"
+    },
+    {
+     "id": "I9.c",
+     "label": "Keep NR-style semi-static configuration (Type 1 fixed, Type 2 activation only)"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I10",
+   "title": "CG handling of bursty traffic and unused occasions",
+   "question": "How should 6G CG address bursty/variable-rate traffic and reduce resource waste from unused or oversized occasions?",
+   "options": [
+    {
+     "id": "I10.a",
+     "label": "Allow multiple CG occasions per period, UE reporting of unused occasions, and improved granularity (e.g., per-LCH indications)"
+    },
+    {
+     "id": "I10.b",
+     "label": "Allow autonomous retransmission on CG resources to reduce wastage from failed transmissions"
+    },
+    {
+     "id": "I10.c",
+     "label": "Define use cases and requirements first before selecting specific mechanisms"
+    }
+   ],
+   "exclusive": false
+  },
+  {
+   "id": "I11",
+   "title": "CG periodicity alignment with diverse traffic patterns",
+   "question": "Should 6G CG/SPS consider non-integer traffic periodicity, multi-modal services, and jitter-induced resource wastage?",
+   "options": [
+    {
+     "id": "I11.a",
+     "label": "Yes, explicitly support non-integer periodicity, multiple periodicities within same service, and mitigate jitter-related waste"
+    },
+    {
+     "id": "I11.b",
+     "label": "Not needed now; focus on basic CG functionality first"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I12",
+   "title": "MAC PDU format enhancements",
+   "question": "Should MAC PDU format be enhanced in 6G regarding L field design and LCID scalability?",
+   "options": [
+    {
+     "id": "I12.a",
+     "label": "Adopt front-loaded fixed-size subheaders interleaved with data/control units for pipeline processing; redesign LCID for forward scalability"
+    },
+    {
+     "id": "I12.b",
+     "label": "Study potential enhancements for L field and LCID design without committing to a specific approach"
+    },
+    {
+     "id": "I12.c",
+     "label": "Retain NR-style MAC PDU format"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I13",
+   "title": "LCP enhancements for 6G",
+   "question": "Should 6G LCP be enhanced to consider QoS flow requirements, inter-LCH fairness, and dynamic priority changes?",
+   "options": [
+    {
+     "id": "I13.a",
+     "label": "Yes, enhance LCP considering GBR assurance, priority level, PDB, fairness between logical channels, and dynamic priority/HoL-blocking avoidance"
+    },
+    {
+     "id": "I13.b",
+     "label": "Retain NR LCP framework without additional enhancements"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I14",
+   "title": "RACH scope for 6G Day 1",
+   "question": "What aspects should the 6G RACH study cover as baseline?",
+   "options": [
+    {
+     "id": "I14.a",
+     "label": "Comprehensive: various triggering events, both 2-step/4-step RACH, both CBRA/CFRA, carrying RRC signaling and UL data via MsgA/Msg3"
+    },
+    {
+     "id": "I14.b",
+     "label": "Focus on core initial access with 4-step CBRA baseline; extend scope incrementally"
+    }
+   ],
+   "exclusive": true
+  }
+ ],
+ "documents": [
+  {
+   "tdoc": "R2-2601502",
+   "source": "Xiaomi",
+   "companies": [
+    "Xiaomi"
+   ],
+   "title": "Discussion on other MAC functionalities",
+   "agenda_item": "9.3.1.3.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601560",
+   "source": "OPPO",
+   "companies": [
+    "OPPO"
+   ],
+   "title": "Discussion on RACH and configured grant",
+   "agenda_item": "9.3.1.3.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601624",
+   "source": "Huawei, HiSilicon",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ],
+   "title": "Discussion on other MAC  functionalities",
+   "agenda_item": "9.3.1.3.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601735",
+   "source": "Nokia",
+   "companies": [
+    "Nokia"
+   ],
+   "title": "Other MAC Functionalities",
+   "agenda_item": "9.3.1.3.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601778",
+   "source": "ZTE Corporation, Sanechips",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ],
+   "title": "Random Access and other MAC enhancements",
+   "agenda_item": "9.3.1.3.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601994",
+   "source": "InterDigital",
+   "companies": [
+    "InterDigital"
+   ],
+   "title": "Other MAC functions",
+   "agenda_item": "9.3.1.3.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602025",
+   "source": "Ericsson",
+   "companies": [
+    "Ericsson"
+   ],
+   "title": "Configured grant and random access procedure",
+   "agenda_item": "9.3.1.3.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602071",
+   "source": "HONOR",
+   "companies": [
+    "HONOR"
+   ],
+   "title": "Discussion on Random Access procedure",
+   "agenda_item": "9.3.1.3.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602128",
+   "source": "Lenovo",
+   "companies": [
+    "Lenovo"
+   ],
+   "title": "Discussion of other MAC functionalities",
+   "agenda_item": "9.3.1.3.2",
+   "summary": false
+  }
+ ],
+ "items": [
+  {
+   "ref": "R2-2601502 O1",
+   "tdoc": "R2-2601502",
+   "kind": "observation",
+   "text": "Among all these features supported by NR, some are necessary to be indicated via Msg1, some can wait for Msg3 and some require RAN1 discussion. - Features that require Msg1 indication: slicing - Features that can wait for Msg3 indication: SDT - Features require RAN1 discussion: RedCap, Coverage enhancement"
+  },
+  {
+   "ref": "R2-2601502 P1",
+   "tdoc": "R2-2601502",
+   "kind": "proposal",
+   "text": "RAN2 to postpone the discussion on what feature absolutely needs msg1 indication and what can wait for msg3, until it is clear about which feature will be supported as well as physical layer design related to the features are determined in RAN1."
+  },
+  {
+   "ref": "R2-2601502 O2",
+   "tdoc": "R2-2601502",
+   "kind": "observation",
+   "text": "In NR, support of feature/feature combinations introduces significant complexity on RACH resource set selection procedure, especially when there are multiple resources supporting a subset of all features triggering this RACH procedure."
+  },
+  {
+   "ref": "R2-2601502 O3",
+   "tdoc": "R2-2601502",
+   "kind": "observation",
+   "text": "In NR, multiple types of RACH fallback mechanism was supported and various fallback conditions were defined with the consideration of RACH type/Msg1 repetition (un)availability/feature partition etc., introducing complexity on both protocol interpretation and UE implementation."
+  },
+  {
+   "ref": "R2-2601502 P2",
+   "tdoc": "R2-2601502",
+   "kind": "proposal",
+   "text": "RAN2 to study the following directions for the simplification of RACH procedure. - Simplification of the RACH resource set selection procedure - Simplification of the RACH fallback procedure"
+  },
+  {
+   "ref": "R2-2601502 O4",
+   "tdoc": "R2-2601502",
+   "kind": "observation",
+   "text": "It is difficult to determine to what extent these two RACH types can be unified and whether it can bring about significant simplification and performance improvement before the detailed functionalities of 2-step RACH and 4-step RACH are determined."
+  },
+  {
+   "ref": "R2-2601502 P3",
+   "tdoc": "R2-2601502",
+   "kind": "proposal",
+   "text": "In 6G, both 4-step RACH and 2-step RACH should be supported as a baseline."
+  },
+  {
+   "ref": "R2-2601502 P4",
+   "tdoc": "R2-2601502",
+   "kind": "proposal",
+   "text": "RAN2 to postpone the discussion on the unification of 2-step RACH and 4-step RACH procedure until the basic design of 2-step RACH and 4-step RACH procedures are determined."
+  },
+  {
+   "ref": "R2-2601502 O6",
+   "tdoc": "R2-2601502",
+   "kind": "observation",
+   "text": "Allowing uneven RACH resources per SSB could balance RACH resource loading across different SSBs, increasing the resource utilization efficiency and alleviating the NW detection complexity."
+  },
+  {
+   "ref": "R2-2601502 P5",
+   "tdoc": "R2-2601502",
+   "kind": "proposal",
+   "text": "RAN2 consider to study RACH adaptation in spatial domain, e.g., uneven RACH resource."
+  },
+  {
+   "ref": "R2-2601502 P6",
+   "tdoc": "R2-2601502",
+   "kind": "proposal",
+   "text": "RAN2 consider the following traffic characteristics for CG:\\ • Periodic w/wo jitter, latency sensitivity, fixed or variable payload"
+  },
+  {
+   "ref": "R2-2601502 P7",
+   "tdoc": "R2-2601502",
+   "kind": "proposal",
+   "text": "6G CG configuration should be able to allow:"
+  },
+  {
+   "ref": "R2-2601560 O1",
+   "tdoc": "R2-2601560",
+   "kind": "observation",
+   "text": "In NR, separate DL responses are defined for 4-step RACH (RAR) and 2-step RACH (MsgB). Although RAR and MsgB (e.g., fallbackRAR in MsgB) share similarities, they must be separately scheduled using different RNTIs. This ensures UE differentiation between the two RACH types but at a cost of reduced multiplexing flexibility and increased consumption of RNTI spaces."
+  },
+  {
+   "ref": "R2-2601560 O3",
+   "tdoc": "R2-2601560",
+   "kind": "observation",
+   "text": "In NR RACH, the UL carrier and BWP are selected during RACH initialization and remain unchanged thereafter, which cannot adapt to dynamic intra-cell load variations."
+  },
+  {
+   "ref": "R2-2601560 P1",
+   "tdoc": "R2-2601560",
+   "kind": "proposal",
+   "text": "For 6G RACH, RAN2 to study whether and how to solve the following problems identified from 5G RACH: - Limitation in multiplexing the RA responses across different RA types, e.g., RAR and MsgB share similarities but cannot be multiplexed into the same DL signalling. - Lack of consideration for dynamic radio link quality change in RACH fallback, e.g., RACH fallback relies solely on attempt number and follows a predefined fallback order. - Less-flexibility in dynamic load distribution, e.g., fixed UL carrier/BWP to perform RACH after initial selection."
+  },
+  {
+   "ref": "R2-2601560 O4",
+   "tdoc": "R2-2601560",
+   "kind": "observation",
+   "text": "Many services supported in 5G should also be supported in 6G, including voice and other periodic traffic."
+  },
+  {
+   "ref": "R2-2601560 O2",
+   "tdoc": "R2-2601560",
+   "kind": "observation",
+   "text": "Both CG type 1 and CG type 2 are supported in 5G."
+  },
+  {
+   "ref": "R2-2601560 P2",
+   "tdoc": "R2-2601560",
+   "kind": "proposal",
+   "text": "For the configured grant, RAN2 considers both CG type 1 and CG type 2 as the starting point."
+  },
+  {
+   "ref": "R2-2601560 P3",
+   "tdoc": "R2-2601560",
+   "kind": "proposal",
+   "text": "For the UL traffic with high and variable data rate (e.g. XR), RAN2 discusses whether to reuse the legacy mechanisms to 1) configure multiple CG PUSCH transmission occasions in a CG period, 2) allow the UE to report unused CG PUSCH occasion(s) of a CG configuration."
+  },
+  {
+   "ref": "R2-2601624 P1",
+   "tdoc": "R2-2601624",
+   "kind": "proposal",
+   "text": "4-step contention-based Random-Access procedure is supported as the baseline."
+  },
+  {
+   "ref": "R2-2601624 O2-1",
+   "tdoc": "R2-2601624",
+   "kind": "observation",
+   "text": "Additional RACH resource could be introduced in addition to RACH resource for initial access in 6G day1 and forward compatibility issues for RACH configuration should be considered."
+  },
+  {
+   "ref": "R2-2601624 P2",
+   "tdoc": "R2-2601624",
+   "kind": "proposal",
+   "text": "Confirm the following benefits of using RACH partitioning for RACH configuration from RAN2 point of view: - Avoid duplicated parameters of RACH configuration for different features - Ease of co-configuration for features combination (e.g., SDT+ RedCap)"
+  },
+  {
+   "ref": "R2-2601624 P3",
+   "tdoc": "R2-2601624",
+   "kind": "proposal",
+   "text": "If RACH resources for multiple features are needed in system information in addition to RACH resource for initial access in 6G day1, support RACH configuration by RACH partitioning."
+  },
+  {
+   "ref": "R2-2601624 O4-1",
+   "tdoc": "R2-2601624",
+   "kind": "observation",
+   "text": "The procedure for RACH resource set selection for CFRA has quite a lot of duplications by REDCAP for different scenarios like triggers of RACH by RRC/PDCCH, BFR, etc."
+  },
+  {
+   "ref": "R2-2601624 O4-2",
+   "tdoc": "R2-2601624",
+   "kind": "observation",
+   "text": "If RACH resource set is only configured for a subset of features among applicable features of CBRA, the UE needs to perform multi-round filtering of the features for RACH resource set selection based on feature priority."
+  },
+  {
+   "ref": "R2-2601624 P4",
+   "tdoc": "R2-2601624",
+   "kind": "proposal",
+   "text": "If RACH partition configuration is supported in 6G Day1, study how to simplify the procedure of RACH resource set selection, e.g., by simplifying the priority-based fallback for CBRA."
+  },
+  {
+   "ref": "R2-2601624 O5-1",
+   "tdoc": "R2-2601624",
+   "kind": "observation",
+   "text": "It is inefficient to pre-configure an overprovisioned number of UE-dedicated resources while only a small portion is often utilized, whereas sharing CG resources in NR is quite limited under multiple collisions."
+  },
+  {
+   "ref": "R2-2601624 O5-2",
+   "tdoc": "R2-2601624",
+   "kind": "observation",
+   "text": "With burst and unpredictable UL traffic, NR CG cannot adapt fast enough to the service requirements. Whereas the NW does not exploit UE's knowledge of UL traffic or its ability to predict forthcoming traffic and thus ends up with overprovisioned resources to accommodate instances with largest data volume."
+  },
+  {
+   "ref": "R2-2601624 O5-3",
+   "tdoc": "R2-2601624",
+   "kind": "observation",
+   "text": "With overprovisioning of resources and short periodicities, the NR gNB needs to keep blind decoding on all CG TOs leading to increased NW energy consumption and less opportunities for the gNB to switch to a sleep mode. UEs transmitting smaller TBs on oversized T/F resources also suffer from increased transmit energy consumption."
+  },
+  {
+   "ref": "R2-2601624 P5",
+   "tdoc": "R2-2601624",
+   "kind": "proposal",
+   "text": "RAN2 confirms that the CG issues in 5G include the following: poor resource efficiency and energy efficiency as the number of UEs increases."
+  },
+  {
+   "ref": "R2-2601624 O6-1",
+   "tdoc": "R2-2601624",
+   "kind": "observation",
+   "text": "Not including the L field in the MAC subheader for the fixed-sized MAC CE saves only a small bit overhead but significantly increases the processing and implementation complexity."
+  },
+  {
+   "ref": "R2-2601624 O6-2",
+   "tdoc": "R2-2601624",
+   "kind": "observation",
+   "text": "The 5G LCID design lacked forward scalability, forcing incremental fixes (e.g., eLCID field or LX field) that increased overhead and complexity."
+  },
+  {
+   "ref": "R2-2601624 P6",
+   "tdoc": "R2-2601624",
+   "kind": "proposal",
+   "text": "RAN2 to study the potential enhancements for MAC PDU format, e.g., for the L field and LCID design."
+  },
+  {
+   "ref": "R2-2601735 O1",
+   "tdoc": "R2-2601735",
+   "kind": "observation",
+   "text": "In NR, RACH partitioning for RedCap, eRedCap, SDT, and network slicing does not impose requirements on a fundamentally different RA response message or Msg3 format. Therefore, dedicated RACH partitioning for these features is not an absolute requirement in 6G, provided that the network can identify the UE's feature through alternative mechanisms at or prior to the random access procedure."
+  },
+  {
+   "ref": "R2-2601735 O2",
+   "tdoc": "R2-2601735",
+   "kind": "observation",
+   "text": "Early identification at PRACH detection is required only for features with fundamental differences in response handling (e.g., OD-SIB1), where lack of such indication leads to incorrect monitoring or response procedures. For other features (e.g., SBFD, IAB-MT, preamble Group A/B, OD-SIs), separate RACH resource partitioning is not strictly required as the procedures remain functionally compatible with a common configuration, with any additional mechanisms providing optimization rather than necessity."
+  },
+  {
+   "ref": "R2-2601735 O3",
+   "tdoc": "R2-2601735",
+   "kind": "observation",
+   "text": "Once RRC-configured, Type 1 CG cannot be dynamically modified, deactivated or re-activated without RRC reconfiguration"
+  },
+  {
+   "ref": "R2-2601735 O4",
+   "tdoc": "R2-2601735",
+   "kind": "observation",
+   "text": "Type 2 CG cannot be automatically activated upon RRC configuration and relies on the explicit DCI-based activation. Moreover, it cannot be applied to certain scenarios incl. CG-SDT, RACH-less HO or RACH-less LTM cell switch."
+  },
+  {
+   "ref": "R2-2601735 O5",
+   "tdoc": "R2-2601735",
+   "kind": "observation",
+   "text": "6G design may continue to support NR-alike features such as CG-SDT, RACH-less HO, or RACH-less LTM cell switch that in NR are exclusively supported with Type 1 CG in 5G NR."
+  },
+  {
+   "ref": "R2-2601735 P1",
+   "tdoc": "R2-2601735",
+   "kind": "proposal",
+   "text": "In 6G, RACH partitioning should be limited to features that require early identification at PRACH detection to ensure correct procedure execution (e.g., OD-SIB1). For other features such as RedCap, eRedCap, SDT, network slicing, SBFD, IAB-MT, OD-SIs and preamble Group A/B, a common RACH configuration should be supported, as they do not require distinct RA response or Msg3 formats."
+  },
+  {
+   "ref": "R2-2601735 P2",
+   "tdoc": "R2-2601735",
+   "kind": "proposal",
+   "text": "6G CG shall support following requirements: - RRC-based configuration of all or only selected parameters, - both immediate and DCI-based activation/deactivation, - flexible transmission format modification."
+  },
+  {
+   "ref": "R2-2601735 P3",
+   "tdoc": "R2-2601735",
+   "kind": "proposal",
+   "text": "NR-U-based CG mechanisms may not need to be supported in the initial 6G CG framework"
+  },
+  {
+   "ref": "R2-2601735 P4",
+   "tdoc": "R2-2601735",
+   "kind": "proposal",
+   "text": "For MAC CEs, we aim at reducing inefficiency and overhead caused by the static reservation of LCID/eLCID values, given the increasing number of UE-specific features in 6G."
+  },
+  {
+   "ref": "R2-2601778 O1",
+   "tdoc": "R2-2601778",
+   "kind": "observation",
+   "text": "By enabling flexible transmission of the preamble, MSG3/MSGA payload parts, 6G can support 4-step RACH, 2-step RACH and CB-PUSCH using a unified framework for all these features"
+  },
+  {
+   "ref": "R2-2601778 P1",
+   "tdoc": "R2-2601778",
+   "kind": "proposal",
+   "text": "6GR should support a unified framework for RACH where the UE may transmit: - Only preamble and wait for RAR before transmitting the payload part in MSG3 – similar to 4-step RACH in NR) - Preamble + payload parts together (without waiting for RAR) – similar to 2-step RACH in NR - Only RACH payload part without preamble when the UE has valid TA – contention based PUSCH transmission"
+  },
+  {
+   "ref": "R2-2601778 P2",
+   "tdoc": "R2-2601778",
+   "kind": "proposal",
+   "text": "The PRACH preamble transmission in unified RACH should support both CFRA (i.e. preconfigured preamble transmission) and CBRA (RACH preamble selected randomly by the UE)"
+  },
+  {
+   "ref": "R2-2601778 P3",
+   "tdoc": "R2-2601778",
+   "kind": "proposal",
+   "text": "Study solutions to enable larger UL CCCH message size without impacting coverage, by supporting segmentation for UL CCCH channel to avoid RACH partitioning (for MSG3/MSGA payload size indication or for early indication of features/UE type in MSG1)"
+  },
+  {
+   "ref": "R2-2601778 P4",
+   "tdoc": "R2-2601778",
+   "kind": "proposal",
+   "text": "Study the following options for segmentation of CCCH channel. - Hard segmentation: Network can only decode Msg3 after all the segments are received. - Soft segmentation: Msg3 is defined as multiple messages carrying different self-contained pieces of information that can be decoded independently."
+  },
+  {
+   "ref": "R2-2601778 P5",
+   "tdoc": "R2-2601778",
+   "kind": "proposal",
+   "text": "6G LCP should consider at least the following aspects: - QoS requirement in QoS flow, such as: GBR assurance, Priority level, PDB - Fairness between different logical channels. - Dynamic changes to priority between logical channels (for fast QoS changes) and within logical channel to avoid HoL blocking."
+  },
+  {
+   "ref": "R2-2601778 O3",
+   "tdoc": "R2-2601778",
+   "kind": "observation",
+   "text": "In IIoT scenarios, the traffic periodicity may use non-integer ms value, which may not align with the CG periodicity and SPS periodicity."
+  },
+  {
+   "ref": "R2-2601778 O4",
+   "tdoc": "R2-2601778",
+   "kind": "observation",
+   "text": "multiple CG resource may conflict in multi-modal service case."
+  },
+  {
+   "ref": "R2-2601778 O5",
+   "tdoc": "R2-2601778",
+   "kind": "observation",
+   "text": "CG and SPS resources may be wasted when the data burst is delayed due to jitter"
+  },
+  {
+   "ref": "R2-2601778 P6",
+   "tdoc": "R2-2601778",
+   "kind": "proposal",
+   "text": "In 6G, CG and SPS mechanisms should consider the following issues: - Non-integer traffic periodicity - Multi-modal services requiring multiple periodicities within the same traffic - CG and SPS resource wastage caused by data burst delay due to jitter 7. References"
+  },
+  {
+   "ref": "R2-2601994 O1",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "NR RA procedure became complex due to additions of new features and feature combinations in later releases of NR while there was a need to retain backwards compatibility with the legacy UEs."
+  },
+  {
+   "ref": "R2-2601994 O2",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "Msg1 indication does not need to support all possible feature combinations for which Msg1 early indication is supported and configured."
+  },
+  {
+   "ref": "R2-2601994 O3",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "In NR, early indications in Msg1 and Msg3 have been used to support various features. Depending on the feature indicated early, Msg3 grant size or scheduling is not always differentiated even though preamble partition can be configured."
+  },
+  {
+   "ref": "R2-2601994 P1",
+   "tdoc": "R2-2601994",
+   "kind": "proposal",
+   "text": "The Msg1 indication is only applied to use cases which affect RAR/Msg3 scheduling and/or related procedures."
+  },
+  {
+   "ref": "R2-2601994 P2",
+   "tdoc": "R2-2601994",
+   "kind": "proposal",
+   "text": "The Msg3 indication is only applied to use cases which affect Msg4 scheduling and/or related procedures."
+  },
+  {
+   "ref": "R2-2601994 O4",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "In NR, 2-step RA was introduced after the initial release, and preamble partitioning was used to separate legacy R15 UEs that do not support 2-step RA."
+  },
+  {
+   "ref": "R2-2601994 P3",
+   "tdoc": "R2-2601994",
+   "kind": "proposal",
+   "text": "Support 4-step and 2-step RA procedures in 6GR."
+  },
+  {
+   "ref": "R2-2601994 O5",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "Effectiveness of multiple CGs/CG occasions to address data burst variability is not clear for irregular or non-periodic traffic, given the overprovisioning overhead and variable traffic arrival time."
+  },
+  {
+   "ref": "R2-2601994 P4",
+   "tdoc": "R2-2601994",
+   "kind": "proposal",
+   "text": "Configured Grants for 6GR support: - Semi-static configuration of resources; - Dynamic activation/deactivation of configured resources (e.g. by DCI); - Dynamic adaptation of a resource allocation and timing parameter without requiring RRC reconfiguration (e.g. indication of a start offset by DCI)."
+  },
+  {
+   "ref": "R2-2601994 P5",
+   "tdoc": "R2-2601994",
+   "kind": "proposal",
+   "text": "One HARQ entity serves one serving cell, including a “multi-carrier cell”."
+  },
+  {
+   "ref": "R2-2601994 O6",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "NTN deployment scenarios exhibit very large RTTs that can be further exacerbated by HARQ retransmissions. This can lead to HARQ stalling, excessive buffering, and reduced throughput."
+  },
+  {
+   "ref": "R2-2601994 O7",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "For downlink, disabling HARQ feedback avoids long feedback loops and enables timely resource reuse. Configuring HARQ feedback as enabled or disabled on a per-HARQ process basis allows a balance between reliability and latency."
+  },
+  {
+   "ref": "R2-2601994 O8",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "For uplink, retransmissions are controlled by network-scheduled uplink grants rather than explicit HARQ feedback. Fully disabling uplink HARQ retransmission would unnecessarily constrain scheduling flexibility."
+  },
+  {
+   "ref": "R2-2601994 O9",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "Uplink HARQ operation may instead be configured with Mode A or Mode B, where Mode A implies an uplink retransmission grant is expected, and Mode B implies that no retransmission grant is expected, allowing early reuse of the HARQ process without waiting for a retransmission grant."
+  },
+  {
+   "ref": "R2-2601994 O10",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "Front-loaded subheaders interleaved along with the corresponding data/control units in MAC enables pipeline processing which enables processing friendly multiplexing and demultiplexing."
+  },
+  {
+   "ref": "R2-2601994 P6",
+   "tdoc": "R2-2601994",
+   "kind": "proposal",
+   "text": "MAC (de-)multiplexing shall be designed to support efficient processing of MAC PDU at both transmitter and receiver by using fixed sized subheaders located before their respective data/control units in a MAC PDU."
+  },
+  {
+   "ref": "R2-2601994 O11",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "In NR, UE releases all its dedicated UL resources upon TAT expiry, leading to extensive RRC signaling for reconfiguration when timing alignment is re-established, e.g., for UL data transmission."
+  },
+  {
+   "ref": "R2-2601994 O12",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "6GR should enable maintenance of UL time alignment such that UL dedicated resources can be activated with minimal signaling for the UE after the timing is re-acquired."
+  },
+  {
+   "ref": "R2-2601994 O13",
+   "tdoc": "R2-2601994",
+   "kind": "observation",
+   "text": "RAN2 work on beam failure detection and recovery procedures can start once RAN1 has sufficiently progressed beam management aspects."
+  },
+  {
+   "ref": "R2-2602025 O1",
+   "tdoc": "R2-2602025",
+   "kind": "observation",
+   "text": "Configured allocation is not adaptive to channel conditions or traffic changes."
+  },
+  {
+   "ref": "R2-2602025 O2",
+   "tdoc": "R2-2602025",
+   "kind": "observation",
+   "text": "Skip uplink leads to indeterministic receiver behaviour."
+  },
+  {
+   "ref": "R2-2602025 O3",
+   "tdoc": "R2-2602025",
+   "kind": "observation",
+   "text": "CG’s non-adaptive and skip uplink behaviour leads to resource inefficiency."
+  },
+  {
+   "ref": "R2-2602025 O4",
+   "tdoc": "R2-2602025",
+   "kind": "observation",
+   "text": "NR has multiple configured grant frameworks (Type 1 and 2) which leads to complex implementations."
+  },
+  {
+   "ref": "R2-2602025 O5",
+   "tdoc": "R2-2602025",
+   "kind": "observation",
+   "text": "NR CG has introduced feature on reporting unused occasions. • The feature helps reducing CG capacity wastage. • The issues with requiring additional or large occasions due to increased burst size remains unaddressed."
+  },
+  {
+   "ref": "R2-2602025 O6",
+   "tdoc": "R2-2602025",
+   "kind": "observation",
+   "text": "The retransmissions grant for failed configured grant transmissions are handled separately from dynamic grant transmissions, which is unnecessary and complex."
+  },
+  {
+   "ref": "R2-2602025 O7",
+   "tdoc": "R2-2602025",
+   "kind": "observation",
+   "text": "By not allowing autonomous retransmission on CG increases wastage as it requires separate retransmission grants."
+  },
+  {
+   "ref": "R2-2602025 O8",
+   "tdoc": "R2-2602025",
+   "kind": "observation",
+   "text": "No concrete use cases for NR CG have been spotted until now."
+  },
+  {
+   "ref": "R2-2602025 O9",
+   "tdoc": "R2-2602025",
+   "kind": "observation",
+   "text": "In 6G, the intention is to support a common initial access procedure for all UEs including UEs with lower complexity devices, i.e., no need for Msg1 indication."
+  },
+  {
+   "ref": "R2-2602025 P1",
+   "tdoc": "R2-2602025",
+   "kind": "proposal",
+   "text": "RAN2 to discuss and agree on below issues faced in NR CG • Indeterministic receiver behaviour and resource wastage due to skip uplink, • Complexity posed by multiple CG frameworks. • In-adaptive to traffic and channel variations, • Uplink reporting unable to address resource deficiency, • CG retransmissions via grants handled separately from dynamic grants, • Restrictions on retransmissions over CG."
+  },
+  {
+   "ref": "R2-2602025 P2",
+   "tdoc": "R2-2602025",
+   "kind": "proposal",
+   "text": "RAN2 to discuss and agree on requirements and use cases for 6G CG."
+  },
+  {
+   "ref": "R2-2602025 P3",
+   "tdoc": "R2-2602025",
+   "kind": "proposal",
+   "text": "To improve resource allocation in 6G, RAN2 to study how to improve the granularity of the UL grants, e.g. per LCH indications"
+  },
+  {
+   "ref": "R2-2602025 P4",
+   "tdoc": "R2-2602025",
+   "kind": "proposal",
+   "text": "Wait for RAN1 progress before studying whether Msg1 indication is needed for the following functionalities: group A/B for Msg3 TBS, beam selection, beam failure recovery, coverage enhancements for Msg1 and Msg3."
+  },
+  {
+   "ref": "R2-2602025 P5",
+   "tdoc": "R2-2602025",
+   "kind": "proposal",
+   "text": "RAN2 will discuss whether following functionalities are supported before studying whether Msg1 indication is needed: network slicing, 2-step RA, and small data transmission."
+  },
+  {
+   "ref": "R2-2602071 O1",
+   "tdoc": "R2-2602071",
+   "kind": "observation",
+   "text": "The RA design needs to consider basic NR RA-triggering events (e.g., connection management, UL synchronization, resource request, cell switch, system information request, BFR)."
+  },
+  {
+   "ref": "R2-2602071 O2",
+   "tdoc": "R2-2602071",
+   "kind": "observation",
+   "text": "2-step RA offers benefits in fast access and UE energy efficiency, while 4-step RA provides wider coverage and higher reliability."
+  },
+  {
+   "ref": "R2-2602071 O3",
+   "tdoc": "R2-2602071",
+   "kind": "observation",
+   "text": "CBRA supports massive access with high efficiency, while CFRA avoids collisions for latency-sensitive and high-reliability scenarios."
+  },
+  {
+   "ref": "R2-2602071 O4",
+   "tdoc": "R2-2602071",
+   "kind": "observation",
+   "text": "MsgA/Msg3 in random access can carry initial RRC signaling and uplink data."
+  },
+  {
+   "ref": "R2-2602071 P1",
+   "tdoc": "R2-2602071",
+   "kind": "proposal",
+   "text": "Study RACH procedure considering at least the following aspects: - Various RACH triggering events from 6G Day 1 - Both 2-step RACH and 4-step RACH - Both CBRA and CFRA - Carrying both RRC signaling and uplink data via MsgA/Msg3"
+  },
+  {
+   "ref": "R2-2602071 O5",
+   "tdoc": "R2-2602071",
+   "kind": "observation",
+   "text": "Msg1-Repetitions and msg3-Repetitions need to be indicated in Msg1."
+  },
+  {
+   "ref": "R2-2602071 O6",
+   "tdoc": "R2-2602071",
+   "kind": "observation",
+   "text": "For redCap UE and eRedCap UE, whether Msg1 indication is necessary depends on the bandwidth capability of UE in 6G."
+  },
+  {
+   "ref": "R2-2602071 O7",
+   "tdoc": "R2-2602071",
+   "kind": "observation",
+   "text": "SDT indication in Msg1 may not be urgently required for 6G. It may be indicated in Msg3, with the UL grant for data transmission provided via Msg4."
+  },
+  {
+   "ref": "R2-2602071 O8",
+   "tdoc": "R2-2602071",
+   "kind": "observation",
+   "text": "NSAG has not been well deployed in 5G, so the benefit of indicating it in msg1 is limited."
+  },
+  {
+   "ref": "R2-2602071 P2",
+   "tdoc": "R2-2602071",
+   "kind": "proposal",
+   "text": "Study RACH partition in 6G with the following considerations: - msg1-Repetitions, msg3-Repetitions: require Msg1 indication - redCap, eRedCap: depend on the bandwidth capability of UE in 6G - SDT: may be indicated in Msg3 - NSAG: can be indicated in msg3 or not indicated in RA"
+  },
+  {
+   "ref": "R2-2602071 P3",
+   "tdoc": "R2-2602071",
+   "kind": "proposal",
+   "text": "RAN2 study mitigation mechanisms for RACH partition overload in 6G."
+  },
+  {
+   "ref": "R2-2602071 P4",
+   "tdoc": "R2-2602071",
+   "kind": "proposal",
+   "text": "Study RA adjustment in time domain (e.g., RACH adaptation, RO clustering, etc) to support joint energy saving for network and UE."
+  },
+  {
+   "ref": "R2-2602071 P5",
+   "tdoc": "R2-2602071",
+   "kind": "proposal",
+   "text": "RAN2 study whether and how to use the RA procedure for UE-triggered OD-SSB request."
+  },
+  {
+   "ref": "R2-2602128 P1",
+   "tdoc": "R2-2602128",
+   "kind": "proposal",
+   "text": "RAN2 to agree that both 2-step RACH and 4-step RACH are supported in 6G."
+  },
+  {
+   "ref": "R2-2602128 P2",
+   "tdoc": "R2-2602128",
+   "kind": "proposal",
+   "text": "RAN2 to study a unified Random-Access procedure incorporating 2-step RACH and 4-step RACH types at least for contention-based RA procedure, e.g., Common RACH resource configuration for 2-step RACH and 4-step RACH is applied."
+  },
+  {
+   "ref": "R2-2602128 P3",
+   "tdoc": "R2-2602128",
+   "kind": "proposal",
+   "text": "RAN2 to agree RACH partitioning supports early indication for Msg1 repetition, Msg 3 repetition and RedCap (if supported in 6G). FFS for slicing."
+  },
+  {
+   "ref": "R2-2602128 P4",
+   "tdoc": "R2-2602128",
+   "kind": "proposal",
+   "text": "RAN2 to agree the PRACH resource adaptation mechanism with Rel-19 PRACH resource adaptation as the starting point and to study per set level PRACH resource adaptation."
+  },
+  {
+   "ref": "R2-2602128 P5",
+   "tdoc": "R2-2602128",
+   "kind": "proposal",
+   "text": "RAN2 to support both type 1 configured uplink grant and type 2 configured uplink grant transmission defined in NR for 6G."
+  },
+  {
+   "ref": "R2-2602128 P6",
+   "tdoc": "R2-2602128",
+   "kind": "proposal",
+   "text": "RAN2 to study transmission parameters adaptation (e.g., MCS, TPMI, SRS port) for efficiently using CG transmission."
+  }
+ ],
+ "links": [
+  {
+   "ref": "R2-2601502 O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601502 O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601502 P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601502 O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601502 O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601502 P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601502 O4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601502 O4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601502 P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601502 P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601502 P4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601502 P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601502 O6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601502 P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601502 P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601502 P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601502 P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601502 P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601560 O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601560 P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601560 P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601560 P1",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601560 O3",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601560 O4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601560 O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601560 P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601560 P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 O2-1",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601624 P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601624 O4-1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 O4-2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601624 O5-1",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 O5-2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 O5-2",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 O5-3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 O5-3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 P5",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 O6-1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 O6-2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601624 P6",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 O3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 O3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 O4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 O4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 O5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601735 P3",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601735 P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 P2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 O3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 O5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601778 P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 O5",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 O10",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601994 P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 O1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 O2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2602025 O3",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 O4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2602025 O4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 O5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602025 O6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 O7",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 O8",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 O9",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 P1",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 P1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 P2",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602025 P4",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602025 P5",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602071 O1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 O3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 O4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 O5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 O6",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602071 O7",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 O8",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602071 P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602071 P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602128 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602128 P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602128 P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602128 P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602128 P4",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602128 P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602128 P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "It is too early to determine Msg1 indication requirements before RAN1 decides which features are supported and their physical-layer design.",
+   "quote": "RAN2 to postpone the discussion on what feature absolutely needs msg1 indication and what can wait for msg3, until it is clear about which feature will be supported as well as physical layer design related to the features are determined in RAN1.",
+   "tdoc": "R2-2601502",
+   "companies": [
+    "Xiaomi"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Broad feature/feature-combination partitioning makes RACH resource set selection extremely complex for both protocol and UE implementation.",
+   "quote": "In NR, support of feature/feature combinations introduces significant complexity on RACH resource set selection procedure, especially when there are multiple resources supporting a subset of all features triggering this RACH procedure.",
+   "tdoc": "R2-2601502",
+   "companies": [
+    "Xiaomi"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "NR's multiple fallback types with complex conditions introduce unnecessary complexity that should be simplified in 6G.",
+   "quote": "In NR, multiple types of RACH fallback mechanism was supported and various fallback conditions were defined with the consideration of RACH type/Msg1 repetition (un)availability/feature partition etc., introducing complexity on both protocol interpretation and UE implementation.",
+   "tdoc": "R2-2601502",
+   "companies": [
+    "Xiaomi"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both RACH types are needed to satisfy 6G coverage and latency requirements simultaneously.",
+   "quote": "In 6G day-1, to satisfy the requirement of both coverage and latency, the both 4-step RACH and 2-step RACH should be supported as a baseline, e.g., 4-step RACH provides extended coverage while 2-step RACH offers opportunity to reduce access latency.",
+   "tdoc": "R2-2601502",
+   "companies": [
+    "Xiaomi"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Unification cannot be meaningfully evaluated before the detailed functionalities of each RACH type are determined.",
+   "quote": "It is difficult to determine to what extent these two RACH types can be unified and whether it can bring about significant simplification and performance improvement before the detailed functionalities of 2-step RACH and 4-step RACH are determined.",
+   "tdoc": "R2-2601502",
+   "companies": [
+    "Xiaomi"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uneven RACH resources per SSB balance loading, increase utilization efficiency, and reduce gNB detection complexity.",
+   "quote": "Allowing uneven RACH resources per SSB could balance RACH resource loading across different SSBs, increasing the resource utilization efficiency and alleviating the NW detection complexity.",
+   "tdoc": "R2-2601502",
+   "companies": [
+    "Xiaomi"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Slicing requires Msg1 indication because sharing RACH among slices leads to congestion contagion across different service characteristics.",
+   "quote": "sharing RACH among different slices (eMBB/URLLC/mMTC) will lead to congestion contagion considering the different characteristics of different slices",
+   "tdoc": "R2-2601502",
+   "companies": [
+    "Xiaomi"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SDT does not require Msg1 indication since existing spare ResumeCause values are sufficient.",
+   "quote": "SDT does not require early indication via Msg1 and may be sufficient to be indicated in Msg3.",
+   "tdoc": "R2-2601502",
+   "companies": [
+    "Xiaomi"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG must account for periodicity with jitter, latency sensitivity, and variable payload to handle modern traffic like XR.",
+   "quote": "The XR traffic is delay critical and often periodic with jitter and variable payloads (e.g. video frames arrival).",
+   "tdoc": "R2-2601502",
+   "companies": [
+    "Xiaomi"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible resource sharing/recycling is needed to reduce waste from unused or oversized CG occasions.",
+   "quote": "Flexible Resource sharing/recycling.",
+   "tdoc": "R2-2601502",
+   "companies": [
+    "Xiaomi"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified RAR for all RACH types improves DL capacity and resource efficiency by enabling multiplexing of responses.",
+   "quote": "it is beneficial to design a unified RAR to support all RACH types, e.g., a single DL response is used to provide feedbacks for UEs using different RACH resources, thereby improving DL capacity and resource efficiency.",
+   "tdoc": "R2-2601560",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate scheduling of RAR and MsgB reduces scheduling flexibility and multiplexing efficiency.",
+   "quote": "It requires the NW to schedule sperate PDCCH/PDSCH transmission for RAR and MsgB which reduces scheduling flexibility and multiplexing efficiency.",
+   "tdoc": "R2-2601560",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Distinct RNTIs for different RACH types consume limited RNTI resource space.",
+   "quote": "Distinct RNTIs (i.e., RA-RNTI for 4-step RACH and MsgB-RNTI for 2-step RACH) are needed to differentiate the PDCCH scheduling different RA responses which consumes the limited RNTI resource space.",
+   "tdoc": "R2-2601560",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR fallback mechanism disregards dynamic radio link quality changes, increasing latency and preventing selection of more suitable resources.",
+   "quote": "The mechanism disregards dynamic change of radio link quality at UE side, which may increase fallback latency and prevents the UE from selecting more suitable RACH resources.",
+   "tdoc": "R2-2601560",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "More dynamic fallback based on latest radio link quality enables faster UE access.",
+   "quote": "6G RACH can consider to support a more dynamic and flexible fallback procedure, enabling the UE to perform fallback promptly based on the latest radio link quality.",
+   "tdoc": "R2-2601560",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's fixed UL carrier/BWP after initial RACH selection cannot adapt to dynamic intra-cell load variations.",
+   "quote": "In NR RACH, the UL carrier and BWP are selected during RACH initialization and remain unchanged thereafter, which cannot adapt to dynamic intra-cell load variations.",
+   "tdoc": "R2-2601560",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible carrier switching during RACH enables better load distribution leveraging 6G spectrum aggregation.",
+   "quote": "6G study can consider to support more dynamic load distribution for RACH, e.g., flexible carrier switching during RACH.",
+   "tdoc": "R2-2601560",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Both CG types are needed because many services supported in 5G must also be supported in 6G with diverse traffic characteristics.",
+   "quote": "As many services supported in 5G are also supported in 6G, including voice and other periodic traffic, we propose that, in 6G, RAN2 considers both CG type 1 and CG type 2 as the starting point.",
+   "tdoc": "R2-2601560",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple CG occasions per period and UE reporting of unused occasions help handle high and variable data rates like XR.",
+   "quote": "RAN2 has approved the mechanism to support multiple CG PUSCH transmission occasions within a single CG period, as the XR service may have a high data rate.",
+   "tdoc": "R2-2601560",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Legacy UTO-UCI reporting increases signalling overhead and complicates UE behaviour by requiring re-send even when unused occasions do not change.",
+   "quote": "if UTO-UCI is supported, the UE needs to carry UTO-UCI bits on every CG PUSCH occasion, which increases the signalling overhead and complicates the UE behaviours.",
+   "tdoc": "R2-2601560",
+   "companies": [
+    "OPPO"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "4-step RA has advantages in reliability, compatibility, and coverage over 2-step RA",
+   "quote": "the 4-step random access (RA) procedure serves as the baseline random access scheme due to its advantages in reliability, compatibility, and coverage",
+   "tdoc": "R2-2601624",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RACH partitioning avoids duplicated configuration parameters for different features",
+   "quote": "Avoid duplicated parameters of RACH configuration for different features",
+   "tdoc": "R2-2601624",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RACH partitioning simplifies co-configuration when multiple features apply simultaneously",
+   "quote": "Ease of co-configuration for features combination (e.g., SDT+ RedCap)",
+   "tdoc": "R2-2601624",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR CFRA resource set selection has significant duplication for RedCap across scenarios",
+   "quote": "The procedure for RACH resource set selection for CFRA has quite a lot of duplications by REDCAP for different scenarios like triggers of RACH by RRC/PDCCH, BFR, etc.",
+   "tdoc": "R2-2601624",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CBRA multi-round priority-based filtering introduces substantial protocol and implementation complexity",
+   "quote": "It can be seen that the above selection procedure introduces substantial complexity in both protocol interpretation and UE implementation.",
+   "tdoc": "R2-2601624",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Pre-configured dedicated CG resources are inefficient with low utilization while shared CG is limited under collisions",
+   "quote": "It is inefficient to pre-configure an overprovisioned number of UE-dedicated resources while only a small portion is often utilized, whereas sharing CG resources in NR is quite limited under multiple collisions.",
+   "tdoc": "R2-2601624",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR CG cannot adapt fast enough to bursty traffic and network lacks UE traffic knowledge",
+   "quote": "With burst and unpredictable UL traffic, NR CG cannot adapt fast enough to the service requirements. Whereas the NW does not exploit UE's knowledge of UL traffic or its ability to predict forthcoming traffic and thus ends up with overprovisioned resources to accommodate instances with largest data volume.",
+   "tdoc": "R2-2601624",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Blind decoding on all CG TOs increases energy consumption and reduces gNB sleep opportunities",
+   "quote": "With overprovisioning of resources and short periodicities, the NR gNB needs to keep blind decoding on all CG TOs leading to increased NW energy consumption and less opportunities for the gNB to switch to a sleep mode.",
+   "tdoc": "R2-2601624",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UEs transmitting smaller TBs on oversized resources suffer from increased transmit energy consumption",
+   "quote": "UEs transmitting smaller TBs on oversized T/F resources also suffer from increased transmit energy consumption.",
+   "tdoc": "R2-2601624",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Not including L field for fixed-sized MAC CE saves minimal overhead but significantly increases processing complexity",
+   "quote": "Not including the L field in the MAC subheader for the fixed-sized MAC CE saves only a small bit overhead but significantly increases the processing and implementation complexity.",
+   "tdoc": "R2-2601624",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "5G LCID design lacked forward scalability forcing patch-based fixes that increased overhead",
+   "quote": "The 5G LCID design lacked forward scalability, forcing incremental fixes (e.g., eLCID field or LX field) that increased overhead and complexity.",
+   "tdoc": "R2-2601624",
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Dedicated RACH partitioning for RedCap, eRedCap, SDT, and slicing is unnecessary as these features do not require fundamentally different RA response or Msg3 formats",
+   "quote": "RACH partitioning for RedCap, eRedCap, SDT, and network slicing does not impose requirements on a fundamentally different RA response message or Msg3 format.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "BWP mismatch problem for RedCap is deployment-specific and can be handled by ensuring Msg3 resource falls within RedCap BWP",
+   "quote": "if the network is careful to ensure the Msg3 resource in the RAR always falls within the RedCap UE's BWP, the grant is valid for both RedCap and non-RedCap UEs.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SDT intent can be conveyed in Msg3 itself without preamble partitioning with only minor trade-offs",
+   "quote": "SDT intent can still be conveyed in Msg3 itself , allowing the gNB to distinguish SDT from normal access after decoding. This means the gNB could process SDT UEs without preamble partition, with only minor trade-offs in latency or resource efficiency.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Slice identity does not need early indication as core network slice selection happens after NAS signalling anyway",
+   "quote": "the core network slice selection happens after NAS signalling anyway, well after the RA procedure completes.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early identification at PRACH detection is only needed for features like OD-SIB1 where lack of indication leads to incorrect monitoring or response procedures",
+   "quote": "Early identification at PRACH detection is required only for features with fundamental differences in response handling (e.g., OD-SIB1), where lack of such indication leads to incorrect monitoring or response procedures.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "For SBFD, IAB-MT, preamble Group A/B, OD-SIs, separate RACH partitioning provides optimization rather than necessity",
+   "quote": "separate RACH resource partitioning is not strictly required as the procedures remain functionally compatible with a common configuration, with any additional mechanisms providing optimization rather than necessity.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Type 1 CG cannot be dynamically modified without RRC reconfiguration leading to suboptimal MCS selection over long durations",
+   "quote": "once the CG resource (i.e. the configured uplink grant including time and frequency domain allocation, transmission format incl. MCS, etc.) is RRC configured, it cannot be modified without RRC reconfiguration. One drawback of this operation is that a more robust MCS is likely selected to achieve the required reliability over a long duration.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Type 2 CG cannot be automatically activated and cannot support certain scenarios like CG-SDT, RACH-less HO, or RACH-less LTM cell switch",
+   "quote": "Type 2 CG cannot be automatically activated upon RRC configuration and relies on the explicit DCI-based activation. Moreover, it cannot be applied to certain scenarios incl. CG-SDT, RACH-less HO or RACH-less LTM cell switch.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework combining immediate and DCI-based activation enables better support for diverse traffic types and improved spectral efficiency",
+   "quote": "With the introduced flexibility, the 6GR CG framework can better support different traffic including both periodic traffic and bursty traffic. In addition, improved spectral efficiency can be achieved through flexible transmission format adjustment even after all the CG parameters are configured.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible transmission format modification via DCI maintains adaptability after initial configuration",
+   "quote": "maintaining flexibility in a same/similar way as provided by Type 2 CG of 5G NR via DCI.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "NR-U-based CG mechanisms add unnecessary complexity and may not be needed for initial 6G release focused on licensed-band operation",
+   "quote": "the 6G study item should focus on the necessary features for licensed-band operation only. Features introduced in 5G NR for NR-U-only operations may not need to be included in the initial 6G release.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Static LCID/eLCID reservation causes inefficiency and overhead given increasing number of UE-specific features",
+   "quote": "we aim at reducing inefficiency and overhead caused by the static reservation of LCID/eLCID values, given the increasing number of UE-specific features in 6G.",
+   "tdoc": "R2-2601735",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework can support 4-step RACH, 2-step RACH and CB-PUSCH with flexible preamble/payload transmission",
+   "quote": "By enabling flexible transmission of the preamble, MSG3/MSGA payload parts, 6G can support 4-step RACH, 2-step RACH and CB-PUSCH using a unified framework for all these features",
+   "tdoc": "R2-2601778",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified design harmonizes TN and NTN by integrating both 2-step and 4-step procedures",
+   "quote": "the fact that 6G design is supposed to harmonize the design for TN and NTN, a unified RACH design should be pursued for 6G, where both 2-step and 4-step RACH procedures are integrated",
+   "tdoc": "R2-2601778",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Excessive RACH partitioning creates complexity that needs solving",
+   "quote": "excessive RACH partitioning is a problem that needs a solution on 6G",
+   "tdoc": "R2-2601778",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CCCH segmentation enables more features to use Msg3-based indication instead of Msg1-based partitioning",
+   "quote": "Enable more features that can wait till MSG3 (e.g. early UE type, slice indication etc) to use MSG3 based indication instead of MSG1 based indication",
+   "tdoc": "R2-2601778",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Features that can wait for Msg3 benefit from CCCH segmentation freeing Msg1 from multi-feature indication burden",
+   "quote": "For those features can wait for Msg3 indication, allowing segmentation for CCCH channel would bring more room for indicating the features and their combinations",
+   "tdoc": "R2-2601778",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fairness prevents starvation of certain logical channels",
+   "quote": "Fairness among logical channels should be considered to prevent certain channels from being perpetually scheduled while others are starved of resources",
+   "tdoc": "R2-2601778",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HoL blocking avoidance needed when delay-critical data queued behind non-delay-critical data",
+   "quote": "To prioritize delay-critical data that is queued behind non-delay-critical data in the same logical channel, Head-of-Line (HoL) delay should be taken into account in the LCP procedure",
+   "tdoc": "R2-2601778",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "IIoT traffic periodicity expressed in Hz results in non-integer ms periods misaligned with CG/SPS",
+   "quote": "the IIoT traffic periodicity is often expressed in Hz (e.g., 60Hz, 120Hz), resulting in non-integer millisecond periods (e.g., 16.67ms for 60Hz)",
+   "tdoc": "R2-2601778",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Jitter causes waste of pre-allocated CG/SPS resources",
+   "quote": "CG and SPS resources may be wasted when the data burst is delayed due to jitter",
+   "tdoc": "R2-2601778",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-modal services create conflicts between multiple CG resource configurations",
+   "quote": "multiple CG resource may conflict in multi-modal service case",
+   "tdoc": "R2-2601778",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "NR RA procedure became overly complex due to feature additions and backwards compatibility requirements, motivating simplification.",
+   "quote": "NR RA procedure became complex due to additions of new features and feature combinations in later releases of NR while there was a need to retain backwards compatibility with the legacy UEs.",
+   "tdoc": "R2-2601994",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Msg1 indication does not need to support all possible feature combinations, reducing unnecessary complexity.",
+   "quote": "Msg1 indication does not need to support all possible feature combinations for which Msg1 early indication is supported and configured.",
+   "tdoc": "R2-2601994",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "In NR, preamble partitioning was configured for features that did not actually differentiate Msg3 grant size or scheduling, making it wasteful.",
+   "quote": "Depending on the feature indicated early, Msg3 grant size or scheduling is not always differentiated even though preamble partition can be configured.",
+   "tdoc": "R2-2601994",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Msg1 indication should only be used where RAR/Msg3 scheduling is genuinely affected, limiting RACH overhead.",
+   "quote": "given RACH overhead associated with Msg1 early indications, Msg1 indication should be applied in 6GR only to use cases or feature indications which affect RAR/Msg3 scheduling and/or related procedures",
+   "tdoc": "R2-2601994",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "2-step RA provides lower latency access while 4-step offers better performance across all radio conditions, so both are needed.",
+   "quote": "2-step RA provides lower latency access for example for small data transmission purposes, while 4-step does not require preserving UL data resources other than upon access, though 4-step RA offers better performance in all possible radio conditions (e.g., cell edge, high interference).",
+   "tdoc": "R2-2601994",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A clean-slate design allows consolidating 2-step and 4-step RA procedures, sharing common RAR format and saving RNTI values.",
+   "quote": "A clean slate design allows the two types of RA procedures being designed together and many parts of the RA procedure can be designed to support both access types.",
+   "tdoc": "R2-2601994",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG Type 1 and Type 2 address different traffic types and have no considerable MAC-level overhead differentiation when activated.",
+   "quote": "There isn’t considerable overhead or differentiation in specifications between the two when activated, at least from a MAC perspective. Further, CG type 1 and type 2 can address different traffic types (e.g. predictable periodic traffic vs. voice and periodic traffic of limited durations). Therefore, both types can be beneficial to support in 6GR.",
+   "tdoc": "R2-2601994",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic DCI-based adaptation of CG parameters eliminates the need for scheduler reconfiguration to match data bursts and jitter.",
+   "quote": "This elleviates the need for the scheduler to reconfigure the configured grant to match the data burst and/or the involved jitter.",
+   "tdoc": "R2-2601994",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple CG occasions may not effectively address burst variability for irregular traffic due to overprovisioning overhead.",
+   "quote": "Effectiveness of multiple CGs/CG occasions to address data burst variability is not clear for irregular or non-periodic traffic, given the overprovisioning overhead and variable traffic arrival time.",
+   "tdoc": "R2-2601994",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Front-loaded fixed-size subheaders enable pipeline processing friendly multiplexing and demultiplexing.",
+   "quote": "Front-loaded subheaders interleaved along with the corresponding data/control units in MAC enables pipeline processing which enables processing friendly multiplexing and demultiplexing.",
+   "tdoc": "R2-2601994",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG non-adaptiveness to channel and traffic variations wastes resources; dynamic adaptation is needed",
+   "quote": "CG resource configuration is intrinsically non-adaptive once configured, and may not track channel variations or traffic burst changes efficiently.",
+   "tdoc": "R2-2602025",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple CG types (Type 1 and Type 2) increase implementation complexity without clear justification",
+   "quote": "NR has multiple configured grant frameworks (Type 1 and 2) which leads to complex implementations.",
+   "tdoc": "R2-2602025",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separating CG into two types adds unnecessary specification and implementation complexity",
+   "quote": "NR currently supports multiple CG frameworks (e.g., Type 1 and Type 2) with different configuration and activation behaviours, which can increase specification and implementation complexity without clear evidence that such multiplicity is essential for the targeted traffic patterns.",
+   "tdoc": "R2-2602025",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting autonomous retransmission on CG forces separate scheduling interactions, increasing wastage",
+   "quote": "By not allowing autonomous retransmission on CG increases wastage as it requires separate retransmission grants.",
+   "tdoc": "R2-2602025",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate handling of CG retransmissions from dynamic grant retransmissions is unnecessarily complex",
+   "quote": "This separation appears unnecessary from a functional perspective and increases procedural complexity due to the constraint of binding grants with separate RNTIs.",
+   "tdoc": "R2-2602025",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Lack of concrete use cases undermines justification for current CG feature set and complexity",
+   "quote": "there is limited clarity and consensus on concrete NR CG use cases and the corresponding requirements that justify the current feature set and complexity.",
+   "tdoc": "R2-2602025",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Msg1 partitioning framework creates excessive complexity through large number of combinations",
+   "quote": "The partitioning framework supports each combination with a separate partition which increases complexity and limits random access capacity.",
+   "tdoc": "R2-2602025",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common initial access procedure for all UEs eliminates need for Msg1 early indication",
+   "quote": "In 6G, the intention is to support a common initial access procedure for all UEs including UEs with lower complexity devices, i.e., no need for Msg1 indication.",
+   "tdoc": "R2-2602025",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static LCP cannot provide dynamic control needed for UL scheduling optimization across QoS flows",
+   "quote": "with the legacy LCP framework, the LCP parameters can only be configured to avoid starvation rather than optimizing the QoE for a service and is thus severely restricting configuration flexibility and performance.",
+   "tdoc": "R2-2602025",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed MCS and TBS in CG prevents adaptation to varying conditions leading to wasted capacity",
+   "quote": "Legacy CGs are configured with fixed MCS and TBS, the UE cannot adjust to varying traffic sizes or fluctuating channel conditions.",
+   "tdoc": "R2-2602025",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Requirements and use cases must be identified first before designing 6G CG framework",
+   "quote": "we must first identify the primary use cases.",
+   "tdoc": "R2-2602025",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "2-step RA provides fast access and energy efficiency while 4-step provides wider coverage and reliability, so both are needed",
+   "quote": "For 6G systems targeting low latency and massive connectivity, 2-step RA offers benefits in fast access and UE energy efficiency, while 4-step RA provides wider coverage and higher reliability.",
+   "tdoc": "R2-2602071",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "2-step RA cannot fully replace 4-step due to fallback and resource wastage issues",
+   "quote": "Pre-allocation of PRACH and PUSCH resources may also cause resource wastage. Therefore, 2-step RA cannot fully replace 4-step RA and should be considered a supplementary mechanism.",
+   "tdoc": "R2-2602071",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MsgA/Msg3 carrying data reduces signaling overhead for small data scenarios as proven in 5G",
+   "quote": "Both mechanisms have been standardized and proven effective in minimizing signaling overhead and improving efficiency for small data scenarios.",
+   "tdoc": "R2-2602071",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple features in RACH partitioning increase partitions and reduce resources per partition, raising overload risk",
+   "quote": "As partitions are configured based on various combinations of these features, the number of partitions increases, reducing the preambles and RACH occasions available per partition.",
+   "tdoc": "R2-2602071",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static partitioning leads to uneven load distribution across partitions",
+   "quote": "this static partitioning mechanism may lead to uneven load distribution across partitions (e.g. some partitions may become overloaded while others remain lightly loaded)",
+   "tdoc": "R2-2602071",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing backoff procedure cannot address partition-specific overload",
+   "quote": "this mechanism cannot effectively address partition-specific overload",
+   "tdoc": "R2-2602071",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Repetitions require Msg1 indication because network needs info for preamble detection and RAR UL grant sizing",
+   "quote": "Msg1-Repetitions needs to be indicated in Msg1, since the network requires this information for preamble detection.",
+   "tdoc": "R2-2602071",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "NSAG has not been well deployed in 5G so indicating it in msg1 is not beneficial",
+   "quote": "NSAG has not been well deployed in 5G, so the benefit of indicating it in msg1 is limited.",
+   "tdoc": "R2-2602071",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RO clustering allows deep sleep between clusters avoiding frequent wake-ups for energy saving",
+   "quote": "allowing the network to enter the deep sleep status between RO clusters, avoiding frequent wake-ups and achieving network energy saving",
+   "tdoc": "R2-2602071",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Energy-saving RA adjustments can increase UE energy consumption due to congestion from fewer ROs",
+   "quote": "RACH adaptation reduces the number of ROs per unit time, so that congestion or collision will occur due to a large number of UEs accessing in long-period ROs.",
+   "tdoc": "R2-2602071",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "5G RACH adaptation requires two sets of RACH resources causing additional signaling overhead",
+   "quote": "network needs to configure two sets of RACH resources for legacy UE and NES UE and notifies the NES UEs when additional RACH resources is activated, which brings additional signaling overhead to the network",
+   "tdoc": "R2-2602071",
+   "companies": [
+    "HONOR"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate 2-step and 4-step RACH pools increase configuration complexity and resource overhead",
+   "quote": "The partitioning in the 2-step RACH procedure may require partitioning the entire set of RACH resources into two pools, with each pool dedicated to the corresponding RACH procedure",
+   "tdoc": "R2-2602128",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified CBRA resources allow network to monitor PUSCH and decide response type based on decoding outcome",
+   "quote": "the network always monitors the PUSCH that is associated with the PRACH resource. If the PUSCH is successfully decoded, the network transmits the 2-step response message; otherwise, it sends the 4-step response message if only the PRACH is successfully detected and the PUSCH is unsuccessfully decoded.",
+   "tdoc": "R2-2602128",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Coverage enhancement and RedCap require Msg1 indication so the network can adapt scheduling for subsequent transmissions",
+   "quote": "the principle for whether RACH resources are required for early indication is that the NW must use RACH resources to determine the UE capability, to decide on special considerations for subsequent scheduling responses",
+   "tdoc": "R2-2602128",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SDT indication does not need Msg1 because its purpose is mainly to assist connection resume decision",
+   "quote": "the purpose of RACH indication for SDT is mainly to assist the network in determining whether to resume an RRC connection. Accordingly, such indication in Msg1 is not critical, and SDT indication can instead be carried in Msg3",
+   "tdoc": "R2-2602128",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static per-feature PRACH partitioning prevents UEs from using dynamically activated additional PRACH resources",
+   "quote": "if the network initially differentiates feature-supporting UEs by assigning separate PRACH occasion resources, such UEs will be unable to use these dynamically activated additional PRACH resources for the early indication of corresponding features",
+   "tdoc": "R2-2602128",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-19 PRACH resource adaptation provides a baseline for dynamic activation of additional PRACH occasions for energy saving",
+   "quote": "To support Network Energy Saving (NES) operation, Rel‑19 NR has introduced PRACH resource adaptation, which configures additional PRACH occasion resources and dynamically activates them via either paging DCI or a PDCCH order.",
+   "tdoc": "R2-2602128",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 1 CG suits periodic small data and inactive-state UEs while Type 2 suits flexible connected-mode transmission",
+   "quote": "Type 1 CG is mainly applicable for services with periodic small data transmission, and for UEs in both RRC_CONNECTED and RRC_INACTIVE states. In comparison, Type 2 CG is more suitable for UEs in RRC_CONNECTED state with flexible small data transmission",
+   "tdoc": "R2-2602128",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without parameter adaptation CG cannot adjust MCS/TPMI/SRS port to channel conditions leading to degraded efficiency",
+   "quote": "for CG-based transmissions, the UE is unable to adjust these parameters, which may lead to degraded transmission efficiency",
+   "tdoc": "R2-2602128",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Conservative power parameters and scheduled retransmissions introduce latency and power consumption",
+   "quote": "Such retransmissions introduce additional latency, undesired network power consumption, extra UE power consumption and/or increased interference.",
+   "tdoc": "R2-2602128",
+   "companies": [
+    "Lenovo"
+   ]
+  }
+ ],
+ "reported": [],
+ "positions": {
+  "I4": {
+   "Xiaomi": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601502 O1",
+     "R2-2601502 P1"
+    ]
+   },
+   "Nokia": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601735 O2",
+     "R2-2601735 P1"
+    ]
+   },
+   "ZTE": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 P3"
+    ]
+   },
+   "Sanechips": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 P3"
+    ]
+   },
+   "InterDigital": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601994 O2",
+     "R2-2601994 O3",
+     "R2-2601994 P1",
+     "R2-2601994 P2"
+    ]
+   },
+   "Ericsson": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602025 O9",
+     "R2-2602025 P4",
+     "R2-2602025 P5"
+    ]
+   },
+   "HONOR": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602071 O5",
+     "R2-2602071 O6",
+     "R2-2602071 O7",
+     "R2-2602071 O8",
+     "R2-2602071 P2"
+    ]
+   },
+   "Lenovo": {
+    "option": "I4.b",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2602128 P3"
+    ]
+   }
+  },
+  "I3": {
+   "Xiaomi": {
+    "option": "I3.b",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2601502 O2"
+    ]
+   },
+   "Huawei": {
+    "option": "I3.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O2-1",
+     "R2-2601624 P2",
+     "R2-2601624 P3"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I3.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O2-1",
+     "R2-2601624 P2",
+     "R2-2601624 P3"
+    ]
+   },
+   "Nokia": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601735 O1",
+     "R2-2601735 P1"
+    ]
+   },
+   "ZTE": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 P3"
+    ]
+   },
+   "Sanechips": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 P3"
+    ]
+   },
+   "HONOR": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602071 P2",
+     "R2-2602071 P3"
+    ]
+   },
+   "Lenovo": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602128 P3"
+    ]
+   }
+  },
+  "I5": {
+   "Xiaomi": {
+    "option": "I5.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601502 O3",
+     "R2-2601502 P2"
+    ]
+   },
+   "OPPO": {
+    "option": "I5.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601560 P1"
+    ]
+   },
+   "Huawei": {
+    "option": "I5.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O4-1",
+     "R2-2601624 O4-2",
+     "R2-2601624 P4"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I5.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O4-1",
+     "R2-2601624 O4-2",
+     "R2-2601624 P4"
+    ]
+   },
+   "InterDigital": {
+    "option": "I5.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601994 O1"
+    ]
+   }
+  },
+  "I2": {
+   "Xiaomi": {
+    "option": "I2.b",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601502 O4",
+     "R2-2601502 P4"
+    ]
+   },
+   "OPPO": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601560 O1",
+     "R2-2601560 P1"
+    ]
+   },
+   "ZTE": {
+    "option": "I2.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 O1",
+     "R2-2601778 P1"
+    ]
+   },
+   "Sanechips": {
+    "option": "I2.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 O1",
+     "R2-2601778 P1"
+    ]
+   },
+   "InterDigital": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601994 P3"
+    ]
+   },
+   "Lenovo": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2602128 P2"
+    ]
+   }
+  },
+  "I1": {
+   "Xiaomi": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601502 P3"
+    ]
+   },
+   "Huawei": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 P1"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 P1"
+    ]
+   },
+   "InterDigital": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601994 O4",
+     "R2-2601994 P3"
+    ]
+   },
+   "HONOR": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602071 O2",
+     "R2-2602071 P1"
+    ]
+   },
+   "Lenovo": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602128 P1"
+    ]
+   }
+  },
+  "I6": {
+   "Xiaomi": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601502 O6",
+     "R2-2601502 P5"
+    ]
+   },
+   "OPPO": {
+    "option": "I6.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2601560 O3",
+     "R2-2601560 P1"
+    ]
+   },
+   "HONOR": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602071 P4",
+     "R2-2602071 P5"
+    ]
+   },
+   "Lenovo": {
+    "option": "I6.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602128 P4"
+    ]
+   }
+  },
+  "I11": {
+   "Xiaomi": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601502 P6",
+     "R2-2601502 P7"
+    ]
+   },
+   "Huawei": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O5-3"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O5-3"
+    ]
+   },
+   "ZTE": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 O3",
+     "R2-2601778 O4",
+     "R2-2601778 O5",
+     "R2-2601778 P6"
+    ]
+   },
+   "Sanechips": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 O3",
+     "R2-2601778 O4",
+     "R2-2601778 O5",
+     "R2-2601778 P6"
+    ]
+   }
+  },
+  "I9": {
+   "Xiaomi": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601502 P7"
+    ]
+   },
+   "Huawei": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O5-2"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O5-2"
+    ]
+   },
+   "Nokia": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601735 O3",
+     "R2-2601735 O4",
+     "R2-2601735 P2"
+    ]
+   },
+   "InterDigital": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601994 P4"
+    ]
+   },
+   "Ericsson": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602025 O1",
+     "R2-2602025 P1"
+    ]
+   },
+   "Lenovo": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602128 P6"
+    ]
+   }
+  },
+  "I10": {
+   "Xiaomi": {
+    "option": "I10.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601502 P7"
+    ]
+   },
+   "OPPO": {
+    "option": "I10.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601560 P3"
+    ]
+   },
+   "Huawei": {
+    "option": "I10.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O5-1",
+     "R2-2601624 O5-2",
+     "R2-2601624 O5-3",
+     "R2-2601624 P5"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I10.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O5-1",
+     "R2-2601624 O5-2",
+     "R2-2601624 O5-3",
+     "R2-2601624 P5"
+    ]
+   },
+   "InterDigital": {
+    "option": "I10.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601994 O5"
+    ]
+   },
+   "Ericsson": {
+    "option": "I10.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2602025 O2",
+     "R2-2602025 O3",
+     "R2-2602025 O5",
+     "R2-2602025 O6",
+     "R2-2602025 O7",
+     "R2-2602025 P1"
+    ]
+   }
+  },
+  "I8": {
+   "OPPO": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601560 O2",
+     "R2-2601560 O4",
+     "R2-2601560 P2"
+    ]
+   },
+   "Nokia": {
+    "option": "I8.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601735 O3",
+     "R2-2601735 O4",
+     "R2-2601735 O5",
+     "R2-2601735 P2",
+     "R2-2601735 P3"
+    ]
+   },
+   "InterDigital": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601994 P4"
+    ]
+   },
+   "Ericsson": {
+    "option": "I8.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2602025 O4",
+     "R2-2602025 O8",
+     "R2-2602025 P1",
+     "R2-2602025 P2"
+    ]
+   },
+   "Lenovo": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602128 P5"
+    ]
+   }
+  },
+  "I12": {
+   "Huawei": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O6-1",
+     "R2-2601624 O6-2",
+     "R2-2601624 P6"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601624 O6-1",
+     "R2-2601624 O6-2",
+     "R2-2601624 P6"
+    ]
+   },
+   "Nokia": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601735 P4"
+    ]
+   },
+   "InterDigital": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601994 O10",
+     "R2-2601994 P6"
+    ]
+   }
+  },
+  "I14": {
+   "ZTE": {
+    "option": "I14.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 P1",
+     "R2-2601778 P2"
+    ]
+   },
+   "Sanechips": {
+    "option": "I14.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 P1",
+     "R2-2601778 P2"
+    ]
+   },
+   "InterDigital": {
+    "option": "I14.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601994 P3"
+    ]
+   },
+   "HONOR": {
+    "option": "I14.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602071 O1",
+     "R2-2602071 O3",
+     "R2-2602071 O4",
+     "R2-2602071 P1"
+    ]
+   }
+  },
+  "I7": {
+   "ZTE": {
+    "option": "I7.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 P3",
+     "R2-2601778 P4"
+    ]
+   },
+   "Sanechips": {
+    "option": "I7.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 P3",
+     "R2-2601778 P4"
+    ]
+   }
+  },
+  "I13": {
+   "ZTE": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 P5"
+    ]
+   },
+   "Sanechips": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601778 P5"
+    ]
+   },
+   "Ericsson": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602025 P3"
+    ]
+   }
+  }
+ },
+ "dropped": {
+  "quote_not_found": 3
+ }
+}

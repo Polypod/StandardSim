@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I7.a": 0.02,
+  "I7.b": 0.65,
+  "I7.c": 0.03
+ },
+ "reason": "Option I7.b has the strongest weighted backing (51%), no major objectors, and is supported by Fraunhofer institutes with detailed technical arguments; while Ericsson/AT&T raise complexity concerns, these are outweighed by the majority position favoring packet-level synchronization, making it likely to be agreed as a working assumption with implementation details FFS."
+}

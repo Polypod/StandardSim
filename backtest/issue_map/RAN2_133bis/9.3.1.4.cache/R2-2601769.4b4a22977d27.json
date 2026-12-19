@@ -1,0 +1,111 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.d",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK would add DCI codepoints leading to extra signaling overhead, while failure indication combined with NDI suffices.",
+   "quote": "There is no need to introduce an explicit ACK, since it may end up adding codepoints of DCI, which leads to extra signaling overhead."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can detect NACK-to-ACK error and trigger early RLC status report without waiting for t-Reassembly expiration, reducing ARQ latency.",
+   "quote": "UE MAC layer may notify its RLC layer to trigger a RLC status report without waiting for t-Reassembly expiration for the network to perform fast ARQ retransmission."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Higher-layer approach avoids dependency on RAN1 enhancements for NACK-to-ACK error.",
+   "quote": "In order not to rely on the RAN1 enhancements to address NACK-to-ACK error issue, RAN2 may study higher layer approach to achieve fast DL ARQ retransmissions."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including QFI in PDCP header gives receiving PDCP entity QoS flow information per SDU, enabling group-based HOL mitigation.",
+   "quote": "QFI is included in each PDCP Data PDU, so the receiving PDCP entity may have the QoS flow information on the received PDCP SDU."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Option aligns with industry trend of merging SDAP into PDCP layer.",
+   "quote": "During previous discussions on SDAP functionality, it was proposed by many companies that SDAP layer can be merged into PDCP layer."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Maintaining separate queues per QoS flow group requires separate SN, window, and state variables, increasing complexity.",
+   "quote": "The cost is that SN, receiving window, state variables are maintained separately for each QoS flow (group)."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configuring different in-order delivery requirements per QoS flow within one DRB addresses HOL blocking to some extent with simpler receiver behavior.",
+   "quote": "By different treatment of QoS flows on their in-order delivery configuration inside one DRB, the HOL blocking issue can be addressed to some extent."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,107 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to collision-free methods ensures service continuity and reliability under high contention.",
+   "quote": "Treating CB-PUSCH as an initial fast path with a deterministic fallback to a collision-free scheduled method can ensure service continuity and reliability."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit fallback procedures are necessary for system stability and predictable latency bounds.",
+   "quote": "To guarantee system stability and enforce predictable latency bounds, explicit fallback procedures should be defined."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network control over CB-UL configuration is essential to balance latency requirements and spectrum efficiency.",
+   "quote": "Therefore, it is essential for the network to maintain control over the standardized configuration to ensure the latency requirements are met while maintaining the spectrum efficiency."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity SR enables direct resource allocation and reduces scheduling latency compared to multi-step processes.",
+   "quote": "This approach thus can shorten the overall UL scheduling latency."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Contention-based BSR resources require advanced receivers that may not be universally available in 6G networks.",
+   "quote": "Contention-based BSR resource usually requires advanced receiver at 6G node B. It may not be available for all 6G networks."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH reporting provides accurate knowledge of buffer status, which is beneficial for timely scheduling.",
+   "quote": "If the UE reported the buffer status for each logical channel, the network could have more accurate and detailed knowledge about the UE's buffer status."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reporting per LCG balances reporting efficiency with accuracy by grouping channels with similar QoS requirements.",
+   "quote": "grouping logical channels with similar attributes into LCGs, and reporting the buffer status per LCG strikes a good balance between reporting efficiency and reporting accuracy."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-LCH reporting increases signalling overhead due to the size of the buffer status report.",
+   "quote": "since the buffer status itself is the signalling overhead, it is preferable to make the size of the buffer status as small as possible."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I3.a": 0.45
+ },
+ "reason": "With majority weighted support (51%) and no major objectors, integration is plausible but the significant architectural impact of merging retransmission state across PDCP and RLC layers, plus the practical need acknowledged even by a proponent for separate mechanisms, makes full agreement uncertain; FFS or partial agreement on principles with details deferred is likely."
+}

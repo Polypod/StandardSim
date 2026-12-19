@@ -1,0 +1,263 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.1",
+ "method": "merit-rule",
+ "predictions": [
+  {
+   "id": "c-I1.a",
+   "text": "PDCP/RLC layer structure for single SN: Merge PDCP and RLC into a single layer (e.g. RAN2 to further investigate a single sequence numbering functionality on the basis of merging the PDCP and RLC layers into one layer. Otherwise, two sub-layers with two separate SNs will be retained.)",
+   "status": "agreed",
+   "p": 0.746,
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "c-I1.b",
+   "text": "PDCP/RLC layer structure for single SN: Keep PDCP and RLC as separate layers with unified SN (e.g. RAN2 is kindly requested to consider the following options to achieve single SN: - Option 1: PDCP and RLC are merged into a single layer. - Option 2: PDCP and RLC are separate layers with SN added in )",
+   "status": "agreed",
+   "p": 0.254,
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "c-I2.a",
+   "text": "SN assignment location under separate layers: SN assigned by PDCP, carried in PDCP header (reused by RLC internally) (e.g. RAN2 is kindly requested to consider the following options to achieve single SN: - Option 1: PDCP and RLC are merged into a single layer. - Option 2: PDCP and RLC are separate layers with SN added in )",
+   "status": "agreed",
+   "p": 0.34,
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "c-I2.b",
+   "text": "SN assignment location under separate layers: SN assigned by PDCP, carried in RLC header (e.g. For SN-dependent functionalities, (Re)segmentation/reassembly and ARQ should be performed by RLC due to their real-time low-latency requirements.)",
+   "status": "agreed",
+   "p": 0.34,
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "c-I2.c",
+   "text": "SN assignment location under separate layers: Separate SNs per layer (retain 5G design)",
+   "status": "agreed",
+   "p": 0.32,
+   "issue": "I2",
+   "option": "I2.c"
+  },
+  {
+   "id": "c-I3.a",
+   "text": "L2 ARQ scope expansion: Integrate RLC ARQ and PDCP retransmission into a single L2 retransmission mechanism (e.g. Regardless of whether PDCP and RLC should be merged into one single layer, L2 retransmission functionality across different layers (for L2 ARQ and RRC procedures) can be integrated into a single funct)",
+   "status": "agreed",
+   "p": 0.686,
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "c-I3.b",
+   "text": "L2 ARQ scope expansion: Retain separate retransmission mechanisms at PDCP and RLC",
+   "status": "agreed",
+   "p": 0.314,
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "c-I4.a",
+   "text": "PDCP control PDU handling under single SN: Assign SN to PDCP control PDUs from the same sequence space (e.g. With single SN design, SN should also be assigned to Control PDUs.)",
+   "status": "agreed",
+   "p": 0.537,
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "c-I4.b",
+   "text": "PDCP control PDU handling under single SN: Assign separate SN space for PDCP control PDUs",
+   "status": "agreed",
+   "p": 0.232,
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "c-I4.c",
+   "text": "PDCP control PDU handling under single SN: Transmit PDCP control PDUs on SRB instead of DRB",
+   "status": "agreed",
+   "p": 0.232,
+   "issue": "I4",
+   "option": "I4.c"
+  },
+  {
+   "id": "c-I6.a",
+   "text": "RLC mode unification: Common configurable framework replacing separate AM and UM modes (e.g. RAN2 to study how RLC Status control PDU can be efficiently adapted to small grants.)",
+   "status": "agreed",
+   "p": 0.789,
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "c-I6.b",
+   "text": "RLC mode unification: Retain separate AM and UM modes as in 5G",
+   "status": "agreed",
+   "p": 0.211,
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "c-I7.a",
+   "text": "SDU discard enhancement: Enhanced dynamic discard adapting to application QoE and path latency variations (e.g. RAN2 to study how to enhance PDCP/RLC discarding mechanisms in 6G to achieve the following goals, if possible - Adapt to application QoE and path latency variations in determining what to discard. - S)",
+   "status": "agreed",
+   "p": 0.314,
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "c-I7.b",
+   "text": "SDU discard enhancement: Retain 5G baseline discard (timer-based, PDU Set, PSI) pending SA service requirements (e.g. 5G SDU discarding mechanism can be a baseline for 6GR, i.e. including timer based SDU discard, PDU Set discard and PSI based SDU discard. Further enhancement and more granular discarding and congestio)",
+   "status": "agreed",
+   "p": 0.686,
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "c-I8.a",
+   "text": "Reordering enhancement: Enhanced adaptive reordering reducing memory usage and supporting multiple flows with different requirements (e.g. RAN2 to study how to enhance PDCP reordering in 6G to achieve the following goals, if possible: - Adapt to application QoE needs. - Reduce memory usage at high DL throughput. - Support multiple flows )",
+   "status": "agreed",
+   "p": 0.289,
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "c-I8.b",
+   "text": "Reordering enhancement: Retain 5G PDCP reordering mechanism as baseline (e.g. PDCP and RLC support the following functionalities respectively: - PDCP: SN assignment, security protection, header compression, SDU discard, duplicate detection and discard, reordering, PDCP re-estab)",
+   "status": "agreed",
+   "p": 0.711,
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "c-I9.a",
+   "text": "Pre-processing support: Support pre-processing in 6G L2 (e.g. RAN2 to study splitting L2 multiplexing function into a MAC-level inter-LCH multiplexing and an upper layer intra-LCH multiplexing for 6GR, for the sake of both pre-processing and reduced L2 header ov)",
+   "status": "agreed",
+   "p": 0.686,
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "c-I9.b",
+   "text": "Pre-processing support: Do not introduce pre-processing / not needed now",
+   "status": "agreed",
+   "p": 0.314,
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "c-I10.a",
+   "text": "RLC segmentation approach: Introduce atomic RLC mode where segmentation is disabled and IP packets are delivered whole (e.g. 6G can deliver packets of 1500 octets, at IP level, without causing any fragmentation.)",
+   "status": "agreed",
+   "p": 0.769,
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "c-I10.b",
+   "text": "RLC segmentation approach: Retain existing RLC segmentation as in 5G",
+   "status": "agreed",
+   "p": 0.231,
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "c-I11.a",
+   "text": "L2 multiplexing architecture: Split multiplexing: MAC handles inter-LCH, upper layer handles intra-LCH (e.g. RAN2 to study splitting L2 multiplexing function into a MAC-level inter-LCH multiplexing and an upper layer intra-LCH multiplexing for 6GR, for the sake of both pre-processing and reduced L2 header ov)",
+   "status": "agreed",
+   "p": 0.646,
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "c-I11.b",
+   "text": "L2 multiplexing architecture: Retain current single-layer multiplexing approach",
+   "status": "agreed",
+   "p": 0.354,
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "c-I12.a",
+   "text": "Intra-UE prioritization for 6G: Support intra-UE prioritization in 6G (e.g. RAN2 to discuss enhancements for the Uplink prioritization /LCP procedure compared to NR LCP, e.g. adjust to the changing significance of a data packet from the perspective of user experience)",
+   "status": "agreed",
+   "p": 0.302,
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "c-I12.b",
+   "text": "Intra-UE prioritization for 6G: Do not support intra-UE prioritization (e.g. 6GR does not need to support intra-UE prioritization.)",
+   "status": "agreed",
+   "p": 0.698,
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "c-I13.a",
+   "text": "QoS flow to DRB remapping: Study simplified QoS flow to DRB remapping mechanism (e.g. Reflective QoS is complicated for UE implementation, while dynamic remapping between QoS flows and DRBs may still be useful in certain situations (e.g. to handle congestion). RAN2 should study how to )",
+   "status": "agreed",
+   "p": 0.673,
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "c-I13.b",
+   "text": "QoS flow to DRB remapping: Do not support dynamic QoS flow to DRB remapping",
+   "status": "agreed",
+   "p": 0.327,
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "c-I14.a",
+   "text": "Packet duplication for 6G: Support packet duplication (at least over 2 legs) in 6G (e.g. Packet Duplication, at least with duplication over for 2 legs, at transmission side is supported for 6G.)",
+   "status": "agreed",
+   "p": 0.603,
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "c-I14.b",
+   "text": "Packet duplication for 6G: Defer decision pending further use case analysis (e.g. RAN2 can further discuss if packet duplication should be employed to meet the latency/reliability requirement of certain 6G use cases.)",
+   "status": "agreed",
+   "p": 0.397,
+   "issue": "I14",
+   "option": "I14.b"
+  },
+  {
+   "id": "c-I15.a",
+   "text": "Queue management and congestion notification in L2: Support SN gap indication and congestion notification in L2 header (e.g. To achieve lower end-to-end latencies for general services (e.g. eMBB), study support for faster queue management as an integral component of 6G RAN, i.e. support SN gap indication & congestion notifi)",
+   "status": "agreed",
+   "p": 0.574,
+   "issue": "I15",
+   "option": "I15.a"
+  },
+  {
+   "id": "c-I15.b",
+   "text": "Queue management and congestion notification in L2: Do not add congestion notification to L2 header",
+   "status": "agreed",
+   "p": 0.426,
+   "issue": "I15",
+   "option": "I15.b"
+  },
+  {
+   "id": "c-I16.a",
+   "text": "Flexible routing within a QoS flow to separate LCHs: Support flexible intra-QoS-flow routing to separate LCHs (e.g. Upper UP supports a function to route packets within a QoS flow to separate LCHs flexibly, based on at least varying delay requirement, variable reliability requirement or dynamic PDU set importance. )",
+   "status": "agreed",
+   "p": 0.574,
+   "issue": "I16",
+   "option": "I16.a"
+  },
+  {
+   "id": "c-I16.b",
+   "text": "Flexible routing within a QoS flow to separate LCHs: Do not support intra-QoS-flow routing to separate LCHs",
+   "status": "agreed",
+   "p": 0.426,
+   "issue": "I16",
+   "option": "I16.b"
+  }
+ ]
+}

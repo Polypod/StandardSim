@@ -1,0 +1,135 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "D-SR is non-contention so selecting the latest available resource avoids unnecessary contention delay",
+   "quote": "dedicated SR (D-SR) is used as a baseline for UL resource request. In fact, D-SR is non-contention scheme therefore if a contention happens, there is not much difference to select D-SR."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Simplest approach: NW configures resources and UE selects latest available",
+   "quote": "the simplest way is the NW should configure available resources corresponding to the UL scheduling schemes to the UE, and the UE simply selects the latest available resource for UL scheduling once the UE triggers the scheduling request procedure."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping CB-PUSCH to logical channels allows NW to control collision rate per service type",
+   "quote": "To enable the UE to select the latest resources, and also to allow the NW to control the collision rate among the UEs, it would be useful that CB-PUSCH can be mapped to one or multiple of UL data flow/numerology, like a logical channel in NR D-SR."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Applying same RA fallback principle as NR ensures consistent behavior when resources exhausted",
+   "quote": "We think the same principle should be applied even if CB-PUSCH scheme is introduced. In other words, the UE should initiate RA procedure if dedicated SR and CB-PUSCH resources are not available."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR refined granularity only targets XR leaving quantization errors for large volumes",
+   "quote": "In NR, refined buffer status granularity was intended for XR traffics. Therefore, quantization errors would still occur for large data volumes."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity needed for 6G to minimize quantization errors beyond XR-specific tables",
+   "quote": "In 6G, RAN2 should study a more effective reporting table other than XR traffics, to minimize quantization errors."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Adding PSI increases overhead on frequently transmitted MAC CE without proven benefit",
+   "quote": "the uplink scheduling information report MAC CE is a quite frequently transmitted MAC CE for timely uplink scheduling. Only very essential information is included to reduce the signalling overhead."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR LCP is eMBB-centric and not suitable for delay-critical services",
+   "quote": "the resource allocation (LCP) procedure is designed to meet eMBB service requirement as baseline, targeting to support the prioritized bit rate as the first priority. It is not really friendly to delay-critical services, such as URLLC and XR."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Complexity and uncertainty of usefulness led to lack of commercialization of NR URLLC/XR enhancements",
+   "quote": "the complexity on UE implementation and uncertainty of the usefulness lead to lack of commercialization of these features."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "6G verticals are typical HRLLC scenarios requiring adaptive resource allocation",
+   "quote": "In the new use cases for 6G, industry and verticals are typical HRLLC scenarios. Thus, it is critical to meet HRLLC service requirements on its reliability and stringent latency."
+  }
+ ],
+ "reported": []
+}

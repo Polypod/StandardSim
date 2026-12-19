@@ -1,0 +1,102 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "6G should not provide worse performance than 5G, and PDCP duplication has been proven for URLLC since Rel-15.",
+   "quote": "Considering 6G should not provide worse performance than 5G and there are no other features under discussion replacing PDCP duplication, it makes sense to at least support the basic feature of duplication."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining independent SNs at PDCP and RLC introduces redundancy in overhead and processing.",
+   "quote": "Maintaining independent sequence numbers at the PDCP and RLC layers as in 5G introduces redundancy, resulting in increased radio interface overhead and header processing overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single SN can be utilized by multiple functions including ciphering, window management, ARQ, reordering, and reassembly.",
+   "quote": "This single sequence number can be utilized by multiple functions like ciphering, transmission and reception window management, ARQ, reordering, and reassembly, etc."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Without an SN at RLC, segmentation or ARQ cannot be applied to PDCP control PDUs under single SN approach.",
+   "quote": "Without an SN at RLC, segmentation or ARQ cannot be applied to PDCP control PDUs."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "With single SN approach, a secondary RLC entity observes a gap in received SNs between duplication deactivation and reactivation.",
+   "quote": "With single SN approach, this may impact the RLC operation since a secondary RLC will observe a gap in received SNs between duplication deactivation and reactivation."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Two different window handling mechanisms depending on data transfer mode increase specification and implementation complexity.",
+   "quote": "legacy RLC specifies two different window handling mechanisms depending on the data transfer mode, which increases specification and implementation complexity."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Mode-dependent RLC operation reflects a rigid separation between reliable and non-reliable delivery that does not match dynamic requirements.",
+   "quote": "This mode-dependent RLC operation reflects a rigid separation between reliable and non-reliable delivery, since an RB is bound to either AM or UM for its entire lifetime"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common framework enables adaptive retransmission controlled by configuring maximum retransmissions including zero.",
+   "quote": "retransmission can be controlled in a more adaptive manner by configuring the maximum number of retransmissions, including a possibility of setting it to zero (like UM)."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework provides simplified RLC while still enabling differentiated retransmission behavior.",
+   "quote": "Such an approach could provide a common and simplified RLC framework, while still enabling differentiated retransmission behavior tailored to radio conditions and traffic characteristics, where needed."
+  }
+ ]
+}

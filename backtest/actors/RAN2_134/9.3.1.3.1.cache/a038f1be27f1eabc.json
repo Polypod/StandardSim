@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from deployment-scale reasoning about what happens under real network load, citing operational experience and performance analysis to repeatedly reinforce the gap in current behaviour; restates the same evidence across multiple contributions until the working group acknowledges the deficiency. Tone is firm and accumulative — each new contribution adds another concrete scenario where existing mechanisms fall short — and yields only when a compromise text explicitly addresses the operational concern it has raised."
+  },
+  {
+   "how": "Supports the senior delegate's positions by building detailed specification-level arguments that trace how existing procedures interact under stress, using simulation-style reasoning and references to already-specified information flows to demonstrate feasibility without reinvention. Tone is persistent and technically granular, repeating the same structural gaps across separate work items; concedes on implementation details or wording only when the core behavioural distinction they have argued for is preserved in the agreed text."
+  }
+ ]
+}

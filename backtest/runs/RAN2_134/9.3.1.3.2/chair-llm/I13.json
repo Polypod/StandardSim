@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I13.a": 0.55
+ },
+ "reason": "This is a single-vendor proposal (ZTE/Sanechips) with no other company backing either option, and the AIML data compression/segmentation component introduces significant complexity concerns that would likely face resistance from major players like Ericsson, Nokia, or Qualcomm; RAN2 typically does not agree on 6G feature additions based on sole-vendor contributions without broader industry consensus, so the most likely outcome is FFS or no agreement at this stage."
+}

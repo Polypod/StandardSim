@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I5.a": 0.0
+ },
+ "reason": "All weighted support (100%) is behind not pursuing the enhancement, citing that legacy RLC polling already handles window stalling and inter-layer signaling adds complexity for marginal gain, making agreement on I5.b straightforward."
+}

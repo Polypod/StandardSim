@@ -1,0 +1,141 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Scenario 1 (QoS flow switching) is better handled by SA2 and transparent to UE AS, avoiding unnecessary RAN complexity.",
+   "quote": "The study on Scenario 1 (i.e. an application may dynamically switch its traffic between a set of QoS flows) is more in the SA2 scope, and can be transparent to the UE AS layer."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static QoS mechanism cannot adapt to dynamic QoS requirements of 6G services like AI and XR.",
+   "quote": "The existing static QoS mechanism is inherently incapable of adapting to the RAN dynamic QoS."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple RLCs/LCHs per DRB enables individual handling of packets with different QoS attributes within the same flow.",
+   "quote": "Solution 1: A DRB can be associated with multiple RLCs/LCHs, and packets with different QoS requirements/attributes are transmitted via the individual RLC/LCH."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-configuring multiple sets of L2 parameters per DRB allows differentiated treatment of packets with varying QoS attributes.",
+   "quote": "Solution 2: A DRB can be configured with multiple sets of parameters, and packets with different QoS requirements/attributes are transmitted by using the individual set of parameters."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Network-preconfigured L2 parameter sets cannot be adjusted timely because the gNB lacks knowledge of instantaneous UL traffic status.",
+   "quote": "as the aNB has no idea of the instantaneous status of UL traffic, this results in that the L2 parameters may not be adjusted timely and appropriately"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-centric method is recommended over network-preconfigured approach for matching highly variable QoS requirements.",
+   "quote": "Thus, the UE-centric method is recommended, and RAN2 can focus on how the UE handles uplink data transmission in a dynamic manner based on the service awareness."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "QoS flow-level coordination via MMSID cannot guarantee accurate synchronization due to current LCP design limitations.",
+   "quote": "Accurate synchronization or coordination may not be guaranteed by using a QoS flow-level mechanism for multi-modal traffic."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MMSID mechanism from 5G provides fundamental user performance for multi-modal coordination.",
+   "quote": "For multi-modal traffic, the MMSID mechanism designed in 5G can implement QoS flow-level coordination."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet-level synchronization is needed beyond MMSID to guarantee accurate synchronized transmission for immersive multi-modal traffic.",
+   "quote": "we suggest RAN2 consider packet-level mechanism to guarantee accurate synchronization transmission for multi-modal traffic"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Rel-18 XR burst reporting mechanism is a proven baseline that should be inherited for 6G without adding predictive complexity.",
+   "quote": "Given the XR service is an important service in 6G, we prefer to take the mechanism designed for XR as a baseline."
+  }
+ ],
+ "reported": []
+}

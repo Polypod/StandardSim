@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I5.c": 0.8
+ },
+ "reason": "Option I5.c is the only one with any backing (OPPO at 100% weighted support), has no major objectors, and its flexibility argument (leaving RAN1 free to choose C-RNTI or common RNTI for evaluation) aligns with RAN2's typical approach of not over-constraining PHY-layer decisions; the absence of objection from other companies suggests broad tacit agreement."
+}

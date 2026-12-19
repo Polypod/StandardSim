@@ -1,0 +1,93 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Larger TBs in 6G mean hundreds of CBs, making HOL blocking from full-TB delivery extremely severe",
+   "quote": "a single TB can carry hundreds of fully sized MAC SDUs and be transmitted over hundreds of CBs. Such a large structure is prone to create severe HOL blocking issues even if a single HARQ process failed."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HOL blocking causes processing bottleneck with bursty cumulative data at higher layers",
+   "quote": "in some slots there is no data to be processed by MAC, RLC, PDCP, SDAP and Internet protocols, whereas in other slots there will be a lot of cumulative data to be processed"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "More CBs increase probability of at least one failing, worsening retransmission frequency",
+   "quote": "Increasing the number of CBs in a TB also means there is a higher probability that at least one CB will fail, or stated otherwise, the retransmission ratio will increase"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB/subPDU alignment enables checkpoints for parallelized processing within a TB",
+   "quote": "after each checkpoint the receiving entity should be able to extract useful data. Also, ideally each checkpoint should provide an entry point for fully parallelized processing."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sequential MAC subPDU traversal in current NR prevents early extraction without alignment",
+   "quote": "the determination of the boundaries of MAC subPDUs one needs to traverse previous MAC subPDUs and read the length field on them"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RLC segmentation at CB boundary minimizes changes to MAC and RLC protocols",
+   "quote": "To achieve code block alignment to MAC subPDUs while minimizing changes on MAC and RLC protocols, one option is perform RLC segmentation on the CB boundaries."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Internet packet sizes are highly uniform (1280/1500 octets) enabling efficient fixed-size alignment design",
+   "quote": "99.74% of all packets have exactly the same size (1280 octets at IP level, 1294 octets at Ethernet level) in this transfer."
+  }
+ ],
+ "reported": []
+}

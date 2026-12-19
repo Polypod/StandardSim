@@ -1,0 +1,205 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A clean-slate 6G design avoids NR legacy constraints, enabling a unified RA procedure with common RAR format and shared preamble space.",
+   "quote": "In 6GR, such limitations do not exist, and a clean slate design would allow both the 2-step and 4-step RA procedures being designed together."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Common RAR format saves RNTI values and simplifies design by using one format for both RA types.",
+   "quote": "Common RAR format could be used to allow responding to both 2-step and 4-step requests saving both RNTI values as well as possibly same preamble space (within a RACH Occasion (RO)) could be used for both procedures without strictly isolating them by partitioning."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Shared preamble space allows NW to adapt 2-step resources based on PUSCH load without reconfiguring 4-step resources.",
+   "quote": "adapt the number of 2-step resources based on the load on the PUSCH resources without requiring reconfiguration for the 4-step resources"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing UE to select preamble-only or PUSCH-inclusive transmission per re-attempt improves congestion handling and adapts to changing channel conditions.",
+   "quote": "Enabling UE to select whether to use preamble-only transmission or also transmit the associated PUSCH for each RA re-attempt would allow the NW to better handle the congestion in parts of the RACH resources."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic PRACH provisioning aligns resources with cell loads, energy saving techniques, and access latency requirements.",
+   "quote": "PRACH adaptation should be natively supported in time, frequency, and spatial domains, in order to align PRACH resources with cell loads, network energy saving techniques and UE activity patterns and access latency."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Semi-static PRACH configuration leads to high BS energy consumption during idle periods.",
+   "quote": "this can lead to a high energy consumption since the BS must keep the RF and baseband entities active to continuously monitor all configured ROs, even during long idle periods with no access attempts"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple CG occasions are ineffective for irregular traffic due to overprovisioning overhead and unpredictable arrival times.",
+   "quote": "Effectiveness of multiple CGs/CG occasions to address data burst variability is not clear for irregular or non-periodic traffic, given the overprovisioning overhead and variable traffic arrival time."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Immediate CG activation after configuration supports delay-critical services without additional signaling delay.",
+   "quote": "CG resource immediately activated (e.g. for delay critical service) after configuration"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic DCI-based adjustment of CG parameters alleviates need for RRC reconfiguration to match data bursts and jitter.",
+   "quote": "This alleviates the need for the scheduler to reconfigure the configured grant to match the data burst and/or the involved jitter."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "One HARQ entity per serving cell enables cross-carrier retransmissions and keeps soft buffer memory predictable regardless of physical layer cell type.",
+   "quote": "This keeps the soft buffer memory requirement at the UE in check, regardless of the cell type in the physical layer, and addresses a pain point for some UE capabilities"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Front-loaded fixed-sized subheaders enable pipeline processing where partial MAC PDU can be provided to PHY before full construction.",
+   "quote": "Front-loaded subheaders interleaved along with the corresponding data/control units in MAC enables pipeline processing which enables processing friendly multiplexing and demultiplexing."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "RAN1 should be informed of RAN2 CG agreements so L1 scheduling framework development is aligned with RAN2 requirements.",
+   "quote": "Since R1 is looking into the L1 scheduling framework as a whole for 6GR, they should be informed of the agreements from RAN2 perspective on grant types."
+  }
+ ],
+ "reported": []
+}

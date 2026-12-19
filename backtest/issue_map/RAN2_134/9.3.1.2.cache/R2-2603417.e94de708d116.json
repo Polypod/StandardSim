@@ -1,0 +1,289 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "O13",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O13",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "O13",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "O14",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O15",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O15",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "O16",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O16",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN-based classification enables efficient resource allocation by detecting burst patterns within a flow and mapping packets accordingly.",
+   "quote": "By classifying data bursts within a data flow, and reporting these to the scheduler, the scheduler was able to allocate resources according to configured burst bitrate, leading to more efficient resource allocation when compared to a high priority flow QoS configuration."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst-aware scheduling with RAN-based classification achieves up to 3x reduction in RB usage compared to high-priority flow configuration.",
+   "quote": "Experiment results on a real-time wireless platform with an AI-enabled application exhibiting uplink data bursts, shows up to a 3x reduction in RB usage per slot for burst data packets between a high priority flow compared to another flow configured with burst-aware scheduling."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Existing higher-layer signaling approaches are not sufficiently responsive or granular for packet-level traffic characteristics.",
+   "quote": "these mechanisms are not well suited to capture rapidly changing or fine-grained traffic characteristics, particularly at packet level."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic per-PDU mapping to QoS configurations improves resource efficiency by avoiding over-provisioning and enhancing responsiveness.",
+   "quote": "This approach improves resource efficiency by avoiding over-provisioning, enhances responsiveness to rapidly changing traffic conditions, and facilitates more effective support of emerging services with dynamic and context-dependent requirements."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's semi-static DRB mapping limits ability to support intra-flow differentiation for bursty traffic.",
+   "quote": "NR QoS framework provides semi-static mapping of all packets in a data flow to a single QoS treatment within the RAN."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer QoS granularity reduces resource over-provisioning by matching allocation to instantaneous traffic characteristics.",
+   "quote": "Finer QoS granularity can reduce resource over-provisioning by allowing resource allocation to better match the instantaneous traffic characteristics."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Timely burst information in BSR enables significant latency and resource efficiency improvements for UL burst transmission.",
+   "quote": "Scheduler timely knowledge of burst information for the uplink in a BSR enables up to 4x improvement in burst transmission latency, and up to 1.6x in resource usage efficiency per slot compared to best effort and high priority QoS flow respectively."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS parameter ranging with network control enables fast and low-overhead adjustments without higher-layer reconfiguration.",
+   "quote": "6GR supports QoS parameter ranging with dynamic network control of applicable configuration to enable fast and low-overhead QoS adjustments."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-autonomous selection within network-configured ranges leverages real-time UE awareness to improve latency and responsiveness.",
+   "quote": "6GR supports UE-autonomous selection of QoS parameters within network-configured range or based on applicability conditions to improve latency and responsiveness."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent QoS reconfiguration via higher-layer signaling introduces latency and overhead that limits responsiveness to fast variations.",
+   "quote": "Frequent QoS reconfiguration via higher-layer signaling may introduce latency and signaling overhead, limiting responsiveness to fast traffic or channel variations."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoE degradation is not always observable from QoS metrics alone, requiring dedicated QoE-related measurement mechanisms.",
+   "quote": "QoE degradation may not always be directly observable from QoS metrics alone, motivating mechanisms that incorporate QoE-related measurements."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst-aware scheduling with guaranteed burst bitrate provides balanced latency-resource tradeoff superior to both best-effort and high-priority approaches.",
+   "quote": "guaranteed burst bitrate provided a more balanced latency-resource trade-off with more controllable burst performance."
+  }
+ ],
+ "reported": []
+}

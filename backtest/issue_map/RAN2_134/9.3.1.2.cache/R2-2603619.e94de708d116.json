@@ -1,0 +1,115 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "User-plane switching avoids the long delay of NAS-based reconfiguration for dynamic QoS changes",
+   "quote": "NAS based method of modifying QoS parameters may not be well suited due to the long time needed for signaling and processing."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Traditional PDU Session modification requires frequent signaling and takes too long when traffic characteristics change dynamically",
+   "quote": "Traditional QoS adaptation based on PDU Session modification procedure may require frequent signaling and involve longer time where traffic characteristics can dynamically change during the duration of a session."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "CN pre-configures a limited set of QoS profiles at session setup, enabling straightforward UE-RAN switching without NAS",
+   "quote": "CN may initially configure a set of QoS profiles (sub-profiles) while setting up a session."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-order delivery in RAN protocols eliminates HOL blocking for QUIC streams mapped to a single DRB",
+   "quote": "there should be no HOL issue to solve if RAN protocols are configured to perform out of order delivery to upper layers."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Some legacy applications still require in-order delivery so out-of-order cannot always be assumed",
+   "quote": "RAN and 3GPP networks may need to support some legacy applications where in-order delivery of packets is required."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping a single DRB to both RLC-AM and RLC-UM entities allows simultaneous in-order and out-of-order handling within one DRB",
+   "quote": "one solution could be to map this single DRB to both RLC-AM (for in-order-delivery) and RLC-UM (out of order delivery) entity"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With multiple DRBs, low-priority LCH data can wait without violating fairness because it can be fetched later",
+   "quote": "traffic related to a low priority logical channel(s) when network load is high may not be subject to fairness criteria because data can be fetched at a later time."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single DRB with mixed traffic types lacks prioritization when UL grant is smaller than buffer",
+   "quote": "For a single DRB and logical channel carrying a mix of traffic as described above, no prioritization can take place."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN currently knows MMSID but not the interrelated QoS requirements such as synchronization between streams",
+   "quote": "In 5G, RAN is aware of the DL streams which are interrelated by the Multimodal Service ID (MMSID), which is signalled from the core network, but RAN is not aware of the interrelated QoS requirements such as time synchronization for these streams."
+  }
+ ],
+ "reported": []
+}

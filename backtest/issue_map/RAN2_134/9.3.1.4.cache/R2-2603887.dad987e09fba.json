@@ -1,0 +1,112 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective Fast ARQ retransmission avoids unnecessary retransmissions of delay-tolerant data (e.g., FTP) while prioritizing delay-critical services.",
+   "quote": "if the AM SDUs are from service that only requiring high reliability, e.g. FTP service, fast ARQ retransmission is not necessary. However, if the AM SDUs are from service that requiring high reliability but delay staying low, e.g. immersive communication, fast ARQ retransmission is beneficial."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Retransmitting or regenerating MAC CEs and Control PDUs upon HARQ failure improves their transmission reliability.",
+   "quote": "We think the UE can do something to improve the reliability of the transmission of the MAC CE(s) and Control PDU(s)."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current PUCCH ACK/NACK error rate is non-negligible, making it unreliable as a sole trigger for DL Fast ARQ without additional reporting mechanisms.",
+   "quote": "The error rate of current PUCCH carrying ACK/NACK is not negligible. Thus, it is not reliable to trigger fast ARQ retransmission rely on current PUCCH ACK/NACK."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can detect NACK-to-ACK errors by observing new transmissions after failed TBs and report them to the network.",
+   "quote": "The NACK-to-ACK error can be detected at the UE and then informed to the NW."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Unnecessary N2A reports may be triggered when the UE cannot determine whether the NW intentionally stopped HARQ or the TB contained only UM data.",
+   "quote": "In these cases, it is not necessary to trigger the transmission of the report. However, the UE is not aware of the content of the TB and the decision of the NW."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 3 HOL blocking can be resolved via inter-layer primitives or disappears entirely with PDCP/RLC merging, requiring no new RAN2 mechanism.",
+   "quote": "Even PDCP and RLC are not merged, Type 3 HOL blocking can be solved if RLC can read PDCP header or PDCP can indicate the type the PDU, i.e. Control PDU or data PDU, via inter-layer primitives."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing LCP already limits each DRB's resource usage, preventing starvation of low-priority traffic while prioritizing high-priority DRBs.",
+   "quote": "we think current LCP already sets some limit for each DRB. Thus, high priority DRB can be prioritized whilst starvation of traffic belonging to low priority QoS class can be avoided."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A new MAC PDU format with self-contained subPDUs enables independent demultiplexing and faster processing at the receiver, mitigating lower-layer HOL blocking.",
+   "quote": "a MAC PDU can consist of one or multiple subPDU(s) and each subPDU can be demultiplexed based on self-contained information"
+  }
+ ]
+}

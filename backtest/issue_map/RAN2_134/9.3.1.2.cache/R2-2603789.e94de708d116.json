@@ -1,0 +1,102 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "1:1 and N:1 mapping without further enhancements cannot handle dynamically variable QoS requirements in 6G",
+   "quote": "1:1 and N:1 \"mapping to RBs\", without further enhancements for dynamic QoS handling, is inadequate or at least inefficient to handle the \"dynamically variable\" QoS requirements in 6G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Pre-configuring multiple DRBs per QoS flow significantly increases the number of DRBs a UE must support",
+   "quote": "pre-configuring multiple DRBs for a single QoS flow can significantly increase the number the DRBs that a UE needs to support"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Dynamic switching among DRBs requires a higher layer entity above PDCP (e.g., keeping SDAP) because each PDCP entity serves only one DRB",
+   "quote": "dynamically inspecting the marking(s) and based on which performing dynamic switching among the DRBs requires a higher layer entity above the PDCP layer (e.g., by keeping the SDAP layer) because each PDCP entity is configured only for one DRB"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Splitting data across DRBs makes it hard to preserve timing and sequence relationships",
+   "quote": "if data on the single QoS flow requires synchronized transmission or in-order delivery, after the data are split among the different DRBs, it may be hard to track the timing or sequence relationship among them"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCH-level splitting preserves timing and sequence relationships among data within the same DRB",
+   "quote": "not only the timing and sequence relationship among the data being split onto different LCHs can be preserved, but also the RAN handling within a same LCH is relatively static, easing the concerns on implementation complexity"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN handling within each LCH remains relatively static, easing implementation complexity",
+   "quote": "the RAN handling within a same LCH is relatively static, easing the concerns on implementation complexity"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The number of LCHs a UE needs to support may significantly increase",
+   "quote": "the number of LCHs that a UE needs to support may be significantly increased"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Dynamic per-PDU parameter changes at L2 sublayers significantly increase MAC layer complexity",
+   "quote": "the complexity at the various sublayers of Layer 2, especially at the MAC layer, may be significantly increased"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Option C strikes a good balance between dynamic adaptivity and complexity",
+   "quote": "we slightly prefer option C as it strikes a good balance between dynamic adaptivity and complexity"
+  }
+ ]
+}

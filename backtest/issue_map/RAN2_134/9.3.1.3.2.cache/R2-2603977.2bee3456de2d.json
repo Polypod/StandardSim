@@ -1,0 +1,87 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple active CG configs allow each flow to be served by CG, reducing latency and signaling overhead compared to relying on SR/BSR and dynamic grants.",
+   "quote": "If only one active CG can be configured, only one flow can be served by CG, while other flows would still rely on SR/BSR and dynamic grants. This would significantly increase latency and signaling overhead."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Each CG configuration can be optimized for a specific traffic flow enabling efficient uplink transmission for multiple service types.",
+   "quote": "Each configuration can be optimized for a specific traffic flow, thereby enabling efficient uplink transmission for multiple service traffic."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-PUSCH CG reduces maximum waiting time between traffic arrival and next available UL transmission opportunity.",
+   "quote": "By providing multiple consecutive transmission opportunities in the time domain, Multi‑PUSCH CG reduces the maximum waiting time between traffic arrival and the next available uplink transmission opportunity."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single-PUSCH CG has limited time-domain flexibility; Multi-PUSCH CG provides additional UL opportunities while preserving low control overhead.",
+   "quote": "Supporting Multi‑PUSCH CG can provide additional uplink transmission opportunities while preserving the low control overhead in such traffic scenarios."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed periodicity leads to resource waste when short period is configured without data, or excessive latency when long period is configured.",
+   "quote": "If a short period is configured, padding needs to be sent when there is no data, which leads to resource waste. If a long period is configured, data may have to wait a long time for the next CG occasion after arrival, which introduces additional latency."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic periodicity adjustment via DCI or MAC CE allows resource configuration to match actual data arrival pattern in real time.",
+   "quote": "This would allow resource configuration to match the actual data arrival pattern in real time, thereby saving resources while ensuring low-latency transmission."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR UTO-UCI requires UE to carry indication on every transmission occasion even when unused pattern does not change, causing continuous signaling overhead and UE processing burden.",
+   "quote": "this mechanism requires the UE to carry UTO-UCI on every transmission occasion, even if the pattern of unused occasions does not change, causing continuous signaling overhead and UE processing burden."
+  }
+ ],
+ "reported": []
+}

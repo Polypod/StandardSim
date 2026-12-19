@@ -1,0 +1,71 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC slots enable fully parallelized hardware-friendly processing of MAC PDUs",
+   "quote": "If that can be achieved, a hardware-friendly fully parallelized implementation is possible."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed checkpoints in the TB allow multiple threads to process different parts independently",
+   "quote": "by considering fixed checkpoints within the TB, as shown in Figure 1, here named \"MAC slots\", multiple threads can process different parts of the TB"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parallelization is essential for modern equipment processing at high data rates",
+   "quote": "Parallelization is one of the most important characteristics for enhancing processing in modern equipment."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR MAC PDU linear traversal is not hardware-processing friendly and cannot be parallelized",
+   "quote": "This is not hardware-processing friendly at all and, in particular, it cannot be parallelized."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "6G peak data rates make MAC processing the major bottleneck requiring new design",
+   "quote": "At such high data rates, processing becomes the major bottleneck of operation. Central to the processing is the reception of MAC PDUs."
+  }
+ ],
+ "reported": []
+}

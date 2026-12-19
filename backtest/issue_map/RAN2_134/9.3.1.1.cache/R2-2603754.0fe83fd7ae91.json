@@ -1,0 +1,35 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR PDCP reordering can cause non-deterministic delays of up to two timer periods, degrading delay-sensitive traffic performance",
+   "quote": "The increase in reordering delay is not deterministic and can vary up to one additional t-reordering timer duration."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Eliminating multiple timer instances reduces PER and improves delivery within delay budgets for delay-sensitive traffic like XR",
+   "quote": "application packets no longer experience unnecessarily long delays and more data is successfully delivered within their delay budget"
+  }
+ ],
+ "reported": []
+}

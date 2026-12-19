@@ -1,0 +1,423 @@
+{
+ "meeting": "RAN2#134",
+ "agenda_item": "9.3.1.4",
+ "method": "chair-fit",
+ "predictions": [
+  {
+   "id": "e-I1.a",
+   "text": "PDU types subject to Fast ARQ retransmission: AM RLC SDUs/segments only (e.g. Upon receiving HARQ process failure indication for a TB, - It is up to UE implementation to decide which RLC AM PDUs in the TB should be retransmitted and the timing of such retransmissions; - MAC CEs)",
+   "p": 0.178,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "e-I1.b",
+   "text": "PDU types subject to Fast ARQ retransmission: AM RLC SDUs/segments plus L2 control PDUs (MAC CEs and/or RLC/PDCP control PDUs) (e.g. HARQ-based fast ARQ is applicable to RLC AM SDUs/Segments and L2 control PDU (at least for MAC-CEs).)",
+   "p": 0.054,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "e-I1.c",
+   "text": "PDU types subject to Fast ARQ retransmission: AM RLC SDUs/segments, L2 control PDUs, and UM RLC data (e.g. The following PDU types could be further considered for fast ARQ retransmission: - Configured AM RLC PDUs - High priority MAC CEs - RLC control PDUs for configured RB(s) - Configured UM PDUs)",
+   "p": 0.06,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.c"
+  },
+  {
+   "id": "e-I2.a",
+   "text": "Cross-layer information exchange for Fast ARQ: MAC records RLC SN/SI/SO info per HARQ process and notifies RLC entities of failed SDUs/segments (e.g. The MAC entity will deliver all RLC PDU bellowing to one RLC entity to the corresponding RLC entity, and also fast ARQ triggering indication when UE MAC detect HARQ process failure.)",
+   "p": 0.125,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "e-I2.b",
+   "text": "Cross-layer information exchange for Fast ARQ: RLC records HARQ process ID per transmitted RLC PDU upon receiving transmission grant (e.g. For FARQ operation, the information exchanged between HARQ and ARQ includes the HARQ transmission result and an identifier of the corresponding TB (e.g., HARQ process ID).)",
+   "p": 0.041,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "e-I2.c",
+   "text": "Cross-layer information exchange for Fast ARQ: Left to UE implementation with general principles agreed in specification (e.g. Upon reception of an explicit (N)ACK indication for a HARQ process, the MAC identifies the AM SDU(s)/Segment(s) in the (N)ACKed TB and indicates the SN(s) along with the (N)ACK indication to each conc)",
+   "p": 0.064,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.c"
+  },
+  {
+   "id": "e-I3.a",
+   "text": "Use of HARQ ACK for RLC TX window advancement: Yes, HARQ ACK advances the RLC TX window (e.g. The ACK indication in DCI is used for advancing RLC TX window.)",
+   "p": 0.062,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "e-I3.b",
+   "text": "Use of HARQ ACK for RLC TX window advancement: No, HARQ ACK is used only for HARQ buffer clearing; TX window updated only by RLC status report (e.g. Sequence number-based RLC status reporting for ARQ is always configured for AM RB, regardless of whether fast ARQ is configured.)",
+   "p": 0.044,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "e-I4.a",
+   "text": "Coexistence of Fast ARQ and RLC status-report-based ARQ: UE ignores RLC status report for SDUs whose retransmission is already triggered by Fast ARQ",
+   "p": 0.052,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "e-I4.b",
+   "text": "Coexistence of Fast ARQ and RLC status-report-based ARQ: Suppress or delay RLC status report generation while Fast ARQ is ongoing for those SDUs (e.g. RLC status report should be sent when there is no ongoing Fast ARQ to avoid duplicate retransmission.)",
+   "p": 0.035,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "e-I4.c",
+   "text": "Coexistence of Fast ARQ and RLC status-report-based ARQ: Both mechanisms operate independently; duplicate retransmissions accepted as rare edge case (e.g. ARQ (AM mode) can co-exist with fast ARQ retransmission.)",
+   "p": 0.033,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.c"
+  },
+  {
+   "id": "e-I5.a",
+   "text": "DL HARQ feedback reliability enhancements (N2A/DTX): Yes, study UE reporting of detected HARQ feedback failures to enable NW-triggered DL ARQ retransmission (e.g. RAN2 to discuss the introduction of a higher-layer signalling procedure that allows the UE to report UL feedback failures (N2A/DTX) and enables the aNB to trigger fast ARQ retransmission accordingly.)",
+   "p": 0.063,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "e-I5.b",
+   "text": "DL HARQ feedback reliability enhancements (N2A/DTX): No, defer entirely to RAN1 reliability design on N2A/DTX before any RAN2 protocol enhancement (e.g. RAN2 to discuss how HARQ feedback can affect status report generation: - HARQ NACK termination is considered a trigger for new status report generation. - FFS if RLC status report generation is impact)",
+   "p": 0.029,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "e-I6.a",
+   "text": "Fast ARQ configuration granularity: Per UE",
+   "p": 0.017,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "e-I6.b",
+   "text": "Fast ARQ configuration granularity: Per RLC entity / RB",
+   "p": 0.018,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "e-I6.c",
+   "text": "Fast ARQ configuration granularity: Per HARQ process",
+   "p": 0.017,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.c"
+  },
+  {
+   "id": "e-I6.d",
+   "text": "Fast ARQ configuration granularity: As a UE capability combined with network configuration (capability-driven, network-controlled) (e.g. The fast ARQ enable is under network control and it is enabled via dedicated RRC signalling, FFS how to configure the enable indication in dedicated RRC signalling, e.g., per UE, or per RLC, or per HA)",
+   "p": 0.087,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.d"
+  },
+  {
+   "id": "e-I7.a",
+   "text": "MAC CE handling upon HARQ failure indication: Re-trigger/retransmit all applicable MAC CEs (with refreshed values where needed, e.g., BSR, PHR) (e.g. Upon receiving HARQ process failure indication for a TB, - It is up to UE implementation to decide which RLC AM PDUs in the TB should be retransmitted and the timing of such retransmissions; - MAC CEs)",
+   "p": 0.219,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "e-I7.b",
+   "text": "MAC CE handling upon HARQ failure indication: Do not retransmit MAC CEs; existing NR re-triggering mechanisms suffice (e.g. The NACK indication in DCI will not trigger MAC CE retransmission.)",
+   "p": 0.079,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "e-I7.c",
+   "text": "MAC CE handling upon HARQ failure indication: Case-by-case per MAC CE type; detailed handling left to Stage 3 (e.g. RAN2 postpone the discussion on whether and which MAC CE is to be retransmitted upon HARQ indication from aNB until the MAC CE trigger/retriggering mechanism is clear.)",
+   "p": 0.094,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.c"
+  },
+  {
+   "id": "e-I8.a",
+   "text": "Intra-DRB Tx HOL blocking (Type 3): PDCP control vs. data PDU at RLC: Handleable by UE implementation (prioritize PDCP control PDU transmission); no new RAN2 mechanism needed (e.g. For Tx HOL Blocking between control and data PDUs, RAN2 observes the following: - Type 3 Intra-DRB HOL Blocking can be fully handled by UE implementation. In 5G, there are no instances of type 3 HOL B)",
+   "p": 0.122,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "e-I8.b",
+   "text": "Intra-DRB Tx HOL blocking (Type 3): PDCP control vs. data PDU at RLC: Study RAN2 mechanisms for priority treatment of PDCP control PDUs at RLC (e.g., dedicated control queue, multiple ARQ contexts) (e.g. It is proposed that RAN2 should study a Control PDU Queue mechanism at RLC where: (1) PDCP indicates whether a submitted PDU is control or data; (2) Control PDU Queue has highest priority scheduling; )",
+   "p": 0.142,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "e-I8.c",
+   "text": "Intra-DRB Tx HOL blocking (Type 3): PDCP control vs. data PDU at RLC: Defer until Single SN design progress clarifies whether this remains an issue (e.g. Wait for the progress for the discussion on PDCP control PDU in Single SN for intra-DRB HOL blockage issue at the Tx side. No enhancements are needed for the inter-DRB HOL blocking between control PDU)",
+   "p": 0.083,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.c"
+  },
+  {
+   "id": "e-I9.a",
+   "text": "Inter-DRB Tx HOL blocking (Type 4): control vs. data PDU at LCP: Addressable via existing LCP and starvation avoidance; no new mechanism needed (e.g. Wait for the progress for the discussion on PDCP control PDU in Single SN for intra-DRB HOL blockage issue at the Tx side. No enhancements are needed for the inter-DRB HOL blocking between control PDU)",
+   "p": 0.07,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "e-I9.b",
+   "text": "Inter-DRB Tx HOL blocking (Type 4): control vs. data PDU at LCP: Study LCP enhancements to prioritize control PDUs over data from other logical channels (e.g. For Tx HOL Blocking between control and data PDUs, RAN2 observes the following: - Type 3 Intra-DRB HOL Blocking can be fully handled by UE implementation. In 5G, there are no instances of type 3 HOL B)",
+   "p": 0.125,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "e-I9.c",
+   "text": "Inter-DRB Tx HOL blocking (Type 4): control vs. data PDU at LCP: Deprioritize; handle through proper network configuration (e.g. RAN2 to deprioritize the study of type 4 HOL blocking issue at higher layer.)",
+   "p": 0.056,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.c"
+  },
+  {
+   "id": "e-I10.a",
+   "text": "Rx-side selective out-of-order delivery criteria: NW signaling based on QoS flow awareness (e.g. For Rx HOL blocking, the following is considered for selective out-of-order forwarding criteria for PDCP SDUs. - NW signaling based on QoS flow awareness - UE-based classification of traffic)",
+   "p": 0.052,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "e-I10.b",
+   "text": "Rx-side selective out-of-order delivery criteria: UE-based classification of traffic (e.g. For Rx HOL blocking, the following is considered for selective out-of-order forwarding criteria for PDCP SDUs. - NW signaling based on QoS flow awareness - UE-based classification of traffic)",
+   "p": 0.049,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "e-I10.c",
+   "text": "Rx-side selective out-of-order delivery criteria: Per-PDU indication of delivery requirement (in-order vs. out-of-order) carried in PDCP header (e.g. It is proposed that RAN2 should study per-SDF selective delivery at the PDCP receiver with the following designs:)",
+   "p": 0.078,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.c"
+  },
+  {
+   "id": "e-I10.d",
+   "text": "Rx-side selective out-of-order delivery criteria: Map different QoS flows with conflicting requirements to separate DRBs (configuration-based solution) (e.g. Upper layer HoL blocking issue can be resolved by allowing one QoS flow to be mapped to multiple DRBs. The same framework could be employed to enable QoS adaptation as well.)",
+   "p": 0.149,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.d"
+  },
+  {
+   "id": "e-I11.a",
+   "text": "Tx-side HOL blocking within same QoS flow (varying latency requirements): Yes, study per-TrafficCategory queuing or flexible mapping to separate RLC entities/LCHs (e.g. RAN2 to confirm that for traffic with varying latency requirement, previously arrived packets with less stringent latency requirement may cause HOL blocking issue for later arriving packets with strin)",
+   "p": 0.069,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "e-I11.b",
+   "text": "Tx-side HOL blocking within same QoS flow (varying latency requirements): No, handled by network mapping QoS flows to appropriate DRBs/LCHs",
+   "p": 0.03,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "e-I11.c",
+   "text": "Tx-side HOL blocking within same QoS flow (varying latency requirements): Ask SA2/WG3 to provide solutions for identifying different traffic types within a QoS flow first (e.g. To solve intra-QoS-flow HoL blocking issue at higher layers, RAN should be able to identify different types of traffic within a given QoS flow - ask SA2 if solutions can be provided for such identific)",
+   "p": 0.052,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.c"
+  },
+  {
+   "id": "e-I12.a",
+   "text": "Lower-layer Rx HOL blocking: early delivery of successfully decoded CBs/CBGs: Yes, send LS to RAN1 requesting independent CB/CBG delivery; continue studying MAC-side implications in parallel (e.g. Study the lower-layer HoL blocking issue for 6G downlink.)",
+   "p": 0.23,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "e-I12.b",
+   "text": "Lower-layer Rx HOL blocking: early delivery of successfully decoded CBs/CBGs: Wait for RAN1 to complete CB/CBG design decisions before any RAN2 discussion (e.g. Study the lower layer HOL blocking issue after RAN1 makes progress on the CB/CBG design.)",
+   "p": 0.073,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "e-I12.c",
+   "text": "Lower-layer Rx HOL blocking: early delivery of successfully decoded CBs/CBGs: No, TB-level CRC verification must remain mandatory for reliability",
+   "p": 0.058,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.c"
+  },
+  {
+   "id": "e-I13.a",
+   "text": "Lower-layer Tx HOL blocking: approach to CB/MAC subPDU boundary alignment: Align CB/CBG boundaries with MAC subPDU headers (each CB starts with a subPDU header, possibly with padding) (e.g. 6G introduces the possibility of alignment between Code Blocks (CBs) and MAC subPDUs.)",
+   "p": 0.121,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "e-I13.b",
+   "text": "Lower-layer Tx HOL blocking: approach to CB/MAC subPDU boundary alignment: Add supplement/metadata at CB/CBG boundaries indicating location of first MAC subPDU (e.g. To solve the boundary misalignment issue between CB and MAC subPDU, each CB/CBG PUSCH can be multiplexed with a UCI carrying the position of its first MAC subPDU.)",
+   "p": 0.1,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "e-I13.c",
+   "text": "Lower-layer Tx HOL blocking: approach to CB/MAC subPDU boundary alignment: Introduce CB set-level LCP where each CB set contains a configurable number of CBs multiplexed together (e.g. Study the lower-layer HoL blocking issue for 6G downlink.)",
+   "p": 0.09,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.c"
+  },
+  {
+   "id": "e-I13.d",
+   "text": "Lower-layer Tx HOL blocking: approach to CB/MAC subPDU boundary alignment: No explicit alignment; rely on early CB delivery and UE implementation (e.g. For hardware-friendly design, no separate meta-data in MAC PDU is introduced.)",
+   "p": 0.094,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.d"
+  },
+  {
+   "id": "e-I14.a",
+   "text": "Cross-carrier HARQ for Fast ARQ: Yes, study cross-carrier HARQ including HARQ entity modelling and DCI design (e.g. For UL fast ARQ triggering, the following cross carrier scenarios should be also considered for DCI design: - HARQ is stopped in current carrier，however fast ARQ retransmission over another carrier.)",
+   "p": 0.069,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "e-I14.b",
+   "text": "Cross-carrier HARQ for Fast ARQ: Not in current scope; revisit if multi-carrier operation becomes a priority",
+   "p": 0.014,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.b"
+  },
+  {
+   "id": "e-I15.a",
+   "text": "Selective Fast ARQ retransmission based on data characteristics: Retransmit all AM data from the failed TB unconditionally",
+   "p": 0.021,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.a"
+  },
+  {
+   "id": "e-I15.b",
+   "text": "Selective Fast ARQ retransmission based on data characteristics: Selectively retransmit based on bearer configuration (e.g., delay budget, guaranteed delivery setting) (e.g. When NACK is received for a HARQ process: - The UE should only trigger L2 retransmission for SDUs from AM radio bearer(s) that is involved in the TB, and - The UE does not necessarily trigger L2 retra)",
+   "p": 0.117,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.b"
+  },
+  {
+   "id": "e-I15.c",
+   "text": "Selective Fast ARQ retransmission based on data characteristics: Only retransmit data pertaining to delay-critical traffic; discard others (e.g. For an unsuccessfully terminated uplink HARQ process carrying TB with multiple CBG(s), RAN2 to discuss whether to trigger RLC/ARQ retransmission only for the RLC SDU(s)/SDU segment(s) impacted by the )",
+   "p": 0.028,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.c"
+  },
+  {
+   "id": "e-I16.a",
+   "text": "DL HARQ last-transmission indication for power saving: Yes, study introduction of a last-transmission indication beneficial for UE power saving (e.g. RAN2 to agree that indication of a last HARQ (re)transmission for a PDSCH is beneficial from UE power saving perspective, e.g. UE can flush the corresponding HARQ soft buffer after reception of the co)",
+   "p": 0.055,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.a"
+  },
+  {
+   "id": "e-I16.b",
+   "text": "DL HARQ last-transmission indication for power saving: No, not needed now",
+   "p": 0.008,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.b"
+  },
+  {
+   "id": "e-I17.a",
+   "text": "Multiple TBs per slot for HOL blocking mitigation: Yes, study multiple TBs per slot as a HOL blocking mitigation approach (e.g. RAN2 to study using multiple TBs within a slot to overcome Head-of-Line at the MAC layer.)",
+   "p": 0.022,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.a"
+  },
+  {
+   "id": "e-I17.b",
+   "text": "Multiple TBs per slot for HOL blocking mitigation: No, focus on other approaches (CB-level delivery, boundary alignment)",
+   "p": 0.016,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.b"
+  },
+  {
+   "id": "e-I18.a",
+   "text": "Faster RLC status report generation for delay-critical data: Yes, study enhanced/faster RLC status report generation triggered by HARQ failure or other conditions (e.g. RAN2 to discuss how HARQ feedback can affect status report generation: - HARQ NACK termination is considered a trigger for new status report generation. - FFS if RLC status report generation is impact)",
+   "p": 0.036,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.a"
+  },
+  {
+   "id": "e-I18.b",
+   "text": "Faster RLC status report generation for delay-critical data: No, Fast ARQ mechanism alone sufficiently reduces retransmission latency (e.g. RAN2 to support avoiding unnecessary ARQ retransmission in 6GR i.e., transmitting side could terminate ARQ retransmission for outdated SDUs and trigger the Tx-to-Rx discard indication. RAN2 to not sup)",
+   "p": 0.033,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.b"
+  },
+  {
+   "id": "e-I18.c",
+   "text": "Faster RLC status report generation for delay-critical data: Rely on Rel-19 XR timely retransmission mechanisms as baseline for 6G (e.g. Timely RLC retransmission mechanisms introduced in 5G Rel-19 XR should also be considered as baseline in 6G.)",
+   "p": 0.039,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.c"
+  }
+ ]
+}

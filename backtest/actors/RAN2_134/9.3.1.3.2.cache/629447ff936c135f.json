@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from a combination of link-level performance reasoning and system-design efficiency arguments, presenting each position as a clear engineering necessity supported by technical rationale. Maintains a steady, evidence-driven tone across all items, restating the same core justifications (complexity reduction, interference minimization, fallback robustness) rather than softening them; concedes only when another party's counter-argument directly addresses the specific deficiency it identified."
+  }
+ ]
+}

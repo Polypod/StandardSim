@@ -1,0 +1,125 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH minimizes latency while maintaining good resource utilization for infrequent burst services",
+   "quote": "This minimizes latency while maintaining good resource use,"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Load control is essential to limit collisions and achieve theoretical resource efficiency",
+   "quote": "Load control is essential to achieve the theoretical resource efficiency, limit the collision"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Two-step RACH wastes preamble/PRACH resources when UEs are already in-sync",
+   "quote": "Consume more preamble/PRACH resource, it a waste to use it for in-sync UEs"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Short CG periodicity is not affordable for many UEs and leads to lower resource utilization",
+   "quote": "it is not affordable to configure CG with short periodicity for many UEs"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unifying BSR and DSR from the beginning simplifies specification effort",
+   "quote": "This would simplify specification effort, reduce the signalling overhead and ultimately simplify implementation for both UE and network."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified BSDS reduces signalling overhead compared to separate BSR/DSR reporting",
+   "quote": "reduce the signalling overhead and ultimately simplify implementation for both UE and network"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Keeping BSR and DSR separate requires high specification effort due to later introduction of DSR",
+   "quote": "specification effort is high due to the later introduction of DSR"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "More flexible and adaptive granularity should be studied considering different service data rates",
+   "quote": "RAN2 could consider studying a more flexible and adaptive granularity by looking into different service data rates"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delay-aware HARQ with ARQ disabled results in simpler and faster protocol operation",
+   "quote": "The overall running protocol could be simpler and faster."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Enhanced delay-aware HARQ can replace ARQ for most services that tolerate some packet loss but have stringent latency",
+   "quote": "enhanced HARQ with delay awareness could be enough for most services except the service with very stringent reliability requirements, in consequence, ARQ could be disabled"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With contention-based resources for control plane traffic, it may not be necessary to always prioritize control plane traffic in LCP",
+   "quote": "compared with data transmission, the system would provide more freedom for control plane traffic. Thus, in LCP, it maynot be necessary to always prioritize control plane traffic."
+  }
+ ],
+ "reported": []
+}

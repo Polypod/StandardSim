@@ -1,0 +1,129 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy ARQ acts as a safety net ensuring robust delivery when Fast ARQ feedback fails.",
+   "quote": "We think the legacy ARQ can be considered as a safety net for cases where fast ARQ might fail due to feedback errors or missed indications."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Utilizing HARQ failure indication allows immediate retransmission of time-sensitive control PDUs without waiting for timers or status reports.",
+   "quote": "By utilizing the fast HARQ failure indication, the MAC and upper layers can immediately re-trigger the transmission of these control PDUs in the next available grant."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Enabling out-of-order delivery within a DRB effectively reduces the impact of HOL blocking issues.",
+   "quote": "In our view, enabling out-of-order delivery within a DRB can reduce the impact of HOL blocking issue."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delivering CBGs early prevents unnecessary processing delays caused by sequential dependency on failed CBGs.",
+   "quote": "Thus, the receiver can be capable of delivering successfully decoded CBGs to the MAC entity immediately, allowing the MAC layer to start decoding and de-multiplexing of the MAC PDU without waiting for the entire TB reception."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The necessity of TB CRC should be re-evaluated if CBG-level delivery is allowed based on CB CRCs.",
+   "quote": "If 6G allows CBG-level delivery to the MAC entity based solely on CB CRCs, the incremental gain and necessity of the TB CRC should be re-evaluated."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Introducing metadata at the start of a TB forces pre-calculation or buffering, creating implementation burden and latency.",
+   "quote": "Introducing metadata at the start of a TB would force the transmitter to pre-calculate or buffer the entire contents of MAC PDU before the first bit can be sent."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Avoiding separate metadata maintains the efficiency and high-speed capabilities required for 6G hardware-friendly design.",
+   "quote": "To maintain the efficiency and high-speed capabilities required for 6G, we should avoid introducing separate metadata that hinders real-time transmitter operations."
+  }
+ ],
+ "reported": []
+}

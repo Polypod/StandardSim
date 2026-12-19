@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I3.a": 0.5
+ },
+ "reason": "Feature-based RACH partitioning (I3.a) has the strongest weighted backing (45%) with no major objectors and addresses a concrete co-configuration need for combined features, making it the most likely working assumption agreed at day one despite acknowledged complexity concerns; I3.b is blocked by Huawei/HiSilicon objections and I3.c postponement lacks sufficient support."
+}

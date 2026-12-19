@@ -1,0 +1,77 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer eliminates duplicate functions and minimizes header overhead",
+   "quote": "Eliminates all duplicate functions, minimizes header overhead, and simplifies pre-processing."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer may be complex to support CU-DU split and handover",
+   "quote": "particularly the complexity of supporting CU-DU split and handover in a merged layer versus the residual overhead in separate layers"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers with shared SN preserve flexibility for CU-DU split and handover",
+   "quote": "Preserves layer boundaries (flexible for CU-DU split, handover) but requires coordination to reuse the SN assigned by PDCP in RLC."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate layers require coordination between PDCP and RLC for SN reuse",
+   "quote": "requires coordination to reuse the SN assigned by PDCP in RLC"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "5G CG parameters cannot dynamically adapt to channel or traffic conditions",
+   "quote": "Parameters (MCS, TBS, periodicity) cannot be dynamically adapted to channel or traffic conditions."
+  }
+ ],
+ "reported": []
+}

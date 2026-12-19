@@ -1,0 +1,123 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NR RACH resources cannot adapt to short-term load variations, causing contention and access failures",
+   "quote": "In NR, RACH resources do not adapt well to short-term variations in access load, often resulting in high level of contention and access failures."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SIB update mechanism is too slow for handling temporary short-term changes in access load",
+   "quote": "Since RACH configuration is provided in SIB1 and can only be updated via system information modification, reconfiguring them to handle changes in access loads is very slow."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Rel-19 dynamic PRACH via paging DCI has limited effectiveness because it cannot serve UEs already engaged in RACH procedure",
+   "quote": "However, its effectiveness is limited because it can't be used by UEs already engaged in RACH procedure."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-18 Type-2 CG already supports all design requirements except immediate activation after configuration",
+   "quote": "Rel-18 Type-2 CG, together with Rel-18 UTO-UCI like mechanism, meets all the agreed design requirements, except activation upon configuration."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Adding activation-upon-configuration to Type-2 CG is straightforward by copying parameters from existing IE",
+   "quote": "that is not a difficult feature to add to the existing design, e.g. copy those required configuration parameters from Type-2 CG's IE to Type-2 CG, and then add an option whether a Type-2 CG is activated upon configuration."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Only Rel-18 CG can efficiently handle various traffic types including XR/IC which is key for 6G",
+   "quote": "only Rel-18 CG, and not the ones from earlier releases, is capable of efficiently handling various traffic types, such as periodic flows, bursty flows, traffic with both integer and non-integer periodicities, and notably XR/IC traffic, which is a key use case for 6G."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-18 CG supports multiple simultaneous configurations needed for diverse traffic patterns",
+   "quote": "It does so by supporting multiple simultaneous configurations and multi-PUSCH occasions."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-18 UTO-UCI mechanism combined with Rel-18 CG achieves higher resource efficiency",
+   "quote": "To support higher resource efficiency, the Rel-18 CG can be used together with Rel-18 UTO-UCI like mechanism."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Individual MAC CE design without systematic approach increases processing time and is unfriendly to UE implementation",
+   "quote": "most MAC CEs were designed individually, without a systematic approach. As their number becomes large, this lack of structure is not friendly to UE implementation and increases MAC CE processing time."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Two-layer LCID organization enables easy addition of new MAC CEs with minimal impact on overall ID space",
+   "quote": "it is also easier to add new MAC CEs in later releases with minimal impact on the overall ID space."
+  }
+ ],
+ "reported": []
+}

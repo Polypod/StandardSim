@@ -1,0 +1,111 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.e",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK enables UE buffer flushing with power saving and faster RLC window advancement improving throughput.",
+   "quote": "If an explicit signal were introduced to confirm successful TB reception, The UE could flush the Tx buffer which provides some power saving gains, even though those gains are not considered as significant."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Benefits are conditional on extremely high reliability of ACK signalling; erroneous ACK causes premature data discard and degraded reliability.",
+   "quote": "if the UE would erroneously assume an ACK for a TB, this would result in premature discard of data, unnecessary packet loss and degraded end‑to‑end reliability, potentially outweighing the benefits of more aggressive RLC window advancement."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE assistance information enables earlier and more efficient decisions on aborting HARQ vs triggering RLC retransmission.",
+   "quote": "the UE has both earlier and more accurate knowledge about the likelihood of successful decoding after further HARQ transmissions."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without UE assistance the network waits for multiple failed HARQ attempts before triggering RLC retransmission, introducing delay and wasting resources.",
+   "quote": "the network typically waits for multiple failed HARQ attempts before triggering RLC retransmission, which introduces additional delay and wastes radio resources."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Strict 1-to-1 mapping between QoS flow and DRB raises scalability concerns and significant signalling overhead.",
+   "quote": "a very large number of DRBs might need to be established, which is not cost‑efficient."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-DRB configuration means processing burden grows linearly with number of DRBs and RRC signalling overhead increases.",
+   "quote": "Since SDAP, PDCP, RLC and MAC parameters are configured per DRB, the processing burden would grow approximately linearly with the number of DRBs."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early delivery of correctly received MAC SDUs avoids HOL blocking caused by failed CBs within a TB.",
+   "quote": "A correctly received MAC SDU is only delivered to the upper layer (e.g. RLC) if the entire transport block (TB) is successfully decoded. As a result, the unsuccessful decoding of one or more code blocks within a TB can prevent delivery of correctly received MAC SDUs that reside in other CBs which were decoded successfully."
+  }
+ ],
+ "reported": []
+}

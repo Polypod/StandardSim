@@ -1,0 +1,111 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CE content such as BSR and PHR should reflect the latest state at retransmission time rather than stale values from the failed TB.",
+   "quote": "it may be desirable to allow the UE to update the content of some MAC CEs in the failed MAC PDU, such as BSR and PHR, based on the latest reading at the time of the FARQ retransmission."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Obsolete RLC PDUs whose discardTimer has expired should not waste resources on retransmission.",
+   "quote": "the RLC entity may have discarded an RLC SDU and the associated RLC PDU(s), which was a part of the failed MAC PDU but for which the discardTimer has expired."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Remaining grant capacity can be used productively by adding new RLC PDUs during Fast ARQ retransmission.",
+   "quote": "if the remaining granted resource allows, it may be desirable to allow the UE to add new RLC PDU(s) into the MAC PDU for the FARQ retransmission."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Mapping SDFs requiring in-order delivery onto separate DRBs is a simple configuration-based solution that avoids protocol complexity.",
+   "quote": "if both SDFs require in-order delivery, they should be mapped onto different DRBs instead of onto the same DRB, then problem solved."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-PDU indication enables selective out-of-order delivery when only one SDF does not require in-order delivery, avoiding the need to split DRBs.",
+   "quote": "RAN2 consider a selective out-of-order delivery mechanism based on per-PDU indication of delivery requirement if one of the two SDFs requires in-order delivery and the other doesn't require in-order delivery"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "When data belong to different SDFs with different priorities, mapping them to separate DRBs solves HOL blocking without new mechanisms.",
+   "quote": "If data are of different SDFs, which have different transmission priorities, then the different SDFs should be mapped onto different DRBs, problem solved."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-PDU priority awareness within the same SDF enables higher-priority data to bypass lower-priority data at the Tx side.",
+   "quote": "if data of the same SDF can have different levels of transmission priority, the aNB and the UE should be aware of such priority information on a per-PDU basis, then data with a higher priority can be prioritized for transmission over data with a lower priority."
+  }
+ ],
+ "reported": []
+}

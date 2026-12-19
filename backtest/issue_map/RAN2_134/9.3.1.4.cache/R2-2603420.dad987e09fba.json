@@ -1,0 +1,128 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2-3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Blindly retransmitting the whole TB upon HARQ failure wastes resources on data that does not need reliable delivery or is already too late.",
+   "quote": "the whole TB contents should not be re-transmitted in case of HARQ failure indication when the TB includes data associated with UM data transfer."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Decoupling retransmission principles from the triggering procedure avoids unnecessary coupling between HARQ feedback mechanisms and ARQ logic.",
+   "quote": "The process to determine the UP data to re-transmit can be independent on the procedure that provided the failure/success indication(s) for the data."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FARQ provides previously unavailable reliability information for L2 control PDUs like MAC CEs, enabling exploitation for system performance enhancement.",
+   "quote": "such information should be exploited in re-triggering/re-transmitting the given control information to enhance the system operation."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Detailed design of whether to re-trigger or directly retransmit control information depends on unknown future L2 control types for 6G.",
+   "quote": "The eventual design on whether to re-trigger the control information reporting or directly re-transmit the same contents depends on the actual control information on a per case-by-case basis and can be looked further when there is better understanding what L2 control information we will have for 6GR."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delivering successfully decoded CBs early optimizes system performance by avoiding unnecessary retransmissions of data already received.",
+   "quote": "Generally, it is beneficial to deliver packets to upper L2 processing as soon as they are successfully received/decoded."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-CB multiplexing causes excessive segmentation and header overhead making it an infeasible approach.",
+   "quote": "Multiplexing data on a per CB basis would potentially result to extensive segmentation and header overhead of upper layer data and is, hence, not feasible approach."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-level decoding without finer HARQ feedback granularity causes Fast ARQ to trigger unnecessary retransmissions of already-decoded data.",
+   "quote": "With CB based data decoding, the fast ARQ procedure could not be supported without unnecessary re-transmissions of already decoded data in case the HARQ feedback granularity is not increased."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Encoding should use finite CB groups with individual HARQ feedback to balance overhead and granularity.",
+   "quote": "The encoding of upper layer data should be on basis of a finite number of CB groups of a large TB for which the HARQ feedback could be individually provided."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Control PDUs and data PDUs within the same LCH serve different protocol functions and have different transmission urgency, so equal priority is suboptimal.",
+   "quote": "For 6GR, a control PDU and data in the same LCH may have different transmission urgency and different impact on protocol operation; therefore, assigning the same priority to both may be suboptimal."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Differentiated priority within an LCH allows Tx-side handling to better reflect the role and urgency of control PDUs.",
+   "quote": "it may be beneficial for 6GR to support differentiated priority between a control PDU and data in the same LCH, so that Tx-side prioritization can better reflect the role and transmission urgency of the control PDU."
+  }
+ ]
+}

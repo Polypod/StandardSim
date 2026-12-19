@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I10.b": 0.85
+ },
+ "reason": "Option I10.b has unanimous weighted backing (Nokia, Sharp), no major objectors, and the only alternative (I10.a) has zero backers and a significant technical con regarding real-time buffering burden; the meeting is highly likely to agree on avoiding separate metadata and instead designing solutions that do not impact TB-to-CB splitting."
+}

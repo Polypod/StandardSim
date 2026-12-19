@@ -1,0 +1,115 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple contention domains with distinct backoff and persistence parameters provide finer control of access latency than scheduling-stage prioritization alone.",
+   "quote": "Differentiating contention behaviour at the UL access stage — through multiple contention domains with distinct backoff and persistence parameters — provides finer control of access latency than scheduling-stage prioritization alone, while preserving the scalability benefits of contention-based access."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Uniform contention behaviour fails to differentiate delay-critical traffic at the UL access stage, causing URLLC flows to experience the same access latency distribution as best-effort traffic.",
+   "quote": "Delay-critical traffic (e.g., URLLC, GBR flows) experiences the same access latency distribution as best-effort traffic; Collision probability rises with offered load, but no traffic-class differentiation is provided at the access stage"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-side adaptation of per-domain contention behaviour based on observed performance metrics enables closed-loop stability between UE and network.",
+   "quote": "the aNB controls the population of each domain and adapts the per-domain contention behaviour based on observed access-stage performance metrics (e.g., collision rate, access success rate), forming a closed-loop interaction between UE-side selection and network-side parameter control."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Aligning grant absence interpretation with network-informed expected scheduling delay prevents false retransmissions that amplify contention under load.",
+   "quote": "Aligning the UE's interpretation of grant absence with a network-informed expected scheduling delay — and aligning post–grant-miss behaviour with the same expectation — prevents false retransmissions and stabilizes contention-based UL transmission under load."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Applying PRACH-style static random backoff to connected-mode CB-PUSCH retransmission risks consuming the latency reduction that CB-PUSCH is intended to provide.",
+   "quote": "Applying the same design to contention-based UL retransmission risks consuming the latency reduction that contention-based UL is intended to provide."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Connected-mode context including network load, UE priority, slice mapping, and per-LCG delay state can inform more appropriate backoff than initial-access designs.",
+   "quote": "Contention-based UL retransmission, by contrast, occurs in connected mode, where the network and the UE share knowledge of network load, UE priority, slice mapping, and the per-LCG delay state of pending data."
+  }
+ ],
+ "reported": []
+}

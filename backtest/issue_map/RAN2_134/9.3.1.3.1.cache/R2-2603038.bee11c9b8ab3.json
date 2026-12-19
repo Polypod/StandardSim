@@ -1,0 +1,241 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "O9",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TCP slow start multiplies SR load by factor 6, creating congestion that Layer-2 methods could mitigate.",
+   "quote": "TCP slow start mechanism may increase SR load by a factor 6 for FTP3 model."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB UL must target very low collision probability (e.g. 1%) requiring backoff and network-controlled load management.",
+   "quote": "CB UL should be dimensioned to target very low collision probability, e.g. 1%"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SR load will naturally increase in 6G due to higher bandwidth and lower latency, making CB-PUSCH offload necessary.",
+   "quote": "The SR load is expected to increase in 6G due to higher bandwidth/lower latency"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "CB access design must accommodate unknown future traffic use cases, favoring flexible multi-approach evaluation.",
+   "quote": "A CB access design should be future proof to new (unknown) traffic use cases, at least to the same extent as 4G/5G SR based system was."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-scheduling after DL transmission can eliminate unnecessary SR triggered by TCP ACK responses, reducing CB load.",
+   "quote": "An example to reduce the SR load for that case could be to use mechanisms such as pre-scheduling, i.e. using pro-active UL grants sent by the NW for instance after a DL transmission"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Per-LCH scheduling grants were already considered and excluded in Rel-18 XR because LCP priority boosting achieves the same outcome.",
+   "quote": "this per-LCH scheduling was ultimately excluded because the enhancements, such as LCH priority lifting, were deemed sufficient"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Joint BSR/DSR reporting reduces signaling overhead by needing only one MAC CE instead of two separate ones.",
+   "quote": "Only one single MAC CE is needed reducing the signalling overhead."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Joint reporting enables consistent cancellation of both BSR and DSR triggers simultaneously.",
+   "quote": "when a joint report containing the latest status of the LCG is sent, all related BSR and DSR triggers are cleared"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate reporting leads to timing misalignment where the gNB lacks complete state information for precise scheduling.",
+   "quote": "base station only acquires the latest delay information, not the latest buffer information. As a result, the scheduling cannot take into account the latest buffer information."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP discard causes significant throughput degradation for TCP Reno/CUBIC services, making reliance on PDCP discard problematic.",
+   "quote": "data rate can be seriously degraded by packet loss due to PDCP discard"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static LCP parameters are mismatched with dynamic 6G service demands such as XR and AI-driven applications.",
+   "quote": "The legacy LCP mechanism, relying on static priority and PBR configurations, leads to inflexibility in handling dynamic traffic profiles and context-aware QoS requirements."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The two-phase LCP structure provides clarity and robustness for 6G and should be retained as foundation.",
+   "quote": "the first phase is dedicated to fulfilling mandatory and deterministic QoS requirements, providing a fairness baseline and preventing starvation, while the second phase focuses on efficient, best-effort resource allocation for optimization"
+  }
+ ],
+ "reported": []
+}

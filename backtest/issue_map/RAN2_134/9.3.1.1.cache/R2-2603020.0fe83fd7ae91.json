@@ -1,0 +1,83 @@
+{
+ "links": [
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC segmentation creates a processing bottleneck at both transmitter and receiver sides, blocking pre-processing and reassembly.",
+   "quote": "RLC segmentation creates a bottleneck of processing both at transmitter and receiver. The transmitter cannot apply pre-processing. The receiver gets blocked at reassembly."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC segmentation provides no benefit at high data rates because transport blocks already carry hundreds of full IP packets.",
+   "quote": "RLC segmentation does not add any benefit at high data rates as TBs can already carry hundreds of IP packets in one piece."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "6G transport blocks are large enough to deliver many full MTU-sized packets simultaneously without needing to split them.",
+   "quote": "Looking at the table above it is clear that 6G can deliver many fully sized packets (of Internet MTU size) at once, in one piece."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Segmentation prevents pre-processing at the transmitter which is needed for latency optimization.",
+   "quote": "This prevents the transmitter side from applying more pre-processing."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC segmentation is detrimental when operating at multi-Gbps rates despite being needed at low rates.",
+   "quote": "While RLC segmentation is totally needed if a UE can only achieve 10 Mbps, it is detrimental if a UE is operating at 10 Gbps."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,229 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC and PDCP retransmissions serve fundamentally different purposes and cannot be meaningfully merged",
+   "quote": "RLC retransmission and PDCP retransmission are fully independent in terms of usage scenarios, objectives, and procedures."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP retransmission has too high latency for fast L2 retransmission, especially in CU-DU split",
+   "quote": "PDCP retransmission incurs higher transmission latency compared to RLC retransmission and is therefore unsuitable for fast L2 retransmission."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merging yields only nominal unification with case-by-case specification needed",
+   "quote": "the usage scenarios, objectives, procedures, triggering mechanisms, and control PDU formats all need to be specified case by case"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC and PDCP status reports have completely different objectives, triggers, and PDU components",
+   "quote": "RLC status report and PDCP status report retransmission are fully independent in terms of objectives, triggers, relationship with L2 retransmissions and the components in control PDUs."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unifying UM and AM modes can be achieved without much standardization effort",
+   "quote": "the unified RLC mode for UM/AM can be realized without much standardization efforts"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic activation/deactivation of RLC retransmission reduces latency and overhead while guaranteeing reliability",
+   "quote": "It reduces transmission latency and resource overhead while guaranteeing reliability for critical packets."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Discarding alone is insufficient as it only works after congestion occurs and should not replace preventive mechanisms",
+   "quote": "Can only be executed when congestion has already occurred, and shall not be used as a capacity enhancement mechanism, otherwise it may impact end-to-end performance."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Long fixed headers are undesirable for small IoT packets even if 6G has richer spectrum",
+   "quote": "For small packets, such extra overhead is undesirable and should not be introduced."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Lower-layer header indication simplifies receiver processing by revealing structure before parsing",
+   "quote": "such that the receiver can determine the header structure of a PDU before processing the PDU"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The existing 5G sub-layer structure is clear and easy to maintain",
+   "quote": "The functions and relationships of UP sub-layer are clear and easy to maintain. It is a good starting point for 6G UP."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Combining SDAP/PDCP would likely complicate rather than simplify the protocol",
+   "quote": "This will likely complicate the UP protocol rather than simplify it."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP duplication is straightforward and enhances reliability under any channel conditions",
+   "quote": "The PDCP duplication mechanism is staightforward and enhances reliability under any channel conditions."
+  }
+ ],
+ "reported": []
+}

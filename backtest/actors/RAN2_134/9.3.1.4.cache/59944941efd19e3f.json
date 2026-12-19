@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues persistently from existing specification mechanisms and practical deployment complexity, citing what is already defined in NR to demonstrate that proposed additions are unnecessary or yield trivial gains; maintains a firm stance on excluding solutions with significant implementation cost (e.g., processing time increases), repeating evidence of latency penalties until the working group accepts its position. Yields only when convinced that an issue is genuinely unresolved by current specifications, but otherwise insists on prioritization based on real-world impact."
+  }
+ ]
+}

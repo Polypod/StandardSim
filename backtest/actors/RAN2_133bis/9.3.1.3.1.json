@@ -1,0 +1,2114 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.3.1",
+ "params": {
+  "delegates_cap": 3,
+  "delegates_at_lead_tdocs": [
+   2,
+   4
+  ],
+  "volume_saturation_tdocs": 4,
+  "persona_budget_chars": 3000
+ },
+ "companies": {
+  "Ericsson": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2602024"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {
+    "LG Electronics": 1,
+    "OPPO": 1,
+    "T-Mobile USA": 1,
+    "Turkcell": 1,
+    "Kyocera": 1,
+    "Verizon": 1,
+    "Sharp": 1,
+    "WILUS": 1
+   },
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.13,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": -0.4,
+      "I1.c": 0.8,
+      "I1.d": -0.4,
+      "I1.e": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O1",
+       "R2-2602024 O10",
+       "R2-2602024 O2",
+       "R2-2602024 O3",
+       "R2-2602024 O8",
+       "R2-2602024 O9"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O6",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4,
+      "I6.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O5"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.8,
+      "I10.b": -0.4,
+      "I10.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I10.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 (report)"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.8,
+      "I11.b": -0.4,
+      "I11.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602810 (report)"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0,
+      "I14.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.8,
+      "I15.b": -0.4,
+      "I15.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I15.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 P1",
+       "R2-2602024 P2"
+      ]
+     }
+    }
+   }
+  },
+  "OPPO": {
+   "class": "device",
+   "weight": 0.525,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2602024",
+    "R2-2602808"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {
+    "Ericsson": 1,
+    "LG Electronics": 1,
+    "T-Mobile USA": 1,
+    "Turkcell": 1,
+    "Kyocera": 1,
+    "Verizon": 1,
+    "Sharp": 1,
+    "WILUS": 1
+   },
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.11,
+    "complexity": 0.22
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": -0.4,
+      "I1.c": 0.8,
+      "I1.d": -0.4,
+      "I1.e": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 O1",
+       "R2-2601558 P1",
+       "R2-2601558 P1.4",
+       "R2-2601558 P12",
+       "R2-2601558 P3",
+       "R2-2602024 O1",
+       "R2-2602024 O10",
+       "R2-2602024 O2",
+       "R2-2602024 O3",
+       "R2-2602024 O8",
+       "R2-2602024 O9",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P1.2",
+       "R2-2601558 P11",
+       "R2-2601558 P2",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P1.1.2",
+       "R2-2601558 P8.3",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P6.1",
+       "R2-2602024 O4",
+       "R2-2602024 O6",
+       "R2-2602024 O7",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": -0.4,
+      "I5.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I5.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P6.2",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4,
+      "I6.c": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P6.4",
+       "R2-2602024 O4",
+       "R2-2602024 O7",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": -0.4,
+      "I7.b": -0.4,
+      "I7.c": -0.4,
+      "I7.d": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I7.d",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P6.3",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P6.6.1",
+       "R2-2601558 P6.6.2",
+       "R2-2602024 O5",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.8,
+      "I9.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I9.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P6.5",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.8,
+      "I10.b": -0.4,
+      "I10.c": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I10.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P10",
+       "R2-2601558 P6.7.1",
+       "R2-2601558 P6.7.2",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.8,
+      "I11.b": -0.4,
+      "I11.c": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I11.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P1.3",
+       "R2-2601558 P7",
+       "R2-2601558 P8.2",
+       "R2-2601558 P9",
+       "R2-2602810 P1"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P13",
+       "R2-2601558 P5",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.8,
+      "I13.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I13.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P4",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.8,
+      "I14.b": -0.4,
+      "I14.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I14.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 O3",
+       "R2-2602810 O3",
+       "R2-2602810 P2"
+      ]
+     }
+    },
+    "I15": {
+     "stance": {
+      "I15.a": -0.4,
+      "I15.b": 0.8,
+      "I15.c": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I15.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601558 P4.1",
+       "R2-2601558 P4.2",
+       "R2-2602024 P1",
+       "R2-2602024 P2",
+       "R2-2602810 O2"
+      ]
+     }
+    }
+   }
+  },
+  "RAN2": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2602815"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.42,
+    "market": 0.08,
+    "complexity": 0.5
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0,
+      "I1.d": 0.0,
+      "I1.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0,
+      "I10.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0,
+      "I11.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0,
+      "I14.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0,
+      "I15.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Kyocera": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602024"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "LG Electronics": 1,
+    "OPPO": 1,
+    "T-Mobile USA": 1,
+    "Turkcell": 1,
+    "Verizon": 1,
+    "Sharp": 1,
+    "WILUS": 1
+   },
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.13,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": -0.4,
+      "I1.c": 0.8,
+      "I1.d": -0.4,
+      "I1.e": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O1",
+       "R2-2602024 O10",
+       "R2-2602024 O2",
+       "R2-2602024 O3",
+       "R2-2602024 O8",
+       "R2-2602024 O9"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O6",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4,
+      "I6.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O5"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0,
+      "I10.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0,
+      "I11.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0,
+      "I14.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.8,
+      "I15.b": -0.4,
+      "I15.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I15.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 P1",
+       "R2-2602024 P2"
+      ]
+     }
+    }
+   }
+  },
+  "LG Electronics": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602024"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "OPPO": 1,
+    "T-Mobile USA": 1,
+    "Turkcell": 1,
+    "Kyocera": 1,
+    "Verizon": 1,
+    "Sharp": 1,
+    "WILUS": 1
+   },
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.13,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": -0.4,
+      "I1.c": 0.8,
+      "I1.d": -0.4,
+      "I1.e": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O1",
+       "R2-2602024 O10",
+       "R2-2602024 O2",
+       "R2-2602024 O3",
+       "R2-2602024 O8",
+       "R2-2602024 O9"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O6",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4,
+      "I6.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O5"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0,
+      "I10.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0,
+      "I11.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0,
+      "I14.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.8,
+      "I15.b": -0.4,
+      "I15.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I15.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 P1",
+       "R2-2602024 P2"
+      ]
+     }
+    }
+   }
+  },
+  "Sharp": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602024"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "LG Electronics": 1,
+    "OPPO": 1,
+    "T-Mobile USA": 1,
+    "Turkcell": 1,
+    "Kyocera": 1,
+    "Verizon": 1,
+    "WILUS": 1
+   },
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.13,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": -0.4,
+      "I1.c": 0.8,
+      "I1.d": -0.4,
+      "I1.e": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O1",
+       "R2-2602024 O10",
+       "R2-2602024 O2",
+       "R2-2602024 O3",
+       "R2-2602024 O8",
+       "R2-2602024 O9"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O6",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4,
+      "I6.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O5"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0,
+      "I10.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0,
+      "I11.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0,
+      "I14.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.8,
+      "I15.b": -0.4,
+      "I15.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I15.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 P1",
+       "R2-2602024 P2"
+      ]
+     }
+    }
+   }
+  },
+  "T-Mobile USA": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602024"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "LG Electronics": 1,
+    "OPPO": 1,
+    "Turkcell": 1,
+    "Kyocera": 1,
+    "Verizon": 1,
+    "Sharp": 1,
+    "WILUS": 1
+   },
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.13,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": -0.4,
+      "I1.c": 0.8,
+      "I1.d": -0.4,
+      "I1.e": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O1",
+       "R2-2602024 O10",
+       "R2-2602024 O2",
+       "R2-2602024 O3",
+       "R2-2602024 O8",
+       "R2-2602024 O9"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O6",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4,
+      "I6.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O5"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0,
+      "I10.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0,
+      "I11.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0,
+      "I14.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.8,
+      "I15.b": -0.4,
+      "I15.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I15.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 P1",
+       "R2-2602024 P2"
+      ]
+     }
+    }
+   }
+  },
+  "Turkcell": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602024"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "LG Electronics": 1,
+    "OPPO": 1,
+    "T-Mobile USA": 1,
+    "Kyocera": 1,
+    "Verizon": 1,
+    "Sharp": 1,
+    "WILUS": 1
+   },
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.13,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": -0.4,
+      "I1.c": 0.8,
+      "I1.d": -0.4,
+      "I1.e": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O1",
+       "R2-2602024 O10",
+       "R2-2602024 O2",
+       "R2-2602024 O3",
+       "R2-2602024 O8",
+       "R2-2602024 O9"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O6",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4,
+      "I6.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O5"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0,
+      "I10.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0,
+      "I11.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0,
+      "I14.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.8,
+      "I15.b": -0.4,
+      "I15.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I15.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 P1",
+       "R2-2602024 P2"
+      ]
+     }
+    }
+   }
+  },
+  "Verizon": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602024"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "LG Electronics": 1,
+    "OPPO": 1,
+    "T-Mobile USA": 1,
+    "Turkcell": 1,
+    "Kyocera": 1,
+    "Sharp": 1,
+    "WILUS": 1
+   },
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.13,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": -0.4,
+      "I1.c": 0.8,
+      "I1.d": -0.4,
+      "I1.e": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O1",
+       "R2-2602024 O10",
+       "R2-2602024 O2",
+       "R2-2602024 O3",
+       "R2-2602024 O8",
+       "R2-2602024 O9"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O6",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4,
+      "I6.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O5"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0,
+      "I10.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0,
+      "I11.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0,
+      "I14.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.8,
+      "I15.b": -0.4,
+      "I15.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I15.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 P1",
+       "R2-2602024 P2"
+      ]
+     }
+    }
+   }
+  },
+  "WILUS": {
+   "class": "ip",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602024"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "LG Electronics": 1,
+    "OPPO": 1,
+    "T-Mobile USA": 1,
+    "Turkcell": 1,
+    "Kyocera": 1,
+    "Verizon": 1,
+    "Sharp": 1
+   },
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.13,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": -0.4,
+      "I1.c": 0.8,
+      "I1.d": -0.4,
+      "I1.e": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O1",
+       "R2-2602024 O10",
+       "R2-2602024 O2",
+       "R2-2602024 O3",
+       "R2-2602024 O8",
+       "R2-2602024 O9"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O6",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4,
+      "I6.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O4",
+       "R2-2602024 O7"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 O5"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0,
+      "I10.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0,
+      "I11.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0,
+      "I14.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.8,
+      "I15.b": -0.4,
+      "I15.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I15.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602024 P1",
+       "R2-2602024 P2"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "delegates": [
+  {
+   "name": "Ericsson delegate 1",
+   "company": "Ericsson",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "bridge",
+   "how": "Argues in a measured, constructive tone, framing its position around scalability and complexity trade-offs supported by simulation results across both FDD and TDD at various load points; presents comparisons systematically rather than confrontationally, and is willing to acknowledge that certain approaches have native limitations while steering toward solutions that balance performance gains against resource overhead. When the group converges on a direction with strong evaluation backing, it shi",
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.13,
+    "complexity": 0.2
+   },
+   "positions": "- KPIs for evaluation of CB-PUSCH: supports \"Both latency and resource efficiency\" (R2-2602024 O1, R2-2602024 O10, R2-2602024 O2 ...)\n- DMRS scheme for CB-PUSCH: supports \"Either dedicated or shared DMRS (no restriction for evaluation)\" (R2-2602024 O4, R2-2602024 O6, R2-2602024 O7)\n- UE identification in CB-PUSCH: supports \"UE ID included in CB-PUSCH payload\" (R2-2602024 O4, R2-2602024 O7)\n- Contention resolution mechanism: supports \"Positive NW response within timer indicates success; UE re-attempts on failure\" (R2-2602024 O5)\n- False positive SR in evaluation: supports \"Not mandated / not included in evaluation\" (R2-2601558 (report))\n- Questions to RAN1 on multiplexing and UE identification: supports \"Ask about DMRS/RNTI multiplexing options and UE identification methods\" (R2-2602810 (report))\n- TR capture of scheduling comparison results: supports \"Yes, capture both protocol differences and evaluation results in TR\" (R2-2602024 P1, R2-2602024 P2)"
+  },
+  {
+   "name": "OPPO delegate 1",
+   "company": "OPPO",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Relentlessly builds quantitative and simulation-backed cases for its preferred approach, repeating evidence across contributions that alternatives fail to scale or consume excessive resources; maintains a firm, evidence-driven tone and does not soften its position on core design choices even when other companies push back, though it signals willingness to see results formally documented in technical reports rather than dismissed outright.",
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.11,
+    "complexity": 0.22
+   },
+   "positions": "- KPIs for evaluation of CB-PUSCH: supports \"Both latency and resource efficiency\" (R2-2601558 O1, R2-2601558 P1, R2-2601558 P1.4 ...)\n- Latency KPI definition: supports \"Both data burst latency and BSR latency\" (R2-2601558 P1.2, R2-2601558 P11, R2-2601558 P2 ...)\n- CB-PUSCH payload size / Msg3 assumption: supports \"Use Msg3-like configuration (56 bits, QPSK, 1-2 PRBs) as starting point\" (R2-2601558 P1.1.2, R2-2601558 P8.3, R2-2602810 P2)\n- DMRS scheme for CB-PUSCH: supports \"Either dedicated or shared DMRS (no restriction for evaluation)\" (R2-2601558 P6.1, R2-2602024 O4, R2-2602024 O6 ...)\n- RNTI for CB-PUSCH: supports \"Either C-RNTI or common RNTI (no restriction for evaluation)\" (R2-2601558 P6.2, R2-2602810 P2)\n- UE identification in CB-PUSCH: supports \"UE ID included in CB-PUSCH payload\" (R2-2601558 P6.4, R2-2602024 O4, R2-2602024 O7 ...)\n- Beam information usage for CB-PUSCH: supports \"No restriction on beam usage for evaluation\" (R2-2601558 P6.3, R2-2602810 P2)\n- Contention resolution mechanism: supports \"Positive NW response within timer indicates success; UE re-attempts on failure\" (R2-2601558 P6.6.1, R2-2601558 P6.6.2, R2-2602024 O5 ...)\n- HARQ for CB-PUSCH: supports \"No HARQ retransmission; UE uses HARQ new transmission after failure\" (R2-2601558 P6.5, R2-2602810 P2)\n- False positive SR in evaluation: supports \"Not mandated / not included in evaluation\" (R2-2601558 P10, R2-2601558 P6.7.1, R2-2601558 P6.7.2 ...)\n- Questions to RAN1 on multiplexing and UE identification: supports \"Ask about DMRS/RNTI multiplexing options and UE identification methods\" (R2-2601558 P1.3, R2-2601558 P7, R2-2601558 P8.2 ...)\n- Traffic models for evaluation: supports \"No restriction on traffic models (FTP3, XR, bursty eMBB, etc.)\" (R2-2601558 P13, R2-2601558 P5, R2-2602810 P2)\n- Scenario for evaluation: supports \"Yes, TN scenario as starting point\" (R2-2601558 P4, R2-2602810 P2)\n- Collision handling assumption: supports \"All colliding PUSCHs fail when collision occurs (per TR 36.881 definition)\" (R2-2601558 O3, R2-2602810 O3, R2-2602810 P2)\n- TR capture of scheduling comparison results: supports \"Capture evaluation results only\" (R2-2601558 P4.1, R2-2601558 P4.2, R2-2602024 P1 ...)"
+  },
+  {
+   "name": "RAN2 delegate 1",
+   "company": "RAN2",
+   "class": "other",
+   "lead": true,
+   "seniority": "mid",
+   "style": "concede",
+   "how": "Relies on specification impact analysis and practical deployment considerations to frame its arguments, measured in tone and open to acknowledging when opposing views are well-supported. Will yield on detailed wording or secondary points once a strong consensus argument is presented, rather than prolonging debate over marginal differences.",
+   "expertise": {
+    "technical": 0.42,
+    "market": 0.08,
+    "complexity": 0.5
+   },
+   "positions": "- (no position of its own in this agenda item)"
+  }
+ ],
+ "audit": []
+}

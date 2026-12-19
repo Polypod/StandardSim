@@ -1,0 +1,205 @@
+{
+ "links": [
+  {
+   "item": "O1-1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1-2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3-2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3-3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3-4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5-1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5-3",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O7-2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7-3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7-4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP-level unified retransmission has higher latency and cannot support segment-level retransmission",
+   "quote": "If unified retransmission is supported in the PDCP layer, there is higher latency due to PDCP operations and F1-U delay under CU-DU split; there is also resource waste because retransmission for segments could not be supported."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC-only retransmission requires PDCP involvement after handover due to security key change",
+   "quote": "If unified retransmission is supported in the RLC layer, after handover, the SDUs have to be handled with the target node's security functions before retransmission, which involves PDCP necessarily."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate retransmissions are needed because RLC handles real-time reliability while PDCP handles handover losslessness across security changes",
+   "quote": "In legacy, RLC retransmission guarantees the reliability for data transmission in real-time. But in case of handover, RLC retransmission cannot be performed across the source gNB and the target gNB."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Under single SN, a separate PDCP status report becomes unnecessary since RLC status reports suffice",
+   "quote": "defining a separate PDCP status report becomes unnecessary, and RLC status reports are sufficient for this purpose."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "R19 UL rate control is the most timely and accurate mechanism for congestion management",
+   "quote": "R19 UL rate control is timely and direct to allow the application layer quickly adjust the data rate according to NW conditions from AS point of view."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "L4S is untimely and inaccurate compared to rate control solutions",
+   "quote": "L4S is untimely and inaccurate compared with rate control/exposure solutions."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "L4S is easier to deploy from ecosystem perspective",
+   "quote": "from deployment point of view, L4S is easier than the other solutions."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RoHC and UDC improve network coverage and resource efficiency as proven in LTE and NR",
+   "quote": "RoHC and UDC have been supported in LTE and NR as the solutions for header compression and data compression respectively, improving the network coverage and resource efficiency."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC provides high compression ratios for IoT traffic typical in 6G deployments",
+   "quote": "SCHC has been standardized in IETF as a complement for the legacy compression techniques for bursty traffic and low-cost UEs."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Moving reordering to RLC prevents PDCP from performing pre-processing on received data",
+   "quote": "The receiving PDCP cannot perform pre-processing when RLC performs reordering."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC-layer reordering causes critical issues during handover due to entity re-establishment",
+   "quote": "Supporting reordering at RLC will cause critical issues to the handover procedure."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single SN enables using RLC status reports for both RLC and PDCP retransmission purposes",
+   "quote": "With single SN, after handover, the receiving RLC entity can send the RLC status report based on the PDCP receiving status, and it can be used for PDCP selective retransmission if it can be sent in-time after handover."
+  }
+ ],
+ "reported": []
+}

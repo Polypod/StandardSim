@@ -1,0 +1,239 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "O10",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single-TB constraint causes excessive retransmission delay and UL resource waste",
+   "quote": "5G mandates that an RLC status report must be transmitted into a single TB, leading to excessive delay in retransmission and waste in UL resources."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Truncation of NACK-carrying status PDUs is common in field deployments",
+   "quote": "Field data shows that the issue of truncation of RLC Status PDU is common for NACK-carrying RLC status PDUs."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A flexible AM mode cannot match UM performance metrics because UE still needs window management and feedback resources",
+   "quote": "A flexible RLC AM mode made to resemble RLC UM cannot match those performance metrics as UE would still need to provision resources for window management and feedback reporting for this DRB."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC UM achieves low latency and overhead at very low memory, power and processing cost",
+   "quote": "RLC UM achieves low latency and low overhead at very low memory, power and processing cost at the UE."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "RLC UM serves important low-latency use cases such as voice",
+   "quote": "RLC UM is a well-established mode for voice and some real-time use cases."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-packet discard timer discards bursts without considering QoE impact",
+   "quote": "Per-packet discard timer leads to discarding of application bursts without considering if this leads to improvement or degradation of QoE."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static discard timer does not adapt to path latency variations and provides only coarse delay control",
+   "quote": "Single Static timer that does not adapt to path latency variations and provides a very coarse tool for controlling application delay."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Discard should adapt to application QoE and path latency variations",
+   "quote": "Adapt to application QoE and path latency variations in determining what to discard."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current PDCP reordering causes high Rx memory requirements at peak DL throughput",
+   "quote": "5G PDCP reordering mechanism causes high Rx memory requirements at DL peak throughput and lacks ability to adapt to QoE."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "ECN-style per-packet header marking is unnecessary in RAN because control signaling channels already exist between UE and gNB",
+   "quote": "This is different from RAN where several levels of control signalling are readily available between UE and aNB."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Congestion management is per-flow and can use dedicated control signaling rather than per-packet overhead",
+   "quote": "For congestion management, RAN2 focuses on solutions that do not introduce per-packet overhead."
+  }
+ ],
+ "reported": []
+}

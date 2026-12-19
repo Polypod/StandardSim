@@ -1,0 +1,77 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "ROHC alone does not cover mMTC use cases expected in 6G",
+   "quote": "In NR, multiple compression mechanisms co-exist, i.e., ROHC, UDC, EHC, yet not all use case scenarios are covered, in particular mMTC uses, which are expected in 6G."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "No existing mechanism simultaneously provides low complexity, robustness to long inter-packet intervals, and cross-layer compression",
+   "quote": "None of them simultaneously provide: low complexity, static context, robustness to long inter packet intervals, and generic cross layer compression of headers from multiple layers"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC improves spectrum efficiency and cell capacity for dense IoT deployments",
+   "quote": "Improved spectrum efficiency and cell capacity: fewer bits per packet, particularly in scenarios with dense deployments and devices at the cell edge (e.g. smart grids, smart cities)."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC reduces latency for critical messages by shortening PDCP SDUs",
+   "quote": "Lower latency for critical messages: shorter PDCP SDUs for alarms and control commands, reducing on-air time and improving reliability in marginal conditions."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC enhances device energy efficiency through reduced Tx/Rx time",
+   "quote": "Enhanced device-side energy efficiency: reduced Tx/Rx time, directly supporting 6G sustainability objectives."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework covers dynamic-context schemes for long-lived flows and static-context schemes for intermittent traffic",
+   "quote": "More comprehensive and efficient header compression support in the 6G architecture: providing a header compression toolkit that covers: Dynamic-context schemes (ROHC, UDC) for long-lived flows... Static-context schemes (SCHC) for heterogeneous, intermittent traffic."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Large-scale IoT deployments in 6G require SCHC as complementary to existing mechanisms",
+   "quote": "In the 6G context, where large-scale IoT deployments are expected to coexist with enhanced eMBB/uRLLC, SCHC can contribute to"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC is specifically tailored to small-to-medium sporadic traffic and constrained devices, complementing existing 3GPP mechanisms",
+   "quote": "SCHC, as standardized by IETF, is specifically tailored to small-to-medium, sporadic traffic and constrained devices. It therefore appears as a complementary solution, rather than a replacement, to existing 3GPP mechanisms such as ROHC, EHC and UDC for certain IoT and mid-range applications."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from practical deployment experience and system-level simulation results, framing problems as real-world implementation pain points rather than theoretical concerns; presents trade-offs candidly (acknowledging minor costs alongside benefits) to build credibility for its preferred solutions. Tends to yield on secondary evaluation criteria or scope details when the core architectural direction is accepted by the group, but repeatedly returns to concrete performance evidence if pushed to abandon its main framework."
+  }
+ ]
+}

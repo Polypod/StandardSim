@@ -1,0 +1,145 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Assuming attempted CB-PUSCH does not cancel BSR trigger avoids underestimating latency after failed contention",
+   "quote": "If the BSR trigger is assumed to be cancelled merely because the UE attempted CB-PUSCH, the evaluation may underestimate latency after failed contention."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common BSR trigger handling rules ensure comparable evaluation across companies",
+   "quote": "Common BSR trigger handling is needed so that CB-PUSCH based BSR evaluation is comparable with SR/BSR."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reattempt should carry current BSR to avoid stale information leading to insufficient grant",
+   "quote": "Using stale BSR may lead to an insufficient grant and another scheduling step."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without common rules different companies count reattempts and fallback differently",
+   "quote": "If the BSR trigger is kept pending without any common rule, different companies may count reattempts, UL-SCH fallback and duplicate BSR transmission differently."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Limiting CB-PUSCH evaluation to BSR keeps scope limited and avoids general small data transmission",
+   "quote": "This keeps the first study limited and avoids moving into general small data transmission."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Leaving formatting details out avoids overloading the meeting with premature stage 3 detail",
+   "quote": "This keeps the discussion useful but does not overload the meeting with premature stage 3 detail."
+  }
+ ],
+ "reported": []
+}

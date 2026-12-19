@@ -1,0 +1,392 @@
+{
+ "links": [
+  {
+   "item": "P1.3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4.1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6.1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6.2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6.3",
+   "issue": "I7",
+   "option": "I7.d",
+   "stance": "for"
+  },
+  {
+   "item": "P6.4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6.5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6.6.1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6.6.2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6.7.1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1.1.2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1.2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1.4",
+   "issue": "I1",
+   "option": "I1.e",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4.2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6.7.2",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P8.2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P8.3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P11",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P12",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "for"
+  },
+  {
+   "item": "P13",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.e",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P9",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P10",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL PRB utilization is agreed by 17 companies as a key resource efficiency metric for CB-PUSCH evaluation.",
+   "quote": "Uplink PRB utilization (17): the total number of UL PRBs consumed in the complete process of successfully delivering MAC PDU including all UL channels (e.g. PUCCH/PUSCH) / the total number of UL PRBs"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "BSR latency simplifies evaluation since scheduling delay between BSR and first MAC PDU is fixed, while data burst latency captures user-perceived delay.",
+   "quote": "We can probably choose \"BSR latency\" to simplify the evaluation (i.e. no need to include the scheduling latency between the BSR and the first MAC PDU, as the latency can be anyway a fixed value.). Data burst latency reflecting the user-perceived delay can be evaluated separately."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Most companies consider CB-PUSCH for BSR as the starting point, making Msg3-like configuration a natural assumption.",
+   "quote": "since most companies consider that CB-PUSCH for BSR is the starting point for evaluation"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "It is unclear how to measure blind decoding complexity with different DMRS configurations, so leaving it open avoids premature restriction.",
+   "quote": "It seems unclear for companies how to measure the blind decoding complexity in the evaluation, e.g. by a fixed number of DMRS and/or scrambling sequence."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Either DMRS or RNTI type can be used freely in evaluation without restricting comparison.",
+   "quote": "companies can keep this in mind and feel free to use either common/dedicated DMRS/scrambling sequence for the evaluation"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including UE ID in payload allows the gNB to identify the transmitting UE even under collision conditions.",
+   "quote": "For each contention-based resource, the gNB needs to understand which UE performed the transmission (e.g. which may mean that the gNB needs to perform blind decoding)."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Timer-based success detection with re-attempt provides a simple baseline for contention resolution.",
+   "quote": "If a positive NW response is received within a timer after CB-UL transmission, the contention resolution is considered as successful."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No HARQ retransmission simplifies the evaluation by avoiding additional retransmission assumptions.",
+   "quote": "HARQ retransmission is not used, i.e. the UE uses HARQ new transmission after contention resolution failure."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "False positive SR is not mandated but companies may still consider it at their own discretion.",
+   "quote": "False positive SR is not mandated in the RAN2 evaluation."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Blind decoding complexity related to DMRS and scrambling is beyond RAN2 expertise and should be analyzed by RAN1.",
+   "quote": "RAN2 considers that the blind decoding complexity (e.g. DMRS and scrambling sequence) for the shared resource at the aNB should be analyzed by RAN1."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing multiple traffic models helps identify which solutions are more applicable to which traffic scenarios.",
+   "quote": "Companies can bring their evaluations based on different traffic models, so that RAN2 can have a better understanding on which solution is more applicable to which traffic/scenario."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The LTE TR 36.881 assumption that all colliding PUSCHs fail provides a clear and consistent baseline for evaluation.",
+   "quote": "According to TR 36.881, a collision occurs when more than one UE choose the same time/frequency resource and the same DMRS sequence, and all colliding PUSCHs will fail when collision occurs."
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "Ericsson"
+   ],
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for",
+   "quote": "We agree with RAPP that uplink PRB utilization and PDCCH load can be considered as metrics for evaluting resource efficiency."
+  },
+  {
+   "companies": [
+    "Nokia"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "CB scheme has been proposed as a solution to lower the scheduling latency. Thus, we propose the PRB utilization to be fixed/equalized between legacy SR and CB-PUSCH schemes and focus on the latency reduction."
+  },
+  {
+   "companies": [
+    "Samsung"
+   ],
+   "issue": "I1",
+   "option": "I1.e",
+   "stance": "for",
+   "quote": "'maximum number of satisfactory UEs per cell' or similarly 'system capacity' (defined in TR 38.838) pertaining to both resource utilization and latency requirement should be considered a metric for system level evaluation."
+  },
+  {
+   "companies": [
+    "Huawei, HiSilicon"
+   ],
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against",
+   "quote": "The DMRS and RNTI used for PUSCH transmission still can be considered as transparent to MAC. Not sure why DMRS and RNTI would be part of the assumption for RAN2 evaluation."
+  },
+  {
+   "companies": [
+    "vivo"
+   ],
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against",
+   "quote": "which RNTI is in use does not impact the simulation of CB-BSR in RAN2, we should not touch this so early during evaluation phase."
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for",
+   "quote": "Are all colliding transmissions assumed to be lost? Or can network decode one or more transmissions even if they collide? This assumption needs to be clarified in the simulations."
+  },
+  {
+   "companies": [
+    "Qualcomm"
+   ],
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for",
+   "quote": "For RAN2 evaluation purpose, what matters to RAN2 is whether UEs can be identified even in the case of contention. How to implement that identification (e.g. through dedicated DMRS or use of C-RNTI or some other options) can be left to RAN1 to decide."
+  },
+  {
+   "companies": [
+    "InterDigital"
+   ],
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for",
+   "quote": "This evaluation assumption impacts the collision rate, and thus the latency. It is therefore imperative to have the correct assumption for the evaluation."
+  },
+  {
+   "companies": [
+    "CMCC"
+   ],
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for",
+   "quote": "We propose using the initial CB-BSR latency, defined as the time from when data arrives in the UE's UL buffer until the aNB's MAC entity correctly receives the BSR."
+  },
+  {
+   "companies": [
+    "Ericsson"
+   ],
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for",
+   "quote": "false positive SR is not required/mandated in the RAN2 evaluation, but it is still ok to consider it up to company own choice"
+  },
+  {
+   "companies": [
+    "Lenovo"
+   ],
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against",
+   "quote": "For Proposal 6.2 this is not important for the simulation. Can be decided later."
+  },
+  {
+   "companies": [
+    "Samsung"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against",
+   "quote": "how to multiplex/identify UE is part of CB scheme, rather than evaluation assumption, and we can't ask RAN1 for how to develop the scheme."
+  }
+ ]
+}

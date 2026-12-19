@@ -1,0 +1,133 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "1:N mapping enables clear L2 differentiation per packet type within the same QoS flow",
+   "quote": "Clear L2 differentiation per packet type; leverages existing DRB-level scheduling and configuration"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "1:N mapping requires additional classification and configuration overhead",
+   "quote": "Requires packet classification at SDAP/PDCP, additional DRB configuration overhead"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sub-DRB differentiation provides finer control without proliferating DRBs",
+   "quote": "Finer control without DRB proliferation; leverages LCP"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Sub-DRB differentiation requires lower-layer classification and adds LCP overhead",
+   "quote": "Requires per-packet classification at lower layers; LCP overhead"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NAS/RRC-based reconfiguration latency is incompatible with 6G dynamic traffic timescales",
+   "quote": "Traditional NAS/RRC-based QoS reconfiguration (involving SMF, AMF, PCF, gNB) introduces latency of hundreds of milliseconds, which is incompatible with the dynamic traffic changes of 6G services."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static QoS profiles cannot adapt at sub-100ms timescales required by 6G services",
+   "quote": "Cannot adapt to dynamic QoS requirements at sub-100ms timescales; reconfiguration requires NAS/RRC round-trip."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MSSID alone does not provide sufficient information for coordinated multi-modal scheduling",
+   "quote": "MSSID-only multi-modal support is insufficient for coordinated scheduling of immersive multi-modal services."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Enhanced UE-reported awareness should convey dynamic burst and importance changes",
+   "quote": "enhanced UE-reported awareness information (e.g., dynamic changes in burst size, delay requirement, or packet importance)"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PSI-based discard alone cannot ensure prioritized scheduling due to head-of-line blocking",
+   "quote": "PSI-based discard does not guarantee prioritized scheduling of high-importance PDU sets due to head-of-line buffering"
+  }
+ ],
+ "reported": []
+}

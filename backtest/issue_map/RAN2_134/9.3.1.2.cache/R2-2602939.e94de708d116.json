@@ -1,0 +1,205 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Packet classification within QoS flows is better handled by SA2 at the traffic classification level, avoiding parallel RAN2/SA2 tracks",
+   "quote": "Mechanisms for packet differentiation within a QoS flow (e.g. TCP ACK prioritization, PDU set of unequal importance, Video frame importance, etc.) are currently better suited for SA2 study, as SA2 can enhance the traffic classification framework to handle those use cases, e.g., 6G QoS flow definition can evolve for such granular differentiation."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN2 should not duplicate SA2 work on QoS flow classification; waiting avoids conflicting frameworks",
+   "quote": "Companies should prioritize presenting their use-cases of interest in this domain so that the QoS framework does not run into parallel tracks between RAN2 and SA2."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-configured QoS profiles with AS signaling minimize switching latency compared to NAS-based reconfiguration",
+   "quote": "To minimize the latency caused by NAS signaling in reconfiguring the UE's QoS profiles, the solution is to preconfigure a set of QoS flows for the application."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Pre-configured GBR flows waste resources when no traffic is active",
+   "quote": "In the case where a QoS flow is a GBR flow, a pre-configured QoS flow requires committed resources, even when there is no associated traffic."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 parameters must be jointly adapted with QoS attributes to maintain consistent service handling during dynamic QoS changes",
+   "quote": "If a QoS attribute subject to dynamic adaptation has impact on UL scheduling, then the corresponding Layer-2 parameter(s) needs to be pre-configured with multiple values too, each of which corresponds to one of the possible values of this QoS attribute."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping PDUs within same QoS flow to different LCHs enables differentiated handling without complicating PDCP reordering",
+   "quote": "they should be mapped to the same DRB, to avoid unnecessary complications in other L2 procedures such as PDCP reordering."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predicted bursts enable proactive resource allocation before data arrives at L2, reducing latency",
+   "quote": "The first type of burst can be useful for delay-critical applications, as it can help network allocate necessary resources (e.g. activate more carriers, switch to a wider BWP, etc) before the burst arrives, so that the data is ready for immediate transmission when it arrives in Layer 2."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy BSR cannot report full application-layer burst size due to congestion control, leading to inefficient or delayed scheduling",
+   "quote": "it can cause unnecessary delay if network schedules UL grants based on the legacy BSR, which does not report data waiting outside the Layer-2 buffer."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE is better positioned than network to estimate downlink burst arrival time due to encrypted headers, enabling power savings",
+   "quote": "UE often is in a better position to estimate the arrival time and size of a downlink burst, which can help network enable more UE power savings."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE possesses timely knowledge of traffic, application, and L2 states critical for making dynamic adaptation decisions",
+   "quote": "UE has timely knowledge of traffic state, application state, and L2 state, e.g., buffer occupancy, reordering state, etc."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE autonomous parameter selection within network-configured ranges leverages UE's superior local knowledge for faster adaptation",
+   "quote": "Recall, that the UE is naturally aware of a very large state that comprises traffic in terms of burst, application states, window/buffer states, and timer states, etc."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A use-case driven study approach identifies whether additional mechanisms beyond 5G features are truly needed",
+   "quote": "The study can be use-case driven and aims to identify whether additional mechanisms are needed beyond existing features in 5G to support the expected traffic."
+  }
+ ],
+ "reported": []
+}

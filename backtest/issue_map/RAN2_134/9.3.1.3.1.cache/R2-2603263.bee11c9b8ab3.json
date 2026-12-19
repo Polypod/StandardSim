@@ -1,0 +1,79 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH can support general purposes beyond BSR, including data and control information",
+   "quote": "RAN2 should first confirm whether CB-PUSCH aims to support general purposes (e.g. for both data and control), or if this is only used for BSR to reduce scheduling latency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "CG-based transmission already shares many similarities with CB-PUSCH, reducing specification effort by reusing existing framework",
+   "quote": "aside from whether network can identify UE which is up to RAN1, we can see that CG-based transmission with some enhancements can be used to achieve the CB based PUSCH transmission purpose."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merging delay info into BSR avoids redundant reporting when BSR and DSR report overlapping buffer sizes independently",
+   "quote": "in many cases the buffer size reported by BSR and DSR can be redundant."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independent triggering and cancellation of BSR and DSR without coordination leads to inefficiency",
+   "quote": "BSR and DSR are triggered/cancelled independently, without any coordination."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Conditional augmentation of delay info into BSR is the most straightforward merging approach",
+   "quote": "To merge BSR and DSR, we think the most straightforward way is allow the UE to include delay information in the BSR when necessary, once the BSR is triggered."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including delay info via padding bits provides early delay awareness to scheduler without wasting resources",
+   "quote": "This provides an opportunity for the aNB scheduler to know the delay status in advance and hence allows it to plan for resource allocation early on, while not wasting the padding bits."
+  }
+ ],
+ "reported": []
+}

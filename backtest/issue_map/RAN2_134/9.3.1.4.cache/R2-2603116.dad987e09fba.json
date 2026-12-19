@@ -1,0 +1,98 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Status reports and MAC CEs carry critical information whose loss needs coping mechanisms",
+   "quote": "Since the status report is crucial for triggering timely RLC retransmission and resolving window stalling, when UE knows it is lost due to the unsuccessful termination of the HARQ process, it may be beneficial to have means to cope with the loss of the control PDU(s), e.g., triggering transmission/retransmission of control PDU."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CEs such as BFR and DSR carry critical information that should not be silently lost",
+   "quote": "It may be beneficial to have means to cope with the loss of MAC CE(s) as some of them carry critical information such as BFR, DSR, etc."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Allowing both HARQ NACK and RLC status report to independently trigger retransmission leads to redundant retransmissions",
+   "quote": "Always triggering the retransmissions upon reception of either NACK may appear to be a simple approach, but likely to be a less efficient way, considering the possibly (duplicated) redundant retransmission(s), and the protocol complexity/impact in terms of accounting the retransmissions."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Duplicate retransmissions increase protocol complexity for accounting",
+   "quote": "the protocol complexity/impact in terms of accounting the retransmissions"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting Fast ARQ to delay-critical data ensures efficient resource utilization by performing early retransmission only when truly necessary",
+   "quote": "This may target to ensure efficient resource utilization for early retransmission by performing it only when truly necessary."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective retransmission based on CBG failure avoids unnecessary RLC retransmission for successfully received portions",
+   "quote": "For the RLC SDU(s)/SDU segment(s) in CBG(s) successfully received, RLC retransmission may not be needed."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Fast ARQ is associated with specific device types and service requirements, necessitating capability-driven deployment",
+   "quote": "HARQ assisted faster ARQ feature is likely to be associated with the specific device type(s) and/or service requirements, and the strategies adopted by the network."
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "links": [
+  {
+   "item": "O1-1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1-2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against"
+  },
+  {
+   "item": "O2-1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2-2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unified PDCP retransmission introduces higher latency due to PDCP operations and F1-U delay under CU-DU split, and cannot support segment-level retransmission.",
+   "quote": "If unified retransmission is supported in the PDCP layer, there is higher latency due to PDCP operations and F1-U delay under CU-DU split; there is also resource waste because retransmission for segments could not be supported."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unified RLC retransmission requires involvement of PDCP security functions after handover before retransmission can occur.",
+   "quote": "If unified retransmission is supported in the RLC layer, after handover, the SDUs have to be handled with the target node's security functions before retransmission, which involves PDCP necessarily."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate PDCP and RLC retransmissions are well understood and tested from NR deployment experience.",
+   "quote": "Well understood and tested"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate functions can be individually optimized for their separate use-cases.",
+   "quote": "Separate functions can be optimised for separate use-cases"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate retransmission functions require complex dual window management.",
+   "quote": "Complexity of dual window management"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single L2 retransmission function simplifies window management to a single window.",
+   "quote": "Single window management"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "A unified PDCP retransmission procedure is unknown and not yet specified.",
+   "quote": "Unknown procedure"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP operates over a link that is subject to congestion, making it less suitable for retransmission.",
+   "quote": "Operates over a link that is subject to congestion"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Retransmissions at PDCP level include F1 interface delays under CU-DU split.",
+   "quote": "Retransmissions includes F1 delays"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP retransmissions and RLC ARQ serve different triggers and purposes, justifying separation.",
+   "quote": "PDCP retransmissions and RLC ARQ have different triggers and purposes."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With single SN, similar information is carried in both status reports, suggesting one report format suffices.",
+   "quote": "Similar information is carried in both reports in case of single SN"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Two different report types may be needed to deal with different retransmission triggers when layers remain separate.",
+   "quote": "Two different report types needed to deal with different retransmission triggers"
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ],
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against",
+   "quote": "If unified retransmission is supported in the PDCP layer, there is higher latency due to PDCP operations and F1-U delay under CU-DU split; there is also resource waste because retransmission for segments could not be supported."
+  },
+  {
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ],
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against",
+   "quote": "If unified retransmission is supported in the RLC layer, after handover, the SDUs have to be handled with the target node's security functions before retransmission, which involves PDCP necessarily."
+  },
+  {
+   "companies": [
+    "Huawei",
+    "HiSilicon"
+   ],
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for",
+   "quote": "Do not support unified L2 retransmission: Keep PDCP and RLC retransmissions separate."
+  },
+  {
+   "companies": [
+    "LG Electronics Inc."
+   ],
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against",
+   "quote": "Fast ARQ with a HARQ failure indication cannot justify L2 retransmission integrated into RLC."
+  },
+  {
+   "companies": [
+    "LG Electronics Inc."
+   ],
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for",
+   "quote": "All L2 retransmission mechanisms are integrated into PDCP for common L2 retransmission functionality."
+  },
+  {
+   "companies": [
+    "Philips International B.V."
+   ],
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for",
+   "quote": "PDCP retransmissions and RLC ARQ are separate procedures in 6GR."
+  },
+  {
+   "companies": [
+    "Philips International B.V."
+   ],
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for",
+   "quote": "A unified L2 status report is supported in 6GR."
+  }
+ ]
+}

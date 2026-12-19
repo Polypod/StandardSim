@@ -1,0 +1,123 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.e",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.e",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "N:1 mapping results in 80% more delay for web page downloading compared to 1:1 mapping",
+   "quote": "Simulation results show that Type 1/2 HOL blocking issue may result in 80% more delay for web page downloading."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "AF is not deployed in operator networks so CN cannot provide QoS mapping rules, forcing all flows onto one DRB",
+   "quote": "most of mobile app traffics are mapped to the same default DRB, due to the absence of AF deployment in operator's network"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Mapping many connections to separate DRBs creates scalability problems in cache, processing, and signalling",
+   "quote": "If different connections are mapped to different DRBs, maximum 100+ DRBs may need to be established, which is not cost friendly."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RRC-based DRB setup/release cannot keep up with dynamic short-lived connections",
+   "quote": "DRB setup/release is controlled by RRC signalling, which is time consuming, can not timely adjust to the dynamically established/terminated TCP connections or QUIC streams"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate bearer per flow imposes heavy signalling overhead for parameter configuration and packet filters",
+   "quote": "Network needs to configure separate set of SDAP/PDCP/RLC/MAC parameters for each new flow, and for UL, UE needs to provide packet filter information to network for each new flow"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed lane width per bearer is inflexible for bursty traffic patterns",
+   "quote": "the lane (i.e. radio bearer) for each traffic is fixed, e.g. the lane priority is fixed, the width of the lane cannot be dynamically adjusted based the traffic volume"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 4 HOL blocking is already mitigated by existing LCH prioritisation between DRBs",
+   "quote": "Type 4 HOL blocking issue may not need to be resolved as L2 control/data PDU of high priority LCH should have higher priority than L2 data/control PDU of low priority LCH."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Preconfiguring QoS rules based on IP 5-tuple is impractical due to unpredictable third-party servers",
+   "quote": "The diverse target IP addresses are partly due to access to third party webpages, which is un-predictable and makes it difficult to preconfigure the QoS rules based on IP 5-tuple."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early delivery of MAC SDUs from successfully decoded CBGs reduces latency by avoiding waiting for full TB decode",
+   "quote": "if the TB is not successfully decoded, MAC SDUs mapped to successfully decoded CBs/CBGs can still be delivered to upper layer"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiplexing MAC PDU per CB/CBG instead of per TB increases RLC segmentation complexity",
+   "quote": "The issue for this solution is increased RLC segmentation."
+  }
+ ],
+ "reported": []
+}

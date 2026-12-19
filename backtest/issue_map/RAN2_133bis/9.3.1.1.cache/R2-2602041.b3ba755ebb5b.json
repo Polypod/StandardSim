@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": null,
+   "option": null,
+   "stance": null
+  },
+  {
+   "item": "P2",
+   "issue": null,
+   "option": null,
+   "stance": null
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P8",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Carrying the SN in the RLC header allows the receiving RLC entity to directly use it for operations and inform PDCP via interface primitives.",
+   "quote": "it would be beneficial to carry the SN in the RLC header, e.g. receiving RLC entity can directly use the signalled SN for the corresponding operations and inform PDCP layer of the SN when delivering the SDUs to PDCP layer"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The single SN approach works well with the CU-DU split architecture where CU assigns SN and DU includes it in the RLC header.",
+   "quote": "The single sequence numbering can work well in the CU-DU split architecture."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining separate state variables, timers and windows at both PDCP and RLC adds processing complexity.",
+   "quote": "both PDCP and RLC receivers need to maintain some state variables, timers and windows which adds to the processing complexity"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A unified retransmission mechanism in one layer could reduce UP protocol complexity.",
+   "quote": "One possible investigation area is study whether to have a retransmission functionality in one layer which covers all the purposes. This may reduce the complexity of UP protocol."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "There is still a practical need for both retransmission mechanisms currently standardized separately in RLC and PDCP.",
+   "quote": "In our understanding there is a need for having both retransmission mechanisms which are currently standardized in RLC and PDCP."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Assigning an SN to PDCP control PDUs simplifies parsing/processing at the receiver by avoiding distinction between data and control PDUs.",
+   "quote": "assigning an SN to the PDCP control PDU seems to be beneficial for unified parsing/processing of received RLC PDUs, e.g. the RLC receiving side does not need to distinguish between PDCP data and control PDUs"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP control PDUs may require segmentation/reassembly and ARQ handling, making SN assignment necessary.",
+   "quote": "the PDCP control PDU may also require segmentation/reassembly and ARQ related handling, in which cases SN are necessary"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The current static discard timer per DRB is suboptimal when packets on the same DRB have different reliability/latency requirements.",
+   "quote": "In 5G NR there is a single static PDCP discard timer configuration per DRB/PDCP entity applied, even though packets of the DRB may have different reliability/latency requirements."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A single reordering timer applied regardless of packet urgency degrades user experience/QoE for delay-critical packets.",
+   "quote": "Currently there is a single reordering timer value configured and applied regardless of the urgency of the received packets. For delay-critical packets it might be better for the user experience/QoE when PDCP delivers the packets higher layer even though t-reordering might be still running."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing reduces processing complexity at UL grant arrival time by allowing early channel coding.",
+   "quote": "This can reduce the processing complexity at the time of MAC PDU generation when the UL grant arrives, e.g. the channel coding of certain CB(s) can already start early."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "6G demands significantly greater data rates and support for diverse services such as immersive communications and AI-native networks, necessitating pre-processing.",
+   "quote": "6G not only demands significantly greater data rates but also necessitates support for a much wider variety of services, including e.g. immersive communications, AI-native networks, sensing related data. To meet these requirements, we think that pre-processing should be supported also in 6G."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current LCP treats all packets in an LCH uniformly, causing delay-critical or high-importance packets to be delayed behind lower-importance ones.",
+   "quote": "delay-critical or high-importance packets may be delayed behind lower-importance packets from the same LCH, or resources may be allocated inefficiently because static LCH priorities do not reflect packet-level urgency"
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,203 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "It is too early to determine Msg1 indication requirements before RAN1 decides which features are supported and their physical-layer design.",
+   "quote": "RAN2 to postpone the discussion on what feature absolutely needs msg1 indication and what can wait for msg3, until it is clear about which feature will be supported as well as physical layer design related to the features are determined in RAN1."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Broad feature/feature-combination partitioning makes RACH resource set selection extremely complex for both protocol and UE implementation.",
+   "quote": "In NR, support of feature/feature combinations introduces significant complexity on RACH resource set selection procedure, especially when there are multiple resources supporting a subset of all features triggering this RACH procedure."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "NR's multiple fallback types with complex conditions introduce unnecessary complexity that should be simplified in 6G.",
+   "quote": "In NR, multiple types of RACH fallback mechanism was supported and various fallback conditions were defined with the consideration of RACH type/Msg1 repetition (un)availability/feature partition etc., introducing complexity on both protocol interpretation and UE implementation."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both RACH types are needed to satisfy 6G coverage and latency requirements simultaneously.",
+   "quote": "In 6G day-1, to satisfy the requirement of both coverage and latency, the both 4-step RACH and 2-step RACH should be supported as a baseline, e.g., 4-step RACH provides extended coverage while 2-step RACH offers opportunity to reduce access latency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Unification cannot be meaningfully evaluated before the detailed functionalities of each RACH type are determined.",
+   "quote": "It is difficult to determine to what extent these two RACH types can be unified and whether it can bring about significant simplification and performance improvement before the detailed functionalities of 2-step RACH and 4-step RACH are determined."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uneven RACH resources per SSB balance loading, increase utilization efficiency, and reduce gNB detection complexity.",
+   "quote": "Allowing uneven RACH resources per SSB could balance RACH resource loading across different SSBs, increasing the resource utilization efficiency and alleviating the NW detection complexity."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Slicing requires Msg1 indication because sharing RACH among slices leads to congestion contagion across different service characteristics.",
+   "quote": "sharing RACH among different slices (eMBB/URLLC/mMTC) will lead to congestion contagion considering the different characteristics of different slices"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SDT does not require Msg1 indication since existing spare ResumeCause values are sufficient.",
+   "quote": "SDT does not require early indication via Msg1 and may be sufficient to be indicated in Msg3."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic activation/deactivation and adjustment are needed for CG to serve diverse traffic patterns including jitter and variable payloads.",
+   "quote": "CG resource immediately usable for delay critical service; Dynamical activation/deactivation; Dynamical adjustment of CG size; Adaptation to jitter; Flexible Resource sharing/recycling."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG must account for periodicity with jitter, latency sensitivity, and variable payload to handle modern traffic like XR.",
+   "quote": "The XR traffic is delay critical and often periodic with jitter and variable payloads (e.g. video frames arrival)."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible resource sharing/recycling is needed to reduce waste from unused or oversized CG occasions.",
+   "quote": "Flexible Resource sharing/recycling."
+  }
+ ],
+ "reported": []
+}

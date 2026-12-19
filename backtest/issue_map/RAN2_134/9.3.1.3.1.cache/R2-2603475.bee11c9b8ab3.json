@@ -1,0 +1,99 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Transmitting data directly in CB-PUSCH when it fits reduces UL latency compared to sending only a BSR.",
+   "quote": "it is also reasonable to transmit the pending data directly if the CB-PUSCH can accommodate it entirely, rather than transmitting a BSR."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR fallback prevents repeated contention failures from harming UL latency even under good channel conditions.",
+   "quote": "there is the risk that it may repeatedly failed to obtain a UL grant due to the contention failures even if it is with good channel condition. This is harmful for UL latency reduction."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH should complement SR rather than replace it to guarantee UL latency performance.",
+   "quote": "To guarantee the UL latency performance, it is preferable to support a fallback mechanism from CB-PUSCH to SR/BSR procedure."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Deferring additional scheduling information avoids premature design decisions while related procedures remain unclear.",
+   "quote": "Since other related procedures are still unclear, it had better postpone the discussion this topic until other related procedures are clear or left it to work item."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified reporting triggered by LCH with events like data arrival, padding, and remaining time mirrors existing 5G mechanisms effectively.",
+   "quote": "if unified scheduling information reporting is supported, it also be triggered based on LCH and use similar triggers."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed LCP parameters risk missing PDB for bursty traffic; dynamic adjustment addresses this.",
+   "quote": "legacy fixed LCP parameters may not be suitable for bursty data traffic."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "With fixed token maintenance, bursty data may not be transmitted within required PDB due to insufficient tokens.",
+   "quote": "If such a token maintenance scheme is adopted, there is a risk that the data burst cannot be transmitted within the required PDB due to insufficient tokens."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,135 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate HARQ entities per cell reduces DCI overhead in implementation",
+   "quote": "Using separate HARQ entities has several implementation advantages e.g. DCI overhead reduction."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "4-step and 2-step RACH have similar functionalities making unification feasible",
+   "quote": "the benefit of having a 2-step RACH process over 4-step RACH process is it reduces the network access latency. The triggers for 4-step RACH are also applicable to 2-step RACH and hence companies think it is beneficial to design a unified RACH in 6G as 4-step RACH and 2-step RACH have similar functionalities"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unification reduces resource fragmentation between RA types",
+   "quote": "the unification can reduce the resource fragmentation"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common RA-RNTI and RAR MAC PDU are feasible in 6G since both RA types supported from day one",
+   "quote": "In 6G, since we support both 4-step and 2-step RACH from day-1, we think it is feasible to have common RA-RNTI and common RAR MAC PDU for 4-step and 2-step RACH."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR RACH resource allocation is static or semi-static and not efficient",
+   "quote": "One issue with NR RACH design is that the RACH resource allocation is not flexible."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Hybrid RACH allows CBRA UEs to use dedicated resources reducing collision probability and improving efficiency",
+   "quote": "If hybrid RACH is introduced in 6G, the CBRA UEs can use the hybrid RACH resource to reduce the collision probability, and the resource efficiency can be largely improved."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The cost of potential delay increase from collisions is affordable given brief usage of hybrid resources",
+   "quote": "Considering the UE that has been allocated the hybrid resource occupies the resource for a while but use it just for a moment, we think the cost is affordable."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Keeping two separate CG types makes UE implementation and specification complex unnecessarily",
+   "quote": "It makes UE implementation and spec complex if we still introduce two types of CG."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified CG framework provides both immediate activation and dynamic activation/deactivation/update capabilities",
+   "quote": "we suggest to design a unified and flexible CG mechanism"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG parameters should be updatable via L1/L2 signaling rather than requiring full RRC reconfiguration",
+   "quote": "Update of CG can be supported via DCI/MAC CE."
+  }
+ ],
+ "reported": []
+}

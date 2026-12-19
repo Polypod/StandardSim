@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, authoritative tone grounded in established specification history and deployment rationale, repeatedly citing what prior releases introduced and why as justification for its position. Restates core arguments across multiple contributions rather than engaging with counter-proposals, and yields only when the discussion moves explicitly to stage-3 or lower-level design details where it signals openness."
+  }
+ ]
+}

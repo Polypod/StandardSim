@@ -1,0 +1,199 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Shared pool avoids resource fragmentation and idle reserved pools",
+   "quote": "Pools reserved for one feature sit idle when that feature's demand is low, while the common pool faces congestion."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified framework simplifies UE implementation and network configuration",
+   "quote": "This simplifies UE implementation and network configuration."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate RNTI spaces prevent flexible multiplexing of responses across RA types",
+   "quote": "the separate RNTI spaces prevent flexible multiplexing of responses across RA types, consuming additional RNTI space and limiting scheduling efficiency"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Feature-specific partitioning fragments RACH resources causing inefficiency",
+   "quote": "Each new feature requiring early identification requires its own partition, fragmenting RACH resources."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Larger Msg3 payload enables deferring feature indication from Msg1 to Msg3",
+   "quote": "features that could be deferred to Msg3 are instead indicated at Msg1 because Msg3 cannot carry the information reliably"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified CG framework reduces specification complexity compared to strict Type 1/Type 2 split",
+   "quote": "The strict division between Type 1 and Type 2 leads to separate RRC parameter sets and separate activation mechanisms, increasing specification complexity."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified framework provides flexibility needed for diverse 6G traffic patterns",
+   "quote": "For 6G, where traffic patterns may be more dynamic and service requirements more diverse, this lack of agility is problematic."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple active CG configurations needed to handle concurrent diverse traffic on a single UE",
+   "quote": "For 6G to simultaneously support diverse traffic types on a single UE (e.g., voice + AI traffic + XR video), multiple active CG configurations per BWP/cell must be supported as a baseline."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple transmission occasions absorb jitter in bursty traffic like XR",
+   "quote": "To handle bursty traffic with jitter (e.g., XR traffic), the 6G CG should natively support multiple transmission occasions within a single CG period."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "MAC CE-based recycling is simpler than UTO-UCI with lower overhead",
+   "quote": "RAN2 to study CG resource recycling mechanisms based on L2 signaling (e.g., MAC CE) as an alternative to the UTO-UCI of 5G Rel-18, targeting reduced UE implementation complexity and lower signaling overhead."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR UCI-based CG recycling introduces implementation complexity and signaling overhead",
+   "quote": "CG recycling (allowing unused CG occasions to be reallocated) relies on UCI transmitted in every CG PUSCH. This introduces implementation complexity and signaling overhead."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Type 2 DCI activation adds latency undesirable for delay-sensitive services",
+   "quote": "CG Type 2 requires an explicit DCI to activate the CG, adding latency before the first CG transmission can occur."
+  }
+ ],
+ "reported": []
+}

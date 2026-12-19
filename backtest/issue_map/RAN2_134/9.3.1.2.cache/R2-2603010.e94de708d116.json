@@ -1,0 +1,226 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "",
+   "option": "",
+   "stance": ""
+  },
+  {
+   "item": "O2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3-1",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3-2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3-3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4-1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4-2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4-3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6-1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6-2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "",
+   "option": "",
+   "stance": ""
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "R18/R19 XR enhancements for latency reduction and power saving are proven baseline features that can serve 6G Day 1",
+   "quote": "the enhancements that have been agreed in 5G could serve as the baseline in 6G"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Only reusing PDU Set concept without L2 enhancements would miss critical latency and power-saving improvements already proven in R18/R19",
+   "quote": "The R18/R19 XR work item has agreed following key enhancements including not coupled with the QoS framework, mainly for the latency reduction and power saving enhancements: DRX with non-integer periodicity, enhanced LCP, retransmission-less CG, DSR with multiple remaining times, UL rate control, and RLC AM enhancements."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "FEC-ratio based discard alleviates congestion while maintaining service continuity since PDU Sets can be recovered below threshold",
+   "quote": "FEC-ratio based discard is beneficial for alleviating congestion, while at the same time maintaining the continuity of the immersive communication service"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL HARQ status indication enables tracking of successful PDCP SDU transmission for FEC-aware discard in both UL and DL",
+   "quote": "UL HARQ status indication could be utilized for determining whether a PDCP SDU has been successfully transmitted or not"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "For UM DRB it is impossible to know PDCP SDU transmission success, blocking AL-FEC discard implementation",
+   "quote": "The main issue for R19 to support AL-FEC based discard is that for UM DRB, it is not possible to know whether a PDCP SDU is successfully transmitted or not."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "1:N QoS flow to DRB mapping causes out-of-order delivery triggering congestion control and upper layer reordering",
+   "quote": "the mapping of one QoS flow to N DRBs may cause reordering at the upper layer and consequently trigger congestion control and upper layer reordering"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping one SDF to multiple QoS flows wastes reserved radio resources due to GBR type requirement",
+   "quote": "those multiple pre-constructed QoS flows would need to be of GBR type, which would result in significant waste of reserved radio resources"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple QoS flows mapped to multiple DRBs cause out-of-order delivery and significant TCP reordering delay",
+   "quote": "these multiple QoS flows may be mapped to multiple DRBs, in which case the above mentioned out-of-order delivery issue might occur and significant reordering delay will happen in the TCP layer"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN2 needs to know which QoS attributes change dynamically before discussing AS parameter correspondence",
+   "quote": "Before proceeding to the discussion on the AS parameters related to QoS, RAN2 first needs to know what QoS attributes are to be changed under dynamic QoS adaptation."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS attribute changes directly impact multiple AS parameters (RLC mode, LCH priority, LCP Bj, discardTimer) requiring coordinated adaptation",
+   "quote": "QoS attributes adjustment has an impact on AS parameters configuration"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN2 should avoid premature AS enhancements and wait for SA2 to determine if any are needed for frequent IP address change",
+   "quote": "RAN2 should wait for the progress in SA2 and perform necessary AS enhancements only if required by SA2 for frequency IP address change scenario."
+  }
+ ]
+}

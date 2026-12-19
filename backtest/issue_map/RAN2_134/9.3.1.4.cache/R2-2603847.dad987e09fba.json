@@ -1,0 +1,169 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "MAC inspecting upper-layer headers for each SDU across many parallel HARQ processes and SCells is a big burden",
+   "quote": "Considering that at least 16 HARQ processes per cell can run parallel and multiple SCells can be configured, we think that this inspection for each SDU would be a big burden to the MAC entity."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RLC maintaining cross-layer mapping between submitted SDUs/SNs and MAC PDUs/HARQ processes introduces significant complexity, especially with segmentation",
+   "quote": "the L2 entity should maintain a cross-layer mapping between its submitted SDUs (or SNs) and the corresponding MAC PDUs (or HARQ processes), which introduces a significant complexity at the L2 layer. If L2 SDU is segmented into multiple L2 PDUs, the complexity is further increased."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Deferring the specific identification approach to study phase avoids premature commitment on complex cross-layer design",
+   "quote": "which layer identifies the specific L2 SDU included in the failed MAC PDU should be considered during study phase and further details can be discussed after RAN2 determines what 6G L2 protocol looks like."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "HARQ ACK does not guarantee successful L2 reception due to residual errors (~10^-6 probability), so using it for window advancement could cause unrecoverable problems",
+   "quote": "if L2 window is advanced based on HARQ ACK indication but an internal residual error occurs, it may cause unrecoverable L2 protocol problems."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Mapping MAC PDU to specific L2 SN requires new cross-layer operation increasing UE complexity",
+   "quote": "mapping a MAC PDU to a specific L2 SN requires cross-layer operation newly, and this increases UE complexity."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without re-triggering lost MAC CEs such as BSR/PHR, the network cannot perform uplink scheduling properly",
+   "quote": "if BSR or PHR is not delivered to the network, the network cannot perform uplink scheduling properly."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Lost L2 STATUS PDU delays ARQ procedure and leads to unnecessary retransmissions",
+   "quote": "If L2 STATUS PDU is included in the failed MAC PDU, it implies that the network does not receive the essential L2 feedback. This delays L2 ARQ procedure and leads to unnecessary L2 retransmission."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 3 HOL blocking arises because control and data PDUs share the same transmission path at L2 Tx side, requiring differentiated handling",
+   "quote": "to address the root cause, it is reasonable to consider differentiated handling between control PDUs and data PDUs within the same DRB, e.g. separate paths for control PDUs and data PDUs."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Strict priority-based LCP causes delay-critical packets of lower-priority DRBs to be blocked by non-delay-critical data of higher-priority DRBs",
+   "quote": "due to the strict priority-based LCP procedure, there may be a case where delay critical packet of lower priority DRB is blocked by non-delay critical data packet of higher priority of DRB."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A per-PDCP-header indicator enables Rx-side selective in-order or out-of-order delivery without requiring additional DRBs",
+   "quote": "As a generic mechanism, the Tx side can indicate the packet characteristic in the header (e.g., PDCP header). Based on this indicator, the Rx side can apply selective treatment, such as deciding whether to perform in-order delivery or out-of-order delivery."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Mapping different-characteristic packets to different QoS flows and then to different DRBs inevitably increases total DRB count and system cost",
+   "quote": "each QoS flow needs to be mapped to different DRB. This inevitably increase the total number of DRB, leading to higher system cost."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "AI and XR are killer applications for 6G with mixed traffic characteristics that make fixed per-DRB transmission mode inefficient",
+   "quote": "Considering that both AI and XR are killer applications in 6G, we expect that AI and XR-like traffic would be dominant and transmission of such mixed‑type packet flows should be carefully considered and studied for better user experience."
+  }
+ ],
+ "reported": []
+}

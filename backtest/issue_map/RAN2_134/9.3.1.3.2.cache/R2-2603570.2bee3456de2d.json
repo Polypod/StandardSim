@@ -1,0 +1,145 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In 6G all UEs can identify the target RAR from MAC RAR PDU, enabling a common RNTI and multiplexed RARs for both RA types.",
+   "quote": "In 6G, all UE could be designed to identify the target RAR from the MAC RAR PDU."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate RAR transmission in NR is needed for backward compatibility with legacy Rel-15 UEs that cannot decode MsgB structure.",
+   "quote": "The main reason that 2-step MsgB and legacy 4-step RAR must be transmitted separately is backward compatibility."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Shared PRACH resources between 2-step and 4-step reduce excessive RACH resource partitioning.",
+   "quote": "RAN2 can study the feasibility of sharing preambles for 2-step RA and 4-step RA to minimize PRACH partitioning as much as possible."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separation between CFRA and CBRA resources is fundamental and should be maintained in 6G.",
+   "quote": "In 6G, this resource partitioning between CFRA and CBRA shall be maintained and followed."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static feature-based RACH partitioning cannot adapt to short-term load variations.",
+   "quote": "statically partitioning RACH resources between UEs supporting a given feature and those that do not cannot adapt well to short-term variations in RACH load."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dedicated RACH resources for different features fail to accommodate short-term fluctuations in RACH load.",
+   "quote": "allocating dedicated RACH resources for different features also fails to accommodate short-term fluctuations in RACH load."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-19 provides a PRACH adaptation framework that can serve as baseline for 6G per-set level adaptation.",
+   "quote": "RAN2 may take the Rel‑19 PRACH resource adaptation framework as a baseline and further investigate per-set PRACH resource adaptation mechanisms under the configuration of parallel RACH resource sets."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Extending RACH adaptation across time, frequency, and preamble domains could improve resource utilization.",
+   "quote": "RAN2 could further discuss extending RACH adaptation across the time, frequency, and preamble domains."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Type 1 CG uses conservative parameters for worst-case conditions because no dynamic adaptation is possible after configuration.",
+   "quote": "In NR, Type 1 CG is configured with a conservative set of parameters to ensure successful transmission even under worst-case channel conditions, as no dynamic adaptation is possible once configured."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Changing TPMI and SRI requires full RRC reconfiguration introducing significant latency unsuitable for real-time adjustments.",
+   "quote": "Changes to TPMI and SRI require a new RRC reconfiguration procedure, which introduces significant latency and is unsuitable for real-time adjustments."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Network-signalled dynamic adjustment may fail due to DRX or cell DTX operation preventing timely delivery.",
+   "quote": "the corresponding control command may fail to be delivered in a timely manner e.g. due to DRX or cell DTX operation or C-DRX operation."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-triggered parameter adaptation using preconfigured sets or AI/ML prediction avoids dependence on timely network signalling.",
+   "quote": "An alternative solution is to allow the UE to adapt relevant transmission parameters, for example by leveraging preconfigured set of parameters configured by the gNB."
+  }
+ ],
+ "reported": []
+}

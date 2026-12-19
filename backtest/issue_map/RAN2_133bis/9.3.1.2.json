@@ -1,0 +1,4326 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.2",
+ "issues": [
+  {
+   "id": "I1",
+   "title": "Baseline QoS framework for 6G",
+   "question": "What is the baseline QoS granularity and flow-to-DRB mapping for the 6G study?",
+   "options": [
+    {
+     "id": "I1.a",
+     "label": "QoS flow remains finest granularity with one QoS flow mapped to a single DRB (5G NR baseline)"
+    },
+    {
+     "id": "I1.b",
+     "label": "QoS flow remains finest granularity but with flexible mapping to RBs (1:1 and N:1) plus enhanced QoS-flow-level handling in RAN"
+    },
+    {
+     "id": "I1.c",
+     "label": "Finer-than-QoS-flow granularity (e.g., PDU set, packet/burst level) adopted as baseline"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I2",
+   "title": "Prioritized use cases / traffic types",
+   "question": "Which application scenarios should RAN2 prioritize for service-awareness and dynamic QoS enhancements?",
+   "options": [
+    {
+     "id": "I2.a",
+     "label": "AI/ML traffic only"
+    },
+    {
+     "id": "I2.b",
+     "label": "AI/ML traffic and immersive communication/XR"
+    },
+    {
+     "id": "I2.c",
+     "label": "All diverse applications including AI/ML, immersive/XR, tethering, and general dynamic services"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I3",
+   "title": "Adopt Rel-18/19 XR enhancements as Day 1 features",
+   "question": "Should existing Release-18/19 finer-grained QoS differentiation mechanisms (PDU sets, data bursts, MMSID awareness) be adopted as Day 1 features for 6G?",
+   "options": [
+    {
+     "id": "I3.a",
+     "label": "Adopt Rel-18/19 XR enhancements as Day 1 features"
+    },
+    {
+     "id": "I3.b",
+     "label": "Do not adopt now; revisit after SA2 conclusions on QoS framework"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I4",
+   "title": "Multi-modal service enhancement dependency on SA work",
+   "question": "Should RAN2 proceed with multi-modal service enhancements independently or wait for SA4/SA2 to first define the service-level requirements?",
+   "options": [
+    {
+     "id": "I4.a",
+     "label": "Wait for SA4/SA2 to study potential enhancements before discussing multi-modal services in RAN2"
+    },
+    {
+     "id": "I4.b",
+     "label": "Proceed with RAN2 study of multi-modal support without waiting for SA conclusions"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I5",
+   "title": "Service-awareness information exposure scope",
+   "question": "What granularity and direction of service-relevant information should be exposed to the RAN?",
+   "options": [
+    {
+     "id": "I5.a",
+     "label": "QoS-flow-level differentiated QoS requirement only"
+    },
+    {
+     "id": "I5.b",
+     "label": "Both QoS-flow-level and packet/burst-level differentiated QoS requirement within a QoS flow"
+    },
+    {
+     "id": "I5.c",
+     "label": "Packet/PDU-set-level importance and inter-dependency information (including reliability level) within a QoS flow"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I6",
+   "title": "Mechanism for intra-flow per-packet differentiated treatment",
+   "question": "How should packets within the same QoS flow receive different radio treatments?",
+   "options": [
+    {
+     "id": "I6.a",
+     "label": "Map one QoS flow to multiple DRBs with transmitter selecting DRB per packet"
+    },
+    {
+     "id": "I6.b",
+     "label": "Configure multiple RLC entities/LCHs per DRB with per-packet LCH selection"
+    },
+    {
+     "id": "I6.c",
+     "label": "Carry per-packet QoS information directly in User Plane (e.g., MAC-level signaling) to bypass RRC reconfiguration delay"
+    },
+    {
+     "id": "I6.d",
+     "label": "Dynamic mapping of each PDU to one of pre-configured QoS configurations based on classification outcome"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I7",
+   "title": "RAN-based packet classification function",
+   "question": "Should RAN2 study a RAN-based packet classification function for intra-flow differentiation beyond explicit CN markings?",
+   "options": [
+    {
+     "id": "I7.a",
+     "label": "Study both enhanced packet filters/explicit markings and a configurable RAN-based classification function"
+    },
+    {
+     "id": "I7.b",
+     "label": "Only rely on explicit markings/filters from CN without RAN-based classification"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I8",
+   "title": "Dynamic QoS adaptation mechanism",
+   "question": "What mechanism should enable fast adaptation of QoS parameters to time-varying traffic conditions?",
+   "options": [
+    {
+     "id": "I8.a",
+     "label": "Pre-configured range of QoS parameter values with network-controlled or UE-autonomous selection within the range"
+    },
+    {
+     "id": "I8.b",
+     "label": "Multiple QoS profiles per QoS flow with dynamic switching via new AS signaling"
+    },
+    {
+     "id": "I8.c",
+     "label": "Wait for SA2-defined dynamic QoS solutions (e.g., pre-authorization) before deciding RAN approach"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I9",
+   "title": "AL-FEC aware L2 handling",
+   "question": "Should RAN2 study an AL-FEC aware L2 protocol stack to enable differentiated handling of source and repair packets?",
+   "options": [
+    {
+     "id": "I9.a",
+     "label": "Study AL-FEC aware L2 enhancements including proactive discard of redundant PDUs and cross-PDU multiplexing"
+    },
+    {
+     "id": "I9.b",
+     "label": "Do not study AL-FEC awareness at this stage"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I10",
+   "title": "Semantic integrity for AI/ML traffic",
+   "question": "Should RAN2 transition toward semantic-integrity-based resource management for error-resilient AI/ML traffic?",
+   "options": [
+    {
+     "id": "I10.a",
+     "label": "Study proactive PDU Set discarding and adaptive retransmission thresholds based on semantic integrity"
+    },
+    {
+     "id": "I10.b",
+     "label": "Retain traditional bit-level reliability metrics; do not pursue semantic integrity approach"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I11",
+   "title": "Selective out-of-order delivery in PDCP",
+   "question": "Should RAN2 study a hybrid SDU delivery mechanism where out-of-order delivery is selectively applied (e.g., for TCP ACKs) while maintaining in-order delivery for other SDUs on the same DRB?",
+   "options": [
+    {
+     "id": "I11.a",
+     "label": "Study hybrid/selective OOD delivery mechanism"
+    },
+    {
+     "id": "I11.b",
+     "label": "Maintain strict in-order delivery for all SDUs on a DRB"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I12",
+   "title": "Enhanced uplink scheduling assistance",
+   "question": "Should RAN2 study enhanced uplink scheduling information that includes packet-level traffic characteristics (e.g., burst size, timing)?",
+   "options": [
+    {
+     "id": "I12.a",
+     "label": "Study enhanced UL scheduling information including burst-related and packet-level characteristics"
+    },
+    {
+     "id": "I12.b",
+     "label": "Existing BSR/mechanisms are sufficient; no enhancement needed"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I13",
+   "title": "QoE-aware QoS adaptation",
+   "question": "Should RAN2 leverage QoE-related metrics for QoS adaptation and service-aware resource management?",
+   "options": [
+    {
+     "id": "I13.a",
+     "label": "Study QoE-aware QoS adaptation using observed/reported QoE metrics and reuse QoE measurement collection framework"
+    },
+    {
+     "id": "I13.b",
+     "label": "Rely solely on QoS metrics; do not incorporate QoE information into RAN decisions"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I14",
+   "title": "Per-PDU PDCP duplication",
+   "question": "Should RAN2 consider supporting selective PDCP duplication on a per-PDU basis based on reliability awareness?",
+   "options": [
+    {
+     "id": "I14.a",
+     "label": "Study per-PDU selective PDCP duplication"
+    },
+    {
+     "id": "I14.b",
+     "label": "Keep per-DRB or per-radio-bearer duplication only"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I15",
+   "title": "Congestion control and rate adaptiveness",
+   "question": "Should RAN2 consider congestion control and rate adaptiveness when designing QoS and scheduling enhancements?",
+   "options": [
+    {
+     "id": "I15.a",
+     "label": "Include congestion control and rate adaptiveness as part of the study scope"
+    },
+    {
+     "id": "I15.b",
+     "label": "Leave congestion/rate control to upper layers; not a RAN2 concern"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I16",
+   "title": "LCP enhancement for MFBR enforcement",
+   "question": "Should RAN2 enhance the LCP procedure to enforce a RAN-configurable upper bound enabling direct MFBR enforcement at the UE side?",
+   "options": [
+    {
+     "id": "I16.a",
+     "label": "Enhance LCP with RAN-configurable MFBR upper bound enforcement"
+    },
+    {
+     "id": "I16.b",
+     "label": "Do not add MFBR enforcement to LCP"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I17",
+   "title": "UL C-DRX interaction for interactive DL services",
+   "question": "Should RAN2 study how DL transmission for interactive services can be scheduled with considerations of C-DRX to minimize end-to-end round-trip delay?",
+   "options": [
+    {
+     "id": "I17.a",
+     "label": "Study C-DRX-aware DL scheduling for interactive services"
+    },
+    {
+     "id": "I17.b",
+     "label": "Not needed; existing C-DRX operation is sufficient"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I18",
+   "title": "LS to SA2 on service-awareness framework and out-of-order delivery",
+   "question": "Should RAN2 send an LS to SA2 clarifying its understanding of the generic service-awareness framework and asking about out-of-order delivery solutions when multiple QoS flows serve the same application?",
+   "options": [
+    {
+     "id": "I18.a",
+     "label": "Send LS to SA2 covering service-awareness framework understanding and out-of-order delivery issue"
+    },
+    {
+     "id": "I18.b",
+     "label": "Do not send LS; resolve within RAN2 independently"
+    }
+   ],
+   "exclusive": true
+  }
+ ],
+ "documents": [
+  {
+   "tdoc": "R2-2601464",
+   "source": "Qualcomm Incorporated",
+   "companies": [
+    "Qualcomm"
+   ],
+   "title": "Discussion on QoS and service awareness",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601487",
+   "source": "China Telecom",
+   "companies": [
+    "China Telecom"
+   ],
+   "title": "Discussion on QoS and service-awareness for 6G",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601557",
+   "source": "OPPO, LG Electronics Inc., Peng Cheng Laboratory, TCL, Lenovo, Huawei, HiSilicon, CAICT, NEC, Ofinno, CSCN",
+   "companies": [
+    "OPPO",
+    "LG Electronics",
+    "Peng Cheng Laboratory",
+    "TCL",
+    "Lenovo",
+    "Huawei",
+    "HiSilicon",
+    "CAICT",
+    "NEC",
+    "Ofinno",
+    "CSCN"
+   ],
+   "title": "Generic framework for QoS and service-awareness",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601567",
+   "source": "DOCOMO Beijing Labs",
+   "companies": [
+    "DOCOMO Beijing Labs"
+   ],
+   "title": "Dicussion on QoS and Service-awareness",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601830",
+   "source": "Apple",
+   "companies": [
+    "Apple"
+   ],
+   "title": "Views on 6G User Plane: QoS and User Experience",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601893",
+   "source": "Nokia",
+   "companies": [
+    "Nokia"
+   ],
+   "title": "QoS, QoE and SCA",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601992",
+   "source": "InterDigital",
+   "companies": [
+    "InterDigital"
+   ],
+   "title": "RAN-awareness of traffic characteristics, QoS principles",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602127",
+   "source": "Lenovo",
+   "companies": [
+    "Lenovo"
+   ],
+   "title": "On 6G QoS Framework",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602249",
+   "source": "Ericsson",
+   "companies": [
+    "Ericsson"
+   ],
+   "title": "RAN aspects of QoS, Service characteristics awareness, and Observability",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602345",
+   "source": "MediaTek Inc.",
+   "companies": [
+    "MediaTek"
+   ],
+   "title": "Design consideration for 6G QoS framework",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602412",
+   "source": "CMCC",
+   "companies": [
+    "CMCC"
+   ],
+   "title": "Considerations on QoS framework and service-awareness information  in 6GR UP",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602510",
+   "source": "Futurewei",
+   "companies": [
+    "Futurewei"
+   ],
+   "title": "Further discussions on service-characteristics awareness",
+   "agenda_item": "9.3.1.2",
+   "summary": false
+  }
+ ],
+ "items": [
+  {
+   "ref": "R2-2601464 O1",
+   "tdoc": "R2-2601464",
+   "kind": "observation",
+   "text": "The QoS and traffic classification framework in NR is general and flexible to many different types of traffic. RAN2 can assume the same framework applies pending further input from SA2."
+  },
+  {
+   "ref": "R2-2601464 P1",
+   "tdoc": "R2-2601464",
+   "kind": "proposal",
+   "text": "RAN2 assumes the following QoS framework as a baseline, subject to confirmation by SA2: - QoS flow is the finest granularity for QoS differentiation in the PDU session. - In AS, the identification of traffic is based on QFI. - A QoS flow is mapped into a single DRB"
+  },
+  {
+   "ref": "R2-2601464 O2",
+   "tdoc": "R2-2601464",
+   "kind": "observation",
+   "text": "The QoS framework in 6G needs to be more adaptive than the legacy, to support the new use cases with more dynamic traffic and QoS requirements."
+  },
+  {
+   "ref": "R2-2601464 O3",
+   "tdoc": "R2-2601464",
+   "kind": "observation",
+   "text": "Part of the QoS adaptation should be executed within the access network, to achieve the required low latency for 6G."
+  },
+  {
+   "ref": "R2-2601464 P2",
+   "tdoc": "R2-2601464",
+   "kind": "proposal",
+   "text": "Study RAN2 aspects of dynamic QoS in at least the following scenarios: - An application may dynamically switch its traffic between a set of QoS flows; - A QoS flow may dynamically change one of its QoS attributes; - PDUs (PDU sets) within the same QoS flow may have varying QoS attributes."
+  },
+  {
+   "ref": "R2-2601464 P3",
+   "tdoc": "R2-2601464",
+   "kind": "proposal",
+   "text": "Study at least the following RAN2 solutions to support dynamic QoS in the target use cases listed in Proposal 2: - New AS signaling to enable dynamic switch between alternative QoS profiles at both RAN and UE; - Which Layer‑2 parameters need to be pre-configured with multiple values for jointly adaptation with their associated QoS attributes; - Options to enable differentiated QoS handling within the same QoS flow."
+  },
+  {
+   "ref": "R2-2601464 O4",
+   "tdoc": "R2-2601464",
+   "kind": "observation",
+   "text": "The opportunity in 6G is to detect suboptimal performance of one or more users’ applications and identify which parameters in the configuration can be changed to improve performance."
+  },
+  {
+   "ref": "R2-2601464 P4",
+   "tdoc": "R2-2601464",
+   "kind": "proposal",
+   "text": "RAN2 to study dynamic adaptation of L2 parameters for QoE optimization. The study can be use-case driven and aims to identify whether additional mechanisms are needed beyond existing features in 5G to support the expected traffic."
+  },
+  {
+   "ref": "R2-2601487 O1",
+   "tdoc": "R2-2601487",
+   "kind": "observation",
+   "text": "6G is expected to support diverse and dynamic traffic with time-varying QoS requirements, which necessitates low latency and efficient QoS adaptation mechanisms to cope with traffic variations."
+  },
+  {
+   "ref": "R2-2601487 O2",
+   "tdoc": "R2-2601487",
+   "kind": "observation",
+   "text": "6G immersive communication is characterized by interdependent multi-modal flows (e.g., video, audio, and haptic) with diverse traffic patterns and stringent synchronization requirements across single or multiple UEs, necessitating coordinated L2 handling and joint QoS adaptation to satisfy human perceptual thresholds."
+  },
+  {
+   "ref": "R2-2601487 O3",
+   "tdoc": "R2-2601487",
+   "kind": "observation",
+   "text": "The legacy 5G QoS framework based on GBR resource types and strict PDB/PER enforcement is optimized for deterministic services, leading to significant spectral inefficiency and resource over-provisioning when handling the non-deterministic, bursty traffic patterns of 6G immersive services."
+  },
+  {
+   "ref": "R2-2601487 P1",
+   "tdoc": "R2-2601487",
+   "kind": "proposal",
+   "text": "RAN2 to study the evolution of the 6G QoS mechanism toward a dynamic and service-aware model, focusing on supporting finer QoS granularity and rapid adaptation to accommodate the multi-dimensional variability and time-varying requirements of 6G services (e.g., Mobile AI and immersive communication) while ensuring efficient resource utilization."
+  },
+  {
+   "ref": "R2-2601487 O4",
+   "tdoc": "R2-2601487",
+   "kind": "observation",
+   "text": "While the 5GS QoS Flow concept provides a stable baseline for 6G, the current flow-level granularity is too coarse to track the rapid traffic variations and differentiated packet importance inherent in Mobile AI and multi-modal services."
+  },
+  {
+   "ref": "R2-2601487 P2",
+   "tdoc": "R2-2601487",
+   "kind": "proposal",
+   "text": "RAN2 to consider the 5GS QoS Flow as the baseline for 6G, while investigating enhancements to support finer granularity to enable rapid, autonomous QoS adjustment within the Access Stratum."
+  },
+  {
+   "ref": "R2-2601487 O5",
+   "tdoc": "R2-2601487",
+   "kind": "observation",
+   "text": "Legacy LCP procedures treat all PDUs within a DRB uniformly, which fails to accommodate the high intra-flow variability of 6G services and leads to HOL blocking of critical data units."
+  },
+  {
+   "ref": "R2-2601487 O6",
+   "tdoc": "R2-2601487",
+   "kind": "observation",
+   "text": "Configuring QoS requirements directly within the User Plane allows the MAC layer to adapt to traffic fluctuations in real-time, bypassing the signaling delays associated with RRC-based reconfiguration."
+  },
+  {
+   "ref": "R2-2601487 P3",
+   "tdoc": "R2-2601487",
+   "kind": "proposal",
+   "text": "RAN2 to study the enhancement of the MAC layers to support PDU Set-level prioritization by configuring QoS information directly in the User Plane to address high intra-flow variability and ensure the timely delivery of critical data units within a multi-modal session."
+  },
+  {
+   "ref": "R2-2601487 O7",
+   "tdoc": "R2-2601487",
+   "kind": "observation",
+   "text": "In the current 5GS QoS framework, the lack of RAN/UE awareness regarding the AL-FEC structure within a PDU Set leads to significant resource inefficiency."
+  },
+  {
+   "ref": "R2-2601487 P4",
+   "tdoc": "R2-2601487",
+   "kind": "proposal",
+   "text": "RAN2 to study the introduction of an AL-FEC aware L2 protocol stack and corresponding enhancements to enable differentiated handling of source and repair packets based on application-layer reconstruction requirements."
+  },
+  {
+   "ref": "R2-2601487 P5",
+   "tdoc": "R2-2601487",
+   "kind": "proposal",
+   "text": "If RAN2 agrees to study AL-FEC awareness mechanisms, the study should focus on proactive L2 discard of redundant PDUs upon meeting reconstruction targets and cross-PDU multiplexing strategies to enhance transmission diversity by mapping packets of the same AL-FEC frame to uncorrelated radio resources."
+  },
+  {
+   "ref": "R2-2601487 O8",
+   "tdoc": "R2-2601487",
+   "kind": "observation",
+   "text": "For AI-native traffic utilizing generative reconstruction, traditional bit-level reliability metrics are insufficient."
+  },
+  {
+   "ref": "R2-2601487 P6",
+   "tdoc": "R2-2601487",
+   "kind": "proposal",
+   "text": "From RAN2 perspective, performance evaluation and resource management should transition toward Semantic Integrity. RAN2 to study proactive PDU Set discarding and adaptive retransmission thresholds for error-resilient AI/ML traffic."
+  },
+  {
+   "ref": "R2-2601557 O1",
+   "tdoc": "R2-2601557",
+   "kind": "observation",
+   "text": "In 5G, only the packets from XR service is differentiated (i.e. PDU set), i.e. UL up to UE implementation and DL visible to RAN via CN indication in GTP-U header. However, 6G should be able to support diverse applications (e.g. immersive communication and mobile AI traffic), with various transmission requirements for different packets within a certain service flow (or QoS flow)."
+  },
+  {
+   "ref": "R2-2601557 O2",
+   "tdoc": "R2-2601557",
+   "kind": "observation",
+   "text": "When different QoS flows with different QoS requirements from the same service are mapped to different DRBs, the packets delivered from AS to upper layer will be out-of-order, which causes throughput reduction, extra signalling overheads and redundant packet transmission (e.g. due to TCP fast retransmission and flow control)."
+  },
+  {
+   "ref": "R2-2601557 P1",
+   "tdoc": "R2-2601557",
+   "kind": "proposal",
+   "text": "The service-awareness framework that supports APP to UE indication for UL and CN to RAN indication for DL should be applicable to various applications (e.g. immersive communication and mobile AI traffics), with the requirement that different packets within a certain service can have dynamic/adaptive QoS requirement."
+  },
+  {
+   "ref": "R2-2601557 P2",
+   "tdoc": "R2-2601557",
+   "kind": "proposal",
+   "text": "RAN2 assumes that the service-awareness for both UL and DL include: - QoS flow level differentiated QoS requirement - Packet/burst level differentiated QoS requirement within a QoS flow"
+  },
+  {
+   "ref": "R2-2601557 P3",
+   "tdoc": "R2-2601557",
+   "kind": "proposal",
+   "text": "Send an LS to SA2 to clarify the followings: - Provide the RAN2 understandings on a generic framework for service-awareness, as given in Proposal 1 and 2. - Explain the out-of-order delivery issue from AS to upper layer when multiple QoS flows are used to differentiate the QoS requirements of different packets within the same application. - Ask SA2/SA4 whether standard solution(s) will be provided to AS layer to support the service-awareness in UL for UE and/or in DL for RAN, so that the AS layer is aware of the differentiated packet transmission requirements for a service."
+  },
+  {
+   "ref": "R2-2601567 O2",
+   "tdoc": "R2-2601567",
+   "kind": "observation",
+   "text": "- Video-on-demand applications adjust their video bitrate to the available link speed that they probed by TCP’s/QUIC’s congestion control."
+  },
+  {
+   "ref": "R2-2601567 O3",
+   "tdoc": "R2-2601567",
+   "kind": "observation",
+   "text": "- Real-time video applications use congestion control to adjust their video bitrate to the available link capacity. To reduce queueing delay and to avoid congestion related losses, these applications are typically cautious and back-off their media rate more conservatively than VOD applications would do."
+  },
+  {
+   "ref": "R2-2601567 O1",
+   "tdoc": "R2-2601567",
+   "kind": "observation",
+   "text": "- The unique feature of 6G AI traffic can be further abstracted into the following key aspects: - Multi-modality - E2E latency - Error tolerance (if two-sided model is applied)"
+  },
+  {
+   "ref": "R2-2601567 P1",
+   "tdoc": "R2-2601567",
+   "kind": "proposal",
+   "text": "- RAN2 to study a generalized service-awareness framework, including assistance information exposure from UE to RAN, and the corresponding awareness framework in XR could serve as a starting point."
+  },
+  {
+   "ref": "R2-2601567 P2",
+   "tdoc": "R2-2601567",
+   "kind": "proposal",
+   "text": "- RAN2 to study a QoS adaptation framework to support traffic with highly dynamic characteristics and requirements."
+  },
+  {
+   "ref": "R2-2601567 P3",
+   "tdoc": "R2-2601567",
+   "kind": "proposal",
+   "text": "- RAN2 to consider congestion control and rate adaptiveness when designing enhancements for both non-AI and AI traffic."
+  },
+  {
+   "ref": "R2-2601830 O1",
+   "tdoc": "R2-2601830",
+   "kind": "observation",
+   "text": "In some 6G use cases such as immersive XR, the packets on the same traffic flow do not necessarily have the same reliability target."
+  },
+  {
+   "ref": "R2-2601830 O2",
+   "tdoc": "R2-2601830",
+   "kind": "observation",
+   "text": "In tethering use cases, the air interface delay budget may be dynamically changed to ensure the end-to-end latency requirement can be satisfied."
+  },
+  {
+   "ref": "R2-2601830 P1",
+   "tdoc": "R2-2601830",
+   "kind": "proposal",
+   "text": "In addition to AI applications, RAN2 can agree that the characteristics of varying QoS requirement can also exist in other use cases, including Immersive XR and Tethering-based scenarios."
+  },
+  {
+   "ref": "R2-2601830 P2",
+   "tdoc": "R2-2601830",
+   "kind": "proposal",
+   "text": "To cope with dynamic QoS requirement based on Application/Service awareness, RAN2 should prioritize the study on how the UE can adapt the radio treatment for a UL traffic flow in a dynamic manner."
+  },
+  {
+   "ref": "R2-2601830 P3",
+   "tdoc": "R2-2601830",
+   "kind": "proposal",
+   "text": "RAN2 can consider the following options to dynamically provide differentiated radio treatments for packets on one traffic flow: - Option 1: A QoS flow may be associated to multiple DRBs, and the transmitter can select the DRB to transmit a packet from this QoS flow. - Option 2: A DRB may be associated to multiple RLCs/LCHs, and the transmitter can select the RLC/LCH to transmit a packet from this DRB. - Option 3: A DRB may be configured with multiple sets of parameters, and the transmitter can switch the parameter set to transmit a packet from this DRB."
+  },
+  {
+   "ref": "R2-2601830 P4",
+   "tdoc": "R2-2601830",
+   "kind": "proposal",
+   "text": "To enhance user experience, RAN2 can study if the UE can provide some recommendations to RAN regarding dynamic adjustment of DL QoS flow prioritization."
+  },
+  {
+   "ref": "R2-2601830 P5",
+   "tdoc": "R2-2601830",
+   "kind": "proposal",
+   "text": "To minimize end-to-end round trip delay and optimize user experience, RAN2 can study how DL transmission for interactive services can be scheduled timely with considerations of C-DRX."
+  },
+  {
+   "ref": "R2-2601893 P1",
+   "tdoc": "R2-2601893",
+   "kind": "proposal",
+   "text": "RAN2 to identify which scenarios would most benefit from RAN-level enhancements, and hence should be prioritized in RAN2:"
+  },
+  {
+   "ref": "R2-2601893 P2",
+   "tdoc": "R2-2601893",
+   "kind": "proposal",
+   "text": "RAN2 to consider efficient exposure of service relevant information (in terms of granularity and dynamicity) to enable improved L2 handling, with consideration of signalling overhead and implementation impact, in close coordination with RAN3."
+  },
+  {
+   "ref": "R2-2601893 P3",
+   "tdoc": "R2-2601893",
+   "kind": "proposal",
+   "text": "RAN2 study congestion- and service-aware dynamic control of UL transmission in scenario A, aiming to adapt uplink behaviour based on real-time network conditions and application/service-relevant information."
+  },
+  {
+   "ref": "R2-2601893 P4",
+   "tdoc": "R2-2601893",
+   "kind": "proposal",
+   "text": "QoS flow remains the finest granularity in 6G QoS framework, while retaining flexible mapping to RBs (1:1 and N:1) and enabling enhancements for more explicit QoS flow-level handling in RAN."
+  },
+  {
+   "ref": "R2-2601893 P5",
+   "tdoc": "R2-2601893",
+   "kind": "proposal",
+   "text": "RAN2 study for enhanced observability for 6G to enable accurate measurement of per QoS flow performance, including packet delay."
+  },
+  {
+   "ref": "R2-2601893 P6",
+   "tdoc": "R2-2601893",
+   "kind": "proposal",
+   "text": "For 6G, the LCP procedure should be enhanced to support and enforce a RAN-configurable upper bound, enabling direct MFBR enforcement at the UE side."
+  },
+  {
+   "ref": "R2-2601893 P7",
+   "tdoc": "R2-2601893",
+   "kind": "proposal",
+   "text": "RAN2 study how to provide more flexible prioritization and efficient resource management for uplink control information, including MAC CEs and RLC/PDCP control PDUs."
+  },
+  {
+   "ref": "R2-2601992 O1",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "Large volumes of traffic in 6G networks will exhibit highly dynamic, varying and irregular patterns (e.g., rate, latency, burstiness)."
+  },
+  {
+   "ref": "R2-2601992 O2",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "Traffic characteristics include cases where packets within the same data flow may have differing QoS requirements (e.g., data burst)."
+  },
+  {
+   "ref": "R2-2601992 O3",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "One possible RAN-based classification function is a bursty traffic detection function that uses parameters such as packet size thresholds, data volume thresholds, and observation time windows."
+  },
+  {
+   "ref": "R2-2601992 O4",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "Experiment results on a real-time wireless platform with an AI-enabled application exhibiting uplink data bursts, shows up to a 3x reduction in RB usage per slot for burst data packets between a high priority flow compared to another flow configured with burst-aware scheduling."
+  },
+  {
+   "ref": "R2-2601992 O5",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "6GR aims to support RAN-awareness of traffic characteristics, mechanisms such as enhanced packet filtering, explicit packet markings, and/or a parametrized packet classification function may be required (e.g., detection of traffic patterns such as data bursts based on packet-level attributes)."
+  },
+  {
+   "ref": "R2-2601992 P1",
+   "tdoc": "R2-2601992",
+   "kind": "proposal",
+   "text": "6GR supports classification of packets based on enhanced packet filters and/or explicit packet markings to enable differentiated QoS treatment at packet level."
+  },
+  {
+   "ref": "R2-2601992 P2",
+   "tdoc": "R2-2601992",
+   "kind": "proposal",
+   "text": "6GR supports a RAN-based packet classification function with configurable parameters to support intra-flow per-packet classification for differentiated QoS treatment."
+  },
+  {
+   "ref": "R2-2601992 O6",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "NR QoS framework provides semi-static mapping of all packets in a data flow to a single QoS treatment within the RAN. As a result, all packets carried over the same DRB are subject to uniform QoS treatment within the RAN protocol stack."
+  },
+  {
+   "ref": "R2-2601992 P3",
+   "tdoc": "R2-2601992",
+   "kind": "proposal",
+   "text": "6GR supports dynamic mapping of a PDU to one of the applicable QoS configurations based on the outcome of the PDU’s classification."
+  },
+  {
+   "ref": "R2-2601992 O7",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "QoS handling at per-packet or per-packet-group granularity can enable more lightweight and efficient differentiated treatment compared to per-DRB granularity."
+  },
+  {
+   "ref": "R2-2601992 O8",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "Per-packet or per-packet-group QoS granularity enables more fine-grained and dynamic mapping of traffic to QoS treatment within a data flow."
+  },
+  {
+   "ref": "R2-2601992 O9",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "Finer QoS granularity can reduce resource over-provisioning by allowing resource allocation to better match the instantaneous traffic characteristics."
+  },
+  {
+   "ref": "R2-2601992 O10",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "Efficient support of traffic with bursty or variable characteristics may benefit from enhanced RAN awareness and reporting of packet-level traffic characteristics (e.g., burst arrival, size, or duration)."
+  },
+  {
+   "ref": "R2-2601992 O11",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "Scheduler timely knowledge of burst information for the uplink in a BSR enables up to 4x improvement in burst transmission latency, and up to 1.6x in resource usage efficiency per slot compared to best effort and high priority QoS flow respectively."
+  },
+  {
+   "ref": "R2-2601992 P4",
+   "tdoc": "R2-2601992",
+   "kind": "proposal",
+   "text": "6GR supports uplink scheduling information that includes reporting and/or indication of packet-level traffic characteristics (e.g., burst-related information) to assist the scheduler in efficient resource allocation."
+  },
+  {
+   "ref": "R2-2601992 O12",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "Static QoS configurations (e.g., fixed QoS parameters per flow or DRB) may lead to suboptimal performance under time-varying conditions."
+  },
+  {
+   "ref": "R2-2601992 O13",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "Frequent QoS reconfiguration via higher-layer signaling may introduce latency and signaling overhead, limiting responsiveness to fast traffic or channel variations."
+  },
+  {
+   "ref": "R2-2601992 O14",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "Traffic characteristics (e.g., burstiness, latency sensitivity) and application requirements may change on timescales shorter than typical RRC reconfiguration procedures."
+  },
+  {
+   "ref": "R2-2601992 O15",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "6GR ability to maintain target QoS is affected by dynamically varying radio and network conditions (e.g., load, interference, mobility)."
+  },
+  {
+   "ref": "R2-2601992 O16",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "6GR aims to maintain end-user QoE despite changing network conditions and traffic characteristics."
+  },
+  {
+   "ref": "R2-2601992 P5",
+   "tdoc": "R2-2601992",
+   "kind": "proposal",
+   "text": "6GR supports QoS parameter ranging with dynamic network control of applicable configuration to enable fast and low-overhead QoS adjustments."
+  },
+  {
+   "ref": "R2-2601992 P6",
+   "tdoc": "R2-2601992",
+   "kind": "proposal",
+   "text": "6GR supports UE-autonomous selection of QoS parameters within network-configured range to improve latency and responsiveness."
+  },
+  {
+   "ref": "R2-2601992 O17",
+   "tdoc": "R2-2601992",
+   "kind": "observation",
+   "text": "QoE degradation may not always be directly observable from QoS metrics alone, motivating mechanisms that incorporate QoE-related measurements."
+  },
+  {
+   "ref": "R2-2601992 P7",
+   "tdoc": "R2-2601992",
+   "kind": "proposal",
+   "text": "6GR supports QoE-aware QoS adaptation based on observed or reported QoE-related metrics."
+  },
+  {
+   "ref": "R2-2602127 O1",
+   "tdoc": "R2-2602127",
+   "kind": "observation",
+   "text": "In the initial phase of 5G, QoS flow is the finest granularity of QoS differentiation while DRB is used for data transmission on Uu interface."
+  },
+  {
+   "ref": "R2-2602127 O2",
+   "tdoc": "R2-2602127",
+   "kind": "observation",
+   "text": "In Release-18, finer granularity of QoS differentiation than QoS flow was introduced, e.g., PDU set, data burst, TSCAI and uplink assistance information for XR services."
+  },
+  {
+   "ref": "R2-2602127 O3",
+   "tdoc": "R2-2602127",
+   "kind": "observation",
+   "text": "In Release-19, MMSID was introduced to support multi-modal services and further enhancements made to data burst (including data burst size and time to next burst)."
+  },
+  {
+   "ref": "R2-2602127 O4",
+   "tdoc": "R2-2602127",
+   "kind": "observation",
+   "text": "In Release-20, RAN2 will study transmission characteristics and potential enhancements of uplink mobile AI services."
+  },
+  {
+   "ref": "R2-2602127 O5",
+   "tdoc": "R2-2602127",
+   "kind": "observation",
+   "text": "Finer-grained multi-modal service awareness and dependent transmission (e.g. synchronization transmission requirements awareness, packet or PDU set based dependence) can assist RAN nodes in optimizing scheduling."
+  },
+  {
+   "ref": "R2-2602127 O6",
+   "tdoc": "R2-2602127",
+   "kind": "observation",
+   "text": "SA4/SA2 need to first study potential enhancements required for the sufficient support of multi-modality services."
+  },
+  {
+   "ref": "R2-2602127 O7",
+   "tdoc": "R2-2602127",
+   "kind": "observation",
+   "text": "Dynamic QoS adaptation based on radio condition, UE power consumption and computing resource availability is needed, e.g., to support dynamic splitting/offloading rendering tasks."
+  },
+  {
+   "ref": "R2-2602127 P1",
+   "tdoc": "R2-2602127",
+   "kind": "proposal",
+   "text": "RAN2 agrees to adopt XR Release-18 and Release-19 enhancements for finer-grained QoS differentiation as 6G Day 1 features, including PDU sets, data bursts, and MMSID awareness at the RAN."
+  },
+  {
+   "ref": "R2-2602127 P2",
+   "tdoc": "R2-2602127",
+   "kind": "proposal",
+   "text": "RAN2 to study the impact on Layer 2, e.g., to adapt uplink transmission parameters based on data importance, or provide finer-grained assistance information such as per packet importance related buffer status information to the network."
+  },
+  {
+   "ref": "R2-2602127 P3",
+   "tdoc": "R2-2602127",
+   "kind": "proposal",
+   "text": "Before discussing enhancements on the multi-modal services in RAN2, SA4/SA2 need to first study potential enhancements required for the sufficient support of multi-modality services."
+  },
+  {
+   "ref": "R2-2602127 P4",
+   "tdoc": "R2-2602127",
+   "kind": "proposal",
+   "text": "RAN2 should study to support dynamic QoS adaptation, e.g., based on dynamic traffic awareness, which includes the following options: 1a) a QoS flow with a range of values of QoS parameters, 1b) a QoS flow with multiple QoS profiles; and 2) dynamic mapping of application traffic to the multiple QoS flows."
+  },
+  {
+   "ref": "R2-2602127 P5",
+   "tdoc": "R2-2602127",
+   "kind": "proposal",
+   "text": "RAN2 should study layer 2 impacts (e.g., adaptation of LCP /retransmission of packets of a DRB) caused by dynamic QoS adaptation."
+  },
+  {
+   "ref": "R2-2602127 P6",
+   "tdoc": "R2-2602127",
+   "kind": "proposal",
+   "text": "RAN2 can start the study on whether and how token-based services impact Layer 2 (e.g., scheduling) once the SA4 provides its response."
+  },
+  {
+   "ref": "R2-2602249 O1",
+   "tdoc": "R2-2602249",
+   "kind": "observation",
+   "text": "NR traffic characteristics studies performed in SA4/RAN1 for XR as well as AI traffic characteristics assumed by RAN2 can be considered as the most relevant baseline for discussions in 6G."
+  },
+  {
+   "ref": "R2-2602249 O2",
+   "tdoc": "R2-2602249",
+   "kind": "observation",
+   "text": "Providing UL burst size and protocol information to the network scheduler can significantly reduce AI data burst delays."
+  },
+  {
+   "ref": "R2-2602249 O3",
+   "tdoc": "R2-2602249",
+   "kind": "observation",
+   "text": "The static nature of the NR LCP mechanism is unable to handle dynamic traffic characteristics and the dynamic nature of the radio link."
+  },
+  {
+   "ref": "R2-2602249 P1",
+   "tdoc": "R2-2602249",
+   "kind": "proposal",
+   "text": "RAN knowledge of burst size is one of the traffic characteristics considered beneficial."
+  },
+  {
+   "ref": "R2-2602249 P2",
+   "tdoc": "R2-2602249",
+   "kind": "proposal",
+   "text": "RAN2 to wait for SA2 conclusion on solutions related to dynamic QoS."
+  },
+  {
+   "ref": "R2-2602249 P3",
+   "tdoc": "R2-2602249",
+   "kind": "proposal",
+   "text": "To improve quality of service of applications, study mechanisms to enhance the uplink scheduling mechanism."
+  },
+  {
+   "ref": "R2-2602249 P4",
+   "tdoc": "R2-2602249",
+   "kind": "proposal",
+   "text": "RAN2 to study how to enable e2e delay observability."
+  },
+  {
+   "ref": "R2-2602345 O1",
+   "tdoc": "R2-2602345",
+   "kind": "observation",
+   "text": "GBR requires a very strict resource reservation to guarantee bit rate, which is not so resource efficient."
+  },
+  {
+   "ref": "R2-2602345 O2",
+   "tdoc": "R2-2602345",
+   "kind": "observation",
+   "text": "Solutions to support dynamic QoS requirements and pre-authorization are under discussion in SA2."
+  },
+  {
+   "ref": "R2-2602345 P1",
+   "tdoc": "R2-2602345",
+   "kind": "proposal",
+   "text": "RAN2 to study how and when the aNB/UE can switch parameters from the range of QoS requirements preconfigured by the CN. (e.g., aNB can change QoS requirements based on what criteria, etc)"
+  },
+  {
+   "ref": "R2-2602345 P2",
+   "tdoc": "R2-2602345",
+   "kind": "proposal",
+   "text": "RAN2 to study how and what information (e.g., traffic types, patterns and corresponding QoS requirements) UE should provide to aNB. (e.g., via UAI message or other mechanisms)"
+  },
+  {
+   "ref": "R2-2602345 P3",
+   "tdoc": "R2-2602345",
+   "kind": "proposal",
+   "text": "RAN2 to study how changes to QoS requirement affect LCP behavior."
+  },
+  {
+   "ref": "R2-2602412 O1",
+   "tdoc": "R2-2602412",
+   "kind": "observation",
+   "text": "Many typical mobile applications may establish a large number of short-lived connections, which results in rapidly changing destination IP addresses and varying IP 5-tuples. Dynamically varying IP 5‑tuples directly leads to frequent and unpredictable changes in the corresponding QoS rules and mappings."
+  },
+  {
+   "ref": "R2-2602412 O2",
+   "tdoc": "R2-2602412",
+   "kind": "observation",
+   "text": "Emerging 6G services have the stringent requirements on QoS metrics (e.g., latency, packet loss rate) and the QoS requirements may be dynamically variable based on real-time states. The existing static QoS mechanism is inherently incapable of adapting to such dynamicity."
+  },
+  {
+   "ref": "R2-2602412 P1",
+   "tdoc": "R2-2602412",
+   "kind": "proposal",
+   "text": "For the 6G new services, a dynamic QoS mechanism is needed to support, where the RAN directly adjusts the QoS requirements of services to ensure the timeliness and reliability of data transmission and processing. In the dynamic QoS mechanism: - The RAN could dynamically adjust the QoS requirements, e.g., Delay Budget, Error Rate, and importance. The granularity of dynamic QoS could be QoS flows, PDU sets or packets. - The QoS flows/PDU sets under the new QoS requirements will be accompanied by adjustments of L2-related parameters, such as remaining time thresholds, discard timers, activation and deactivation of retransmission mechanisms and scheduling priority."
+  },
+  {
+   "ref": "R2-2602412 P2",
+   "tdoc": "R2-2602412",
+   "kind": "proposal",
+   "text": "For the study of dynamic QoS, the following aspects should be considered: - Monitoring of key network indicators - Identification of service types and requirements - The design of the new processing flow - Interaction between RAN and the core network"
+  },
+  {
+   "ref": "R2-2602412 O3",
+   "tdoc": "R2-2602412",
+   "kind": "observation",
+   "text": "In 5G, based on the QoS profile/characteristic per PDU Set received from CN, the RAN could be aware of characteristics of the XR service. In order to achieve differentiated PDU set handling in XR, the RAN2 has introduced enhanced mechanisms on PDU discarding and delay-awareness scheduling."
+  },
+  {
+   "ref": "R2-2602412 P3",
+   "tdoc": "R2-2602412",
+   "kind": "proposal",
+   "text": "RAN2 to study the options listed above for service-awareness QoS architecture with considering the SA2 decision on QoS framework enhancement: - Option A: mapping one type of PDU sets/data burst to its dedicated QoS flow and then RAN multiplexes QoS flows to one DRB and different LCHs with differentiated QoS handling. To support this architecture, the RAN should perform enhancement on DRB split or LCP selection procedure. - Option B: mapping multiple type of PDU sets/data burst to one QoS flow and then RAN maps this QoS flow to its dedicated DRB and different LCHs with differentiated QoS handling. To support this architecture, the RAN should perform enhancement on DRB split or LCP selection procedure. - Option C: mapping multiple type of PDU sets/data burst to one QoS flow and then RAN maps this QoS flow to different DRBs and LCHs with differentiated QoS handling. To support this architecture, the RAN should perform enhancement on DRB mapping rules. - Option D: mapping multiple type of PDU sets/data burst to its dedicated QoS flow and then RAN multiplexes QoS flows to its dedicated DRB and LCH. To support this architecture, the RAN should perform enhancement on DRB mapping rules."
+  },
+  {
+   "ref": "R2-2602412 O4a",
+   "tdoc": "R2-2602412",
+   "kind": "observation",
+   "text": "The QoE measurement collection and reporting, introduced in LTE, can provide service-related information to RAN for evaluating user experience and performing network optimization."
+  },
+  {
+   "ref": "R2-2602412 O4b",
+   "tdoc": "R2-2602412",
+   "kind": "observation",
+   "text": "The QoE metrics reflecting service-related information, e.g., buffer level, playout delay, RTT and call setup time, etc., can be considered in UP functionalities, e.g., resource allocation and priority handling, for better user experience."
+  },
+  {
+   "ref": "R2-2602412 P4",
+   "tdoc": "R2-2602412",
+   "kind": "proposal",
+   "text": "RAN2 is kindly asked to agree that QoE measurement collection can be reused in service awareness information collection in 6G."
+  },
+  {
+   "ref": "R2-2602412 O5a",
+   "tdoc": "R2-2602412",
+   "kind": "observation",
+   "text": "Certain QoE metrics are inherently service-specific, e.g., motion-to-photon latency, holographic synchronization error, while others can be common and generalized across services, e.g., round-trip time, jitter duration, etc."
+  },
+  {
+   "ref": "R2-2602412 O5b",
+   "tdoc": "R2-2602412",
+   "kind": "observation",
+   "text": "QoE-related information can be made visible to the RAN via UE reporting, service-exposure APIs, AT command or CP/UP signalling."
+  },
+  {
+   "ref": "R2-2602412 O5c",
+   "tdoc": "R2-2602412",
+   "kind": "observation",
+   "text": "Abstracted and standardized metrics on round-trip time, synchronization tightness and update urgency allow RAN2 to perform service‑aware resource management without requiring full application semantics."
+  },
+  {
+   "ref": "R2-2602412 P5a",
+   "tdoc": "R2-2602412",
+   "kind": "proposal",
+   "text": "RAN2 may ask SA4 for specifying a minimal set of RVQoE metrics for 6G service awareness, which may include round-trip time, jitter duration, inter-modal synchronization gap, burst periodicity."
+  },
+  {
+   "ref": "R2-2602412 P5b",
+   "tdoc": "R2-2602412",
+   "kind": "proposal",
+   "text": "For certain service, e.g., immersive and haptic, RAN2 may also ask SA4 for specifying service-related RVQoE metrics."
+  },
+  {
+   "ref": "R2-2602510 P1",
+   "tdoc": "R2-2602510",
+   "kind": "proposal",
+   "text": "From Day 1, 6GR should support mechanisms that enable different target error performance for different PDUs within the same QoS flow based on awareness of related information while allowing optimal spectral efficiency."
+  },
+  {
+   "ref": "R2-2602510 P2",
+   "tdoc": "R2-2602510",
+   "kind": "proposal",
+   "text": "The following information may be further studied to dynamically indicate the level of reliability requirement of a PDU, as a starting point: - information indicating a level of reliability requirement of the PDU or of the PDU Set that the PDU belongs to, - information indicating an importance of the PDU or of the PDU Set that the PDU belongs to, - information indicating an inter-dependency of the PDU or of the PDU Set that the PDU belongs to, - information indicating a modality associated with the PDU or associated with the PDU Set that the PDU belongs to, - information indicating a position of the PDU or of the PDU Set that the PDU belongs to within an ADU."
+  },
+  {
+   "ref": "R2-2602510 P3",
+   "tdoc": "R2-2602510",
+   "kind": "proposal",
+   "text": "RAN2 consider supporting selectively PDCP duplication in 6GR on a per PDU basis based on awareness of reliability related information from Day 1."
+  },
+  {
+   "ref": "R2-2602510 P4",
+   "tdoc": "R2-2602510",
+   "kind": "proposal",
+   "text": "For obtaining the awareness of TCP ACKs, RAN2 study the transmitter side approach to support both transmission prioritization on the transmitter side and the selective OOD on the receiver side."
+  },
+  {
+   "ref": "R2-2602510 P5",
+   "tdoc": "R2-2602510",
+   "kind": "proposal",
+   "text": "RAN2 send LS to SA2 (CC RAN3), asking whether the UPF can perform packet classification and marking regarding whether each DL packet of a QoS flow of a TCP stream carries a TCP ACK or not (or whether in-order delivery is required on the DL packet or not)."
+  },
+  {
+   "ref": "R2-2602510 P6",
+   "tdoc": "R2-2602510",
+   "kind": "proposal",
+   "text": "RAN2 consider a hybrid SDU delivery mechanism in 6GR, wherein out-of-order delivery can be selectively applied, e.g., to SDUs carrying a TCP ACK, while in-order delivery is applied to other SDUs of the same DRB."
+  }
+ ],
+ "links": [
+  {
+   "ref": "R2-2601464 O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601464 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601464 O2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601464 O3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601464 P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601464 P2",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601464 P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601464 P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601464 P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601464 P3",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601464 O4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601464 P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 O2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601487 P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601487 O5",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 O6",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 P3",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 O7",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601487 P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601487 O8",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601487 P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601557 O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601557 O1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601557 P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601557 P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601557 P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601557 P3",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601557 P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601567 O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601567 O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601567 O1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601567 P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601567 P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601567 P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601567 P3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601830 O1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601830 O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601830 P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601830 P2",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601830 P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601830 P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601830 P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601830 P3",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601830 P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601830 P5",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601893 P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601893 P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601893 P1",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601893 P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601893 P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601893 P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601893 P3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601893 P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601893 P4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601893 P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601893 P6",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601893 P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O6",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 P3",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O7",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O8",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O9",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O10",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O11",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O12",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O13",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601992 O14",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O15",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O16",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 O17",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601992 P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 O2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 O5",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 O6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 O7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 P2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602127 P5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602127 P6",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602249 O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602249 O2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602249 O3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602249 P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602249 P2",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602249 P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602249 P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602345 O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602345 O2",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602345 P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602345 P1",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602345 P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602345 P3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 P1",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602412 P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 P3",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 O4a",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 O4b",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 O5a",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 O5b",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 O5c",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 P5a",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602412 P5b",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602510 P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602510 P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602510 P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602510 P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602510 P5",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602510 P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The existing NR QoS framework is general and flexible enough to handle many traffic types without redesign.",
+   "quote": "The QoS and traffic classification framework in NR is general and flexible to many different types of traffic.",
+   "tdoc": "R2-2601464",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy quasi-static QoS reconfiguration via multi-hop NAS/NG signaling takes hundreds of milliseconds, far too slow for dynamic use cases.",
+   "quote": "the legacy QoS framework is fundamentally quasi-static and too slow to reconfigure. As QoS negotiation and reconfiguration require multi-hop NAS/NG signaling (through at least AMF, SMF, and PCF), the process takes at least several hundred msec to complete.",
+   "tdoc": "R2-2601464",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Only RAN-level execution can achieve the required ~10s ms latency for QoS adaptation.",
+   "quote": "The only way to achieve latency in the order of 10s msec is to execute most parts of it within the access network.",
+   "tdoc": "R2-2601464",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Core-network-only enhancements cannot eliminate the round-trip signaling chain through multiple CN entities.",
+   "quote": "Even if the core network were made faster internally, any QoS reconfiguration still requires a round-trip signaling chain through multiple core network entities.",
+   "tdoc": "R2-2601464",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Leveraging the existing Alternative QoS Profiles framework reduces design complexity while achieving low-latency goals.",
+   "quote": "The advantage of such a solution is that it can achieve the low-latency design goal by leveraging an existing framework.",
+   "tdoc": "R2-2601464",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple LCHs/RLC entities per DRB allow PDUs with different QoS needs within the same flow to receive differentiated handling.",
+   "quote": "Since PDUs or PDU sets belong to the same QoS flow but require different QoS handling, they need to be served by different LCHs and/or RLC entities or apply different parameter values.",
+   "tdoc": "R2-2601464",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Detecting suboptimal application performance and mapping it to specific L2 parameters enables targeted QoE improvement.",
+   "quote": "The opportunity in 6G lies into making 6G User Plane more adaptive to users' QoE and application needs.",
+   "tdoc": "R2-2601464",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A use-case-driven study approach limits scope and identifies whether additional mechanisms beyond existing 5G features are truly needed.",
+   "quote": "The study can be use-case driven and aims to identify whether additional mechanisms are needed beyond existing features in 5G to support the expected traffic.",
+   "tdoc": "R2-2601464",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS Flow baseline ensures continuity while finer sub-flow granularity enables millisecond-level real-time QoS enforcement",
+   "quote": "maintaining the QoS Flow as a baseline concept ensures architectural continuity and backward compatibility",
+   "tdoc": "R2-2601487",
+   "companies": [
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Uniform per-flow treatment cannot handle differentiated packet importance within a single flow for 6G services",
+   "quote": "the current flow-level granularity is too coarse to track the rapid traffic variations and differentiated packet importance inherent in Mobile AI and multi-modal services",
+   "tdoc": "R2-2601487",
+   "companies": [
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy GBR model causes spectral inefficiency and over-provisioning for non-deterministic bursty 6G traffic",
+   "quote": "leading to significant spectral inefficiency and resource over-provisioning when handling the non-deterministic, bursty traffic patterns of 6G immersive services",
+   "tdoc": "R2-2601487",
+   "companies": [
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "User Plane QoS configuration bypasses high-latency RRC signaling enabling real-time MAC adaptation",
+   "quote": "Configuring QoS requirements directly within the User Plane allows the MAC layer to adapt to traffic fluctuations in real-time, bypassing the signaling delays associated with RRC-based reconfiguration.",
+   "tdoc": "R2-2601487",
+   "companies": [
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uniform LCP across a DRB causes HOL blocking where less critical data stalls time-sensitive PDU Sets",
+   "quote": "Applying a uniform LCP weight to the entire DRB leads to Head-of-Line (HOL) blocking, where less critical data stalls the transmission of time-sensitive PDU Sets during periods of transient congestion.",
+   "tdoc": "R2-2601487",
+   "companies": [
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CP-driven QoS reconfiguration latency is an order of magnitude slower than 6G traffic dynamics at sub-10ms scale",
+   "quote": "The CP latency is an order of magnitude slower than the traffic dynamics, rendering the legacy reconfiguration mechanism ineffective for 6G real-time adaptation.",
+   "tdoc": "R2-2601487",
+   "companies": [
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC awareness saves radio resources by discarding redundant repair PDUs once reconstruction targets are met",
+   "quote": "the uniform treatment of source and repair PDUs results in the unnecessary consumption of radio resources (e.g., PRBs, HARQ processes) for redundant packets that are no longer required for application-layer reconstruction",
+   "tdoc": "R2-2601487",
+   "companies": [
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-PDU multiplexing maps packets of same AL-FEC frame to uncorrelated resources improving diversity gain",
+   "quote": "cross-PDU multiplexing strategies to enhance transmission diversity by mapping packets of the same AL-FEC frame to uncorrelated radio resources",
+   "tdoc": "R2-2601487",
+   "companies": [
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Semantic Integrity metric aligns RAN reliability management with actual application reconstruction potential rather than raw PLR",
+   "quote": "performance evaluation and resource management should transition toward Semantic Integrity",
+   "tdoc": "R2-2601487",
+   "companies": [
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Traditional bit-level metrics misalign with semantic traffic where high PLR may still yield good performance if low-importance features are lost",
+   "quote": "traditional bit-level reliability metrics are insufficient",
+   "tdoc": "R2-2601487",
+   "companies": [
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Diverse 6G service categories including mobile AI, immersive communication, and multi-modal applications all require coordinated QoS enhancements",
+   "quote": "The evolution towards 6G introduces novel service categories, such as mobile AI, immersive communication, and multi-modal applications, which exhibit highly dynamic, heterogeneous, and interdependent traffic characteristics",
+   "tdoc": "R2-2601487",
+   "companies": [
+    "China Telecom"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A generic framework is needed to handle diverse services with dynamic/adaptive QoS requirements, not just XR.",
+   "quote": "the 6G network should be more agile to handle the differentiated packet transmission for various services with a generic framework to handle current and futuristic services.",
+   "tdoc": "R2-2601557",
+   "companies": [
+    "OPPO",
+    "LG Electronics",
+    "Peng Cheng Laboratory",
+    "TCL",
+    "Lenovo",
+    "Huawei",
+    "HiSilicon",
+    "CAICT",
+    "NEC",
+    "Ofinno",
+    "CSCN"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Diverse emerging applications (immersive communication, mobile AI) require broad service-awareness beyond XR-specific handling.",
+   "quote": "With the emerging of diverse services (e.g. immersive communication and mobile AI traffic), the 6G network should be more agile to handle the differentiated packet transmission for various services",
+   "tdoc": "R2-2601557",
+   "companies": [
+    "OPPO",
+    "LG Electronics",
+    "Peng Cheng Laboratory",
+    "TCL",
+    "Lenovo",
+    "Huawei",
+    "HiSilicon",
+    "CAICT",
+    "NEC",
+    "Ofinno",
+    "CSCN"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both QoS-flow-level and packet/burst-level information are needed as the baseline granularity for service-awareness.",
+   "quote": "RAN2 assumes that the service-awareness for both UL and DL include: - QoS flow level differentiated QoS requirement - Packet/burst level differentiated QoS requirement within a QoS flow",
+   "tdoc": "R2-2601557",
+   "companies": [
+    "OPPO",
+    "LG Electronics",
+    "Peng Cheng Laboratory",
+    "TCL",
+    "Lenovo",
+    "Huawei",
+    "HiSilicon",
+    "CAICT",
+    "NEC",
+    "Ofinno",
+    "CSCN"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The existing 5G PDU set concept is too narrow, designed only for XR, and insufficient for broader 6G services.",
+   "quote": "the PDU set concept is designed specifically for XR, as the packets from the same I-frame or P-frame should be discarded together since one packet loss from a single frame will cause the decoding error of the whole frame.",
+   "tdoc": "R2-2601557",
+   "companies": [
+    "OPPO",
+    "LG Electronics",
+    "Peng Cheng Laboratory",
+    "TCL",
+    "Lenovo",
+    "Huawei",
+    "HiSilicon",
+    "CAICT",
+    "NEC",
+    "Ofinno",
+    "CSCN"
+   ]
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SA2 has not addressed the out-of-order delivery issue when multiple QoS flows serve one application, so an LS is needed to coordinate.",
+   "quote": "SA2 has not discussed the out-of-order delivery issue when multiple QoS flows are used for one service, as the out-of-order delivery from AS to upper layer depends on the L2 protocol design in RAN2.",
+   "tdoc": "R2-2601557",
+   "companies": [
+    "OPPO",
+    "LG Electronics",
+    "Peng Cheng Laboratory",
+    "TCL",
+    "Lenovo",
+    "Huawei",
+    "HiSilicon",
+    "CAICT",
+    "NEC",
+    "Ofinno",
+    "CSCN"
+   ]
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Cross-SA/RAN coordination via LS avoids duplicated or conflicting work on service-awareness framework definitions.",
+   "quote": "we consider the 6G should design a generic service-awareness framework with the coordination between RAN and SA.",
+   "tdoc": "R2-2601557",
+   "companies": [
+    "OPPO",
+    "LG Electronics",
+    "Peng Cheng Laboratory",
+    "TCL",
+    "Lenovo",
+    "Huawei",
+    "HiSilicon",
+    "CAICT",
+    "NEC",
+    "Ofinno",
+    "CSCN"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple QoS flows mapped to different DRBs cause out-of-order delivery that degrades TCP performance significantly.",
+   "quote": "When different QoS flows with different QoS requirements from the same service are mapped to different DRBs, the packets delivered from AS to upper layer will be out-of-order, which causes throughput reduction, extra signalling overheads and redundant packet transmission",
+   "tdoc": "R2-2601557",
+   "companies": [
+    "OPPO",
+    "LG Electronics",
+    "Peng Cheng Laboratory",
+    "TCL",
+    "Lenovo",
+    "Huawei",
+    "HiSilicon",
+    "CAICT",
+    "NEC",
+    "Ofinno",
+    "CSCN"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Using multiple QoS flows per service leads to TCP fast retransmission and reduced throughput due to out-of-order delivery at AS-to-upper-layer interface.",
+   "quote": "The out-of-order arrival of packets at the receiving side will impact the data throughput and cause lots of signalling overhead and redundant retransmission due to the gap created by the out-of-order packet arrival at the upper layer protocols, e.g. TCP.",
+   "tdoc": "R2-2601557",
+   "companies": [
+    "OPPO",
+    "LG Electronics",
+    "Peng Cheng Laboratory",
+    "TCL",
+    "Lenovo",
+    "Huawei",
+    "HiSilicon",
+    "CAICT",
+    "NEC",
+    "Ofinno",
+    "CSCN"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Diverse 6G services beyond XR (AI, multi-modal, immersive) will emerge requiring a generalized service-aware framework",
+   "quote": "Looking toward 6G, it is expected that diverse services beyond XR will emerge, such as AI-driven applications, multi-modal interactions, and immersive communication, all of which demand a more generalized and scalable service-aware framework.",
+   "tdoc": "R2-2601567",
+   "companies": [
+    "DOCOMO Beijing Labs"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Current XR-specific mechanisms are difficult to extend to other service types",
+   "quote": "The current service-awareness mechanisms are largely tailored to XR, the signaling and procedures (e.g., PDU Set parameters) are specific to video-frame structures, making it challenging to support diverse service types.",
+   "tdoc": "R2-2601567",
+   "companies": [
+    "DOCOMO Beijing Labs"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current QoS granularity is too coarse for dynamic traffic within same flow",
+   "quote": "the QoS granularity is relatively coarse, i.e., the scheduling and prioritization are same for an entire QoS flow, making it difficult to distinguish packets with dynamic requirements within the same flow.",
+   "tdoc": "R2-2601567",
+   "companies": [
+    "DOCOMO Beijing Labs"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current QoS adaptation involves slow CN-RAN-UE coordination limiting responsiveness",
+   "quote": "the current QoS adaptation typically involves coordination across CN, RAN, and UE (e.g., QoS flow reconfiguration or mapping updates), which results in relatively slow responsiveness and limits the capability to react to fast traffic dynamics.",
+   "tdoc": "R2-2601567",
+   "companies": [
+    "DOCOMO Beijing Labs"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Ignoring congestion control leads to unrealistic assumptions about packet dropping benefits",
+   "quote": "Had congestion control been considered, RAN2 likely would have noticed that there is no need or benefit to drop a significant percentage of IP packets or entire video frames (PDU Sets) from a real-time video stream to trim its media rate to the available link.",
+   "tdoc": "R2-2601567",
+   "companies": [
+    "DOCOMO Beijing Labs"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "End-to-end performance assessment requires considering transport protocol behavior",
+   "quote": "To assess and optimize 6G's end-to-end performance it is therefore necessary to take end-to-end application and transport protocol behaviour into account, for both non-AI and AI traffic.",
+   "tdoc": "R2-2601567",
+   "companies": [
+    "DOCOMO Beijing Labs"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Most discussions so far have ignored interaction with transport-layer mechanisms",
+   "quote": "Most of the discussions have primarily focused on AI traffic characteristics and QoS handling aspects, without considering the interaction with transport-layer mechanisms.",
+   "tdoc": "R2-2601567",
+   "companies": [
+    "DOCOMO Beijing Labs"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two-sided AI model transmission exhibits intrinsic error resilience beyond bit-perfect requirement",
+   "quote": "This kind of transmission exhibits an intrinsic resilience to errors towards specific task instead of requiring bit perfect.",
+   "tdoc": "R2-2601567",
+   "companies": [
+    "DOCOMO Beijing Labs"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packets within the same QoS flow have different importance levels that require differentiated reliability treatment, which cannot be achieved under uniform per-flow handling.",
+   "quote": "it is desirable to make sure high importance packets can be delivered with a higher reliability target",
+   "tdoc": "R2-2601830",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RRC reconfiguration of DRB settings is too slow for real-time dynamic QoS adaptation.",
+   "quote": "the RRC re-configuration for the radio bearer will not be agile enough to cope with such dynamic nature in real-time",
+   "tdoc": "R2-2601830",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE AS has faster access to instantaneous UL traffic status than the network due to closer interactions with the application layer.",
+   "quote": "it is reasonable to presume that the UE AS can more rapidly get a better knowledge about instantaneous status of UL traffic based on closer interactions with UE APP",
+   "tdoc": "R2-2601830",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-configured multiple radio treatment settings enable swift switching without signaling delay.",
+   "quote": "we think it is the best if at least two radio treatment settings pre-configured for one traffic flow. Hence, the UE can switch radio treatment swiftly based on the need and/or characteristics of packets arriving at the buffer.",
+   "tdoc": "R2-2601830",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Network-driven RRC reconfiguration cannot keep up with real-time QoS changes within a flow.",
+   "quote": "the RRC re-configuration for the radio bearer will not be agile enough to cope with such dynamic nature in real-time",
+   "tdoc": "R2-2601830",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Rel-18 UAI indicating average jitter is insufficient for dynamically varying tethering conditions.",
+   "quote": "Rel-18 UAI that indicates an average jitter may be insufficient to facilitate end-to-end latency performance",
+   "tdoc": "R2-2601830",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE awareness of foreground vs background applications can improve perceived user experience by adjusting DL priority.",
+   "quote": "if the UE is aware that the traffic on particular flow(s) are not so critical or urgent based on the user's ongoing activities, it may send a message to recommend (temporary) QoS flow priority adjustment at the RAN side",
+   "tdoc": "R2-2601830",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "C-DRX OFF duration introduces additional delay for DL responses to interactive services, degrading user experience below the Doherty Threshold.",
+   "quote": "if the response cannot be delivered to the user timely due to this delay caused by C-DRX behavior, the user experience would be degraded",
+   "tdoc": "R2-2601830",
+   "companies": [
+    "Apple"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Coordinated handling across multiple QoS flows should not be pursued in RAN2 unless a clear RAN-specific problem is identified beyond SA2 mechanisms.",
+   "quote": "scenario C should not be further pursued in RAN2 unless a clear RAN-specific problem, e.g., which cannot be addressed by use of MMSID and proper configuration of PDB, is identified while taking into account the SA2 conclusion of SA2 from Rel-19.",
+   "tdoc": "R2-2601893",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "TCP ACK prioritization within same LCH may not be feasible or necessary due to piggybacking and in-order delivery requirements.",
+   "quote": "TCP ACK is often piggybacked with payload, making such prioritization not always feasible or required due to the need of in-order delivery.",
+   "tdoc": "R2-2601893",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CN already provides mechanisms to separate mixed traffic via URSP into different PDU sessions mapped to different RBs, making RAN-level differentiation potentially unnecessary.",
+   "quote": "the CN already provides mechanisms to separate such traffic into different PDU sessions via URSP, meaning that it can already be mapped to different RBs today.",
+   "tdoc": "R2-2601893",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current UL transmission procedures are not congestion-aware, leading to inefficiencies where low-priority signaling burdens congested systems.",
+   "quote": "a fundamental limitation remains: the procedures used for UL transmissions such as SR, BSR, LCP, and CG are not inherently congestion-aware. This may lead to inefficiencies in congested scenarios.",
+   "tdoc": "R2-2601893",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Semi-static RRC reconfiguration is too slow and operationally heavy to cope with real-time congestion conditions.",
+   "quote": "such semi-static RRC reconfiguration may be too slow or operationally too heavy to cope with real-time congestion conditions.",
+   "tdoc": "R2-2601893",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining flexible mapping without strict 1:1 enforcement allows both 1:1 and N:1 mapping between QoS flows and RBs.",
+   "quote": "it is preferred to maintain the flexibility available in 5G, i.e., without enforcing a strict 1:1 mapping between QoS flows and RBs, allowing both 1:1 and N:1 mapping.",
+   "tdoc": "R2-2601893",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current RAN operation below PDCP has limited visibility and differentiation of QoS flows mapped to the same RB, indicating room for improvement.",
+   "quote": "current RAN operation, especially below PDCP, has limited visibility and differentiation of QoS flows mapped to the same RB.",
+   "tdoc": "R2-2601893",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE being unaware of MFBR upper bound causes unnecessary transmission beyond MFBR, resulting in resource inefficiency and degrading QoS of other flows.",
+   "quote": "The UE, being unaware of this upper bound, cannot perform any necessary uplink traffic shaping (e.g., de-prioritizing, or applying an upper bound). This may cause the UE to transmit unnecessarily beyond MFBR, resulting in resource inefficiency and potentially degrading the QoS performance of other QoS flows competing for the same UL resources.",
+   "tdoc": "R2-2601893",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Direct UE-side MFBR configuration enhances overall resource efficiency and provides proactive QoS enforcement complementing gNB scheduling.",
+   "quote": "RAN should be able to directly configure a maximum bit rate on the UE, which not only enhances overall resource efficiency but also provides a more proactive way for QoS enforcement, complementing gNB side scheduling decision.",
+   "tdoc": "R2-2601893",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed priority order for MAC CEs lacks adaptability and cannot be adjusted to varying network conditions or diverse service requirements.",
+   "quote": "While this provides a clear hierarchy for LCP, it lacks adaptability and cannot be adjusted to varying network condition or diverse service requirements.",
+   "tdoc": "R2-2601893",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Enhanced observability in 6G will increase volume and variety of UL control information, adding challenges requiring a scalable framework.",
+   "quote": "the need of enhanced observability required by the network and service-aware RAN will likely increase the volume and variety of uplink control information, adding more challenges to the prioritization and resource allocation discussed above.",
+   "tdoc": "R2-2601893",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN-based classification enables detection of burst patterns and efficient resource allocation, demonstrated by 3x RB usage reduction.",
+   "quote": "Experiment results on a real-time wireless platform with an AI-enabled application exhibiting uplink data bursts, shows up to a 3x reduction in RB usage per slot for burst data packets between a high priority flow compared to another flow configured with burst-aware scheduling.",
+   "tdoc": "R2-2601992",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet granularity enables more lightweight and efficient differentiated treatment than per-DRB granularity.",
+   "quote": "QoS handling at per-packet or per-packet-group granularity can enable more lightweight and efficient differentiated treatment compared to per-DRB granularity.",
+   "tdoc": "R2-2601992",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer QoS granularity reduces resource over-provisioning by matching allocation to instantaneous traffic characteristics.",
+   "quote": "Finer QoS granularity can reduce resource over-provisioning by allowing resource allocation to better match the instantaneous traffic characteristics.",
+   "tdoc": "R2-2601992",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst information in BSR enables up to 4x latency improvement and 1.6x resource efficiency gain.",
+   "quote": "Scheduler timely knowledge of burst information for the uplink in a BSR enables up to 4x improvement in burst transmission latency, and up to 1.6x in resource usage efficiency per slot compared to best effort and high priority QoS flow respectively.",
+   "tdoc": "R2-2601992",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS parameter ranging with network control enables fast and low-overhead adjustments without frequent reconfiguration signaling.",
+   "quote": "6GR supports QoS parameter ranging with dynamic network control of applicable configuration to enable fast and low-overhead QoS adjustments.",
+   "tdoc": "R2-2601992",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static QoS configurations lead to suboptimal performance under time-varying conditions.",
+   "quote": "Static QoS configurations (e.g., fixed QoS parameters per flow or DRB) may lead to suboptimal performance under time-varying conditions.",
+   "tdoc": "R2-2601992",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent QoS reconfiguration via higher-layer signaling introduces latency and overhead limiting responsiveness.",
+   "quote": "Frequent QoS reconfiguration via higher-layer signaling may introduce latency and signaling overhead, limiting responsiveness to fast traffic or channel variations.",
+   "tdoc": "R2-2601992",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoE degradation is not always observable from QoS metrics alone, motivating incorporation of QoE measurements.",
+   "quote": "QoE degradation may not always be directly observable from QoS metrics alone, motivating mechanisms that incorporate QoE-related measurements.",
+   "tdoc": "R2-2601992",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic mapping of PDUs to QoS configurations based on classification outcome improves resource efficiency and responsiveness.",
+   "quote": "Flexible and dynamic mapping of packets to QoS treatment based on packet classification results enables the RAN to efficiently support highly dynamic and irregular changes in traffic characteristics, including intra-flow QoS differentiation.",
+   "tdoc": "R2-2601992",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-autonomous selection within configured range leverages real-time UE awareness to improve responsiveness.",
+   "quote": "6GR supports UE-autonomous selection of QoS parameters within network-configured range to improve latency and responsiveness.",
+   "tdoc": "R2-2601992",
+   "companies": [
+    "InterDigital"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Release-18/19 finer-grained QoS differentiation mechanisms (PDU sets, data bursts, MMSID) are proven and should be carried forward as 6G Day 1 features.",
+   "quote": "It makes sense to support the Release-18 and Release-19 enhancements to support finer granularity of QoS differentiation than QoS flow at the 6G Day1.",
+   "tdoc": "R2-2602127",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SA4/SA2 must define multi-modality service requirements before RAN2 can meaningfully discuss corresponding enhancements.",
+   "quote": "Before discussing enhancements in RAN2, SA4/SA2 need to first study potential enhancements required for the sufficient support of multi-modality services, e.g. for downlink.",
+   "tdoc": "R2-2602127",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed guaranteed QoS leads to overprovisioning where reserved resources cannot be reused when traffic is not actively sending.",
+   "quote": "When such application do not send (e.g. a burst of traffic) the resources that the RAN reserved cannot be used for other service flows and/or other UEs.",
+   "tdoc": "R2-2602127",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reconfiguring QoS via existing 5G procedures is too slow to leverage application adaptation needs.",
+   "quote": "Reconfiguration of guaranteed QoS using the 5G procedure is simply not fast enough to leverage application adaption.",
+   "tdoc": "R2-2602127",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A range of QoS parameter values per flow enables dynamic adaptation without full reconfiguration signalling.",
+   "quote": "Option 1a: A range of values for QoS parameters (e.g., a min–max PDB range) for a QoS flow.",
+   "tdoc": "R2-2602127",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple QoS profiles per flow allow the RAN to adjust QoS based on traffic characteristics or content type indicated by UE or UPF.",
+   "quote": "Option 1b: Multiple QoS profiles, each with different QoS requirements associated with the same QoS flow.",
+   "tdoc": "R2-2602127",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer-grained multi-modal awareness including packet/PDU set dependence assists RAN nodes in optimizing scheduling beyond what MMSID alone provides.",
+   "quote": "finer-grained multi-modal service awareness and dependent transmission (e.g. synchronization transmission requirements awareness, packet or PDU set based dependence) can assist RAN nodes in optimizing scheduling",
+   "tdoc": "R2-2602127",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet importance-related buffer status information enables the scheduler to make better UL resource allocation decisions.",
+   "quote": "UE may also provide finer-grained assistance information such as per packet importance related buffer status information to the scheduler.",
+   "tdoc": "R2-2602127",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic QoS adaptation is needed because 5G guaranteed QoS framework only works well for applications with relatively constant traffic characteristics.",
+   "quote": "Such guaranteed QoS framework works well with applications whose traffic characteristics remain relatively constant (such as real time voice, time-sensitive related applications).",
+   "tdoc": "R2-2602127",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing 5G QoS adaptation requires end-to-end NAS and PDU session management signalling which is too heavy for dynamic adaptation.",
+   "quote": "The 5G QoS adaptation needs end to end signalling via NAS and PDU session management related signalling.",
+   "tdoc": "R2-2602127",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing SA4/RAN1 studies for XR and RAN2 AI traffic characteristics provide a comprehensive baseline covering diverse 6G use cases.",
+   "quote": "NR traffic characteristics studies performed in SA4/RAN1 for XR as well as AI traffic characteristics assumed by RAN2 can be considered as the most relevant baseline for discussions in 6G.",
+   "tdoc": "R2-2602249",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Providing UL burst size and transport protocol information to the scheduler significantly reduces file transfer delay during TCP slow start.",
+   "quote": "Providing UL burst size and protocol information to the network scheduler can significantly reduce AI data burst delays.",
+   "tdoc": "R2-2602249",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Knowledge of total burst size enables smarter scheduling by estimating needed grants considering transport protocol limitations.",
+   "quote": "If network has the total AI burst size information (e.g. the application PDU Set size or AI request size) provided up front – it can do smarter scheduling, e.g., estimating how much data that need to be scheduled considering the limitations of the transport protocol.",
+   "tdoc": "R2-2602249",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Standard SR/BSR procedure introduces significant scheduling delay that prevents timely ramp-up of transmission rate.",
+   "quote": "By providing timely and suitable grants during the TCP slow start phase the delay of the ramp up can be significantly reduced, i.e., by reducing the scheduling delay that originates from SR/BSR procedures.",
+   "tdoc": "R2-2602249",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static LCP configuration cannot adapt to dynamic radio link conditions and varying traffic characteristics, leading to suboptimal QoS.",
+   "quote": "The static nature of the NR LCP mechanism is unable to handle dynamic traffic characteristics and the dynamic nature of the radio link.",
+   "tdoc": "R2-2602249",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "With legacy LCP, parameters can only avoid starvation rather than optimizing quality of service for a given application.",
+   "quote": "with the legacy LCP framework, the LCP parameters can only be configured to avoid starvation rather than optimizing the quality of service for a given application.",
+   "tdoc": "R2-2602249",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SA2 has not reached agreements on dynamic QoS solutions, making it impossible to determine RAN impact or needed functionality.",
+   "quote": "SA2 has not yet reached any agreements with regards to the solution or solutions and, therefore, it is not possible to determine the impact in RAN or determine functionality needed in RAN.",
+   "tdoc": "R2-2602249",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Current multi-layer delay measurement approach introduces considerable complexity and estimation errors.",
+   "quote": "This introduces considerable complexity and may lead to estimation errors across protocol layers.",
+   "tdoc": "R2-2602249",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Introducing timestamps at higher RAN layers enables simpler e2e packet delay observation from UPF to UE in both directions.",
+   "quote": "This will enable observing the packet delay in e2e manner from UPF to UE in both directions.",
+   "tdoc": "R2-2602249",
+   "companies": [
+    "Ericsson"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-configured QoS parameter ranges allow fast switching without CN signaling latency, enabling millisecond-level adaptation for 6G services.",
+   "quote": "SMF can pre-authorize aNB with a set of QoS Profiles, when there is QoS adjustment request from UE, aNB can accept and establish DRB without CN involvement to reduce signalling latency to CN.",
+   "tdoc": "R2-2602345",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Pre-establishing multiple DRBs for dynamic switching may consume additional memory buffer at the gNB.",
+   "quote": "this approach might require additional memory buffer consumption for pre-established DRBs.",
+   "tdoc": "R2-2602345",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN2 should wait for SA2 to define the dynamic QoS framework before designing RAN mechanisms, since SA2 work on this topic is already underway.",
+   "quote": "Solutions to support dynamic QoS requirements and pre-authorization are under discussion in SA2.",
+   "tdoc": "R2-2602345",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE has the most comprehensive information about traffic characteristics and user experience, making it the best entity to report differentiated QoS needs to the RAN.",
+   "quote": "user experience is directly reflected (and measured) at the UE side and only UE knows what the QoS requirement is.",
+   "tdoc": "R2-2602345",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without UE reporting, the gNB cannot know application-specific QoS requirements within a flow.",
+   "quote": "The aNB doesn't know the QoS requirements unless UE tells to aNB.",
+   "tdoc": "R2-2602345",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current NR LCP procedure is too static to meet the dynamic nature of new 6G traffic characteristics, potentially degrading user experience.",
+   "quote": "current NR LCP procedure is also quite static, not dynamic enough to meet new traffic characteristics we already agreed from last meeting.",
+   "tdoc": "R2-2602345",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic LCP behavior aligned with QoS changes is needed for delay-critical and dynamic services in 6G.",
+   "quote": "how to consider those dynamic nature along with LCP should be studied in 6G as well.",
+   "tdoc": "R2-2602345",
+   "companies": [
+    "MediaTek"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing static QoS cannot adapt to dynamically variable requirements of emerging 6G services.",
+   "quote": "The existing static QoS mechanism is inherently incapable of adapting to such dynamicity.",
+   "tdoc": "R2-2602412",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN direct adjustment of QoS ensures timeliness and reliability for time-critical services like AI/ML.",
+   "quote": "the RAN directly adjusts the QoS requirements of services according to real-time conditions and adapts to the frequent changes of IP addresses and 5‑tuples, so as to ensure the timeliness and reliability of data transmission and processing",
+   "tdoc": "R2-2602412",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent IP 5-tuple changes cause unpredictable QoS rule changes that challenge scalability of existing mechanisms.",
+   "quote": "Dynamically varying IP 5‑tuples directly leads to frequent and unpredictable changes in the corresponding QoS rules and mappings.",
+   "tdoc": "R2-2602412",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoE metrics alone are insufficient because they do not directly reflect user perceived experience unlike QoS which only captures transport performance.",
+   "quote": "Although QoS can characterize objective network performance, e.g., throughput, latency, and packet loss rate, it does not provide a direct or stable reflection of the user perceived experience.",
+   "tdoc": "R2-2602412",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reusing the existing QMC framework avoids building new measurement infrastructure from scratch.",
+   "quote": "QoE measurement collection can be reused in service awareness information collection in 6G.",
+   "tdoc": "R2-2602412",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Abstracted standardized metrics allow RAN service-aware management without needing full application semantics.",
+   "quote": "Abstracted and standardized metrics on round-trip time, synchronization tightness and update urgency allow RAN2 to perform service‑aware resource management without requiring full application semantics.",
+   "tdoc": "R2-2602412",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RVQoE enables RAN to evolve from transport-only awareness to service state-aware optimization.",
+   "quote": "The introduction of RVQoE enables the network to evolve from being transport performance-aware only towards service state-aware, thereby allowing the RAN to gradually acquire service-oriented awareness capabilities.",
+   "tdoc": "R2-2602412",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Operators need QoE-based optimization to evaluate and improve service quality beyond raw KPIs.",
+   "quote": "QoE has been extensively studied in academia and has gradually become an important basis for PLMN operator to evaluate service quality and perform network optimization",
+   "tdoc": "R2-2602412",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple mapping options (A-D) are needed to support differentiated PDU set/data burst handling within single or multiple QoS flows.",
+   "quote": "No matter one or multiple QFI flows assigned in CN, the gNB/UE is expected differentiated a cluster of PDU set or data burst in single dynamic QoS flow with different DRBs/LCHs to execute QoS processing.",
+   "tdoc": "R2-2602412",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN should study QoS architecture options in coordination with SA2 decisions rather than unilaterally.",
+   "quote": "RAN2 needs to study the options for service-awareness QoS architecture with considering the SA2 decision on QoS framework enhancement",
+   "tdoc": "R2-2602412",
+   "companies": [
+    "CMCC"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uniform PER target within a QoS flow causes P-frames to achieve much better PSER than needed while I-frames remain under-served, wasting spectral efficiency.",
+   "quote": "As a result of the uniform PER target, the achievable PSER among the P-frames is much better than that among the I-frames, even though P-frames are generally less important and less critical than I-frames in terms of their impacts to the overall QoE.",
+   "tdoc": "R2-2602510",
+   "companies": [
+    "Futurewei"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Tokenized AI traffic introduces heterogeneous error-tolerance levels within the same stream, requiring per-PDU reliability awareness from Day 1.",
+   "quote": "it has been suggested that, for tokenized traffics, different tokens within the same traffic stream may have different levels of error-tolerance",
+   "tdoc": "R2-2602510",
+   "companies": [
+    "Futurewei"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Blindly applying PDCP duplication to every PDU on a DRB wastes radio resources.",
+   "quote": "blindly applying PDCP duplication to every PDU on the DRB, like in 5G NR, can waste a lot of radio resources",
+   "tdoc": "R2-2602510",
+   "companies": [
+    "Futurewei"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective per-PDU PDCP duplication based on reliability awareness boosts reliability for delay-bound traffic without wasting resources.",
+   "quote": "selectively applying PDCP duplication based on awareness of reliability related information is an important enabler to meet different target error rates for different PDUs within the same QoS flow while allowing optimal spectral efficiency",
+   "tdoc": "R2-2602510",
+   "companies": [
+    "Futurewei"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fine-tuning ARQ retransmissions per PDU is unsuitable for delay-bound traffic such as mobile AI.",
+   "quote": "Purely relying on fine-tuning the max number of ARQ retransmissions on a per PDU or per PDU Set basis to dynamically meet different target residual error rates may not be suitable for delay-bound traffic such as mobile AI traffic.",
+   "tdoc": "R2-2602510",
+   "companies": [
+    "Futurewei"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TCP ACKs are irrelevant to TCP data packets in terms of delivery order, so selective OOD reduces RTT without harming data delivery.",
+   "quote": "TCP ACK packets received in one direction of a DRB (for acknowledging the TCP data packets sent in the opposite direction of the DRB) are irrelevant to the TCP data packets received in the same direction of the DRB as the TCP ACK packets in terms of their respective delivery order",
+   "tdoc": "R2-2602510",
+   "companies": [
+    "Futurewei"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The transmitter-side approach enables both transmission prioritization of TCP ACKs and selective OOD at the receiver.",
+   "quote": "another benefit of the transmitter side approach is that it enables both the transmission prioritization of TCP ACKs on the transmitter side and the selective OOD on the receiver side",
+   "tdoc": "R2-2602510",
+   "companies": [
+    "Futurewei"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The transmitter-side approach requires over-the-air signaling of per-SDU markings, adding overhead.",
+   "quote": "A major drawback of the transmitter side approach, compared to the receiver side approach, is that it requires the over-the-air signaling of the marking associated with each SDU being transmitted.",
+   "tdoc": "R2-2602510",
+   "companies": [
+    "Futurewei"
+   ]
+  }
+ ],
+ "reported": [],
+ "positions": {
+  "I1": {
+   "Qualcomm": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601464 O1",
+     "R2-2601464 P1"
+    ]
+   },
+   "China Telecom": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601487 O3",
+     "R2-2601487 O4",
+     "R2-2601487 P1",
+     "R2-2601487 P2"
+    ]
+   },
+   "Nokia": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601893 P4"
+    ]
+   },
+   "InterDigital": {
+    "option": "I1.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601992 O2",
+     "R2-2601992 O6",
+     "R2-2601992 O7",
+     "R2-2601992 O8",
+     "R2-2601992 O9"
+    ]
+   },
+   "Lenovo": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602127 O1",
+     "R2-2602127 P1"
+    ]
+   },
+   "CMCC": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2602412 P3"
+    ]
+   }
+  },
+  "I8": {
+   "Qualcomm": {
+    "option": "I8.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601464 O2",
+     "R2-2601464 O3",
+     "R2-2601464 P3"
+    ]
+   },
+   "China Telecom": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601487 O1",
+     "R2-2601487 P1"
+    ]
+   },
+   "DOCOMO Beijing Labs": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601567 P2"
+    ]
+   },
+   "Apple": {
+    "option": "I8.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601830 O2",
+     "R2-2601830 P2"
+    ]
+   },
+   "Nokia": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601893 P3"
+    ]
+   },
+   "InterDigital": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601992 O12",
+     "R2-2601992 O13",
+     "R2-2601992 O14",
+     "R2-2601992 O15",
+     "R2-2601992 P5",
+     "R2-2601992 P6"
+    ]
+   },
+   "Lenovo": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602127 O7",
+     "R2-2602127 P4"
+    ]
+   },
+   "Ericsson": {
+    "option": "I8.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602249 P2"
+    ]
+   },
+   "MediaTek": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602345 O1",
+     "R2-2602345 O2",
+     "R2-2602345 P1"
+    ]
+   },
+   "CMCC": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602412 O1",
+     "R2-2602412 O2",
+     "R2-2602412 P1",
+     "R2-2602412 P2"
+    ]
+   }
+  },
+  "I5": {
+   "Qualcomm": {
+    "option": "I5.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601464 P2"
+    ]
+   },
+   "China Telecom": {
+    "option": "I5.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601487 P1",
+     "R2-2601487 P3"
+    ]
+   },
+   "OPPO": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1",
+     "R2-2601557 P2"
+    ]
+   },
+   "LG Electronics": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1",
+     "R2-2601557 P2"
+    ]
+   },
+   "Peng Cheng Laboratory": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1",
+     "R2-2601557 P2"
+    ]
+   },
+   "TCL": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1",
+     "R2-2601557 P2"
+    ]
+   },
+   "Lenovo": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1",
+     "R2-2601557 P2",
+     "R2-2602127 O2",
+     "R2-2602127 O5",
+     "R2-2602127 P2"
+    ]
+   },
+   "Huawei": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1",
+     "R2-2601557 P2"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1",
+     "R2-2601557 P2"
+    ]
+   },
+   "CAICT": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1",
+     "R2-2601557 P2"
+    ]
+   },
+   "NEC": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1",
+     "R2-2601557 P2"
+    ]
+   },
+   "Ofinno": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1",
+     "R2-2601557 P2"
+    ]
+   },
+   "CSCN": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1",
+     "R2-2601557 P2"
+    ]
+   },
+   "DOCOMO Beijing Labs": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601567 P1"
+    ]
+   },
+   "Apple": {
+    "option": "I5.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601830 O1"
+    ]
+   },
+   "Nokia": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601893 P2",
+     "R2-2601893 P5"
+    ]
+   },
+   "MediaTek": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2602345 P2"
+    ]
+   },
+   "CMCC": {
+    "option": "I5.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602412 P1"
+    ]
+   },
+   "Futurewei": {
+    "option": "I5.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602510 P1",
+     "R2-2602510 P2"
+    ]
+   }
+  },
+  "I6": {
+   "Qualcomm": {
+    "option": "I6.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2601464 P2",
+     "R2-2601464 P3"
+    ]
+   },
+   "China Telecom": {
+    "option": "I6.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601487 O5",
+     "R2-2601487 O6",
+     "R2-2601487 P3"
+    ]
+   },
+   "Apple": {
+    "option": "I6.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2601830 P2",
+     "R2-2601830 P3"
+    ]
+   },
+   "Nokia": {
+    "option": "I6.d",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601893 P1"
+    ]
+   },
+   "InterDigital": {
+    "option": "I6.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2601992 P3"
+    ]
+   },
+   "CMCC": {
+    "option": "I6.d",
+    "stance": "support",
+    "evidence": [
+     "R2-2602412 P1",
+     "R2-2602412 P3"
+    ]
+   }
+  },
+  "I2": {
+   "Qualcomm": {
+    "option": "I2.c",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601464 P2"
+    ]
+   },
+   "China Telecom": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601487 O2",
+     "R2-2601487 P1"
+    ]
+   },
+   "OPPO": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1"
+    ]
+   },
+   "LG Electronics": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1"
+    ]
+   },
+   "Peng Cheng Laboratory": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1"
+    ]
+   },
+   "TCL": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1"
+    ]
+   },
+   "Lenovo": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1"
+    ]
+   },
+   "Huawei": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1"
+    ]
+   },
+   "CAICT": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1"
+    ]
+   },
+   "NEC": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1"
+    ]
+   },
+   "Ofinno": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1"
+    ]
+   },
+   "CSCN": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 O1",
+     "R2-2601557 P1"
+    ]
+   },
+   "DOCOMO Beijing Labs": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601567 O1",
+     "R2-2601567 P1"
+    ]
+   },
+   "Apple": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601830 P1"
+    ]
+   },
+   "Nokia": {
+    "option": "I2.c",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601893 P1"
+    ]
+   },
+   "InterDigital": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601992 O1"
+    ]
+   },
+   "Ericsson": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602249 O1"
+    ]
+   }
+  },
+  "I13": {
+   "Qualcomm": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601464 O4",
+     "R2-2601464 P4"
+    ]
+   },
+   "Apple": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601830 P4"
+    ]
+   },
+   "InterDigital": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601992 O16",
+     "R2-2601992 O17",
+     "R2-2601992 P7"
+    ]
+   },
+   "Ericsson": {
+    "option": "I13.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2602249 P4"
+    ]
+   },
+   "CMCC": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602412 O4a",
+     "R2-2602412 O4b",
+     "R2-2602412 O5a",
+     "R2-2602412 O5b",
+     "R2-2602412 O5c",
+     "R2-2602412 P4",
+     "R2-2602412 P5a",
+     "R2-2602412 P5b"
+    ]
+   }
+  },
+  "I9": {
+   "China Telecom": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601487 O7",
+     "R2-2601487 P4",
+     "R2-2601487 P5"
+    ]
+   },
+   "Nokia": {
+    "option": "I9.b",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601893 P1"
+    ]
+   }
+  },
+  "I10": {
+   "China Telecom": {
+    "option": "I10.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601487 O8",
+     "R2-2601487 P6"
+    ]
+   },
+   "DOCOMO Beijing Labs": {
+    "option": "I10.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601567 O1"
+    ]
+   }
+  },
+  "I18": {
+   "OPPO": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "LG Electronics": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "Peng Cheng Laboratory": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "TCL": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "Lenovo": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "Huawei": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "CAICT": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "NEC": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "Ofinno": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "CSCN": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "Futurewei": {
+    "option": "I18.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602510 P5"
+    ]
+   }
+  },
+  "I4": {
+   "OPPO": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "LG Electronics": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "Peng Cheng Laboratory": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "TCL": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "Lenovo": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601557 P3",
+     "R2-2602127 O3",
+     "R2-2602127 O6",
+     "R2-2602127 P3",
+     "R2-2602127 P6"
+    ]
+   },
+   "Huawei": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "HiSilicon": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "CAICT": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "NEC": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "Ofinno": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "CSCN": {
+    "option": "I4.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601557 P3"
+    ]
+   },
+   "DOCOMO Beijing Labs": {
+    "option": "I4.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601567 O1"
+    ]
+   },
+   "Nokia": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601893 P1"
+    ]
+   },
+   "CMCC": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602412 P3"
+    ]
+   }
+  },
+  "I15": {
+   "DOCOMO Beijing Labs": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601567 P3"
+    ]
+   },
+   "Nokia": {
+    "option": "I15.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601893 P3"
+    ]
+   }
+  },
+  "I17": {
+   "Apple": {
+    "option": "I17.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601830 P5"
+    ]
+   }
+  },
+  "I11": {
+   "Nokia": {
+    "option": "I11.b",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2601893 P1"
+    ]
+   },
+   "Futurewei": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602510 P4",
+     "R2-2602510 P6"
+    ]
+   }
+  },
+  "I16": {
+   "Nokia": {
+    "option": "I16.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601893 P6"
+    ]
+   },
+   "Lenovo": {
+    "option": "I16.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2602127 P5"
+    ]
+   },
+   "Ericsson": {
+    "option": "I16.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602249 O3"
+    ]
+   },
+   "MediaTek": {
+    "option": "I16.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602345 P3"
+    ]
+   }
+  },
+  "I12": {
+   "Nokia": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601893 P7"
+    ]
+   },
+   "InterDigital": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601992 O10",
+     "R2-2601992 O11",
+     "R2-2601992 P4"
+    ]
+   },
+   "Lenovo": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602127 P2"
+    ]
+   },
+   "Ericsson": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602249 O2",
+     "R2-2602249 P1",
+     "R2-2602249 P3"
+    ]
+   }
+  },
+  "I7": {
+   "InterDigital": {
+    "option": "I7.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601992 O3",
+     "R2-2601992 O4",
+     "R2-2601992 O5",
+     "R2-2601992 P1",
+     "R2-2601992 P2"
+    ]
+   }
+  },
+  "I3": {
+   "Lenovo": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602127 O2",
+     "R2-2602127 P1"
+    ]
+   },
+   "CMCC": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602412 O3"
+    ]
+   }
+  },
+  "I14": {
+   "Futurewei": {
+    "option": "I14.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602510 P3"
+    ]
+   }
+  }
+ },
+ "dropped": {
+  "quote_not_found": 1
+ }
+}

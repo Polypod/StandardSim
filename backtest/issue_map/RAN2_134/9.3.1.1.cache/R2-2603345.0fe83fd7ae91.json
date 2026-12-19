@@ -1,0 +1,161 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC-integrated L2 retransmission requires complex DU-CU-UP interactions during handover for security key update",
+   "quote": "complex and tight interactions between DU and CU-UP should be required to perform L2 retransmission by the RLC during handover since the retransmitted SDU at the RLC may need to be transferred or indicated to CU-UP for performing integrity protection/ciphering with a new security key"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP can handle retransmission with security key update without any inter-layer interaction",
+   "quote": "the PDCP can do it without any interactions between RLC and PDCP if all L2 retransmission are integrated into the PDCP"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fast ARQ does not provide sufficient justification for RLC-level integration because buffered SDUs still face head-of-line delays",
+   "quote": "even though retransmission of SDUs is determined by the fast ARQ after receiving the HARQ failure indication, if there are already many SDUs buffered in the RLC retransmission buffer, anyway those SDUs retransmitted by fast ARQ should not be retransmitted right away and needs to be waited until a head of SDUs located in in the retransmission buffer are retransmitted"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP is the natural anchor point for common L2 retransmission due to its role in security and handover",
+   "quote": "The PDCP is an anchor point during handover since security key can be updated and all security-related functionalities are defined in the PDCP."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-DRB transmission mode is inefficient for mixed-type packet flows where different packets have different reliability/latency needs",
+   "quote": "we think that this fixed per DRB transmission mode would be inefficient for such mixed‑type packet flows since required characteristic for each packet is different"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet transmission mode allows a single DRB to serve both lossless and lossy packets efficiently",
+   "quote": "With this per-packet transmission mode, there is no need to differentiate between DRB types, i.e. AM DRB or UM DRB. A single DRB can serve both lossless and lossy transmission per packet basis."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "AI and XR traffic with mixed characteristics will be dominant in 6G, making per-packet mode essential",
+   "quote": "Considering that both AI and XR are killer applications in 6G, we expect that AI and XR-like traffic would be dominant and transmission of such mixed‑type packet flows should be carefully considered and studied for better user experience."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "XR functions from Rel-18/19 form a minimum set needed for immersive communication which is a Day-1 requirement",
+   "quote": "The above functions are minimum set to support XR services, and we believe they should be supported from 6G Day-1."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Further enhanced XR functions including L4S support should be standardized from Day-1 given growing importance of delay-based congestion control",
+   "quote": "The L4S (Low Latency, Low Loss, Scalable throughput) is rapidly growing delay-based congestion control mechanism, and it is expected that the L4S becomes dominant in 6G."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Sharing logical channel between control PDUs and data causes HOL blocking issues",
+   "quote": "L2 control signal (i.e. PDCP Control PDU, RLC Control PDU, MAC CE) and L2 user data are transmitted through a same logical channel or a same MAC PDU, and this causes the HOL (Head-of-Line) blocking issue between control signal and user data."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate paths resolve HOL blocking and enable proper QoS scheduling for both control and user data",
+   "quote": "The above-mentioned HOL blocking issues between control signal and user data make it difficult to provide user data with QoS scheduling and to deliver control signal to the network in time."
+  }
+ ],
+ "reported": []
+}

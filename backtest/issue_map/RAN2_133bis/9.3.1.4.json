@@ -1,0 +1,4108 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.4",
+ "issues": [
+  {
+   "id": "I1",
+   "title": "Explicit HARQ success ACK for UL L2 buffer clearing",
+   "question": "Should RAN2 support an explicit HARQ process success indication (e.g., in DCI) so that the UE can clear corresponding data from uplink L2 buffers upon reception?",
+   "options": [
+    {
+     "id": "I1.a",
+     "label": "Support explicit HARQ success ACK in DCI to enable early L2 buffer clearing"
+    },
+    {
+     "id": "I1.b",
+     "label": "Do not introduce explicit ACK; rely on legacy HARQ feedback and RLC status"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I2",
+   "title": "HARQ NACK-to-ACK error detection and handling",
+   "question": "Should RAN2 study mechanisms for detecting and handling HARQ NACK-to-ACK errors, or leave this to RAN1 / implementation?",
+   "options": [
+    {
+     "id": "I2.a",
+     "label": "RAN2 studies UE-side N2A/DTX2A detection and reporting behaviour (e.g., LS to RAN1, new MAC CE)"
+    },
+    {
+     "id": "I2.b",
+     "label": "Do not pursue N2A/DTX2A handling unless requested by RAN1; treat as extreme corner case"
+    },
+    {
+     "id": "I2.c",
+     "label": "Leave entirely to gNB implementation with robust RAN1 PUCCH design"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I3",
+   "title": "DL fast ARQ standardization approach",
+   "question": "Should RAN2 standardize DL fast ARQ procedures or leave it to gNB implementation?",
+   "options": [
+    {
+     "id": "I3.a",
+     "label": "Standardize DL FARQ with UE assistance information (e.g., abort HARQ retransmissions and trigger RLC retransmission via UE indication)"
+    },
+    {
+     "id": "I3.b",
+     "label": "Leave DL fast ARQ to gNB implementation; no new standardized UE behaviour needed"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I4",
+   "title": "UL HARQ failure indication granularity and triggering",
+   "question": "What is the scope of the UL HARQ failure indication for triggering fast ARQ retransmissions?",
+   "options": [
+    {
+     "id": "I4.a",
+     "label": "TB-level failure indication; UE triggers RLC retransmission for all AM SDUs/segments in the failed TB"
+    },
+    {
+     "id": "I4.b",
+     "label": "CBG-level granularity; only RLC SDUs impacted by failed CBGs are retransmitted"
+    },
+    {
+     "id": "I4.c",
+     "label": "Details of DCI signalling left to RAN1; RAN2 defines UE-triggered RLC retransmission procedure"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I5",
+   "title": "Positive HARQ feedback-assisted RLC enhancement",
+   "question": "Should RAN2 pursue positive HARQ feedback to assist RLC retransmission decisions?",
+   "options": [
+    {
+     "id": "I5.a",
+     "label": "Pursue positive HARQ feedback-assisted RLC enhancement"
+    },
+    {
+     "id": "I5.b",
+     "label": "Do not pursue; expected gain is marginal over legacy RLC"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I6",
+   "title": "Handling of MAC CEs in failed HARQ process",
+   "question": "How should MAC CEs contained in a TB with unsuccessful HARQ termination be handled?",
+   "options": [
+    {
+     "id": "I6.a",
+     "label": "MAC CEs are retriggered/retransmitted at MAC layer upon HARQ failure indication"
+    },
+    {
+     "id": "I6.b",
+     "label": "MAC CE handling is left to Stage 3 specification (FFS)"
+    },
+    {
+     "id": "I6.c",
+     "label": "Only RLC SDU handling is specified; MAC CEs follow existing retransmission rules"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I7",
+   "title": "Higher-layer HOL blocking solution approach",
+   "question": "What approach should RAN2 take to address higher-layer (PDCP/RLC) HOL blocking when multiple QoS flows share a DRB?",
+   "options": [
+    {
+     "id": "I7.a",
+     "label": "Selective out-of-order delivery: allow UE/NW to forward certain PDCP SDUs out-of-order based on criteria"
+    },
+    {
+     "id": "I7.b",
+     "label": "Multiple queues per QoS flow within a DRB at receiver side"
+    },
+    {
+     "id": "I7.c",
+     "label": "Add QFI to PDCP Data PDU header to enable QoS-aware processing"
+    },
+    {
+     "id": "I7.d",
+     "label": "Split one PDCP entity into multiple RLC bearers for different QoS flows/groups"
+    },
+    {
+     "id": "I7.e",
+     "label": "No new mechanism; solve by mapping different QoS flows to different DRBs (implementation)"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I8",
+   "title": "Prohibition of multiple PDCP SN spaces within a DRB",
+   "question": "Should RAN2 commit to not introducing multiple PDCP sequence number spaces within a single DRB as a design principle for HOL blocking solutions?",
+   "options": [
+    {
+     "id": "I8.a",
+     "label": "Yes, prohibit multiple PDCP SN spaces within a DRB"
+    },
+    {
+     "id": "I8.b",
+     "label": "Do not preclude; allow if proven beneficial"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I9",
+   "title": "Lower-layer HOL blocking direction",
+   "question": "What broad direction should RAN2 recommend for solving lower-layer (MAC/CBG) HOL blocking?",
+   "options": [
+    {
+     "id": "I9.a",
+     "label": "Align CB/CBG boundaries with MAC subPDU boundaries"
+    },
+    {
+     "id": "I9.b",
+     "label": "Indicate location of next MAC subPDU header within each CB/CBG unit"
+    },
+    {
+     "id": "I9.c",
+     "label": "Enable early delivery of correctly decoded CBGs without waiting for full TB decode (no metadata change required)"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I10",
+   "title": "Separate metadata in MAC PDU",
+   "question": "Should separate metadata be introduced at the start of a MAC PDU to facilitate early forwarding of subPDUs?",
+   "options": [
+    {
+     "id": "I10.a",
+     "label": "Introduce separate metadata in MAC PDU for hardware-friendly early forwarding"
+    },
+    {
+     "id": "I10.b",
+     "label": "No separate metadata; design solutions that do not impact TB-to-CB splitting"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I11",
+   "title": "LS to SA2 on traffic/QoS differentiation within flows",
+   "question": "Should RAN2 send an LS to SA2 asking whether services/applications can be mapped to different RBs or whether service/application information can be provided to RAN for intra-flow HOL mitigation?",
+   "options": [
+    {
+     "id": "I11.a",
+     "label": "Send LS to SA2 requesting traffic/service identification capabilities"
+    },
+    {
+     "id": "I11.b",
+     "label": "Do not send LS; handle within RAN using existing QoS framework"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I12",
+   "title": "Robustness of UL HARQ/CSI feedback transmission scheme",
+   "question": "Should RAN2 evaluate moving UL HARQ and CSI feedback from NR's PUCCH-based UCI to MAC-level multiplexing in PUSCH payload?",
+   "options": [
+    {
+     "id": "I12.a",
+     "label": "Evaluate PUSCH-payload-based HARQ/CSI feedback as alternative to PUCCH UCI"
+    },
+    {
+     "id": "I12.b",
+     "label": "Retain NR-style PUCCH-based UCI for HARQ/CSI feedback"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I13",
+   "title": "Cross-carrier HARQ support for 6G",
+   "question": "Should RAN2 study support for cross-carrier HARQ in 6G?",
+   "options": [
+    {
+     "id": "I13.a",
+     "label": "Study cross-carrier HARQ support"
+    },
+    {
+     "id": "I13.b",
+     "label": "Do not study cross-carrier HARQ now"
+    }
+   ],
+   "exclusive": true
+  },
+  {
+   "id": "I14",
+   "title": "Faster UL ARQ procedure applicability to NTN",
+   "question": "Should the faster UL ARQ procedure agreed at RAN2-133 be supported for both TN and NTN?",
+   "options": [
+    {
+     "id": "I14.a",
+     "label": "Support faster UL ARQ for both TN and NTN with harmonized design"
+    },
+    {
+     "id": "I14.b",
+     "label": "Support faster UL ARQ for TN only; NTN handled separately"
+    }
+   ],
+   "exclusive": true
+  }
+ ],
+ "documents": [
+  {
+   "tdoc": "R2-2601467",
+   "source": "Qualcomm Incorporated",
+   "companies": [
+    "Qualcomm"
+   ],
+   "title": "Discussion on other UP functionalities",
+   "agenda_item": "9.3.1.4",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601503",
+   "source": "Xiaomi, MediaTek Inc., CMCC, Sony",
+   "companies": [
+    "Xiaomi",
+    "MediaTek",
+    "CMCC",
+    "Sony"
+   ],
+   "title": "Discussion on HOL blocking issue",
+   "agenda_item": "9.3.1.4",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601575",
+   "source": "Sharp",
+   "companies": [
+    "Sharp"
+   ],
+   "title": "Fast ARQ Retransmission and HOL Blocking Issue",
+   "agenda_item": "9.3.1.4",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601661",
+   "source": "Samsung, Verizon",
+   "companies": [
+    "Samsung",
+    "Verizon"
+   ],
+   "title": "Other UP functionality in 6G",
+   "agenda_item": "9.3.1.4",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601715",
+   "source": "Nokia",
+   "companies": [
+    "Nokia"
+   ],
+   "title": "Other UP functionality",
+   "agenda_item": "9.3.1.4",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601769",
+   "source": "1Finity",
+   "companies": [
+    "1Finity"
+   ],
+   "title": "Discussion on L2 retransmission enhancements and HOL blocking issue",
+   "agenda_item": "9.3.1.4",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2601779",
+   "source": "ZTE Corporation, Sanechips",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ],
+   "title": "Fast ARQ and other 6G UP enhancements",
+   "agenda_item": "9.3.1.4",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602042",
+   "source": "Lenovo",
+   "companies": [
+    "Lenovo"
+   ],
+   "title": "Discussion on fast ARQ support and HOL blocking",
+   "agenda_item": "9.3.1.4",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602347",
+   "source": "Ericsson, MediaTek Inc., Charter Communications Inc., Turkcell, Jio Platforms, Kyocera, T-Mobile USA Inc., Ofinno, III, Anterix, CEWiT, Telstra, Deutsche Telekom, ASUSTek, AUMOVIO, Thales, ESA, LG Uplus, KDDI Corporation, NTHU, Bell Mobility",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ],
+   "title": "UL HARQ- and CSI feedback in 6G",
+   "agenda_item": "9.3.1.4",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602599",
+   "source": "MediaTek Inc., T-Mobile USA",
+   "companies": [
+    "MediaTek",
+    "T-Mobile USA"
+   ],
+   "title": "On HARQ triggered L2 retransmissions",
+   "agenda_item": "9.3.1.4",
+   "summary": false
+  },
+  {
+   "tdoc": "R2-2602813",
+   "source": "RAN2",
+   "companies": [
+    "RAN2"
+   ],
+   "title": "LS on fast ARQ",
+   "agenda_item": "9.3.1.4",
+   "summary": false
+  }
+ ],
+ "items": [
+  {
+   "ref": "R2-2601467 P1",
+   "tdoc": "R2-2601467",
+   "kind": "proposal",
+   "text": "Upon receiving a HARQ process failure indication for a TB, it is up to UE implementation to determine which RLC AM PDUs in the TB should be retransmitted and when to trigger the retransmissions."
+  },
+  {
+   "ref": "R2-2601467 P2",
+   "tdoc": "R2-2601467",
+   "kind": "proposal",
+   "text": "The HARQ process status feedback can include either ACK or NACK."
+  },
+  {
+   "ref": "R2-2601467 O1",
+   "tdoc": "R2-2601467",
+   "kind": "observation",
+   "text": "HARQ-assisted DL ARQ has the potential of significantly reducing latency without increasing RLC retransmission rate."
+  },
+  {
+   "ref": "R2-2601467 O2",
+   "tdoc": "R2-2601467",
+   "kind": "observation",
+   "text": "The motivation for NACK-To-ACK/DTX-to-ACK error detection mechanism is DL RLC latency which is in RAN2 scope. The exact mechanism can be studied by RAN1."
+  },
+  {
+   "ref": "R2-2601467 P3",
+   "tdoc": "R2-2601467",
+   "kind": "proposal",
+   "text": "RAN2 to send an LS requesting RAN1 to investigate how the UE can best detect HARQ Nack-to-Ack and DTX-to-Ack errors with low latency."
+  },
+  {
+   "ref": "R2-2601467 O3",
+   "tdoc": "R2-2601467",
+   "kind": "observation",
+   "text": "One challenge with N2A/DTX2A error detection and reporting in DL is minimizing redundant reporting based on HARQ terminations not caused by PUCCH errors."
+  },
+  {
+   "ref": "R2-2601467 P4",
+   "tdoc": "R2-2601467",
+   "kind": "proposal",
+   "text": "RAN2 to discuss the following issues based on N2A/DTX2A error detection (depending on confirmation and further guidance from RAN1) - UE behaviour upon N2A/DTX2A error detection, e.g., early termination of t-reassembly, New MAC CE report, etc. - How redundant UE reporting can be minimized."
+  },
+  {
+   "ref": "R2-2601467 O4",
+   "tdoc": "R2-2601467",
+   "kind": "observation",
+   "text": "HOL Blocking at PDCP transmitter can be adequately handled by UE/NW implementation. Some QoS-related HOL blocking can happen at RLC between Tx and ReTx buffers."
+  },
+  {
+   "ref": "R2-2601467 O5",
+   "tdoc": "R2-2601467",
+   "kind": "observation",
+   "text": "Head-of-line blocking in PDCP Rx happens when a missing SDU causes other SDUs to be held in the Rx buffer even if they belong to a different QoS flow or otherwise do not need to be delivered after the missing SDU."
+  },
+  {
+   "ref": "R2-2601467 O6",
+   "tdoc": "R2-2601467",
+   "kind": "observation",
+   "text": "For Rx HOL blocking issue, there is no advantage is supporting a single DRB with multiple Sequence Number spaces (for reordering) over multiple DRBs with a single Sequence Number space from a protocol or hardware standpoint."
+  },
+  {
+   "ref": "R2-2601467 P5",
+   "tdoc": "R2-2601467",
+   "kind": "proposal",
+   "text": "HOL blocking solutions should not introduce multiple PDCP sequence number spaces within the DRB."
+  },
+  {
+   "ref": "R2-2601467 P6",
+   "tdoc": "R2-2601467",
+   "kind": "proposal",
+   "text": "To alleviate PDCP Rx HOL blocking, RAN2 to study if UE can forward some PDCP SDUs selectively out-of-order to upper layers. FFS on how those PDCP SDUs are identified and the criteria to forward them."
+  },
+  {
+   "ref": "R2-2601503 O1",
+   "tdoc": "R2-2601503",
+   "kind": "observation",
+   "text": "There are mainly four types of HOL blocking issue at higher layer: - Type 1 ( Inter SDF intra DRB HOL blocking at PDCP Rx window); - Type 2 ( Intra/Inter-SDF intra-DRB HOL blocking at RLC Tx side); - Type 3 (Intra-DRB HOL blocking of PDCP control PDU by PDCP data PDU at RLC Tx side); - Type 4 (Inter DRB HOL blocking between control PDU and data PDU at Tx side)."
+  },
+  {
+   "ref": "R2-2601503 O2",
+   "tdoc": "R2-2601503",
+   "kind": "observation",
+   "text": "Simulation results show that Type 1/2 HOL blocking issue may result in 80% more delay for web page downloading."
+  },
+  {
+   "ref": "R2-2601503 O3",
+   "tdoc": "R2-2601503",
+   "kind": "observation",
+   "text": "Type 3 HOL blocking issue depends on whether PDCP and RLC is merged or not."
+  },
+  {
+   "ref": "R2-2601503 O4",
+   "tdoc": "R2-2601503",
+   "kind": "observation",
+   "text": "Type 4 HOL blocking issue may not need to be resolved as L2 control/data PDU of high priority LCH should have higher priority than L2 data/control PDU of low priority LCH."
+  },
+  {
+   "ref": "R2-2601503 P1",
+   "tdoc": "R2-2601503",
+   "kind": "proposal",
+   "text": "RAN2 prioritizes the study of type 1 and 2 HOL blocking issue at higher layer."
+  },
+  {
+   "ref": "R2-2601503 P2",
+   "tdoc": "R2-2601503",
+   "kind": "proposal",
+   "text": "For type 1/2 HOL blocking issue, RAN2 should address the scenario that CN cannot provide QoS mapping rule to RAN due to no deployment of AF."
+  },
+  {
+   "ref": "R2-2601503 O5",
+   "tdoc": "R2-2601503",
+   "kind": "observation",
+   "text": "A single application may dynamically establish a lot of short TCP/QUIC connections (e.g. 100+) targeting different IP addresses in a very short period (e.g. 1 minute)."
+  },
+  {
+   "ref": "R2-2601503 O6",
+   "tdoc": "R2-2601503",
+   "kind": "observation",
+   "text": "The diverse target IP addresses are partly due to access to third party webpages, which is un-predictable and makes it difficult to preconfigure the QoS rules based on IP 5-tuple."
+  },
+  {
+   "ref": "R2-2601503 O7",
+   "tdoc": "R2-2601503",
+   "kind": "observation",
+   "text": "5G radio bearer setup/release procedure cannot adapt to the application's dynamic and massive short TCP/QUIC connections in a scalable, dynamic, efficient and flexible manner."
+  },
+  {
+   "ref": "R2-2601503 P3",
+   "tdoc": "R2-2601503",
+   "kind": "proposal",
+   "text": "The study of type 1/2 HOL blocking issue should take into account the following characteristics of applications' traffic: - A large amount of concurrent, dynamic and short-lived TCP/QUIC connections, e.g. more than 100; - Very diverse IP addresses targeting diverse servers, even third-party servers."
+  },
+  {
+   "ref": "R2-2601503 P4",
+   "tdoc": "R2-2601503",
+   "kind": "proposal",
+   "text": "The solution to type 1/2 HOL blocking issue should take into account the scalability, latency, signalling overhead and flexibility."
+  },
+  {
+   "ref": "R2-2601503 O8",
+   "tdoc": "R2-2601503",
+   "kind": "observation",
+   "text": "There are mainly two types of HOL blocking issues at lower layer: - Type 1: Inter-CBG HOL blocking at MAC layer Rx side; - Type 2: MAC CE blocking the transmission of MAC SDU at MAC layer Tx side."
+  },
+  {
+   "ref": "R2-2601503 P5",
+   "tdoc": "R2-2601503",
+   "kind": "proposal",
+   "text": "RAN2 to prioritize the type 1 HOL blocking issue at lower layer."
+  },
+  {
+   "ref": "R2-2601503 P6",
+   "tdoc": "R2-2601503",
+   "kind": "proposal",
+   "text": "For the type 1 HOL blocking issue at lower layer, if the TB is not successfully decoded, MAC SDUs mapped to successfully decoded CBs/CBGs can still be delivered to upper layer."
+  },
+  {
+   "ref": "R2-2601503 P7",
+   "tdoc": "R2-2601503",
+   "kind": "proposal",
+   "text": "RAN2 to study how to deliver MAC SDUs in a successfully decoded CB/CBG to upper layer in case the decoding for any of its previous CB/CBG fails."
+  },
+  {
+   "ref": "R2-2601575 O1",
+   "tdoc": "R2-2601575",
+   "kind": "observation",
+   "text": "Explicit HARQ ACK via DCI enables the UE to prevent redundant retransmissions and ensures the reliable delivery of MAC CEs."
+  },
+  {
+   "ref": "R2-2601575 O2",
+   "tdoc": "R2-2601575",
+   "kind": "observation",
+   "text": "DL Fast ARQ latency and reliability issues can be addressed through network implementation without new standardized solutions."
+  },
+  {
+   "ref": "R2-2601575 O3",
+   "tdoc": "R2-2601575",
+   "kind": "observation",
+   "text": "Legacy ARQ provides a necessary fallback, ensuring robust data delivery in various radio conditions."
+  },
+  {
+   "ref": "R2-2601575 O4",
+   "tdoc": "R2-2601575",
+   "kind": "observation",
+   "text": "The sequential processing of data within a DRB causes higher-layer HOL blocking, where high-importance packets are delayed by less important packets."
+  },
+  {
+   "ref": "R2-2601575 O5",
+   "tdoc": "R2-2601575",
+   "kind": "observation",
+   "text": "Delaying the delivery of successfully decoded CBGs until the entire TB is recovered causes lower-layer HOL blocking."
+  },
+  {
+   "ref": "R2-2601575 O6",
+   "tdoc": "R2-2601575",
+   "kind": "observation",
+   "text": "the physical layer structure including CRC design is RAN1 scope."
+  },
+  {
+   "ref": "R2-2601575 O7",
+   "tdoc": "R2-2601575",
+   "kind": "observation",
+   "text": "Including metadata at the start of a TB prevents on-the-fly MAC PDU generation, and it is considered as the transmitter's real-time processing burden."
+  },
+  {
+   "ref": "R2-2601575 P1",
+   "tdoc": "R2-2601575",
+   "kind": "proposal",
+   "text": "Explicit HARQ ACK is useful."
+  },
+  {
+   "ref": "R2-2601575 P2",
+   "tdoc": "R2-2601575",
+   "kind": "proposal",
+   "text": "DL Fast ARQ is purely up to NW implementation. No specification impact is expected."
+  },
+  {
+   "ref": "R2-2601575 P3",
+   "tdoc": "R2-2601575",
+   "kind": "proposal",
+   "text": "ARQ (AM mode) can co-exist with fast ARQ retransmission."
+  },
+  {
+   "ref": "R2-2601575 P4",
+   "tdoc": "R2-2601575",
+   "kind": "proposal",
+   "text": "For higher-layer HOL blocking issue, the UE transmitter can perform out-of-order delivery within the DRB."
+  },
+  {
+   "ref": "R2-2601575 P5",
+   "tdoc": "R2-2601575",
+   "kind": "proposal",
+   "text": "For lower-layer HOL blocking issue, the UE receiver can deliver CBG to the MAC entity without waiting for TB reception."
+  },
+  {
+   "ref": "R2-2601575 P6",
+   "tdoc": "R2-2601575",
+   "kind": "proposal",
+   "text": "RAN2 asks RAN1 on usefulness of TB CRC."
+  },
+  {
+   "ref": "R2-2601575 P7",
+   "tdoc": "R2-2601575",
+   "kind": "proposal",
+   "text": "For hardware-friendly design, no separate meta-data in MAC PDU is introduced."
+  },
+  {
+   "ref": "R2-2601661 P1",
+   "tdoc": "R2-2601661",
+   "kind": "proposal",
+   "text": "RAN2 to confirm that the indication of unsuccessful termination of an uplink HARQ process is for the current MAC PDU stored in the uplink HARQ process."
+  },
+  {
+   "ref": "R2-2601661 P2",
+   "tdoc": "R2-2601661",
+   "kind": "proposal",
+   "text": "Upon receiving the indication of the unsuccessful termination of an uplink HARQ process, UE triggers RLC retransmission for the RLC SDU(s)/RLC SDU segment(s) of RLC AM entity(s) included in the MAC PDU of the uplink HARQ process."
+  },
+  {
+   "ref": "R2-2601661 P3",
+   "tdoc": "R2-2601661",
+   "kind": "proposal",
+   "text": "For the MAC PDU of unsuccessfully terminated uplink HARQ process, RAN2 to further discuss the retransmission, in terms of:"
+  },
+  {
+   "ref": "R2-2601661 P4",
+   "tdoc": "R2-2601661",
+   "kind": "proposal",
+   "text": "For an unsuccessfully terminated uplink HARQ process carrying TB with multiple CBG(s), RAN2 to discuss whether to trigger retransmission only for the RLC SDU(s)/SDU segment(s) impacted by the unsuccessfully received CBG(s)."
+  },
+  {
+   "ref": "R2-2601661 P5",
+   "tdoc": "R2-2601661",
+   "kind": "proposal",
+   "text": "RAN2 to not pursue positive HARQ feedback assisted RLC enhancement, due to the expected gain is insignificant/marginal on top of legacy RLC."
+  },
+  {
+   "ref": "R2-2601661 O1",
+   "tdoc": "R2-2601661",
+   "kind": "observation",
+   "text": "In 5G, RAN1 has rigorously controlled the probability of NACK-to-ACK error below 10<sup>-3</sup> in the PUCCH design, rendering this issue an extreme corner case."
+  },
+  {
+   "ref": "R2-2601661 O2",
+   "tdoc": "R2-2601661",
+   "kind": "observation",
+   "text": "Even RAN1, which is more familiar with the underlying rationale of this issue, has not invested significant efforts in 5G to address the NACK-to-ACK error (which has persisted for a long time), implying that it does not considerably impact system performance."
+  },
+  {
+   "ref": "R2-2601661 O3",
+   "tdoc": "R2-2601661",
+   "kind": "observation",
+   "text": "At the early stage of 6G, RAN2 has no justification to proactively pursue studies aimed at mitigating the side effects of the NACK-to-ACK error, given that it remains uncertain how robust RAN1 will design the PUCCH in 6G."
+  },
+  {
+   "ref": "R2-2601661 P6",
+   "tdoc": "R2-2601661",
+   "kind": "proposal",
+   "text": "RAN2 to not study how to handle HARQ NACK-to-ACK error, unless requested by RAN1."
+  },
+  {
+   "ref": "R2-2601715 O1",
+   "tdoc": "R2-2601715",
+   "kind": "observation",
+   "text": "The current 5G NR approach for preparing and forwarding MAC subPDUs does not allow for early forwarding of control or data subPDUs. This results in significant latency in HARQ retransmission scenarios, when the relevant CB has already been decoded correctly."
+  },
+  {
+   "ref": "R2-2601715 O2",
+   "tdoc": "R2-2601715",
+   "kind": "observation",
+   "text": "Early forwarding of MAC CEs and/or other control messages is not related to the PDCP HOL blocking issue."
+  },
+  {
+   "ref": "R2-2601715 P1",
+   "tdoc": "R2-2601715",
+   "kind": "proposal",
+   "text": "Study the benefits of early forwarding for various payload types: MAC CEs, Other control messages, User Data"
+  },
+  {
+   "ref": "R2-2601715 P2",
+   "tdoc": "R2-2601715",
+   "kind": "proposal",
+   "text": "Study early‑forwarding solutions based on MAC PDU preparation that do not impact TB‑to‑CB splitting or other RAN1‑defined PHY mechanisms."
+  },
+  {
+   "ref": "R2-2601715 P3",
+   "tdoc": "R2-2601715",
+   "kind": "proposal",
+   "text": "Ask SA2 if traffic from different services/applications can be ensured to be mapped to different RBs or if services/applications information related to a QoS flow can be provided to RAN."
+  },
+  {
+   "ref": "R2-2601715 P4",
+   "tdoc": "R2-2601715",
+   "kind": "proposal",
+   "text": "In HARQ-assisted ARQ, 1) explicit ACK indication in addition to HARQ process failure indication is not essential, 2) the tracking of LCHs/RLC PDUs within a MAC PDU is left to UE implementation, and 3) the UE triggers RLC retransmission only for RLC AM SDUs or segments included in the MAC PDU associated with the failed HARQ process, without introducing additional LCH restrictions."
+  },
+  {
+   "ref": "R2-2601715 P5",
+   "tdoc": "R2-2601715",
+   "kind": "proposal",
+   "text": "For DL fast ARQ, RAN2 discuss how to enable fast detection of NACK-to-ACK error."
+  },
+  {
+   "ref": "R2-2601715 P6",
+   "tdoc": "R2-2601715",
+   "kind": "proposal",
+   "text": "The faster UL ARQ procedure agreed at RAN2-133 should be supported for both TN and NTN for harmonized TN/NTN design."
+  },
+  {
+   "ref": "R2-2601715 P7",
+   "tdoc": "R2-2601715",
+   "kind": "proposal",
+   "text": "For UL HARQ mode B in NTN, the faster UL ARQ triggering indication should be provided with TB-level granularity."
+  },
+  {
+   "ref": "R2-2601769 P1",
+   "tdoc": "R2-2601769",
+   "kind": "proposal",
+   "text": "When receiving an HARQ failure indication, UE determines the failed TB and MAC layer derives RLC SDU/segment information from the failed TB and notifies corresponding RLC entity(ies) for ARQ retransmission."
+  },
+  {
+   "ref": "R2-2601769 P2",
+   "tdoc": "R2-2601769",
+   "kind": "proposal",
+   "text": "No need to introduce explicit ACK for the UL HARQ process. DCI used for HARQ failure indication and NDI information can be combined to determine the HARQ process success."
+  },
+  {
+   "ref": "R2-2601769 P3",
+   "tdoc": "R2-2601769",
+   "kind": "proposal",
+   "text": "For downlink fast ARQ, when UE detects a NACK-to-ACK error might have happened, its MAC layer notifies AM RLC entity(ies) with t-Reassembly running to trigger a status report."
+  },
+  {
+   "ref": "R2-2601769 P4",
+   "tdoc": "R2-2601769",
+   "kind": "proposal",
+   "text": "To address the higher layer HOL blocking issue, QoS flow awareness in PDCP layer is supported by the following options: - Option 1: Use in-band signaling, i.e., QFI is included in the header of PDCP Data PDU. - Option 2: One PDCP entity can split into multiple RLC bearers to carry different QoS flows or QoS flow groups."
+  },
+  {
+   "ref": "R2-2601769 P5",
+   "tdoc": "R2-2601769",
+   "kind": "proposal",
+   "text": "RAN2 to study the following approaches for avoiding HOL blocking at receiver: - Option 1: Receiving PDCP entity maintains different queues for different QoS flows or QoS flow groups. - Option 2: QoS flows in a DRB can be configured with different in-order delivery requirements."
+  },
+  {
+   "ref": "R2-2601769 P6",
+   "tdoc": "R2-2601769",
+   "kind": "proposal",
+   "text": "Study the lower layer HOL blocking issue after RAN1 makes progress on the CB/CBG design."
+  },
+  {
+   "ref": "R2-2601779 O1",
+   "tdoc": "R2-2601779",
+   "kind": "observation",
+   "text": "For DL, the network is free to terminate an existing HARQ process and move to an immediate ARQ like retransmission at any point in time. For UL, this is not feasible."
+  },
+  {
+   "ref": "R2-2601779 P1",
+   "tdoc": "R2-2601779",
+   "kind": "proposal",
+   "text": "For triggering the UL FARQ, the details of when and how to signal the indication in DCI can be left to RAN1"
+  },
+  {
+   "ref": "R2-2601779 O2",
+   "tdoc": "R2-2601779",
+   "kind": "observation",
+   "text": "FARQ mechanism can also benefit some of the MAC CEs which are included in the TB, however, not all MAC CEs need this and some MAC CE content may need to be reconstructed before retransmission."
+  },
+  {
+   "ref": "R2-2601779 P2",
+   "tdoc": "R2-2601779",
+   "kind": "proposal",
+   "text": "When FARQ indication in the DCI is received, the MAC entity indicates the failure of the MAC SDU(s) in the TB to the corresponding RLC entity, which then triggers an immediate ARQ for the AM PDUs in the TB – handling of MAC CEs in the TB is FFS (left to stage 3)"
+  },
+  {
+   "ref": "R2-2601779 P3",
+   "tdoc": "R2-2601779",
+   "kind": "proposal",
+   "text": "For DL, FARQ is already feasible and is up to gNB implementation and improvements for NACK to ACK errors for HARQ feedback can be left to RAN1 study"
+  },
+  {
+   "ref": "R2-2601779 O3",
+   "tdoc": "R2-2601779",
+   "kind": "observation",
+   "text": "Different QoS flows will be mapped to a one DRB only when the PDB of these QoS flows allows such mapping and in this case, reordering delay within the PDB is not an issue: > – hence, the inter-QoS-flow HoL blocking issue can be solved by implementation (e.g. by mapping different QoS flows to different DRBs)"
+  },
+  {
+   "ref": "R2-2601779 P4",
+   "tdoc": "R2-2601779",
+   "kind": "proposal",
+   "text": "To solve intra-QoS-flow HoL blocking issue at higher layers, RAN should be able to identify different types of traffic within a given QoS flow - ask SA2 if solutions can be provided for such identification for UL and DL"
+  },
+  {
+   "ref": "R2-2601779 P5",
+   "tdoc": "R2-2601779",
+   "kind": "proposal",
+   "text": "RAN2 to agree on the general broad direction of optimization for solving the lower layer HoL blocking issue: - Option A: Align boundaries between CB/CBG with boundary of each MAC subPDU - Option B: Indicate within the CB/CBG unit the location of the next MAC subPDU header"
+  },
+  {
+   "ref": "R2-2601779 P6",
+   "tdoc": "R2-2601779",
+   "kind": "proposal",
+   "text": "RAN2 to should study support of cross carrier HARQ for 6G"
+  },
+  {
+   "ref": "R2-2601779 P7",
+   "tdoc": "R2-2601779",
+   "kind": "proposal",
+   "text": "The modelling of the HARQ entity (per cell vs per group of cells vs per MAC etc) and how HARQ process IDs are determined shall be studied further in RAN2 and RAN1 involvement can be considered for DCI design once we reach some preliminary agreements 6. References"
+  },
+  {
+   "ref": "R2-2602042 P1",
+   "tdoc": "R2-2602042",
+   "kind": "proposal",
+   "text": "RAN2 to discuss the handling of MAC CEs in the case of receiving an indication of a HARQ process failure, e.g. whether MAC CEs contained in the TB are retriggered/retransmitted."
+  },
+  {
+   "ref": "R2-2602042 P2",
+   "tdoc": "R2-2602042",
+   "kind": "proposal",
+   "text": "Since the benefits of an explicit ACK are conditional on extremely high reliability of the explicit ACK signalling, RAN2 should further wait for RAN1’s progress on the the HARQ feedback signalling design."
+  },
+  {
+   "ref": "R2-2602042 P3",
+   "tdoc": "R2-2602042",
+   "kind": "proposal",
+   "text": "RAN2 to agree on supporting fast ARQ retransmissions for DL based on UE assistance information, e.g. indication to abort further HARQ Retx(s) and trigger RLC re(tx)."
+  },
+  {
+   "ref": "R2-2602042 O1",
+   "tdoc": "R2-2602042",
+   "kind": "observation",
+   "text": "In DL, PUCCH errors and missed DCIs lead to residual HARQ errors, requiring an RLC retransmission at NW."
+  },
+  {
+   "ref": "R2-2602042 P4",
+   "tdoc": "R2-2602042",
+   "kind": "proposal",
+   "text": "RAN2 to study mechanisms to improve the HARQ feedback reliability for PDSCH transmissions to reduce HARQ residual errors. It should be studied whether UE can detect HARQ feedback errors and indicate those to NW."
+  },
+  {
+   "ref": "R2-2602042 P5",
+   "tdoc": "R2-2602042",
+   "kind": "proposal",
+   "text": "RAN2 considers the higher-layer HOL blocking scenario in which multiple QoS flows are mapped to the same DRB and discusses potential solutions to mitigate the resulting blocking effects."
+  },
+  {
+   "ref": "R2-2602042 P6",
+   "tdoc": "R2-2602042",
+   "kind": "proposal",
+   "text": "RAN2 to agree on enabling a behavior at the receiving side, where correctly received MAC SDUs can be delivered to RLC layer also for cases when the entire TB has not successfully decoded."
+  },
+  {
+   "ref": "R2-2602042 P7",
+   "tdoc": "R2-2602042",
+   "kind": "proposal",
+   "text": "RAN2 to discuss how the study on enabling early delivery of MAC SDUs is aligned with RAN1."
+  },
+  {
+   "ref": "R2-2602347 O1",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "NR’s HARQ feedback for carrier aggregation requires tight coordination among involved schedulers which is very challenging in practical implementation."
+  },
+  {
+   "ref": "R2-2602347 O2",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "Multiplexing HARQ feedback and CSI reports into PUCCH or PUSCH is complex and error-prone due to multiplexing rules and timeline restrictions."
+  },
+  {
+   "ref": "R2-2602347 O3",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "The complexity of HARQ-FB and CSI reports and the way they are transmitted in NR became one of the biggest pain points for network and UE implementation."
+  },
+  {
+   "ref": "R2-2602347 O4",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "MAC offers a generic framework of multiplexing control information and user data."
+  },
+  {
+   "ref": "R2-2602347 O5",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "Explicit IDs for HARQ processes and CSI reports would make the reports self-contained which is a prerequisite for avoiding timeline- and multiplexing restrictions, inter-carrier dependencies and race conditions that were observed with NR’s L1 UCI."
+  },
+  {
+   "ref": "R2-2602347 O6",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "The PUSCH’s in-built CRC and HARQ would avoid ACK⬄NACK errors in UL HARQ feedback and thereby reduce end-to-end latency spikes compared to NR’s RLC retransmissions."
+  },
+  {
+   "ref": "R2-2602347 O7",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "The PUSCH’s in-built CRC and HARQ would make CSI feedback robust."
+  },
+  {
+   "ref": "R2-2602347 O8",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "Multiplexing UL HARQ- and CSI feedback into MAC PDUs improves the file download performance compared to NR’s complex “L1 UCI on PUCCH” scheme."
+  },
+  {
+   "ref": "R2-2602347 O9",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "When UEs multiplex UL HARQ- and CSI feedback into MAC PDUs the network sends PUSCH grants when it expects UL HARQ- or CSI feedback. In many cases the UE can piggyback UL data and/or BSRs into the same PUSCH transport block. This free-ride effect accelerates data transfers and avoids excessive control signalling."
+  },
+  {
+   "ref": "R2-2602347 O10",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "Additional delays of HARQ- and CSI reports due to occasional UL HARQ retransmissions have no noticeable negative impact on the e2e performance."
+  },
+  {
+   "ref": "R2-2602347 O11",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "The overall UL resource utilization decreases noticeably when 6G UEs send their UL HARQ- and CSI feedback in the PUSCH payload."
+  },
+  {
+   "ref": "R2-2602347 O12",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "The PDCCH resource utilization increases slightly when 6G UEs send their UL HARQ- and CSI feedback in the PUSCH payload but it decreases significantly if they send also their BSR on a contention based PUSCH."
+  },
+  {
+   "ref": "R2-2602347 O13",
+   "tdoc": "R2-2602347",
+   "kind": "observation",
+   "text": "Even for low-data-rate traffic the coverage is limited by the link budget of the uplink data channel capacity. The better link budget of NR’s PUCCH does not translate into better service coverage."
+  },
+  {
+   "ref": "R2-2602347 P1",
+   "tdoc": "R2-2602347",
+   "kind": "proposal",
+   "text": "Evaluate how different transmission schemes for UL HARQ- and CSI feedback affect the end-to-end performance for various applications. Evaluate for various bandwidths including the narrowest bandwidths of 6G, and evaluate various deployment scenarios including NTN. Choose a transmission scheme that offers the best performance/complexity trade-off and that avoids NR’s complicated timeline- and multiplexing restrictions."
+  },
+  {
+   "ref": "R2-2602599 O1",
+   "tdoc": "R2-2602599",
+   "kind": "observation",
+   "text": "To reduce memory requirements, dwell time of data in memory needs to be reduced."
+  },
+  {
+   "ref": "R2-2602599 O2",
+   "tdoc": "R2-2602599",
+   "kind": "observation",
+   "text": "With NR’s design, data is required to remain in the RLC buffer for the RLC RTT period (>30ms), despite successful transmission of >90% of this data."
+  },
+  {
+   "ref": "R2-2602599 O3",
+   "tdoc": "R2-2602599",
+   "kind": "observation",
+   "text": "If the ACK is provided in the DCI upon HARQ process success, it would be robust to misinterpretation and can be relied upon to clear the L2 buffer."
+  },
+  {
+   "ref": "R2-2602599 O4",
+   "tdoc": "R2-2602599",
+   "kind": "observation",
+   "text": "With an ACK provided in the DCI upon HARQ process success, there is a 60-80% reduction in L2 buffer needs."
+  },
+  {
+   "ref": "R2-2602599 O5",
+   "tdoc": "R2-2602599",
+   "kind": "observation",
+   "text": "The memory requirement reduction based on ACK signalling can be effectively had for free."
+  },
+  {
+   "ref": "R2-2602599 P1",
+   "tdoc": "R2-2602599",
+   "kind": "proposal",
+   "text": "From RAN2 point of view, for clearing L2 buffers in UL, an explicit indication in DCI is preferred for a given HARQ process success. It is up to RAN1 how this is signalled."
+  },
+  {
+   "ref": "R2-2602599 P2",
+   "tdoc": "R2-2602599",
+   "kind": "proposal",
+   "text": "Upon reception of HARQ process success indication, the UE can clear corresponding data from the uplink L2 buffer. The UE is not expected to continue HARQ retransmissions after this indication is received."
+  },
+  {
+   "ref": "R2-2602599 O6",
+   "tdoc": "R2-2602599",
+   "kind": "observation",
+   "text": "If the NACK indicated by the UE is designed to be robust to misinterpretation, it can be used by the aNB to trigger fast L2 retransmissions and reduce DL tail latency."
+  },
+  {
+   "ref": "R2-2602599 O7",
+   "tdoc": "R2-2602599",
+   "kind": "observation",
+   "text": "If the ACK indicated by the UE is designed to be robust to misinterpretation, it can be used by the aNB to clear its L2 buffers leading to 60-80% reduction in aNB’s L2 buffer needs."
+  },
+  {
+   "ref": "R2-2602599 P3",
+   "tdoc": "R2-2602599",
+   "kind": "proposal",
+   "text": "Uplink HARQ feedback for downlink data is designed to be as robust to misinterpretation as uplink data transmission."
+  },
+  {
+   "ref": "R2-2602599 P4",
+   "tdoc": "R2-2602599",
+   "kind": "proposal",
+   "text": "RAN2 to send an LS to RAN1 to provide them with our design requirements to enable uplink and downlink FARQ."
+  }
+ ],
+ "links": [
+  {
+   "ref": "R2-2601467 P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601467 P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601467 O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601467 O2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601467 P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601467 O3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601467 P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601467 O4",
+   "issue": "I7",
+   "option": "I7.e",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601467 O6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601467 P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601467 P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601503 P1",
+   "issue": "I7",
+   "option": "I7.e",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601503 P2",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601503 P4",
+   "issue": "I7",
+   "option": "I7.e",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2601503 P6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601503 P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601503 P7",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601575 O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601575 O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601575 O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601575 O5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601575 O6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601575 O7",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601575 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601575 P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601575 P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601575 P5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601575 P6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601575 P7",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601661 P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601661 P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601661 P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601661 P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601661 P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601661 O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601661 O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601661 O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601661 P6",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601715 O1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601715 P1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601715 P2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601715 P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601715 P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601715 P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601715 P4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601715 P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601715 P5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601715 P6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601715 P7",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601769 P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601769 P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601769 P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601769 P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601769 P4",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601769 P4",
+   "issue": "I7",
+   "option": "I7.d",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601769 P5",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601769 P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601779 O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601779 P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601779 O2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601779 P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601779 P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2601779 P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601779 P3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601779 O3",
+   "issue": "I7",
+   "option": "I7.e",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601779 P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601779 P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601779 P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601779 P6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2601779 P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602042 P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602042 P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602042 P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602042 O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602042 P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602042 P5",
+   "issue": "I7",
+   "option": "I7.e",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2602042 P6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602042 P7",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602347 O1",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2602347 O2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2602347 O3",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2602347 O4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602347 O5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602347 O6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602347 O7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602347 O8",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602347 O9",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602347 O10",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602347 O11",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602347 O12",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602347 O13",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602347 P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  },
+  {
+   "ref": "R2-2602599 P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602599 P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602599 O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602599 O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602599 O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602599 O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602599 O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2602599 P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602599 P3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "against"
+  },
+  {
+   "ref": "R2-2602599 O6",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602599 O7",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "ref": "R2-2602599 P4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK enables the transmitter to flush the TB from its UL HARQ buffer, enabling faster memory turnover.",
+   "quote": "the transmitter can flush the TB from its UL HARQ buffer. Faster memory turnover enables the UE to use a smaller HARQ buffer without reducing throughput.",
+   "tdoc": "R2-2601467",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ACK allows UE power savings by cancelling retransmission timer and stopping PDCCH monitoring.",
+   "quote": "Since an ACK can inform the transmitter that a HARQ process is successful and complete, the UE can cancel the HARQ retransmission timer for the process and stop monitoring PDCCH immediately.",
+   "tdoc": "R2-2601467",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No additional overhead since DCI already uses at least one bit regardless of ACK or NACK.",
+   "quote": "These benefits can be available at no additional cost, because in either case the HARQ process status feedback uses at least one bit in DCI.",
+   "tdoc": "R2-2601467",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "N2A/DTX2A detection mechanism is needed because DL RLC latency is a significant problem in lossy environments.",
+   "quote": "RAN2 should initiate the work to ensure that the 6G HARQ process is designed with a robust NACK-to-ACK detection mechanism, to ensure a low-latency DL RLC that breaks the static t-reassembly barrier, known to cause long latency in lossy environments.",
+   "tdoc": "R2-2601467",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Simulations show up to 50% RLC latency savings with N2A detection without increasing redundant retransmissions.",
+   "quote": "The simulations provided in Annex 1 demonstrate that up to 50% RLC latency savings can be achieved by incorporating some lower-layer HARQ assistance/event detection into the RLC retransmission mechanism with no noticeable increase in redundant RLC retransmission count.",
+   "tdoc": "R2-2601467",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ-assisted DL ARQ significantly reduces latency without increasing RLC retransmission rate.",
+   "quote": "HARQ-assisted DL ARQ has the potential of significantly reducing latency without increasing RLC retransmission rate.",
+   "tdoc": "R2-2601467",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective out-of-order forwarding avoids HOL blocking caused by missing SDUs irrelevant to certain flows.",
+   "quote": "a more promising direction is for the PDCP Rx buffer to examine the SDUs that are already queued and optimize their forwarding behaviour based on knowing whether this QoS flow can tolerate out-of-order delivery",
+   "tdoc": "R2-2601467",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Multiple SN spaces within a DRB would require N reordering buffers, security keystreams, and ARQ operations, matching the HW complexity of N DRBs.",
+   "quote": "If a single DRB need to support multiple (say N) SN spaces to alleviate HOL blocking, then 1 DRB would need to support at least N reordering buffers, security keystreams and/or ARQ operations, which means 1 DRB would have the same HW complexity of N DRBs",
+   "tdoc": "R2-2601467",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "There is no advantage of single DRB with multiple SN spaces over multiple DRBs with single SN space.",
+   "quote": "there is no advantage is supporting a single DRB with multiple Sequence Number spaces (for reordering) over multiple DRBs with a single Sequence Number space from a protocol or hardware standpoint",
+   "tdoc": "R2-2601467",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Tx HOL blocking at PDCP is adequately handled by existing implementation flexibility without new mechanisms.",
+   "quote": "HOL Blocking at PDCP transmitter can be adequately handled by UE/NW implementation.",
+   "tdoc": "R2-2601467",
+   "companies": [
+    "Qualcomm"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "N:1 mapping results in 80% more delay for web page downloading compared to 1:1 mapping",
+   "quote": "Simulation results show that Type 1/2 HOL blocking issue may result in 80% more delay for web page downloading.",
+   "tdoc": "R2-2601503",
+   "companies": [
+    "Xiaomi",
+    "MediaTek",
+    "CMCC",
+    "Sony"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "AF is not deployed in operator networks so CN cannot provide QoS mapping rules, forcing all flows onto one DRB",
+   "quote": "most of mobile app traffics are mapped to the same default DRB, due to the absence of AF deployment in operator's network",
+   "tdoc": "R2-2601503",
+   "companies": [
+    "Xiaomi",
+    "MediaTek",
+    "CMCC",
+    "Sony"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Mapping many connections to separate DRBs creates scalability problems in cache, processing, and signalling",
+   "quote": "If different connections are mapped to different DRBs, maximum 100+ DRBs may need to be established, which is not cost friendly.",
+   "tdoc": "R2-2601503",
+   "companies": [
+    "Xiaomi",
+    "MediaTek",
+    "CMCC",
+    "Sony"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RRC-based DRB setup/release cannot keep up with dynamic short-lived connections",
+   "quote": "DRB setup/release is controlled by RRC signalling, which is time consuming, can not timely adjust to the dynamically established/terminated TCP connections or QUIC streams",
+   "tdoc": "R2-2601503",
+   "companies": [
+    "Xiaomi",
+    "MediaTek",
+    "CMCC",
+    "Sony"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate bearer per flow imposes heavy signalling overhead for parameter configuration and packet filters",
+   "quote": "Network needs to configure separate set of SDAP/PDCP/RLC/MAC parameters for each new flow, and for UL, UE needs to provide packet filter information to network for each new flow",
+   "tdoc": "R2-2601503",
+   "companies": [
+    "Xiaomi",
+    "MediaTek",
+    "CMCC",
+    "Sony"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed lane width per bearer is inflexible for bursty traffic patterns",
+   "quote": "the lane (i.e. radio bearer) for each traffic is fixed, e.g. the lane priority is fixed, the width of the lane cannot be dynamically adjusted based the traffic volume",
+   "tdoc": "R2-2601503",
+   "companies": [
+    "Xiaomi",
+    "MediaTek",
+    "CMCC",
+    "Sony"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 4 HOL blocking is already mitigated by existing LCH prioritisation between DRBs",
+   "quote": "Type 4 HOL blocking issue may not need to be resolved as L2 control/data PDU of high priority LCH should have higher priority than L2 data/control PDU of low priority LCH.",
+   "tdoc": "R2-2601503",
+   "companies": [
+    "Xiaomi",
+    "MediaTek",
+    "CMCC",
+    "Sony"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Preconfiguring QoS rules based on IP 5-tuple is impractical due to unpredictable third-party servers",
+   "quote": "The diverse target IP addresses are partly due to access to third party webpages, which is un-predictable and makes it difficult to preconfigure the QoS rules based on IP 5-tuple.",
+   "tdoc": "R2-2601503",
+   "companies": [
+    "Xiaomi",
+    "MediaTek",
+    "CMCC",
+    "Sony"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early delivery of MAC SDUs from successfully decoded CBGs reduces latency by avoiding waiting for full TB decode",
+   "quote": "if the TB is not successfully decoded, MAC SDUs mapped to successfully decoded CBs/CBGs can still be delivered to upper layer",
+   "tdoc": "R2-2601503",
+   "companies": [
+    "Xiaomi",
+    "MediaTek",
+    "CMCC",
+    "Sony"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiplexing MAC PDU per CB/CBG instead of per TB increases RLC segmentation complexity",
+   "quote": "The issue for this solution is increased RLC segmentation.",
+   "tdoc": "R2-2601503",
+   "companies": [
+    "Xiaomi",
+    "MediaTek",
+    "CMCC",
+    "Sony"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK prevents redundant higher-layer retransmissions and saves radio resources",
+   "quote": "Without a timely ACK, the upper layers might trigger redundant retransmissions if their respective timers expire, leading to wastage of radio resources.",
+   "tdoc": "R2-2601575",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Ensures reliable delivery confirmation for MAC CEs at UE",
+   "quote": "an explicit ACK let UE understand the reliable transmission of MAC CEs.",
+   "tdoc": "R2-2601575",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No new standardized procedures needed; existing RLC mechanisms suffice",
+   "quote": "These are purely matters of network implementation and do not require new standardized procedures.",
+   "tdoc": "R2-2601575",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network can optimize scheduling, polling, and timers to mitigate reliability gaps",
+   "quote": "the network can minimize ARQ latency by optimizing its scheduling and feedback policies by frequent polling, shortening the status report triggers (e.g., t-Reordering or t-StatusProhibit), or utilizing DL repetition and duplication.",
+   "tdoc": "R2-2601575",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-order delivery within DRB reduces HOL blocking impact for latency-sensitive services",
+   "quote": "enabling out-of-order delivery within a DRB can reduce the impact of HOL blocking issue.",
+   "tdoc": "R2-2601575",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early CBG delivery avoids unnecessary processing delays from waiting for full TB recovery",
+   "quote": "even if CBG1 and CBG3 are successfully decoded at the physical layer, it is currently held back until the failed CBG2 is recovered through HARQ retransmissions to complete the entire TB. This sequential dependency causes unnecessary processing delays.",
+   "tdoc": "R2-2601575",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate metadata forces transmitter to buffer entire MAC PDU before first bit, creating real-time burden",
+   "quote": "Introducing metadata at the start of a TB would force the transmitter to pre-calculate or buffer the entire contents of MAC PDU before the first bit can be sent. This creates another implementation burden and introduces additional processing latency.",
+   "tdoc": "R2-2601575",
+   "companies": [
+    "Sharp"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy RLC polling already handles window stalling, making HARQ-based feedback redundant.",
+   "quote": "Legacy RLC is already equipped with mechanism to cope with such issue by, e.g., RLC polling operations, rendering the extra gain by HARQ feedback marginal, compared to the additional complexity caused by inter-layer signalling.",
+   "tdoc": "R2-2601661",
+   "companies": [
+    "Samsung",
+    "Verizon"
+   ]
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Inter-layer signaling between HARQ and RLC introduces unnecessary complexity for marginal gain.",
+   "quote": "compared to the additional complexity caused by inter-layer signalling",
+   "tdoc": "R2-2601661",
+   "companies": [
+    "Samsung",
+    "Verizon"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The NACK-to-ACK error probability is already rigorously controlled below 10^-3 in 5G PUCCH design.",
+   "quote": "In 5G, RAN1 has rigorously controlled the probability of NACK-to-ACK error below 10<sup>-3</sup> in the PUCCH design, rendering this issue an extreme corner case.",
+   "tdoc": "R2-2601661",
+   "companies": [
+    "Samsung",
+    "Verizon"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN1's lack of significant effort on this issue in 5G implies it does not considerably impact system performance.",
+   "quote": "Even RAN1, which is more familiar with the underlying rationale of this issue, has not invested significant efforts in 5G to address the NACK-to-ACK error (which has persisted for a long time), implying that it does not considerably impact system performance.",
+   "tdoc": "R2-2601661",
+   "companies": [
+    "Samsung",
+    "Verizon"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RAN2 lacks justification to proactively study NACK-to-ACK mitigation when 6G PUCCH design is uncertain.",
+   "quote": "At the early stage of 6G, RAN2 has no justification to proactively pursue studies aimed at mitigating the side effects of the NACK-to-ACK error, given that it remains uncertain how robust RAN1 will design the PUCCH in 6G.",
+   "tdoc": "R2-2601661",
+   "companies": [
+    "Samsung",
+    "Verizon"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current design causes significant latency when correctly decoded CBs must wait for full TB retransmission",
+   "quote": "This results in significant latency in HARQ retransmission scenarios, when the relevant CB has already been decoded correctly.",
+   "tdoc": "R2-2601715",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Early-forwarding solutions should not require changes to PHY-layer TB-to-CB splitting mechanisms",
+   "quote": "There is no reason why TB to CB splitting or any other RAN1-defined PHY mechanisms shall be changed.",
+   "tdoc": "R2-2601715",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Aligning all MAC subPDU boundaries with CB boundaries would introduce excessive padding and be counterproductive",
+   "quote": "While aligning all boundaries may introduce excessive padding and be counterproductive, aligning for a limited set of CBs (e.g. the first CB in DL or the last CB in UL) carrying ex. MAC CEs may be beneficial",
+   "tdoc": "R2-2601715",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LTE-style metadata approach is susceptible to incorrect decoding of the CB containing metadata",
+   "quote": "However, this method is susceptible to correct decoding of a CB containing metadata information.",
+   "tdoc": "R2-2601715",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping traffic from different services to separate RBs naturally decouples L2 operations across services, significantly reducing HOL blocking",
+   "quote": "If traffic requiring separate L2 handling can be mapped to separate RBs (e.g., via appropriate QoS flow to RB mapping), the HOL blocking across services can be significantly reduced.",
+   "tdoc": "R2-2601715",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Resolving HOL by introducing per-packet handling such as exceptional out-of-order delivery would be complex in both implementation and specification",
+   "quote": "resolving the issue by introducing per-packet handling, e.g., exceptional Out-of-Order delivery of specific packets, would be complex, both in terms of implementation and specification.",
+   "tdoc": "R2-2601715",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK indication is not essential because once HARQ failure is indicated, recovery is handled by RLC regardless of underlying reason",
+   "quote": "once the network indicates that the HARQ process has failed and no longer continued, recovery is handled by RLC regardless of the underlying reason.",
+   "tdoc": "R2-2601715",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Tracking which LCHs/RLC PDUs are in each TB can be left to UE implementation without additional restrictions on multiplexing",
+   "quote": "additional restrictions on multiplexing may not be necessary, as the impact can be handled at the UE without requiring explicit control in gNB scheduling or restrictions in LCP at the UE side.",
+   "tdoc": "R2-2601715",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early detection of NACK-to-ACK errors is beneficial to avoid unnecessary delay in initiating RLC retransmission for DL fast ARQ",
+   "quote": "early detection NACK-to-ACK errors would be beneficial to avoid unnecessary delay in initiating RLC retransmission.",
+   "tdoc": "R2-2601715",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Supporting faster UL ARQ for both TN and NTN enables harmonized design avoiding divergent procedures",
+   "quote": "To support a harmonized TN/NTN design, RAN2 should consider supporting the faster uplink ARQ procedure for NTN as well.",
+   "tdoc": "R2-2601715",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For 6G NTN GEO with RTT up to 540 ms, both UL HARQ modes should be supported with faster ARQ to avoid stalling",
+   "quote": "For 6G NTN, especially for NTN GEO where the RTT can be up to 540 ms, both UL modes should be supported to avoid HARQ stalling.",
+   "tdoc": "R2-2601715",
+   "companies": [
+    "Nokia"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK would add DCI codepoints leading to extra signaling overhead, while failure indication combined with NDI suffices.",
+   "quote": "There is no need to introduce an explicit ACK, since it may end up adding codepoints of DCI, which leads to extra signaling overhead.",
+   "tdoc": "R2-2601769",
+   "companies": [
+    "1Finity"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can detect NACK-to-ACK error and trigger early RLC status report without waiting for t-Reassembly expiration, reducing ARQ latency.",
+   "quote": "UE MAC layer may notify its RLC layer to trigger a RLC status report without waiting for t-Reassembly expiration for the network to perform fast ARQ retransmission.",
+   "tdoc": "R2-2601769",
+   "companies": [
+    "1Finity"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Higher-layer approach avoids dependency on RAN1 enhancements for NACK-to-ACK error.",
+   "quote": "In order not to rely on the RAN1 enhancements to address NACK-to-ACK error issue, RAN2 may study higher layer approach to achieve fast DL ARQ retransmissions.",
+   "tdoc": "R2-2601769",
+   "companies": [
+    "1Finity"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including QFI in PDCP header gives receiving PDCP entity QoS flow information per SDU, enabling group-based HOL mitigation.",
+   "quote": "QFI is included in each PDCP Data PDU, so the receiving PDCP entity may have the QoS flow information on the received PDCP SDU.",
+   "tdoc": "R2-2601769",
+   "companies": [
+    "1Finity"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Option aligns with industry trend of merging SDAP into PDCP layer.",
+   "quote": "During previous discussions on SDAP functionality, it was proposed by many companies that SDAP layer can be merged into PDCP layer.",
+   "tdoc": "R2-2601769",
+   "companies": [
+    "1Finity"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Maintaining separate queues per QoS flow group requires separate SN, window, and state variables, increasing complexity.",
+   "quote": "The cost is that SN, receiving window, state variables are maintained separately for each QoS flow (group).",
+   "tdoc": "R2-2601769",
+   "companies": [
+    "1Finity"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configuring different in-order delivery requirements per QoS flow within one DRB addresses HOL blocking to some extent with simpler receiver behavior.",
+   "quote": "By different treatment of QoS flows on their in-order delivery configuration inside one DRB, the HOL blocking issue can be addressed to some extent.",
+   "tdoc": "R2-2601769",
+   "companies": [
+    "1Finity"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DL FARQ is already feasible via gNB implementation without new standardized UE behaviour.",
+   "quote": "In case of DL, FARQ is already feasible because the gNB can terminate an ongoing HARQ process and initiate an immediate ARQ retransmission based on implementation.",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "UE signalling decoding status every time gNB terminates HARQ would create unnecessary overhead.",
+   "quote": "If the UE blindly signals the status of decoding of the current TB every time the gNB terminates the current HARQ process, then this leads to unnecessary overhead. This is hence not desirable.",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "NACK-to-ACK error improvement can be left to RAN1 study rather than requiring new RAN2 mechanisms.",
+   "quote": "we think that the only issue to sort for DL HARQ operation is to improve the NACK to ACK error if it is feasible and for this, we can rely on RAN1 progress.",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Inter-QoS-flow HOL blocking is naturally mitigated when QoS flows with incompatible PDBs are mapped to different DRBs.",
+   "quote": "Different QoS flows will be mapped to a one DRB only when the PDB of these QoS flows allows such mapping and in this case, reordering delay within the PDB is not an issue",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Operators already map voice and data to different DRBs due to clear business motivation.",
+   "quote": "Operators have identified a clear use case to distinguish data from voice and hence it is almost certain that in the field data and voice are mapped to different DRBs.",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Standards already allow enough flexibility to solve inter-QoS-flow HOL blocking without new mechanisms.",
+   "quote": "the standards allow enough flexibility (in terms of number of DRBs) to support solutions for this issue.",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Aligning CB/CBG boundaries with MAC subPDUs enables immediate consumption of decoded SDUs.",
+   "quote": "Once decoded, each CB/CBG maps directly to one or more complete MAC subPDUs, so upper layers can immediately consume successfully decoded SDUs/MAC CEs without waiting.",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Enforcing alignment introduces padding overhead wasting spectral efficiency.",
+   "quote": "Padding overhead — enforcing alignment likely requires padding within CB/CBGs or MAC subPDUs to match sizes, wasting spectral efficiency particularly when subPDU sizes are small or variable.",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Indicating subPDU header location preserves existing CB size rules and has lower spec impact.",
+   "quote": "Does not change existing CB size rules or padding behaviour, preserving the separation between MAC and phy.",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Pointer information embedded in CBG consumes bits otherwise used for data and risks error propagation.",
+   "quote": "Requires explicit CB/CBG level header/pointer information embedded in or alongside each CBG, consuming bits that could otherwise carry data.",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-carrier HARQ significantly improves link performance through frequency diversity.",
+   "quote": "Supporting cross carrier retransmissions using HARQ will significantly improve the link performance as the HARQ retransmissions benefit from the frequency diversity.",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without a mechanism to identify different traffic types within a QoS flow, intra-flow HOL blocking cannot be solved.",
+   "quote": "If RAN has to deal with packets that need different QoS treatment within the same QoS flow (e.g. TCP control packets), then we need a standardized mechanism to identify these.",
+   "tdoc": "R2-2601779",
+   "companies": [
+    "ZTE",
+    "Sanechips"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK enables UE buffer flushing with power saving and faster RLC window advancement improving throughput.",
+   "quote": "If an explicit signal were introduced to confirm successful TB reception, The UE could flush the Tx buffer which provides some power saving gains, even though those gains are not considered as significant.",
+   "tdoc": "R2-2602042",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Benefits are conditional on extremely high reliability of ACK signalling; erroneous ACK causes premature data discard and degraded reliability.",
+   "quote": "if the UE would erroneously assume an ACK for a TB, this would result in premature discard of data, unnecessary packet loss and degraded end‑to‑end reliability, potentially outweighing the benefits of more aggressive RLC window advancement.",
+   "tdoc": "R2-2602042",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE assistance information enables earlier and more efficient decisions on aborting HARQ vs triggering RLC retransmission.",
+   "quote": "the UE has both earlier and more accurate knowledge about the likelihood of successful decoding after further HARQ transmissions.",
+   "tdoc": "R2-2602042",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without UE assistance the network waits for multiple failed HARQ attempts before triggering RLC retransmission, introducing delay and wasting resources.",
+   "quote": "the network typically waits for multiple failed HARQ attempts before triggering RLC retransmission, which introduces additional delay and wastes radio resources.",
+   "tdoc": "R2-2602042",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Strict 1-to-1 mapping between QoS flow and DRB raises scalability concerns and significant signalling overhead.",
+   "quote": "a very large number of DRBs might need to be established, which is not cost‑efficient.",
+   "tdoc": "R2-2602042",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Per-DRB configuration means processing burden grows linearly with number of DRBs and RRC signalling overhead increases.",
+   "quote": "Since SDAP, PDCP, RLC and MAC parameters are configured per DRB, the processing burden would grow approximately linearly with the number of DRBs.",
+   "tdoc": "R2-2602042",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early delivery of correctly received MAC SDUs avoids HOL blocking caused by failed CBs within a TB.",
+   "quote": "A correctly received MAC SDU is only delivered to the upper layer (e.g. RLC) if the entire transport block (TB) is successfully decoded. As a result, the unsuccessful decoding of one or more code blocks within a TB can prevent delivery of correctly received MAC SDUs that reside in other CBs which were decoded successfully.",
+   "tdoc": "R2-2602042",
+   "companies": [
+    "Lenovo"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR's HARQ feedback for CA requires tight inter-scheduler coordination that is very challenging in practice",
+   "quote": "NR’s HARQ feedback for carrier aggregation requires tight coordination among involved schedulers which is very challenging in practical implementation.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiplexing HARQ FB and CSI into PUCCH/PUSCH is complex and error-prone",
+   "quote": "Multiplexing HARQ feedback and CSI reports into PUCCH or PUSCH is complex and error-prone due to multiplexing rules and timeline restrictions.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR's UCI complexity became one of the biggest pain points for network and UE implementation",
+   "quote": "The complexity of HARQ-FB and CSI reports and the way they are transmitted in NR became one of the biggest pain points for network and UE implementation.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC already offers a generic framework for multiplexing control info with user data",
+   "quote": "MAC offers a generic framework of multiplexing control information and user data.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit IDs make reports self-contained, eliminating timeline restrictions, inter-carrier dependencies and race conditions",
+   "quote": "Explicit IDs for HARQ processes and CSI reports would make the reports self-contained which is a prerequisite for avoiding timeline- and multiplexing restrictions, inter-carrier dependencies and race conditions that were observed with NR’s L1 UCI.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PUSCH CRC and HARQ avoid ACK/NACK errors reducing end-to-end latency spikes vs RLC retransmissions",
+   "quote": "The PUSCH’s in-built CRC and HARQ would avoid ACK⬄NACK errors in UL HARQ feedback and thereby reduce end-to-end latency spikes compared to NR’s RLC retransmissions.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "File download performance improves by ~10% when mapping HARQ/CSI feedback into MAC PDUs",
+   "quote": "Multiplexing UL HARQ- and CSI feedback into MAC PDUs improves the file download performance compared to NR’s complex “L1 UCI on PUCCH” scheme.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Free-ride effect accelerates data transfers and avoids excessive control signalling",
+   "quote": "When UEs multiplex UL HARQ- and CSI feedback into MAC PDUs the network sends PUSCH grants when it expects UL HARQ- or CSI feedback. In many cases the UE can piggyback UL data and/or BSRs into the same PUSCH transport block. This free-ride effect accelerates data transfers and avoids excessive control signalling.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Additional delays from occasional UL HARQ retransmissions have no noticeable negative impact on e2e performance",
+   "quote": "Additional delays of HARQ- and CSI reports due to occasional UL HARQ retransmissions have no noticeable negative impact on the e2e performance.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Overall UL resource utilization decreases noticeably with PUSCH-payload-based feedback",
+   "quote": "The overall UL resource utilization decreases noticeably when 6G UEs send their UL HARQ- and CSI feedback in the PUSCH payload.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Better link budget of NR PUCCH does not translate into better service coverage even for low-data-rate traffic",
+   "quote": "Even for low-data-rate traffic the coverage is limited by the link budget of the uplink data channel capacity. The better link budget of NR’s PUCCH does not translate into better service coverage.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Proposal asks to evaluate schemes and choose one that avoids NR's complicated timeline and multiplexing restrictions",
+   "quote": "Choose a transmission scheme that offers the best performance/complexity trade-off and that avoids NR’s complicated timeline- and multiplexing restrictions.",
+   "tdoc": "R2-2602347",
+   "companies": [
+    "Ericsson",
+    "MediaTek",
+    "Charter Communications",
+    "Turkcell",
+    "Jio Platforms",
+    "Kyocera",
+    "T-Mobile USA",
+    "Ofinno",
+    "III",
+    "Anterix",
+    "CEWiT",
+    "Telstra",
+    "Deutsche Telekom",
+    "ASUSTeK",
+    "AUMOVIO",
+    "Thales",
+    "ESA",
+    "LG Uplus",
+    "KDDI",
+    "NTHU",
+    "Bell Mobility"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit DCI ACK enables 60-80% reduction in UE L2 buffer memory requirements",
+   "quote": "With an ACK provided in the DCI upon HARQ process success, there is a 60-80% reduction in L2 buffer needs.",
+   "tdoc": "R2-2602599",
+   "companies": [
+    "MediaTek",
+    "T-Mobile USA"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The ACK indication requires no additional signalling overhead since it reuses the same bit as NACK with opposite value",
+   "quote": "the same bit that is used to indicate NACK on HARQ process failure can be used to indicate ACK in case of HARQ process success using the Boolean opposite value of the signalled NACK",
+   "tdoc": "R2-2602599",
+   "companies": [
+    "MediaTek",
+    "T-Mobile USA"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DCI-based ACK is robust to misinterpretation due to comparable CRC protection as RLC status report",
+   "quote": "If the ACK is provided in the DCI upon HARQ process success, it would be robust to misinterpretation and can be relied upon to clear the L2 buffer.",
+   "tdoc": "R2-2602599",
+   "companies": [
+    "MediaTek",
+    "T-Mobile USA"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without early ACK, NR design forces unnecessarily buffering successfully delivered data for over 30ms waiting for RLC status report",
+   "quote": "data is required to remain in the RLC buffer for the RLC RTT period (>30ms), despite successful transmission of >90% of this data",
+   "tdoc": "R2-2602599",
+   "companies": [
+    "MediaTek",
+    "T-Mobile USA"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Reducing memory requirements addresses a key agreed user-plane design target for 6G",
+   "quote": "Keeping memory requirements low is a key user-plane design target that was agreed at the very first RAN2 meeting for 6G.",
+   "tdoc": "R2-2602599",
+   "companies": [
+    "MediaTek",
+    "T-Mobile USA"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Memory requirement reduction from ACK signalling is essentially free with no additional processing or resource cost",
+   "quote": "there is no additional processing or resource cost incurred with the indication of an ACK, and the observed >60% reduction in memory requirements can essentially be had for free",
+   "tdoc": "R2-2602599",
+   "companies": [
+    "MediaTek",
+    "T-Mobile USA"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Robust UL HARQ feedback enables gNB to safely trigger fast DL retransmissions and clear buffers without risk of permanent data loss",
+   "quote": "If the NACK indicated by the UE is designed to be robust to misinterpretation, it can be used by the aNB to trigger fast L2 retransmissions and reduce DL tail latency.",
+   "tdoc": "R2-2602599",
+   "companies": [
+    "MediaTek",
+    "T-Mobile USA"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reliable DL HARQ feedback enables both reduced tail latency and 60-80% aNB buffer size reduction",
+   "quote": "If the ACK indicated by the UE is designed to be robust to misinterpretation, it can be used by the aNB to clear its L2 buffers leading to 60-80% reduction in aNB's L2 buffer needs.",
+   "tdoc": "R2-2602599",
+   "companies": [
+    "MediaTek",
+    "T-Mobile USA"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK in DCI enables clearing of HARQ buffer upon successful reception",
+   "quote": "Upon reception of ACK, the correspond HARQ buffer can be cleared.",
+   "tdoc": "R2-2602813",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Some companies are concerned about DCI overhead of ACK indication",
+   "quote": "Some companies raised concerns on the DCI overhead of the ACK indication",
+   "tdoc": "R2-2602813",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "ACK indication may come at no additional cost if NACK is already introduced",
+   "quote": "others thought it would come for free with the introduction of NACK indication on HARQ process failure",
+   "tdoc": "R2-2602813",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reliable HARQ feedback design is left to RAN1 as a design decision",
+   "quote": "However, this is a RAN1 design decision.",
+   "tdoc": "R2-2602813",
+   "companies": [
+    "RAN2"
+   ]
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Networks can use existing UE HARQ feedback to trigger DL fast ARQ without new standardization",
+   "quote": "RAN2 expects that networks can consider the HARQ feedback from the UE to trigger fast ARQ retransmissions.",
+   "tdoc": "R2-2602813",
+   "companies": [
+    "RAN2"
+   ]
+  }
+ ],
+ "reported": [],
+ "positions": {
+  "I4": {
+   "Qualcomm": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601467 P1"
+    ]
+   },
+   "Samsung": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601661 P1",
+     "R2-2601661 P2",
+     "R2-2601661 P4"
+    ]
+   },
+   "Verizon": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601661 P1",
+     "R2-2601661 P2",
+     "R2-2601661 P4"
+    ]
+   },
+   "Nokia": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601715 P4",
+     "R2-2601715 P7"
+    ]
+   },
+   "1Finity": {
+    "option": "I4.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601769 P1"
+    ]
+   },
+   "ZTE": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 P1",
+     "R2-2601779 P2"
+    ]
+   },
+   "Sanechips": {
+    "option": "I4.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 P1",
+     "R2-2601779 P2"
+    ]
+   }
+  },
+  "I1": {
+   "Qualcomm": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601467 P2"
+    ]
+   },
+   "Sharp": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601575 O1",
+     "R2-2601575 P1"
+    ]
+   },
+   "Nokia": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601715 P4"
+    ]
+   },
+   "1Finity": {
+    "option": "I1.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601769 P2"
+    ]
+   },
+   "Lenovo": {
+    "option": "I1.a",
+    "stance": "conditional",
+    "evidence": [
+     "R2-2602042 P2"
+    ]
+   },
+   "MediaTek": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602599 O1",
+     "R2-2602599 O2",
+     "R2-2602599 O3",
+     "R2-2602599 O4",
+     "R2-2602599 O5",
+     "R2-2602599 P1",
+     "R2-2602599 P2"
+    ]
+   },
+   "T-Mobile USA": {
+    "option": "I1.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602599 O1",
+     "R2-2602599 O2",
+     "R2-2602599 O3",
+     "R2-2602599 O4",
+     "R2-2602599 O5",
+     "R2-2602599 P1",
+     "R2-2602599 P2"
+    ]
+   }
+  },
+  "I3": {
+   "Qualcomm": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601467 O1"
+    ]
+   },
+   "Sharp": {
+    "option": "I3.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601575 O2",
+     "R2-2601575 P2"
+    ]
+   },
+   "1Finity": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601769 P3"
+    ]
+   },
+   "ZTE": {
+    "option": "I3.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 O1",
+     "R2-2601779 P3"
+    ]
+   },
+   "Sanechips": {
+    "option": "I3.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 O1",
+     "R2-2601779 P3"
+    ]
+   },
+   "Lenovo": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602042 P3"
+    ]
+   },
+   "MediaTek": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602599 O6",
+     "R2-2602599 O7",
+     "R2-2602599 P4"
+    ]
+   },
+   "T-Mobile USA": {
+    "option": "I3.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602599 O6",
+     "R2-2602599 O7",
+     "R2-2602599 P4"
+    ]
+   }
+  },
+  "I2": {
+   "Qualcomm": {
+    "option": "I2.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601467 O2",
+     "R2-2601467 O3",
+     "R2-2601467 P3",
+     "R2-2601467 P4"
+    ]
+   },
+   "Samsung": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601661 O1",
+     "R2-2601661 O2",
+     "R2-2601661 O3",
+     "R2-2601661 P6"
+    ]
+   },
+   "Verizon": {
+    "option": "I2.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601661 O1",
+     "R2-2601661 O2",
+     "R2-2601661 O3",
+     "R2-2601661 P6"
+    ]
+   },
+   "Nokia": {
+    "option": "I2.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601715 P5"
+    ]
+   },
+   "1Finity": {
+    "option": "I2.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601769 P3"
+    ]
+   },
+   "ZTE": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 P3"
+    ]
+   },
+   "Sanechips": {
+    "option": "I2.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 P3"
+    ]
+   },
+   "Lenovo": {
+    "option": "I2.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602042 O1",
+     "R2-2602042 P4"
+    ]
+   },
+   "MediaTek": {
+    "option": "I2.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602599 P3"
+    ]
+   },
+   "T-Mobile USA": {
+    "option": "I2.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602599 P3"
+    ]
+   }
+  },
+  "I7": {
+   "Qualcomm": {
+    "option": "I7.e",
+    "stance": "support",
+    "evidence": [
+     "R2-2601467 O4",
+     "R2-2601467 P6"
+    ]
+   },
+   "Xiaomi": {
+    "option": "I7.e",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2601503 P1",
+     "R2-2601503 P4"
+    ]
+   },
+   "MediaTek": {
+    "option": "I7.e",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2601503 P1",
+     "R2-2601503 P4"
+    ]
+   },
+   "CMCC": {
+    "option": "I7.e",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2601503 P1",
+     "R2-2601503 P4"
+    ]
+   },
+   "Sony": {
+    "option": "I7.e",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2601503 P1",
+     "R2-2601503 P4"
+    ]
+   },
+   "Sharp": {
+    "option": "I7.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601575 O4",
+     "R2-2601575 P4"
+    ]
+   },
+   "1Finity": {
+    "option": "I7.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601769 P4",
+     "R2-2601769 P5"
+    ]
+   },
+   "ZTE": {
+    "option": "I7.e",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 O3"
+    ]
+   },
+   "Sanechips": {
+    "option": "I7.e",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 O3"
+    ]
+   },
+   "Lenovo": {
+    "option": "I7.e",
+    "stance": "oppose",
+    "evidence": [
+     "R2-2602042 P5"
+    ]
+   }
+  },
+  "I8": {
+   "Qualcomm": {
+    "option": "I8.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601467 O6",
+     "R2-2601467 P5"
+    ]
+   }
+  },
+  "I11": {
+   "Xiaomi": {
+    "option": "I11.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601503 P2"
+    ]
+   },
+   "MediaTek": {
+    "option": "I11.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601503 P2"
+    ]
+   },
+   "CMCC": {
+    "option": "I11.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601503 P2"
+    ]
+   },
+   "Sony": {
+    "option": "I11.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601503 P2"
+    ]
+   },
+   "Nokia": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601715 P3"
+    ]
+   },
+   "ZTE": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 P4"
+    ]
+   },
+   "Sanechips": {
+    "option": "I11.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 P4"
+    ]
+   }
+  },
+  "I9": {
+   "Xiaomi": {
+    "option": "I9.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601503 P6",
+     "R2-2601503 P7"
+    ]
+   },
+   "MediaTek": {
+    "option": "I9.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601503 P6",
+     "R2-2601503 P7"
+    ]
+   },
+   "CMCC": {
+    "option": "I9.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601503 P6",
+     "R2-2601503 P7"
+    ]
+   },
+   "Sony": {
+    "option": "I9.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601503 P6",
+     "R2-2601503 P7"
+    ]
+   },
+   "Sharp": {
+    "option": "I9.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601575 O5",
+     "R2-2601575 O6",
+     "R2-2601575 P5",
+     "R2-2601575 P6"
+    ]
+   },
+   "Nokia": {
+    "option": "I9.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2601715 O1",
+     "R2-2601715 P1",
+     "R2-2601715 P2"
+    ]
+   },
+   "ZTE": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 P5"
+    ]
+   },
+   "Sanechips": {
+    "option": "I9.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 P5"
+    ]
+   },
+   "Lenovo": {
+    "option": "I9.c",
+    "stance": "support",
+    "evidence": [
+     "R2-2602042 P6",
+     "R2-2602042 P7"
+    ]
+   }
+  },
+  "I10": {
+   "Sharp": {
+    "option": "I10.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601575 O7",
+     "R2-2601575 P7"
+    ]
+   },
+   "Nokia": {
+    "option": "I10.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601715 P2"
+    ]
+   }
+  },
+  "I6": {
+   "Samsung": {
+    "option": "I6.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601661 P3"
+    ]
+   },
+   "Verizon": {
+    "option": "I6.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601661 P3"
+    ]
+   },
+   "ZTE": {
+    "option": "I6.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 O2",
+     "R2-2601779 P2"
+    ]
+   },
+   "Sanechips": {
+    "option": "I6.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 O2",
+     "R2-2601779 P2"
+    ]
+   },
+   "Lenovo": {
+    "option": "I6.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602042 P1"
+    ]
+   }
+  },
+  "I5": {
+   "Samsung": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601661 P5"
+    ]
+   },
+   "Verizon": {
+    "option": "I5.b",
+    "stance": "support",
+    "evidence": [
+     "R2-2601661 P5"
+    ]
+   }
+  },
+  "I14": {
+   "Nokia": {
+    "option": "I14.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601715 P6"
+    ]
+   }
+  },
+  "I13": {
+   "ZTE": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 P6",
+     "R2-2601779 P7"
+    ]
+   },
+   "Sanechips": {
+    "option": "I13.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2601779 P6",
+     "R2-2601779 P7"
+    ]
+   }
+  },
+  "I12": {
+   "Ericsson": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "MediaTek": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "Charter Communications": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "Turkcell": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "Jio Platforms": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "Kyocera": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "T-Mobile USA": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "Ofinno": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "III": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "Anterix": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "CEWiT": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "Telstra": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "Deutsche Telekom": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "ASUSTeK": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "AUMOVIO": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "Thales": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "ESA": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "LG Uplus": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "KDDI": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "NTHU": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   },
+   "Bell Mobility": {
+    "option": "I12.a",
+    "stance": "support",
+    "evidence": [
+     "R2-2602347 O1",
+     "R2-2602347 O10",
+     "R2-2602347 O11",
+     "R2-2602347 O12",
+     "R2-2602347 O13",
+     "R2-2602347 O2",
+     "R2-2602347 O3",
+     "R2-2602347 O4",
+     "R2-2602347 O5",
+     "R2-2602347 O6",
+     "R2-2602347 O7",
+     "R2-2602347 O8",
+     "R2-2602347 O9",
+     "R2-2602347 P1"
+    ]
+   }
+  }
+ },
+ "dropped": {
+  "quote_not_found": 1
+ }
+}

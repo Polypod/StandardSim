@@ -1,0 +1,181 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Dedicated RACH partitioning for RedCap, eRedCap, SDT, and slicing is unnecessary as these features do not require fundamentally different RA response or Msg3 formats",
+   "quote": "RACH partitioning for RedCap, eRedCap, SDT, and network slicing does not impose requirements on a fundamentally different RA response message or Msg3 format."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "BWP mismatch problem for RedCap is deployment-specific and can be handled by ensuring Msg3 resource falls within RedCap BWP",
+   "quote": "if the network is careful to ensure the Msg3 resource in the RAR always falls within the RedCap UE's BWP, the grant is valid for both RedCap and non-RedCap UEs."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SDT intent can be conveyed in Msg3 itself without preamble partitioning with only minor trade-offs",
+   "quote": "SDT intent can still be conveyed in Msg3 itself , allowing the gNB to distinguish SDT from normal access after decoding. This means the gNB could process SDT UEs without preamble partition, with only minor trade-offs in latency or resource efficiency."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Slice identity does not need early indication as core network slice selection happens after NAS signalling anyway",
+   "quote": "the core network slice selection happens after NAS signalling anyway, well after the RA procedure completes."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early identification at PRACH detection is only needed for features like OD-SIB1 where lack of indication leads to incorrect monitoring or response procedures",
+   "quote": "Early identification at PRACH detection is required only for features with fundamental differences in response handling (e.g., OD-SIB1), where lack of such indication leads to incorrect monitoring or response procedures."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "For SBFD, IAB-MT, preamble Group A/B, OD-SIs, separate RACH partitioning provides optimization rather than necessity",
+   "quote": "separate RACH resource partitioning is not strictly required as the procedures remain functionally compatible with a common configuration, with any additional mechanisms providing optimization rather than necessity."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Type 1 CG cannot be dynamically modified without RRC reconfiguration leading to suboptimal MCS selection over long durations",
+   "quote": "once the CG resource (i.e. the configured uplink grant including time and frequency domain allocation, transmission format incl. MCS, etc.) is RRC configured, it cannot be modified without RRC reconfiguration. One drawback of this operation is that a more robust MCS is likely selected to achieve the required reliability over a long duration."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Type 2 CG cannot be automatically activated and cannot support certain scenarios like CG-SDT, RACH-less HO, or RACH-less LTM cell switch",
+   "quote": "Type 2 CG cannot be automatically activated upon RRC configuration and relies on the explicit DCI-based activation. Moreover, it cannot be applied to certain scenarios incl. CG-SDT, RACH-less HO or RACH-less LTM cell switch."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework combining immediate and DCI-based activation enables better support for diverse traffic types and improved spectral efficiency",
+   "quote": "With the introduced flexibility, the 6GR CG framework can better support different traffic including both periodic traffic and bursty traffic. In addition, improved spectral efficiency can be achieved through flexible transmission format adjustment even after all the CG parameters are configured."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible transmission format modification via DCI maintains adaptability after initial configuration",
+   "quote": "maintaining flexibility in a same/similar way as provided by Type 2 CG of 5G NR via DCI."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "NR-U-based CG mechanisms add unnecessary complexity and may not be needed for initial 6G release focused on licensed-band operation",
+   "quote": "the 6G study item should focus on the necessary features for licensed-band operation only. Features introduced in 5G NR for NR-U-only operations may not need to be included in the initial 6G release."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Static LCID/eLCID reservation causes inefficiency and overhead given increasing number of UE-specific features",
+   "quote": "we aim at reducing inefficiency and overhead caused by the static reservation of LCID/eLCID values, given the increasing number of UE-specific features in 6G."
+  }
+ ],
+ "reported": []
+}

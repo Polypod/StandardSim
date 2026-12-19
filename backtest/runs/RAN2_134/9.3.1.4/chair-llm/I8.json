@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I8.a": 0.62
+ },
+ "reason": "Broad coalition of major implementors (Qualcomm, Ericsson, Apple, Xiaomi, CATT) backing UE implementation with strong field-deployment evidence that Type 3 has not been a practical problem, combined with the argument that PDCP/RLC merging or single-SN evolution may eliminate the issue entirely, makes option I8.a the most likely outcome despite Nokia-led opposition; the lack of any observed field problem and high standardization complexity tip the balance toward agreement on no new mechanism."
+}

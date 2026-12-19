@@ -1,0 +1,55 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Forcing the Tx window to advance to resolve Type 3 HoL blocking requires large specification changes.",
+   "quote": "To resolve Type 3 HoL blocking, the Tx window would need to be forced to advance in order to transmit a prioritized PDCP PDU located outside the window, which would require large specification changes."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer-than-LCH granularity scheduling enables UE to prioritize control PDUs when allocating UL resources, mitigating inter-DRB HoL blocking.",
+   "quote": "UL scheduling with finer granularity than LCH-level LCP (e.g., per-PDU selection) can mitigate inter-DRB HoL blocking by enabling the UE to prioritize control PDUs when allocating the UL resource."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network indicating HARQ ACK reception in DCI provides the earliest opportunity for UE to detect N2A error and report missing SN.",
+   "quote": "this provides the earliest opportunity for the UE to detect the error and report missing SN to aNB."
+  }
+ ],
+ "reported": []
+}

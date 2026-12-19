@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PHR triggers are independent from BSR/DSR and PHR MAC CE has significant overhead, justifying separate reporting.",
+   "quote": "As PHR triggers are independent from BSR/DSR and the PHR MAC CE is quite big overhead, it makes sense that at least independent PHR reporting from BSR/DSR is supported."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "PHR mechanism details depend on unresolved RAN1 MIMO and CA framework decisions, so deferring detailed integration reduces specification complexity.",
+   "quote": "The details on the PHR mechanism could be discussed later after the CA framework as well as the RAN1 requirement on MIMO become clearer."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A simple retry model without backoff causes chain-reaction collisions and CB-PUSCH congestion collapse.",
+   "quote": "Simple \"retry in the next CB-PUSCH occasion\" model may be insufficient and result in a chain reaction of CB-PUSCH collisions."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Enhanced reattempt procedures such as random backoff are needed to decongest CB-PUSCH resources under heavy load.",
+   "quote": "in the heavily congested CB-PUSCH scenario, only enhanced reattempt procedures such as random backoff may facilitate to decongest the resources."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH throughput performance depends critically on traffic model selection and congestion regime, making simulation capture essential.",
+   "quote": "Wrong selection of a traffic model, due to buffer build-up, may cause insufficient SR and CB-PUSCH activity to draw statistically meaningful conclusions from the evaluation."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Traffic patterns must balance challenging CB-PUSCH with realistic access rates to avoid artificially penalizing the scheme.",
+   "quote": "Chosen traffic pattern shall on one hand challenge CB-PUSCH design with sufficient amount of CB-PUSCH attempts yet be realistic enough to avoid artificially penalize it due to unrealistically high access rate."
+  }
+ ],
+ "reported": []
+}

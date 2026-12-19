@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3a",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3b",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Moving segmentation to MAC reduces inter-layer protocol interactions and simplifies upper-layer receive window processing.",
+   "quote": "Segmentation and reassembly could be supported at the MAC sublayer to reduce inter-layer protocol interactions and simplify the receive window processing procedure at the upper layer."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Segmentation is closer to the physical layer in nature since it depends on PDU size from transmission opportunities.",
+   "quote": "This segmentation process requires protocol stack interactions with the lower layer to obtain and confirm the size of PDUs indicated by the transmission opportunity. This is to say, segmentation and reassembly functionality is closer to the physical layer."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Keeping segmentation at a merged L2 layer would make receive window processing excessively complex.",
+   "quote": "If the new merged layer takes on the functions of segmentation and reassembly as well as in-order delivery, it will result in an excessively complex processing procedure for the receive window."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Eliminating redundant retransmission functions aligns with the lean 6G protocol architecture goal.",
+   "quote": "For 6G, 3GPP intends to create a lean protocol architecture, e.g., eliminating redundant and duplicated functionalities among different L2 sublayers."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified retransmission enables ARQ to use PDCP SN for retransmission in Single SN scenario.",
+   "quote": "This can not only reduce the duplication of retransmission functions, but also enable ARQ to use PDCP SN for retransmission in the Single SN scenario."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP and RLC retransmissions share the same buffer in implementation, facilitating integration.",
+   "quote": "the retransmission functions of PDCP and RLC share the same buffer in implementation, which facilitates their integration"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "There is no need to maintain two independent retransmission functions.",
+   "quote": "there is no necessity to define them as two independent retransmission functions"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-DRB discard timer cannot satisfy diverse requirements of multiplexed QoS flows under N:1 mapping.",
+   "quote": "a per-DRB discard timer for all QoS flows cannot satisfy the diverse requirements of all multiplexed QoS flows"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static timers fail to account for real-time user behaviour such as DASH buffer status.",
+   "quote": "Since discard timers are basically static, they fail to account for real-time user behaviour."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoE information can inform discarding decisions based on AS-layer buffer status.",
+   "quote": "RAN visible QoE introduced in R17 can report buffer level for certain services, enabling the RAN to perform discarding decisions based on the AS-layer buffer status."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Queue/congestion-based discarding prevents congestion or system deadlock when data bursts arrive.",
+   "quote": "when massive burst of data arrives, a more aggressive discarding strategy should be employed to prevent congestion or system deadlock"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RRC reconfiguration for discard parameters is too slow and imposes signaling overhead for dynamic applications.",
+   "quote": "Relying on RRC reconfiguration to update discard parameters would be both too slow and impose considerable signaling overhead."
+  }
+ ],
+ "reported": []
+}

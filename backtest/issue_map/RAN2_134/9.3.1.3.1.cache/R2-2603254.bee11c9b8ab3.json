@@ -1,0 +1,179 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH with BSR-only payload has lower collision probability and lower failure cost compared to 2-step RACH",
+   "quote": "The reduced physical resource occupancy decreases the likelihood of overlapping transmissions from contending UEs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Transmitting user data or large RRC messages via contention-based mechanism increases collision risk",
+   "quote": "attempting to transmit user plane data or large RRC messages via a contention-based mechanism may drastically increase the resource occupancy per transmission, resulting in higher collision risk and increased penalty of failure"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH decouples scheduling request from full data transmission, reducing resource waste during collisions vs 2-step RACH",
+   "quote": "the CB-PUSCH scheme decouples the scheduling request from the full data transmission"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy CG frameworks lack collision resolution and backoff needed for contention-based access",
+   "quote": "Current NR CG frameworks lack the necessary collision resolution and backoff mechanisms required to support efficient contention-based access."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "C-RNTI-addressed PDCCH provides clear contention resolution for CB-PUSCH BSR",
+   "quote": "When a UE receives a PDCCH addressed to its C-RNTI within a timer after a CB-PUSCH BSR transmission, the UE considers the contention resolution as successful."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dedicated DMRS allows network to identify colliding UEs even when payload cannot be decoded, enabling targeted retransmission",
+   "quote": "if those UEs colliding in a CB-PUSCH BSR transmission are configured to use dedicated DMRSs for the CB-PUSCH transmission, the network should be able to recognize some of the UEs (if not all) based on the detected DMRSs even if the payload part cannot be decoded"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to legacy SR/RACH ensures service continuity during high-collision events",
+   "quote": "to ensure service continuity during high-collision events (collisions that would lead to unsuccessful contention resolutions), a fallback procedure is essential"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network activation/deactivation enables dynamic load management of CB-PUSCH resources",
+   "quote": "the network must maintain the ability to activate or deactivate these resources at any time using a common DCI or MAC CE"
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Access delay from IDLE/INACTIVE is very large and frequent enough to warrant CB-PUSCH support",
+   "quote": "The delay to bring-up UE from RRC_IDLE to begin sending user plane traffic can be really large. Furthermore, the percentage of arrival of uplink data in IDLE or INACTIVE is non-negligible."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Stationary UEs can skip msg1/msg2 and use preconfigured CB-PUSCH for msg3+BSR to reduce latency",
+   "quote": "RAN2 to study UE skipping msg1 and msg2 of RACH procedure under stationary conditions and let UE use CB-PUSCH to transmit msg3 payload and BSR report to reduce user plane latency."
+  },
+  {
+   "issue": "I20",
+   "option": "I20.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Longer CB-PUSCH resources needed to fit RRC setup/resume plus BSR payload in idle/inactive",
+   "quote": "It may not be possible to fit both RRC setup request and BSR in legacy msg3 or as per current agreements on CB-PUSCH size. To handle this, UE needs bigger CB-PUSCH resource in IDLE/INACTIVE state."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,121 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate 2-step and 4-step RACH pools increase configuration complexity and resource overhead",
+   "quote": "The partitioning in the 2-step RACH procedure may require partitioning the entire set of RACH resources into two pools, with each pool dedicated to the corresponding RACH procedure"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified CBRA resources allow network to monitor PUSCH and decide response type based on decoding outcome",
+   "quote": "the network always monitors the PUSCH that is associated with the PRACH resource. If the PUSCH is successfully decoded, the network transmits the 2-step response message; otherwise, it sends the 4-step response message if only the PRACH is successfully detected and the PUSCH is unsuccessfully decoded."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Coverage enhancement and RedCap require Msg1 indication so the network can adapt scheduling for subsequent transmissions",
+   "quote": "the principle for whether RACH resources are required for early indication is that the NW must use RACH resources to determine the UE capability, to decide on special considerations for subsequent scheduling responses"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SDT indication does not need Msg1 because its purpose is mainly to assist connection resume decision",
+   "quote": "the purpose of RACH indication for SDT is mainly to assist the network in determining whether to resume an RRC connection. Accordingly, such indication in Msg1 is not critical, and SDT indication can instead be carried in Msg3"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static per-feature PRACH partitioning prevents UEs from using dynamically activated additional PRACH resources",
+   "quote": "if the network initially differentiates feature-supporting UEs by assigning separate PRACH occasion resources, such UEs will be unable to use these dynamically activated additional PRACH resources for the early indication of corresponding features"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-19 PRACH resource adaptation provides a baseline for dynamic activation of additional PRACH occasions for energy saving",
+   "quote": "To support Network Energy Saving (NES) operation, Rel‑19 NR has introduced PRACH resource adaptation, which configures additional PRACH occasion resources and dynamically activates them via either paging DCI or a PDCCH order."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 1 CG suits periodic small data and inactive-state UEs while Type 2 suits flexible connected-mode transmission",
+   "quote": "Type 1 CG is mainly applicable for services with periodic small data transmission, and for UEs in both RRC_CONNECTED and RRC_INACTIVE states. In comparison, Type 2 CG is more suitable for UEs in RRC_CONNECTED state with flexible small data transmission"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without parameter adaptation CG cannot adjust MCS/TPMI/SRS port to channel conditions leading to degraded efficiency",
+   "quote": "for CG-based transmissions, the UE is unable to adjust these parameters, which may lead to degraded transmission efficiency"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Conservative power parameters and scheduled retransmissions introduce latency and power consumption",
+   "quote": "Such retransmissions introduce additional latency, undesired network power consumption, extra UE power consumption and/or increased interference."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,59 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Packet-level synchronization would introduce unnecessary implementation complexity",
+   "quote": "Rather than introducing packet‑level synchronization or additional per‑flow semantics, a cautious discussion point is whether limited execution‑level awareness could help reduce systematic timing skew under dynamic load, while preserving flow ordering semantics and avoiding unnecessary implementation complexity."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Signaling-heavy renegotiation procedures are too slow for fast-evolving traffic dynamics of emerging services",
+   "quote": "Many emerging services exhibit traffic dynamics that evolve faster than signaling‑heavy renegotiation procedures can reasonably support."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Bounded RAN adaptation within CN-defined constraints improves responsiveness to short-term dynamics without frequent signaling updates",
+   "quote": "whether limited, bounded adaptation at the RAN, while operating within constraints defined by end-to-end QoS and policy frameworks, could improve responsiveness to short‑term dynamics without undermining architectural separation or relying on frequent signaling updates"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Service differentiation and charging must remain anchored in CN; blurring this separation adds complexity",
+   "quote": "such discussion should not blur the separation between RAN execution and end-to-end functions related to service differentiation, policy control, entitlement, and charging, which are defined and governed by the Core Network"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN execution-level behavior such as discard and retransmission benefits from understanding burst-level traffic dynamics",
+   "quote": "Execution‑level functions, such as scheduling decisions, retransmission effort, discard behavior, and uplink responsiveness, may benefit from understanding short‑term traffic dynamics, particularly during burst onsets, rapid phase changes, or periods of correlated flow activity."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I14.a": 0.35
+ },
+ "reason": "Only a single company (ZTE/Sanechips) backs adding PDCP SN bits to the RLC header with no other supporters, and RAN2 has historically been reluctant to increase RLC header overhead for segment retransmission, so the proposal is unlikely to gain broad agreement though it may be noted as a working assumption if raised again."
+}

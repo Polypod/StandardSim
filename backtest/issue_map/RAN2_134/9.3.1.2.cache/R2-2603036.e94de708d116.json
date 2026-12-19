@@ -1,0 +1,149 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID-based flow-level coordination cannot meet synchronization thresholds smaller than the latency KPI.",
+   "quote": "If the inter-flow synchronization threshold is smaller than latency KPI of the application (as showcased in TS 22.261 below), MMSID alone cannot work well."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Inter-modal synchronization at finer granularity is essential for immersive multi-modal applications.",
+   "quote": "Inter-modal synchronization is essential and is already defined in SA1 requirements TS 22.261."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC awareness in RAN reduces congestion and latency by allowing early discard of redundant packets once reconstruction target is met.",
+   "quote": "AL-FEC support in RAN is helpful to ease congestion problem as well as to reduce latency."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Application-layer concerns about RAN discarding can be resolved through configurability rather than avoiding AL-FEC support entirely.",
+   "quote": "Concerns regarding the impact on application layer due to discarding in RAN can be addressed by configurable AL-FEC support in RAN to cater for requirements from application layer."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple LCHs per DRB enables differentiated radio treatment per PDU set while maintaining in-order delivery through a single PDCP entity.",
+   "quote": "Meantime, in-order delivery can be still maintained since there is only one PDCP entity."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping different SDFs to separate default DRBs avoids PDCP receiver HOL blocking without introducing out-of-order delivery.",
+   "quote": "As different SDFs can be separated in different DRBs, the PDCP receiver side HOL blocking issue is avoided."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When in-order delivery is not required, mapping PDU sets with different QoS to different DRBs avoids ordering issues.",
+   "quote": "There is no out-of-order issue since each SDF is only mapped to one default DRB."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN-based switching between pre-configured QoS profiles avoids NAS signaling overhead for dynamic QoS adaptation.",
+   "quote": "DL QoS adjustment can be done by switching between QoS profiles by aNB."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-autonomous parameter selection within pre-configured ranges is faster than reporting QoS to RAN.",
+   "quote": "UL QoS adjustment can be done by UE within the pre-configured value ranges, which is faster compared with reporting the QoS to apply to RAN."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CE enables fast processing and reduced latency for aperiodic burst information compared to RRC signaling.",
+   "quote": "since the burst information is used for scheduling purpose, it is beneficial to be sent in MAC CE to allow fast processing and reduced latency compared with RRC signalling (e.g. UAI)."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "UE-internal detection of PDU sets and bursts can leverage existing implementation without requiring standardized classification procedures.",
+   "quote": "How to detect the burst information can be achieved by UE implementation e.g. via cross layer interaction."
+  }
+ ],
+ "reported": []
+}

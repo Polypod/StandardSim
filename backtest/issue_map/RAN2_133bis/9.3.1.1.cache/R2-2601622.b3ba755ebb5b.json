@@ -1,0 +1,264 @@
+{
+ "links": [
+  {
+   "item": "O1-1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1-2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1-3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O1-4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2-1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2-2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2-3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3-1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "against"
+  },
+  {
+   "item": "O4-1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4-2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5-1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5-1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5-1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6-1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7-2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7-3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "against"
+  },
+  {
+   "item": "O7-4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer creates difficulties for various dual connectivity options including data splitting across nodes.",
+   "quote": "Merged PDCP and RLC layer would impose multiple functionality difficulties for various dual connectivity options."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging complicates the CU-DU split architecture under RAN3 discussion.",
+   "quote": "Merging PDCP and RLC would complicate the CU-DU split functionality under RAN3 discussion."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer impacts handover procedure as unified reception window cannot be directly reset.",
+   "quote": "Merging PDCP and RLC into one layer will impact the handover procedure."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "It is unclear how to support data duplication when layers are merged.",
+   "quote": "It is unclear how to support data duplication when PDCP and RLC are merged."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Single SN with separate layers simplifies per-packet processing by requiring only one SN assignment.",
+   "quote": "Single SN can simplify the per packet processing."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN enables synchronized reception windows between PDCP and RLC, avoiding operational misalignment.",
+   "quote": "Single SN can enable synchronized reception window for PDCP and RLC layers."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single SN reduces L2 header overhead by eliminating redundant SN fields.",
+   "quote": "Single SN reduces the L2 header overhead."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Carrying SN in RLC header naturally supports segmentation and reassembly since all segments inherit the identical SN.",
+   "quote": "Option 2 supports segmentation and reassembly naturally."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "If SN is in PDCP header only, RLC cannot correctly reassemble segmented SDUs because subsequent segments lack SN information.",
+   "quote": "If the SN is exclusively contained in the PDCP header, the RLC layer may not be able to correctly reassemble segmented SDUs."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC-level SN gap report allows both PDCP and RLC receivers to update their windows and avoid reordering delay.",
+   "quote": "SN gap report is supported in RLC layer for SN gap report when PDCP SDU discard or PDCP duplication activation is performed."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Moving reordering to RLC causes critical issues during handover as received SDUs cannot be correctly processed by re-established PDCP.",
+   "quote": "Supporting reordering at RLC will cause critical issues to the handover procedure."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Receiving PDCP cannot perform pre-processing if RLC performs reordering due to sudden influx of SDUs.",
+   "quote": "The receiving PDCP cannot perform pre-processing when RLC performs reordering."
+  }
+ ]
+}

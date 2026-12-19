@@ -1,0 +1,135 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two separate layers with single SN build on well-tested and stable LTE/NR foundations with proven reliability in real-world deployments.",
+   "quote": "building upon the well-established foundations of LTE and NR, we already have access to thoroughly tested and stable RLC and PDCP layers, along with their associated functionalities that have demonstrated reliability and robustness in real-world deployments."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers provide flexibility across architectural options such as CU-DU split and DC split bearer.",
+   "quote": "the RLC and PDCP layers can be adapted to various architectural options, with or without the use of RLC SN, providing flexibility in design and deployment."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer faces many unresolved technical issues including window operation, state variables, control PDU handling, and function ordering.",
+   "quote": "The merged layer also faces many technical issues."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Even if resolved, stability and compatibility of merged layer across diverse services remain unproven.",
+   "quote": "its stability and compatibility with diverse services will remain unproven."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer requires handling both non-real-time and real-time data in a single pipeline, increasing scheduling and resource management complexity.",
+   "quote": "it will require the implementation to handle both non-real-time and real-time data processing within a single pipeline, increasing the complexity of scheduling and resource management."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer lacks adaptability to diverse architectural options; supporting CU-DU split effectively reintroduces logical separation via two window operations.",
+   "quote": "This results in two distinct window operations, which inherently maintain the logical separation like between RLC and PDCP functionalities."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Coexistence of segmentation and integrity protection in the same layer causes integrity verification failure requiring additional complexity.",
+   "quote": "the coexistence of segmentation function and integrity protection function within the same layer may lead to an integrity verification failure at the receiver side."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "No substantial benefits of single SN framework beyond marginal header overhead reduction (~1% for AM, ~10% for UM) have been demonstrated.",
+   "quote": "we have yet to observe any substantial benefits or compelling reasons to adopt a single SN, aside from a minor reduction in header overhead, such as approximately a 1% decrease for AM or at most a 10% reduction for UM."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Marginal improvements do not justify significant standardization efforts; difference in complexity between merged and separate layers is not significant.",
+   "quote": "From the perspective of complexity and processing burden, we believe the differences between a merged layer and two separate layers would not be significant, i.e. only one window operation and one set of state variables does not bring a big gain."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Prudent to initially study the more stable option given significant impact of merged layer on standards.",
+   "quote": "it is prudent to initially study the more stable and well-established option, namely, the two separate layers (PDCP and RLC), as a baseline for further discussion."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,97 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ process status may not always be reliable due to residual error rate of L1 signaling, so RLC status reports are still necessary.",
+   "quote": "the HARQ process status may not always be reliable."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Status reports are needed to ensure synchronous operation between transmitting and receiving side windows.",
+   "quote": "in order to ensure synchronous operation between the transmitting and receiving side windows, we think that a status report is still necessary in 6G."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC status reports should complement rather than be replaced by HARQ-based mechanisms for faster retransmission.",
+   "quote": "instead of replacing the status report at RLC level, these approaches should be used as complementary for faster retransmission."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Conservative t-Reassembly timer configuration is needed to avoid duplicated retransmissions at both HARQ and RLC, but this leads to slow performance.",
+   "quote": "The usual timer configuration at RLC needs to be set in a conservative manner to allow for HARQ retransmissions to be completed before attempting a new retransmission at the RLC for the efficiency to avoid duplicated retransmission at HARQ and RLC."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple TBs per slot eliminate the need to distinguish between MAC subPDUs and their boundaries, avoiding CB-level HoL blocking.",
+   "quote": "multiple TBs in a slot wherein such MAC subPDU restrictions need not be introduced but rather a MAC PDU is transmitted over a TB and then multiple MAC PDUs may be transmitted within a slot, which can eliminate the need to distinguish between MAC subPDUs and their boundaries."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC header overhead with multiple TBs is negligible (0.008%) even for very large resource assignments.",
+   "quote": "If these bits are sent over 4 TBs and MAC header overhead is 128 bits, the MAC header overhead is still 0.008 %."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple TBs are more efficient for HARQ buffer usage compared with CBG since only failed TBs utilize HARQ buffer.",
+   "quote": "such multiple TBs are more efficient for HARQ buffer usage compared with CBG as only failed TBs utilize HARQ buffer and is retransmitted."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple TBs increase the overhead of MAC or other layer headers.",
+   "quote": "This can increase the overhead of MAC or other layer header."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Solution requires more input from RAN1 regarding feasibility as it is closely related to PHY design.",
+   "quote": "Such a solution would require more input from RAN1 with respect to its feasibility as this is closely related to the PHY design."
+  }
+ ],
+ "reported": []
+}

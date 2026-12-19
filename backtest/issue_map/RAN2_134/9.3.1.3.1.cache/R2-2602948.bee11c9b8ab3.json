@@ -1,0 +1,199 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P8",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P9",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P10",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P11",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR-PUCCH is significantly more robust than PUSCH for initial scheduling requests",
+   "quote": "at 10^-2 BLER, SR-PUCCH requires 11.6dB lower SNR than PUSCH in the simulated case"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "BSR after SR benefits from HARQ combining gain ensuring reliability",
+   "quote": "BSR transmission robustness over DG after SR transmission or dedicated CG is ensured by HARQ operation, which can obtain the combination gain with HARQ retransmission"
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy SR-BSR supports both eMBB and massive IoT use cases effectively",
+   "quote": "Some usage scenarios required in 6G, e.g., eMBB and massive communication, can be well supported by legacy SR-BSR procedure."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Day-1 support of legacy procedure ensures baseline coverage and reliability without new mechanisms",
+   "quote": "6GR shall support the basic SR-BSR procedure to ensure a good coverage and reliability for UE to request for UL scheduling from Day-1."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG-BSR achieves lowest latency and highest throughput among all candidate solutions",
+   "quote": "CG-BSR consistently shows the highest UPT and the lowest uplink latency, followed by CB-BSR, both of which clearly outperform the baseline SR-BSR."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple solutions should be compared before committing to avoid redundant work",
+   "quote": "it is imperative to keep an objective attitude in the initial phase to compare the performances among all these identified solutions."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Avoiding duplicated work across WGs requires clear evaluation responsibility assignment",
+   "quote": "to prevent the duplicated work, we should sort out the appropriate WG to do evaluations about the corresponding solutions"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PHR and BSR/DSR have fundamentally different triggering conditions making integration impractical",
+   "quote": "Triggering condition is different: buffer/delay status report are triggered based on UL data status while PHR is usually triggered upon large enough pathloss change"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Content and size dependencies differ between PHR and BSR/DSR preventing unified format",
+   "quote": "The size buffer/delay status depends on the number of LCGs having data while the PHR size depends on the number of UL carriers configured for PHR report."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PHR triggering does not initiate scheduling request unlike BSR, creating incompatible transmission mechanisms",
+   "quote": "buffer/status report can trigger scheduling request while PHR triggering does not, when there are no available UL resources."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Data importance information enables network to prioritize resource allocation for high-importance services",
+   "quote": "the aNB can relatively prioritize the resource allocation for the LCH/LCG with high importance data, so that the QoS of high importance data can be better ensured"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed QoS parameters are insufficient for diverse 6G traffic types requiring multi-dimensional prioritization",
+   "quote": "these traffic characteristics are not full reflected by conventional QoS dimensions, for example: packet importance, inter-flow or inter-packet dependency"
+  }
+ ],
+ "reported": []
+}

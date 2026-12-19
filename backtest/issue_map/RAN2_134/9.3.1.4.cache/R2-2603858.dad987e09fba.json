@@ -1,0 +1,167 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3a",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3b",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3b",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Suppressing RLC status reports during ongoing Fast ARQ avoids duplicate retransmissions that waste resources and degrade performance.",
+   "quote": "RLC status report should be sent when there is no ongoing Fast ARQ to avoid duplicate retransmission."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independent operation of legacy RLC ARQ and Fast ARQ leads to inconsistency and duplicate retransmissions.",
+   "quote": "The fast ARQ data reported as lost in RLC status reporting may lead to inconsistency between legacy RLC ARQ and fast ARQ retransmission, and the handling of such cases should be carefully considered to avoid duplicate retransmission."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Direct retransmission of BSR/PHR MAC CEs via Fast ARQ produces inaccurate values because the HARQ process ID change causes incorrect interpretation of transmission timing.",
+   "quote": "if fast ARQ is used to retransmit BSR or PHR, due to the change of HARQ process ID, the gNB may incorrectly interpret the retransmitted MAC CE as corresponding to a new transmission time, leading to incorrect interpretation of channel state information."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Refreshing MAC CE reporting values upon Fast ARQ retransmission ensures accurate channel state information at the gNB.",
+   "quote": "At least If the BSR and PHR is retransmitted in Fast ARQ, the reporting value of the MAC CEs should be refreshed."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Identifying MAC CE types and regenerating them adds UE MAC complexity.",
+   "quote": "A better approach is that the MAC entity identifies the type of MAC CE to be retransmitted and re-triggers and regenerates the corresponding MAC CE. However, this increases UE MAC complexity."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dedicating logical channels for control signaling prevents HOL blocking behind large data transmissions and improves latency and reliability under high load.",
+   "quote": "separating control-related signaling into dedicated logical channel(s) is considered beneficial, so that control information is not blocked behind data traffic in shared buffers."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delayed TCP/UDP feedback worsens upper-layer congestion behavior, requiring LCP enhancements for control PDU prioritization.",
+   "quote": "delayed TCP/UDP feedback may further worsen upper-layer congestion behavior."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Correctly received CBGs are blocked by erroneous CBGs within the same TB due to TB-granularity delivery from PHY to MAC, causing HOL blocking.",
+   "quote": "correctly received CBGs may be blocked by erroneous CBGs within the same TB."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Aligning CB/CBG boundaries with MAC SubPDU headers makes segments readable by the Rx MAC entity and avoids HARQ-caused HOL blocking.",
+   "quote": "As CB/CBG can be unreadable for MAC entity, the CB/CBG boundaries should be aligned with MAC SubPDU header."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Bit-alignment of MAC SubPDU headers with CB/CBG may fail when few large RLC PDUs exist, truncating them and leaving zero readable MAC SubPDUs.",
+   "quote": "when there are just a few large RLC PDUs in one MAC PDU, it may not work as it would anyway truncate the RLC PDUs leaving zero readable MAC SubPDU."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A supplement header allows CB/CBG boundaries to be placed anywhere without bit-level alignment, making MAC PDU segments readable.",
+   "quote": "The other option is using a supplement MAC PDU segment header to let MAC PDU segment readable."
+  }
+ ],
+ "reported": []
+}

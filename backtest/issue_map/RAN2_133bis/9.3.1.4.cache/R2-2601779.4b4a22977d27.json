@@ -1,0 +1,181 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I7",
+   "option": "I7.e",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DL FARQ is already feasible via gNB implementation without new standardized UE behaviour.",
+   "quote": "In case of DL, FARQ is already feasible because the gNB can terminate an ongoing HARQ process and initiate an immediate ARQ retransmission based on implementation."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "UE signalling decoding status every time gNB terminates HARQ would create unnecessary overhead.",
+   "quote": "If the UE blindly signals the status of decoding of the current TB every time the gNB terminates the current HARQ process, then this leads to unnecessary overhead. This is hence not desirable."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "NACK-to-ACK error improvement can be left to RAN1 study rather than requiring new RAN2 mechanisms.",
+   "quote": "we think that the only issue to sort for DL HARQ operation is to improve the NACK to ACK error if it is feasible and for this, we can rely on RAN1 progress."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Inter-QoS-flow HOL blocking is naturally mitigated when QoS flows with incompatible PDBs are mapped to different DRBs.",
+   "quote": "Different QoS flows will be mapped to a one DRB only when the PDB of these QoS flows allows such mapping and in this case, reordering delay within the PDB is not an issue"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Operators already map voice and data to different DRBs due to clear business motivation.",
+   "quote": "Operators have identified a clear use case to distinguish data from voice and hence it is almost certain that in the field data and voice are mapped to different DRBs."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Standards already allow enough flexibility to solve inter-QoS-flow HOL blocking without new mechanisms.",
+   "quote": "the standards allow enough flexibility (in terms of number of DRBs) to support solutions for this issue."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Aligning CB/CBG boundaries with MAC subPDUs enables immediate consumption of decoded SDUs.",
+   "quote": "Once decoded, each CB/CBG maps directly to one or more complete MAC subPDUs, so upper layers can immediately consume successfully decoded SDUs/MAC CEs without waiting."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Enforcing alignment introduces padding overhead wasting spectral efficiency.",
+   "quote": "Padding overhead — enforcing alignment likely requires padding within CB/CBGs or MAC subPDUs to match sizes, wasting spectral efficiency particularly when subPDU sizes are small or variable."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Indicating subPDU header location preserves existing CB size rules and has lower spec impact.",
+   "quote": "Does not change existing CB size rules or padding behaviour, preserving the separation between MAC and phy."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Pointer information embedded in CBG consumes bits otherwise used for data and risks error propagation.",
+   "quote": "Requires explicit CB/CBG level header/pointer information embedded in or alongside each CBG, consuming bits that could otherwise carry data."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-carrier HARQ significantly improves link performance through frequency diversity.",
+   "quote": "Supporting cross carrier retransmissions using HARQ will significantly improve the link performance as the HARQ retransmissions benefit from the frequency diversity."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without a mechanism to identify different traffic types within a QoS flow, intra-flow HOL blocking cannot be solved.",
+   "quote": "If RAN has to deal with packets that need different QoS treatment within the same QoS flow (e.g. TCP control packets), then we need a standardized mechanism to identify these."
+  }
+ ],
+ "reported": []
+}

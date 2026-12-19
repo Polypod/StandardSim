@@ -1,0 +1,165 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-initiated activation reduces latency by activating CG only when data arrives",
+   "quote": "In order to reduce the latency, after initial RRC configuration, the UE must be the one which initiates the activation of the CG resource as soon as the data arrives in its buffer."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified mechanism for activation/deactivation including partial resources improves resource efficiency",
+   "quote": "a unified mechanism for activation and deactivation of the CG resource is needed from a UE side"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed MCS/TBS limits adaptation to actual traffic demands and channel conditions",
+   "quote": "fixed packet size (TBS) and conservative MCS level limit the usage of the resource to adapt actual traffic demands and channel conditions"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple CG configurations waste resources that may remain unused",
+   "quote": "the network configures multiple CG resource configurations to handle different traffic types/services which consumes a lot of resources. This leads to inefficiency use of the resources, for example, resources are allocated but may not be used for some time."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single adaptive CG resource can handle all traffic types without needing multiple configurations",
+   "quote": "it is preferable to design a single CG resource to handle different traffic types and avoid multiple CG resources to deal with multiple services"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "LS to RAN1 is needed to continue physical layer design after RAN2 agreements",
+   "quote": "If the above proposals are agreed, it is important to send an LS to RAN1, to continue the physical layer design of the CG for 6G."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Single entry point for all device types speeds up commercialization of 6G radio",
+   "quote": "it is required to design a single-entry point for all types of devices in order to speed-up the commercialization of the 6GR"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Msg1 indication needed to differentiate normal UEs and IoT devices for proper scheduling during initial access",
+   "quote": "it is necessary to apply message 1 indication to differentiate normal UEs and IoT devices in 6GR during initial access procedure"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Excessive Msg1 partitioning should be avoided; other indications should wait for Msg3",
+   "quote": "in order to avoid excessive MSG1 partitioning, it is important that all other indications for differentiation must be studied further, and if not justified, should wait for MSG3 or even later"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unused resource indication enables spectral efficiency by allowing other UEs to use freed resources",
+   "quote": "It is important to improve the spectral efficiency of the cell, so that when a UE is not using the resources, another UE can be assigned to the resources with the minimum latency."
+  }
+ ],
+ "reported": []
+}

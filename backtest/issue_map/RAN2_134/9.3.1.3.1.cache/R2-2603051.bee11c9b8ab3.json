@@ -1,0 +1,147 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing RACH framework minimizes CB-PUSCH specification work by avoiding duplicate functionality",
+   "quote": "6G should avoid duplicate functionality between RACH and CB-PUSCH and minimize the specification work for CB-PUSCH by reusing RACH framework as the baseline for enabling CB-PUSCH"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RACH framework already natively supports all building blocks needed for CB-PUSCH including payload, DMRS, HARQ, contention resolution, and backoff",
+   "quote": "The RACH framework can efficiently support CB-PUSCH transmissions by reusing the RA framework for CB-PUSCH features such as: transmission of payload (SR/BSR/DSR, data, UEID), DMRS, Beam information, and Associated control information (HARQ feedback, Contention resolution Information, Backoff information)"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Existing SR/BSR triggers for random access can be reused, further reducing specification effort",
+   "quote": "These existing triggers can be reused for CB-PUSCH and thus specification work can be minimized further for CB-PUSH if RACH framework is reused"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Specifying multiple features with similar functionality separately should be avoided in 6G design",
+   "quote": "as agreed as a general guidance for 6G design specifying multiple features with similar functionality should be avoided in the standard in general"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Redefining mechanisms separately for CB-PUSCH and RACH should be avoided",
+   "quote": "redefining all these mechanisms for CB-PUSCH and separately for RACH should be avoided in any case"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Enabling data transmission over CB-PUSCH seems natural especially in connected state and during handover",
+   "quote": "enabling data transmission over CB-PUSCH seems natural especially in connected state and during HO etc."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No new mechanism is needed to include MAC CEs and data in MSGA payload since segmentation and inclusion already exist in NR",
+   "quote": "segmentation is possible for data anyway and depending on the size of the payload, any MAC CEs and data can be included in MSGA payload (same as in NR). So, nothing new is needed for this."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "C-RNTI can serve as UE identity in the MSGA payload for connected-mode UEs",
+   "quote": "When in connected mode, C-RNTI can be included as part of the MSGA payload. The LCP procedure will include this when triggered."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RACH fallback from 2-step to 4-step provides comprehensive failure handling including contention resolution failure",
+   "quote": "RACH framework provides a comprehensive framework to handle all failures including contention resolution failure and failure to detect payload part of MSGB, by using fallback procedure to 4-step RACH based retransmissions."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE with valid TA can skip preamble and directly transmit payload, supporting CB-PUSCH without full preamble-based TA estimation",
+   "quote": "If a valid TA exists at the UE side, the UE may be able to skip the preamble transmission and directly transmit the MSGA payload part."
+  }
+ ],
+ "reported": []
+}

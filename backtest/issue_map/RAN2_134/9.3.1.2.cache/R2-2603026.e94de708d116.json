@@ -1,0 +1,113 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "User-plane QoS indication operates at per-PDU timescale, avoiding the latency of control-plane signalling paths.",
+   "quote": "Control-plane based reconfiguration is too slow by at least an order of magnitude."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "NAS/NG-based reconfiguration takes hundreds of milliseconds, far exceeding traffic dynamics of mobile AI and XR applications.",
+   "quote": "the legacy QoS reconfiguration relying on multi-hop NAS/NG signalling (AMF, SMF, PCF) takes at least several hundred milliseconds to complete, which far exceeds the traffic dynamics of mobile AI and XR/IC applications."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Decouples QoS selection from QoS flow identity while preserving the existing QFI role for flow-to-DRB mapping.",
+   "quote": "it decouples the QoS selection from the QoS flow identity. The QFI continues to serve its existing purpose for flow-to-DRB mapping, while the per-PDU QoS indication provides sub-flow granularity."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Mechanism is entirely RAN-internal with no SA2 architecture change required, enabling study without dependency on SA2 conclusions.",
+   "quote": "the mechanism is entirely RAN-internal. The pre-configuration uses RRC, and the per-PDU indication is in the user-plane header. No SA2 architecture change is required."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Works with both open SA2 solution variants, allowing RAN2 to proceed independently of SA2 timeline.",
+   "quote": "A user-plane QoS indication works with both variants, so RAN2 can study it without dependency on SA2 conclusions."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CN-driven flow switching via NAS signaling cannot match the per-PDU or per-burst timescale needed for dynamic QoS scenarios.",
+   "quote": "QoS adaptation needs to occur in the user plane on a per-PDU or per-burst timescale"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-configuring multiple L2 parameter values enables differentiated MAC treatment without RRC reconfiguration delay.",
+   "quote": "This allows the MAC scheduler and LCP procedure to differentiate treatment without RRC reconfiguration."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No changes to core PDCP or RLC architecture are needed; only MAC layer consumes the indication.",
+   "quote": "this does not require changes to the core PDCP or RLC architecture. The QoS attribute indication is carried in the user-plane QoS mapping header and is consumed by the MAC layer."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,143 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early forwarding of correctly decoded CBs provides latency gains, especially for small control payloads like MAC CEs and status reports.",
+   "quote": "correctly decoded CBs that contain important small-size payloads, such as MAC CEs or higher layer control information (e.g. RLC Status reports), may need to wait for several rounds of HARQ retransmissions of the entire TB."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Applying early forwarding blindly without addressing alignment and awareness issues would not deliver substantial benefits.",
+   "quote": "applying such forwarding blindly in NR would not deliver substantial benefits due to several limitations"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "User data subPDUs are typically much larger than MAC CEs and may span multiple CBs, making early forwarding less probable and introducing out-of-order delivery issues.",
+   "quote": "typical size of data-carrying MAC subPDU is far greater than its counterpart carrying MAC CEs and may span multiple CBs making early forwarding less probable"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Early forwarding of all CBs within a TB may lead to problems with RLC segmentation, out-of-order delivery, and excessive padding.",
+   "quote": "early forwarding of all CBs within a TB may lead to potential problems with RLC segmentation, out of order delivery, excessive padding etc."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Aligning all boundaries may introduce excessive padding and be counterproductive.",
+   "quote": "While aligning all boundaries may introduce excessive padding and be counterproductive, aligning for a limited set of CBs (e.g. the first CB in DL or the last CB in UL) carrying ex. MAC CEs may be beneficial"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LTE-style metadata approach is susceptible to correct decoding failure of the CB containing the metadata.",
+   "quote": "this method is susceptible to correct decoding of a CB containing metadata information"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delay of PDCP/RLC control PDUs could impact efficiency or robustness of data transmission.",
+   "quote": "delay of such control information could impact the efficiency or robustness of data transmission at PDCP and RLC"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Local prioritization within the same RB and protocol layer may not always be sufficient from a system perspective since control PDUs can still be blocked at lower layers.",
+   "quote": "PDCP/RLC control PDU may still be blocked at lower layers, i.e., the RLC or MAC, even after being prioritized within PDCP or RLC."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Inter-DRB HOL blocking between control and data PDUs requires study of flexible prioritization at TX side.",
+   "quote": "For Type 4, a PDCP control PDU associated with one DRB may be blocked by data PDUs of another DRB at the Tx side, depending on how transmission opportunities and prioritization are handled."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Tracking LCHs/RLC PDUs within a MAC PDU can be left to UE implementation without introducing additional multiplexing restrictions.",
+   "quote": "the tracking of LCHs/RLC PDUs within a MAC PDU can be left to UE implementation, without introducing additional LCH multiplexing restrictions for HARQ-assisted ARQ."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without coexistence handling, redundant NACK from STATUS PDU shortly after HARQ failure indication would trigger unnecessary retransmission too soon.",
+   "quote": "if retransmission has already been triggered based on a HARQ failure indication, and another NACK information is received via RLC STATUS PDU shortly afterwards for the same RLC AM PDU or segment, that would trigger unnecessary retransmission too soon."
+  }
+ ],
+ "reported": []
+}

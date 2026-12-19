@@ -1,0 +1,127 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity scheduling information enables per-QoS-flow or per-LCH buffer reporting needed for XR and AI traffic with diverse characteristics within same application.",
+   "quote": "the scheduling information should report the buffer status/delay information with finer granularity (e.g., for each QoS flow or for each LCH) in order to allow the uplink grant scheduling based on the knowledge of the amount of data of each QoS flow."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Exponential BS table code points cause large quantization error for large-sized data, leading to inefficiency for XR traffic with stringent delay requirements.",
+   "quote": "This BS table indexing causes large quantization error for large-sized data, which cause inefficiency in XR traffic with large-sized data with stringent delay requirement."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fixed additional BS tables cannot cover all possible data volumes across various XR/immersive use cases with small quantization error due to varying display resolutions and frame rates.",
+   "quote": "defining fixed additional BS table(s) does not ensure to report all the possible amount of data of traffic in various use cases of XR/immersive communication with small quantization error, since the data rate will be further increased based on the display resolution and frame rate, depending on use cases."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting pending MAC CE size prevents HOL blocking between prioritized MAC CEs and delay-critical user data by allowing network to allocate sufficient UL grant.",
+   "quote": "if the UE has a pending control information to transmit, the size of corresponding MAC CE may be reported in the scheduling information in order to allow the network to allocate sufficient uplink grant for delay-critical data and MAC CE."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reporting data volume per importance level assists network scheduling to guarantee target reliability for each PDU set importance level.",
+   "quote": "it would be beneficial to report the data volume associated with the importance level of the PDU set(s)."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current per-MAC-entity LCP procedure is inflexible for scheduling specific traffic streams in XR and mobile AI because allocated grants get consumed by other logical channels.",
+   "quote": "LCP procedure in 5G NR is performed among all the selected logical channels in the MAC entity, causing inflexibility to schedule the uplink grant for each traffic streams in XR service and mobile AI."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCG or per-LCH UL grants provide flexibility to meet QoS requirements of various traffic streams in XR and mobile AI applications.",
+   "quote": "the 6G L2 scheduling should have more flexibility to allocate an uplink grant with fine control of each stream, e.g., per-LCG UL grant or per-LCH UL grant."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic LCP parameter adjustment based on packet characteristics such as importance is needed because traffic characteristics change dynamically within the same radio bearer.",
+   "quote": "the LCP related parameter (e.g., logical channel priority, PBR, and BSD) should be dynamically adjusted as well. The dynamic LCP parameter adjustment may be performed based on the awareness of the packet characteristic within the same logical channel (e.g., importance)."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separated UL grants for MAC CE and user data offer a knob to schedule either urgent control signals or time-critical user data without mutual blocking.",
+   "quote": "If UL grants dedicated to MAC CE or user data are provided, this will offer a knob to schedule either urgent control signal or time-critical user data on the transport channel and the physical layer."
+  }
+ ],
+ "reported": []
+}

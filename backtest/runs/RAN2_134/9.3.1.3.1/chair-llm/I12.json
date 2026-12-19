@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I12.a": 0.35
+ },
+ "reason": "Only CMCC backs dedicated power control for CB-PUSCH with no other company support; while technically motivated and uncontroversial, the lack of broad industry backing means RAN2 is unlikely to reach agreement at this meeting, though the narrow scope and absence of objections give some chance of adoption as a working assumption."
+}

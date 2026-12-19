@@ -1,0 +1,55 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two complementary approaches (pre-configured multiple values and L2-specific signalling) should both be studied to enable adaptive QoS.",
+   "quote": "we think that there are two directions by which such dynamicity can be enabled – configuring multiple values for a single parameter (e.g., discardTimer1, discardTimer2 etc. for a single DRB), or introduce L2-specific signalling for UE to reconfigure the parameter"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early reporting of burst information not yet in the L2 buffer reduces UL scheduling latency.",
+   "quote": "reporting such burst information of data bursts not yet available in the UE L2 buffer can be useful towards reducing the latency incurred while scheduling UL transmissions"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Leaving burst detection methods to UE implementation avoids constraining specification with specific detection mechanisms.",
+   "quote": "the methods to detect burst information can be left up to UE implementation"
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,153 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I10",
+   "option": "I10.d",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing existing MAC parsing functionality avoids need for further RLC-MAC specification.",
+   "quote": "Note that detailed UE behavior is up to UE implementation and the internal RLC-MAC interaction does not need further specification."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Ignoring FARQ for UM maximizes reuse of existing RLC specs with no impact on UM.",
+   "quote": "This would maximize the reuse of existing RLC specifications, specifically, there would be no impact to RLC UM."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Keeping UM simple by ignoring FARQ indication maintains simplicity of operating in this mode.",
+   "quote": "For pure RLC UM operation, the FARQ indication could simply be ignored, i.e. maintaining the simplicity of operating in this mode."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Aligning CB/CBG boundaries with MAC subPDU boundaries significantly increases overhead and deteriorates throughput.",
+   "quote": "However, such a simple approach would significantly increase the overhead and thus, deteriorate the achievable throughput."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "High correlation between CB decoding success/failure within TB questions the gain of early processing given additional metadata overhead.",
+   "quote": "we expect high correlation between CB decoding success/failure within the TB and therefore, we question the gain of early processing of MAC subPDUs, also given the fact that the additional overhead caused by the metadata needs to be considered."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-CBG HARQ-FB causes unnecessary UCI overhead in many cases due to channel variation patterns.",
+   "quote": "The need for per-CBG HARQ-FB strongly depends on channel variations and may in many cases lead to unnecessary overhead in UCI."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current transmitter queue management implementations can already sufficiently reduce HOLB issues.",
+   "quote": "For the transmitter side, we generally believe that current transmitter queue management implementations can already sufficiently reduce potential HOLB issues."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Modern transport protocols handle out-of-order reception making Rx HOLB within same DRB avoidable.",
+   "quote": "HOLB at receiver side within same DRB can be avoided by configuring out-of-order delivery in RAN, which modern transport protocols are not susceptible to."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Remaining Rx HOLB from HARQ jitter is insignificant compared to queuing delays.",
+   "quote": "It is also noteworthy that this jitter appears rather insignificant in comparison to typical queuing delays at the transmitter side (e.g. ~20-50ms)."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple PDCP SN spaces within one DRB introduces acknowledged complexities.",
+   "quote": "RAN2 agreed to not study options with different PDCP SNs spaces for the different traffic flows within one DRB, acknowledging the complexities of such an approach."
+  }
+ ],
+ "reported": []
+}

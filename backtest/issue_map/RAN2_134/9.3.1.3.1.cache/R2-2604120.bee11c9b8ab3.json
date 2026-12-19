@@ -1,0 +1,111 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Shared CB-CG resources for BSR balance latency and resource efficiency better than dedicated CG.",
+   "quote": "a small pool of shared, CB-CG resources for BSR is regarded as a balance between latency and resource efficiency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Network must handle collision burden when CG resources are shared, adding complexity on the network side.",
+   "quote": "the network bears the burden of handling the resulting collisions, not the UE."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG-based BSR gives UEs a permanent pass without asking permission every time.",
+   "quote": "the benefit of CG-based BSR is obvious since a UE is given a \"permanent pass\" to transmit data on specific periodic resources without asking for permission every time"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dedicated CG wastes resources when traffic is aperiodic rather than periodic with deterministic size.",
+   "quote": "if that does not hold true under some situations, e.g., aperiodic eMBB traffic, it will cause a waste of pre-allocated resources."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Number of orthogonal DMRS sequences is limited, constraining DMRS-based identification.",
+   "quote": "the number of orthogonal DMRS sequences simultaneously multiplexed on the same time-frequency resources is limited"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "DMRS-based estimation degrades significantly under severe collisions.",
+   "quote": "DMRS-based estimation might degrade significantly under severe collisions"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Alternative mechanisms (PUI or piggybacked MAC CE) can complement DMRS for UE identification in CB-CG.",
+   "quote": "RAN2 to consider alternative mechanisms to complement existing DMRS to derive UE Identification in CB-CG-based BSR transmissions."
+  }
+ ],
+ "reported": []
+}

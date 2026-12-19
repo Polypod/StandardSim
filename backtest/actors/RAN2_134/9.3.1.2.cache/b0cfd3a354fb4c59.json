@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "The senior bridge delegate grounds its arguments in established agreements from prior releases and cross-group progress, framing each position as a natural continuation of already-finalized work; it consistently defers to other working groups' timelines before proposing action, using LS exchanges as the primary compromise vehicle. It yields on sequencing details when another group's dependency is clearly articulated but holds firm on scope boundaries."
+  },
+  {
+   "how": "The mid-level bridge delegate builds its case by cataloguing specific technical observations—deployment scenarios, protocol constraints, and performance trade-offs—then wraps each in a conditional recommendation ('to study', 'if required by SA2'). It readily adjusts wording or adds alternative scenarios to accommodate other companies' concerns, though it repeats underlying evidence (e.g., resource-waste or reordering consequences) until its core preference is acknowledged in the output text."
+  }
+ ]
+}

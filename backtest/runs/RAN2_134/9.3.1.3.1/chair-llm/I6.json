@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I6.a": 0.25,
+  "I6.b": 0.1,
+  "I6.c": 0.4
+ },
+ "reason": "The largest backing (44%) is for deferral until core BSR/DSR unification is resolved, which aligns with RAN2's tendency to avoid premature design decisions on unresolved foundations; data importance has broad but not dominant support and could be agreed as a study item element with FFS details, while MAC CE size reporting has only narrow Samsung backing and low likelihood of standalone agreement."
+}

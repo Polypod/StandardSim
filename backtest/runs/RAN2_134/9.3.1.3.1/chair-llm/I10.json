@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I10.a": 0.82
+ },
+ "reason": "With 91% weighted backing from major companies (Ericsson, ZTE, Qualcomm, NTT DOCOMO, LG, InterDigital), no objectors, and a clear technical rationale for finer-granularity UL grants in 6G, per-LCH/LCG UL grant indication is the strong consensus direction; I10.b has zero backers so will not be agreed, while Xiaomi's legacy-based argument for retaining UE-level grants carries little weight against the broad industry push."
+}

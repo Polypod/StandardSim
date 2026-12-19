@@ -1,0 +1,77 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SRB data carrying RRC/NAS signalling has no higher-layer recovery mechanism, so it must always be retransmitted upon FARQ NACK.",
+   "quote": "data from AM-like bearers should always be considered for retransmission as SRB data need to reach the receiver and there are no higher layer mechanisms (such as TCP) to ensure this."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UM bearers without delivery guarantees do not warrant retransmission resources upon HARQ failure.",
+   "quote": "data from UM-like bearers do not need to be considered for retransmission as they do not have associated guaranteed delivery requirements."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Intermediate bearers with delay budgets should only trigger retransmission if constraints can still be met.",
+   "quote": "data from such bearers would have to be considered for retransmission if the corresponding constraints are met."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Retransmitting stale MAC CE content (e.g., old PHR) is worse than retriggering with fresh values.",
+   "quote": "it would be appropriate to provide new power headroom (PH) information in the PHR instead of retransmitting stale PH information."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Blanket retransmission of all HARQ buffer data ignores differing bearer requirements and wastes resources on data that does not need guaranteed delivery.",
+   "quote": "The HARQ buffer for which FARQ is triggered holds control information such as MAC CEs as well as data from different bearers with differing requirements. It is therefore only appropriate that they are treated as per their requirements."
+  }
+ ],
+ "reported": []
+}

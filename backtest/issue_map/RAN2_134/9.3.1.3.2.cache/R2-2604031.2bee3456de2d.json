@@ -1,0 +1,51 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate 4-step and 2-step designs in NR created complex fallback mechanisms that unified design eliminates",
+   "quote": "This resulted in separate resource configurations, different downlink response messages (RAR vs. MsgB), and a highly complex fallback mechanism."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified procedure reuses standard 4-step components making the logic incredibly simple without separate MsgA/MsgB protocol",
+   "quote": "Instead of creating a completely separate \"MsgA\" and \"MsgB\" protocol like in 5G, the unified 6G procedure should simply reuse the standard 4-step components."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Co-designing both procedures simultaneously is logical given the need for a streamlined standard",
+   "quote": "Given the need for a streamlined standard, it is logical to co-design 2-step and 4-step procedures simultaneously for 6G."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Shared pool allows UEs to dynamically choose 2-step or 4-step based on real-time conditions without strict pre-partitioning",
+   "quote": "UEs can dynamically choose to append the Msg3 payload (2-step) or not (4-step) based on their real-time conditions, without requiring the network to strictly pre-partition resources."
+  }
+ ],
+ "reported": []
+}

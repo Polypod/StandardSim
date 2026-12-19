@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I9.a": 0.75
+ },
+ "reason": "Option I9.a is the only supported position (100% weighted backing from OPPO), has no major objectors, and offers a clear simplicity argument; however, RAN2 often leaves HARQ details FFS or revisits them in later stages of CB-PUSCH design, reducing full-agreement probability."
+}

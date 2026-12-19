@@ -1,0 +1,135 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NAS-level QoS renegotiation is too slow (>200ms) for 6G services requiring millisecond-level adaptation.",
+   "quote": "the slow NAS-level QoS renegotiation procedure, makes it difficult to support 6G services like Mobile AI and immersive XR where traffic characteristics can change rapidly (in milliseconds) within the same application session."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN-level profile switching achieves sub-10ms adaptation vs >200ms via NAS signaling.",
+   "quote": "Fast adaptation: Profile switching at the RAN level can be done within < 10 ms (vs. > 200 ms via NAS)."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CN retains policy control over allowed profiles while enabling fast RAN adaptation.",
+   "quote": "CN policy control maintained: Allowed Profiles are pre-authorized by the CN."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different profiles can be applied for different phases of the same application session.",
+   "quote": "Resource efficient: The RAN can apply different Profiles for different phases of the same application."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The mechanism extends existing QoS Profile mechanisms such as the extended 5QI table.",
+   "quote": "Backward compatible: It can extend the existing QoS Profile mechanism (e.g., extended 5QI table)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Uniform treatment of all packets in a QoS flow leads to resource waste or poor QoE.",
+   "quote": "The static \"one-size-fits-all\" treatment of packets within a QoS Flow leads to either over-provisioning (resource waste) or under-provisioning (poor QoE)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "1:N mapping enables differentiated radio-level treatment without modifying the CN QoS architecture.",
+   "quote": "The 1:N QoS Flow to DRB mapping enables the RAN to provide differentiated radio-level treatment to different packets within the same QoS Flow without modifying the core network QoS architecture."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "1:N mapping allows different RLC modes, PDCP configurations, and MAC scheduling priorities per PDU type.",
+   "quote": "Different RLC modes (AM vs. UM) for different PDU types,"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "No impact on the CN since one QoS flow is still maintained from the CN perspective.",
+   "quote": "No impact on the CN (one QoS Flow is still maintained from the CN perspective)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current NR does not support 1:N mapping so all packets from a single QoS flow share the same radio bearer configuration.",
+   "quote": "Currently, 5G NR supports N:1 mapping (multiple QoS Flows → one DRB) and 1:1 mapping (one QoS Flow → one DRB), but does NOT support 1:N mapping (one QoS Flow → multiple DRBs). This means all packets from a single QoS Flow are forced to share the same radio bearer configuration."
+  }
+ ],
+ "reported": []
+}

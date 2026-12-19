@@ -3640,5 +3640,1863 @@
    "matches": [],
    "reason": "None of the candidates address LCP adaptation considering DCI and service differentiation as a study item with TP update after RAN#137; the closest LCP-related candidates focus on different aspects such as parameter dynamic adaptation or granularity."
   }
+ },
+ "cc6c22b8dcb810810675d079": {
+  "matches": [],
+  "reason": "The TRUTH defines a scenario assumption (no CU-DU split, no Dual Connectivity) rather than stating a technical decision about any of the candidate topics, so none of the candidates match.",
+  "raw": {
+   "matches": [],
+   "reason": "The TRUTH defines a scenario assumption (no CU-DU split, no Dual Connectivity) rather than stating a technical decision about any of the candidate topics, so none of the candidates match."
+  }
+ },
+ "6ccda64f989fa2f8a9b090dd": {
+  "matches": [],
+  "reason": "None of the candidates address the assumption/scenario selection (CU-DU split with no Dual Connectivity); they all concern PDCP/RLC layer design topics such as SN assignment, ARQ, segmentation, etc.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the assumption/scenario selection (CU-DU split with no Dual Connectivity); they all concern PDCP/RLC layer design topics such as SN assignment, ARQ, segmentation, etc."
+  }
+ },
+ "79afab87a5331e3a87fd5ee1": {
+  "matches": [],
+  "reason": "None of the candidates address the scenario assumption about CU-DU split and possible Dual Connectivity for FR1/FR2 non-collocated deployments; they all focus on specific L2 design decisions rather than the deployment scenario context.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the scenario assumption about CU-DU split and possible Dual Connectivity for FR1/FR2 non-collocated deployments; they all focus on specific L2 design decisions rather than the deployment scenario context."
+  }
+ },
+ "62d64e952dfd0b3a2150d802": {
+  "matches": [
+   "c-I2.c"
+  ],
+  "reason": "Candidate 5 explicitly states retaining separate SNs per layer (5G design), which directly matches the TRUTH decision that PDCP and RLC operate with separate sequence numbers like 5G.",
+  "raw": {
+   "matches": [
+    5
+   ],
+   "reason": "Candidate 5 explicitly states retaining separate SNs per layer (5G design), which directly matches the TRUTH decision that PDCP and RLC operate with separate sequence numbers like 5G."
+  }
+ },
+ "e6975a9e46e97d6b96e5b751": {
+  "matches": [
+   "c-I1.b"
+  ],
+  "reason": "Candidate 2 explicitly includes Option 2 (PDCP and RLC are separate layers with unified SN), which matches the TRUTH decision of keeping separate layers but unifying sequence numbers between PDCP and RLC.",
+  "raw": {
+   "matches": [
+    2
+   ],
+   "reason": "Candidate 2 explicitly includes Option 2 (PDCP and RLC are separate layers with unified SN), which matches the TRUTH decision of keeping separate layers but unifying sequence numbers between PDCP and RLC."
+  }
+ },
+ "398e52bdf4f4a948bf431400": {
+  "matches": [
+   "c-I1.a"
+  ],
+  "reason": "Candidate 1 explicitly states merging PDCP and RLC into a single layer, which matches the TRUTH decision of Option 3: Merge PDCP and RLC into a single layer.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 explicitly states merging PDCP and RLC into a single layer, which matches the TRUTH decision of Option 3: Merge PDCP and RLC into a single layer."
+  }
+ },
+ "e0f5a2d4e01570027ec26a6f": {
+  "matches": [],
+  "reason": "None of the candidates address studying single SN functionality across different architecture scenarios (no CU-DU split, CU-DU split, split bearer DC) to understand impacts and complexity; they all focus on specific technical design choices like PDCP/RLC merging, ARQ, reordering, etc.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address studying single SN functionality across different architecture scenarios (no CU-DU split, CU-DU split, split bearer DC) to understand impacts and complexity; they all focus on specific technical design choices like PDCP/RLC merging, ARQ, reordering, etc."
+  }
+ },
+ "684b879ba13ea88f3f754d43": {
+  "matches": [
+   "c-I4.a"
+  ],
+  "reason": "Candidate 8 states that PDCP control PDUs should be assigned SNs from the same sequence space, which aligns with TRUTH's decision to assign PDCP SNs for PDCP control PDUs (and trigger SN gap report for discards), covering the same technical direction of assigning SNs to control PDUs.",
+  "raw": {
+   "matches": [
+    8
+   ],
+   "reason": "Candidate 8 states that PDCP control PDUs should be assigned SNs from the same sequence space, which aligns with TRUTH's decision to assign PDCP SNs for PDCP control PDUs (and trigger SN gap report for discards), covering the same technical direction of assigning SNs to control PDUs."
+  }
+ },
+ "15d8c2a57846fff394517c69": {
+  "matches": [
+   "c-I4.b"
+  ],
+  "reason": "Candidate 9 states 'Assign separate SN space for PDCP control PDUs,' which matches the TRUTH decision of assigning separate PDCP SN to PDCP control PDUs.",
+  "raw": {
+   "matches": [
+    9
+   ],
+   "reason": "Candidate 9 states 'Assign separate SN space for PDCP control PDUs,' which matches the TRUTH decision of assigning separate PDCP SN to PDCP control PDUs."
+  }
+ },
+ "b28c30a1aacffa4ccd1a4a39": {
+  "matches": [
+   "c-I4.c"
+  ],
+  "reason": "Candidate 10 states the same decision as TRUTH: transmit PDCP control PDUs on SRB (instead of DRB), matching the technical content and direction of Option 3.",
+  "raw": {
+   "matches": [
+    10
+   ],
+   "reason": "Candidate 10 states the same decision as TRUTH: transmit PDCP control PDUs on SRB (instead of DRB), matching the technical content and direction of Option 3."
+  }
+ },
+ "56b7d8ce22a0b02d7c42d248": {
+  "matches": [
+   "c-I4.a"
+  ],
+  "reason": "Candidate 8 matches TRUTH by deciding that SN should be assigned to Control PDUs under the single SN design, which aligns with 'SN is allocated to the Control PDU as in NR.'",
+  "raw": {
+   "matches": [
+    8
+   ],
+   "reason": "Candidate 8 matches TRUTH by deciding that SN should be assigned to Control PDUs under the single SN design, which aligns with 'SN is allocated to the Control PDU as in NR.'"
+  }
+ },
+ "f7179bdc8d3c55e010e5be04": {
+  "matches": [],
+  "reason": "None of the candidates state that SN is NOT allocated to Control PDUs; candidate [8] takes the opposite position (SN should be assigned to Control PDUs), and no other candidate addresses this specific decision.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates state that SN is NOT allocated to Control PDUs; candidate [8] takes the opposite position (SN should be assigned to Control PDUs), and no other candidate addresses this specific decision."
+  }
+ },
+ "ffb85e227d9ecf77571e13aa": {
+  "matches": [],
+  "reason": "TRUTH describes 'Option 3' where SN is partially allocated to Control PDUs (some yes, some no), which is a nuanced middle-ground position not captured by any candidate; candidates [8] and [9] represent the extremes (all control PDUs get SN from same space vs. separate SN space) but neither reflects the partial allocation described in TRUTH.",
+  "raw": {
+   "matches": [],
+   "reason": "TRUTH describes 'Option 3' where SN is partially allocated to Control PDUs (some yes, some no), which is a nuanced middle-ground position not captured by any candidate; candidates [8] and [9] represent the extremes (all control PDUs get SN from same space vs. separate SN space) but neither reflects the partial allocation described in TRUTH."
+  }
+ },
+ "06552c4fa027729600a9c460": {
+  "matches": [
+   "c-I3.a"
+  ],
+  "reason": "Candidate 6 proposes integrating RLC ARQ and PDCP retransmission into a single L2 retransmission mechanism, which matches TRUTH's decision to study a common L2 retransmission function for UL and DL including RLC/PDCP status report.",
+  "raw": {
+   "matches": [
+    6
+   ],
+   "reason": "Candidate 6 proposes integrating RLC ARQ and PDCP retransmission into a single L2 retransmission mechanism, which matches TRUTH's decision to study a common L2 retransmission function for UL and DL including RLC/PDCP status report."
+  }
+ },
+ "ce2a96f95dbe9c13387b45a6": {
+  "matches": [
+   "c-I8.a"
+  ],
+  "reason": "Candidate 15 describes enhanced adaptive reordering supporting multiple flows with different requirements, which encompasses combining in-order delivery and out-of-order delivery as part of a broader reordering enhancement decision.",
+  "raw": {
+   "matches": [
+    15
+   ],
+   "reason": "Candidate 15 describes enhanced adaptive reordering supporting multiple flows with different requirements, which encompasses combining in-order delivery and out-of-order delivery as part of a broader reordering enhancement decision."
+  }
+ },
+ "26c350ddc2b49ae821605263": {
+  "matches": [
+   "c-I8.a"
+  ],
+  "reason": "Candidate 15 describes enhancing PDCP reordering to adapt to application QoE needs and support multiple flows with different requirements, which matches the TRUTH's decision to dynamically adjust PDCP reordering based on service requirements.",
+  "raw": {
+   "matches": [
+    15
+   ],
+   "reason": "Candidate 15 describes enhancing PDCP reordering to adapt to application QoE needs and support multiple flows with different requirements, which matches the TRUTH's decision to dynamically adjust PDCP reordering based on service requirements."
+  }
+ },
+ "951d9f62ea560ca91435cb55": {
+  "matches": [
+   "c-I7.a",
+   "c-I8.a"
+  ],
+  "reason": "TRUTH states the decision to adapt to application QoE needs; candidate 13 includes 'Adapt to application QoE and path latency variations' as a goal for SDU discard enhancement, and candidate 15 explicitly lists 'Adapt to application QoE needs' as a goal for reordering enhancement — both cover the same technical direction of adapting to application QoE requirements.",
+  "raw": {
+   "matches": [
+    13,
+    15
+   ],
+   "reason": "TRUTH states the decision to adapt to application QoE needs; candidate 13 includes 'Adapt to application QoE and path latency variations' as a goal for SDU discard enhancement, and candidate 15 explicitly lists 'Adapt to application QoE needs' as a goal for reordering enhancement — both cover the same technical direction of adapting to application QoE requirements."
+  }
+ },
+ "dd9ee840cdc3274234e49ff2": {
+  "matches": [
+   "c-I8.a"
+  ],
+  "reason": "Candidate 15 explicitly includes 'Reduce memory usage at high DL throughput' as a goal of the reordering enhancement study, directly matching the TRUTH decision.",
+  "raw": {
+   "matches": [
+    15
+   ],
+   "reason": "Candidate 15 explicitly includes 'Reduce memory usage at high DL throughput' as a goal of the reordering enhancement study, directly matching the TRUTH decision."
+  }
+ },
+ "6e9ae53561e038ed51250b3f": {
+  "matches": [
+   "c-I8.a"
+  ],
+  "reason": "Candidate 15 explicitly supports enhanced adaptive reordering that reduces memory usage and supports multiple flows with different requirements, which directly matches the TRUTH decision of supporting multiple flows in a DRB with different reordering requirements.",
+  "raw": {
+   "matches": [
+    15
+   ],
+   "reason": "Candidate 15 explicitly supports enhanced adaptive reordering that reduces memory usage and supports multiple flows with different requirements, which directly matches the TRUTH decision of supporting multiple flows in a DRB with different reordering requirements."
+  }
+ },
+ "7cebc699d0ab5d0f068fe33d": {
+  "matches": [
+   "c-I15.a"
+  ],
+  "reason": "TRUTH states 'Study mechanisms for congestion management' and candidate 29 supports studying SN gap indication and congestion notification in L2 as part of queue management/congestion handling, which covers the same decision to study congestion management mechanisms.",
+  "raw": {
+   "matches": [
+    29
+   ],
+   "reason": "TRUTH states 'Study mechanisms for congestion management' and candidate 29 supports studying SN gap indication and congestion notification in L2 as part of queue management/congestion handling, which covers the same decision to study congestion management mechanisms."
+  }
+ },
+ "0d387e40682a60f8da47ad8e": {
+  "matches": [],
+  "reason": "None of the candidates relate to supporting IMS services; they all concern PDCP/RLC layer structure, QoS, multiplexing, or other RAN2 topics unrelated to IMS.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates relate to supporting IMS services; they all concern PDCP/RLC layer structure, QoS, multiplexing, or other RAN2 topics unrelated to IMS."
+  }
+ },
+ "e1f9c017329cd29f725dd575": {
+  "matches": [],
+  "reason": "None of the candidates address TN/NTN convergence; they all concern PDCP/RLC layer structure, L2 ARQ, reordering, segmentation, multiplexing, or other topics unrelated to terrestrial/non-terrestrial network convergence.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address TN/NTN convergence; they all concern PDCP/RLC layer structure, L2 ARQ, reordering, segmentation, multiplexing, or other topics unrelated to terrestrial/non-terrestrial network convergence."
+  }
+ },
+ "606f9a53cb8d10dd2b3ab01c": {
+  "matches": [],
+  "reason": "None of the candidates address UE power saving improvement; they all cover topics like PDCP/RLC layer structure, SN assignment, ARQ, SDU discard, reordering, segmentation, multiplexing, prioritization, QoS remapping, packet duplication, and congestion notification.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address UE power saving improvement; they all cover topics like PDCP/RLC layer structure, SN assignment, ARQ, SDU discard, reordering, segmentation, multiplexing, prioritization, QoS remapping, packet duplication, and congestion notification."
+  }
+ },
+ "1f93e7e98812f3705a8f6699": {
+  "matches": [],
+  "reason": "None of the candidates address uplink coverage enhancement; they all concern PDCP/RLC layer structure, reordering, segmentation, multiplexing, QoS handling, or other topics unrelated to uplink coverage.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address uplink coverage enhancement; they all concern PDCP/RLC layer structure, reordering, segmentation, multiplexing, QoS handling, or other topics unrelated to uplink coverage."
+  }
+ },
+ "119168cca49810e423450734": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision about Scenario 1 assumptions (no CU-DU split and no Dual Connectivity); they all concern different topics such as PDCP/RLC layer structure, ARQ scope, SN handling, etc.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision about Scenario 1 assumptions (no CU-DU split and no Dual Connectivity); they all concern different topics such as PDCP/RLC layer structure, ARQ scope, SN handling, etc."
+  }
+ },
+ "339b2fc6a068900be25bd9cb": {
+  "matches": [],
+  "reason": "None of the candidates address the assumption/scenario definition that CU-DU split (or equivalent) applies with no Dual Connectivity; they all concern specific technical decisions on PDCP/RLC layer structure, SN handling, retransmission, etc.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the assumption/scenario definition that CU-DU split (or equivalent) applies with no Dual Connectivity; they all concern specific technical decisions on PDCP/RLC layer structure, SN handling, retransmission, etc."
+  }
+ },
+ "001e83aad41feded6024cc13": {
+  "matches": [],
+  "reason": "None of the candidates address the specific scenario assumption about CU-DU split and Dual Connectivity for FR1/FR2 non-collocated deployments; they all focus on different technical topics such as PDCP/RLC layer structure, SN handling, or QoS mechanisms.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific scenario assumption about CU-DU split and Dual Connectivity for FR1/FR2 non-collocated deployments; they all focus on different technical topics such as PDCP/RLC layer structure, SN handling, or QoS mechanisms."
+  }
+ },
+ "2f1239ab572651e5fd9727ff": {
+  "matches": [
+   "e-I2.c"
+  ],
+  "reason": "Candidate 5 states 'Separate SNs per layer (retain 5G design)' which directly matches TRUTH's decision that PDCP and RLC operate with separate sequence numbers like 5G.",
+  "raw": {
+   "matches": [
+    5
+   ],
+   "reason": "Candidate 5 states 'Separate SNs per layer (retain 5G design)' which directly matches TRUTH's decision that PDCP and RLC operate with separate sequence numbers like 5G."
+  }
+ },
+ "06756bfdde43db0df14b765f": {
+  "matches": [
+   "e-I1.b"
+  ],
+  "reason": "Candidate 2 explicitly includes Option 2 (PDCP and RLC as separate layers with unified SN) which matches the TRUTH decision of unified sequence numbers between PDCP and RLC but separate layers.",
+  "raw": {
+   "matches": [
+    2
+   ],
+   "reason": "Candidate 2 explicitly includes Option 2 (PDCP and RLC as separate layers with unified SN) which matches the TRUTH decision of unified sequence numbers between PDCP and RLC but separate layers."
+  }
+ },
+ "95c11858ec1db663e02aa78f": {
+  "matches": [
+   "e-I1.a"
+  ],
+  "reason": "Candidate 1 explicitly states merging PDCP and RLC into a single layer, which matches the TRUTH decision of Option 3: Merge PDCP and RLC into a single layer.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 explicitly states merging PDCP and RLC into a single layer, which matches the TRUTH decision of Option 3: Merge PDCP and RLC into a single layer."
+  }
+ },
+ "f6e4629602726439c0059c51": {
+  "matches": [],
+  "reason": "None of the candidates address the decision to continue studying how single SN functionality would work under different architecture scenarios (no CU-DU split, CU-DU split, split bearer DC) to understand impacts, complexity, and functionality placement; they focus on specific technical options like layer merging, SN assignment, ARQ scope, etc.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the decision to continue studying how single SN functionality would work under different architecture scenarios (no CU-DU split, CU-DU split, split bearer DC) to understand impacts, complexity, and functionality placement; they focus on specific technical options like layer merging, SN assignment, ARQ scope, etc."
+  }
+ },
+ "5bc41360f18c6f758eb679f0": {
+  "matches": [
+   "e-I4.a"
+  ],
+  "reason": "Candidate 8 matches TRUTH as it states that PDCP control PDUs should be assigned SNs from the same sequence space, which aligns with TRUTH's decision to assign PDCP SNs for PDCP control PDUs and trigger an SN gap report to indicate discard.",
+  "raw": {
+   "matches": [
+    8
+   ],
+   "reason": "Candidate 8 matches TRUTH as it states that PDCP control PDUs should be assigned SNs from the same sequence space, which aligns with TRUTH's decision to assign PDCP SNs for PDCP control PDUs and trigger an SN gap report to indicate discard."
+  }
+ },
+ "3fb583aaaa23cd3e96938798": {
+  "matches": [
+   "e-I4.b"
+  ],
+  "reason": "Candidate 9 states 'Assign separate SN space for PDCP control PDUs' which matches TRUTH's decision to assign separate PDCP SN to PDCP control PDUs.",
+  "raw": {
+   "matches": [
+    9
+   ],
+   "reason": "Candidate 9 states 'Assign separate SN space for PDCP control PDUs' which matches TRUTH's decision to assign separate PDCP SN to PDCP control PDUs."
+  }
+ },
+ "2961ddab8cf6989bc5be75d6": {
+  "matches": [
+   "e-I4.c"
+  ],
+  "reason": "Candidate 10 matches TRUTH by stating that PDCP control PDUs should be transmitted on SRB, which is exactly the decision recorded in Option 3.",
+  "raw": {
+   "matches": [
+    10
+   ],
+   "reason": "Candidate 10 matches TRUTH by stating that PDCP control PDUs should be transmitted on SRB, which is exactly the decision recorded in Option 3."
+  }
+ },
+ "6c4fa8837fab1466211fe0b6": {
+  "matches": [
+   "e-I4.a"
+  ],
+  "reason": "Candidate 8 states that SN should be assigned to PDCP control PDUs from the same sequence space, which aligns with TRUTH's decision (Option 1) that SN is allocated to the Control PDU as in NR.",
+  "raw": {
+   "matches": [
+    8
+   ],
+   "reason": "Candidate 8 states that SN should be assigned to PDCP control PDUs from the same sequence space, which aligns with TRUTH's decision (Option 1) that SN is allocated to the Control PDU as in NR."
+  }
+ },
+ "f456c55aa661a32382e1c5d4": {
+  "matches": [],
+  "reason": "No candidate addresses the decision that SN is NOT allocated to Control PDUs; candidates [8] and [9] discuss assigning SN (same or separate space) to control PDUs, which contradicts or differs from the TRUTH's negative outcome.",
+  "raw": {
+   "matches": [],
+   "reason": "No candidate addresses the decision that SN is NOT allocated to Control PDUs; candidates [8] and [9] discuss assigning SN (same or separate space) to control PDUs, which contradicts or differs from the TRUTH's negative outcome."
+  }
+ },
+ "acda05db1f236604adf3c51a": {
+  "matches": [],
+  "reason": "None of the candidates describe the specific decision that SN is allocated to some Control PDUs but not others (Option 3); candidate [8] assigns SN to all control PDUs, which differs in direction.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates describe the specific decision that SN is allocated to some Control PDUs but not others (Option 3); candidate [8] assigns SN to all control PDUs, which differs in direction."
+  }
+ },
+ "1024eecf1893274f915152b1": {
+  "matches": [
+   "e-I3.a"
+  ],
+  "reason": "Candidate 6 proposes integrating RLC ARQ and PDCP retransmission into a single L2 retransmission mechanism, which matches the TRUTH's decision to study a common L2 retransmission function for UL and DL (including RLC/PDCP status report).",
+  "raw": {
+   "matches": [
+    6
+   ],
+   "reason": "Candidate 6 proposes integrating RLC ARQ and PDCP retransmission into a single L2 retransmission mechanism, which matches the TRUTH's decision to study a common L2 retransmission function for UL and DL (including RLC/PDCP status report)."
+  }
+ },
+ "aef9b15b2f46926e01dd5fca": {
+  "matches": [],
+  "reason": "None of the candidates address the decision to combine in-order delivery and out-of-order delivery; they cover unrelated topics such as PDCP/RLC layer merging, SN assignment, ARQ, reordering enhancements, segmentation, duplication, etc.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the decision to combine in-order delivery and out-of-order delivery; they cover unrelated topics such as PDCP/RLC layer merging, SN assignment, ARQ, reordering enhancements, segmentation, duplication, etc."
+  }
+ },
+ "50b01a7d936f68b623da6a6a": {
+  "matches": [
+   "e-I8.a"
+  ],
+  "reason": "Candidate 18 describes enhanced adaptive PDCP reordering that adapts to application/service requirements, which directly matches the TRUTH about dynamically adjusting PDCP reordering procedure based on service requirements.",
+  "raw": {
+   "matches": [
+    18
+   ],
+   "reason": "Candidate 18 describes enhanced adaptive PDCP reordering that adapts to application/service requirements, which directly matches the TRUTH about dynamically adjusting PDCP reordering procedure based on service requirements."
+  }
+ },
+ "4c8f802c6690231679c325a0": {
+  "matches": [
+   "e-I7.a",
+   "e-I8.a"
+  ],
+  "reason": "Both candidate 16 (SDU discard enhancement: adapt to application QoE and path latency variations) and candidate 18 (Reordering enhancement: adapt to application QoE needs) explicitly include adapting to application QoE needs as part of their broader enhancement goals, matching the TRUTH decision.",
+  "raw": {
+   "matches": [
+    16,
+    18
+   ],
+   "reason": "Both candidate 16 (SDU discard enhancement: adapt to application QoE and path latency variations) and candidate 18 (Reordering enhancement: adapt to application QoE needs) explicitly include adapting to application QoE needs as part of their broader enhancement goals, matching the TRUTH decision."
+  }
+ },
+ "8963b3a4df8ee85c040de0b1": {
+  "matches": [
+   "e-I8.a"
+  ],
+  "reason": "Candidate 18 explicitly includes 'Reduce memory usage at high DL throughput' as part of the reordering enhancement goals, directly matching the TRUTH decision.",
+  "raw": {
+   "matches": [
+    18
+   ],
+   "reason": "Candidate 18 explicitly includes 'Reduce memory usage at high DL throughput' as part of the reordering enhancement goals, directly matching the TRUTH decision."
+  }
+ },
+ "85237efe9db2c3450dccff75": {
+  "matches": [
+   "e-I8.a"
+  ],
+  "reason": "Candidate 18 explicitly supports enhanced adaptive reordering that reduces memory usage and supports multiple flows with different requirements, which directly matches the TRUTH decision to support multiple flows in a DRB with different reordering requirements.",
+  "raw": {
+   "matches": [
+    18
+   ],
+   "reason": "Candidate 18 explicitly supports enhanced adaptive reordering that reduces memory usage and supports multiple flows with different requirements, which directly matches the TRUTH decision to support multiple flows in a DRB with different reordering requirements."
+  }
+ },
+ "03808cde5a793ef00abdda81": {
+  "matches": [
+   "e-I15.a"
+  ],
+  "reason": "Candidate 32 explicitly mentions studying congestion notification mechanisms in L2, which aligns with the TRUTH decision to study mechanisms for congestion management.",
+  "raw": {
+   "matches": [
+    32
+   ],
+   "reason": "Candidate 32 explicitly mentions studying congestion notification mechanisms in L2, which aligns with the TRUTH decision to study mechanisms for congestion management."
+  }
+ },
+ "adeedaababf87e30503cf181": {
+  "matches": [],
+  "reason": "None of the candidates address support for IMS services; they all concern PDCP/RLC layer structure, ARQ, SDU discard, reordering, multiplexing, prioritization, and other RAN2 topics unrelated to IMS.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address support for IMS services; they all concern PDCP/RLC layer structure, ARQ, SDU discard, reordering, multiplexing, prioritization, and other RAN2 topics unrelated to IMS."
+  }
+ },
+ "595656f590d358c1539dac17": {
+  "matches": [],
+  "reason": "None of the candidates address TN/NTN convergence; they all focus on other topics such as PDCP/RLC structure, ARQ, segmentation, multiplexing, and QoS handling.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address TN/NTN convergence; they all focus on other topics such as PDCP/RLC structure, ARQ, segmentation, multiplexing, and QoS handling."
+  }
+ },
+ "cd9ba2167400794825f973b0": {
+  "matches": [],
+  "reason": "None of the candidates address UE power saving improvement; they all focus on other topics such as PDCP/RLC layer structure, SN handling, reordering, segmentation, multiplexing, or duplication.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address UE power saving improvement; they all focus on other topics such as PDCP/RLC layer structure, SN handling, reordering, segmentation, multiplexing, or duplication."
+  }
+ },
+ "385afc40e25115123cc797a1": {
+  "matches": [],
+  "reason": "None of the candidates address uplink coverage enhancement; they all concern PDCP/RLC layer structure, SDU discard, reordering, segmentation, multiplexing, prioritization, QoS remapping, packet duplication, or congestion notification.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address uplink coverage enhancement; they all concern PDCP/RLC layer structure, SDU discard, reordering, segmentation, multiplexing, prioritization, QoS remapping, packet duplication, or congestion notification."
+  }
+ },
+ "04237347a76db3f574bae94f": {
+  "matches": [
+   "c-I1.b"
+  ],
+  "reason": "Candidate 2 acknowledges the need to evolve beyond the legacy QoS framework toward a dynamic and service-aware model, which aligns with TRUTH's observation that the legacy 5G QoS framework is optimized for deterministic services and may lead to inefficiencies.",
+  "raw": {
+   "matches": [
+    2
+   ],
+   "reason": "Candidate 2 acknowledges the need to evolve beyond the legacy QoS framework toward a dynamic and service-aware model, which aligns with TRUTH's observation that the legacy 5G QoS framework is optimized for deterministic services and may lead to inefficiencies."
+  }
+ },
+ "690cf9d57967ccbb1d9069ee": {
+  "matches": [
+   "c-I1.b"
+  ],
+  "reason": "Candidate 2 matches the TRUTH by stating that QoS flow remains the finest granularity but with flexible mapping to RBs (1:1 and N:1), which directly corresponds to the TRUTH's baseline of receiving packets at least at QoS flow granularity and supporting flexible mapping to RBs.",
+  "raw": {
+   "matches": [
+    2
+   ],
+   "reason": "Candidate 2 matches the TRUTH by stating that QoS flow remains the finest granularity but with flexible mapping to RBs (1:1 and N:1), which directly corresponds to the TRUTH's baseline of receiving packets at least at QoS flow granularity and supporting flexible mapping to RBs."
+  }
+ },
+ "97870cd521041c6db40775a7": {
+  "matches": [
+   "c-I1.b",
+   "c-I2.c"
+  ],
+  "reason": "Both candidates 2 and 6 contain the core observation that RAN2 is studying the evolution of the 6G QoS mechanism toward a dynamic and service-aware model to accommodate multi-dimensional variability (dynamic QoS requirements for services like AI/ML and XR), which directly reflects TRUTH's statement that existing static QoS cannot adapt to dynamically variable stringent requirements.",
+  "raw": {
+   "matches": [
+    2,
+    6
+   ],
+   "reason": "Both candidates 2 and 6 contain the core observation that RAN2 is studying the evolution of the 6G QoS mechanism toward a dynamic and service-aware model to accommodate multi-dimensional variability (dynamic QoS requirements for services like AI/ML and XR), which directly reflects TRUTH's statement that existing static QoS cannot adapt to dynamically variable stringent requirements."
+  }
+ },
+ "ba6b119a46b7debf19096369": {
+  "matches": [
+   "c-I1.b",
+   "c-I2.b",
+   "c-I2.c",
+   "c-I5.c",
+   "c-I6.d"
+  ],
+  "reason": "TRUTH states that RAN2 should study dynamic QoS aspects for scenarios including XR and mobile AI traffic; candidates 2 (dynamic/service-aware QoS evolution), 5 (AI/ML + XR prioritized), 6 (all diverse applications including AI/ML and XR), 13 (study dynamic QoS in listed scenarios with PDU-set level detail), and 17 (dynamic mapping based on classification within the same scenario list) all cover this decision as part of broader statements.",
+  "raw": {
+   "matches": [
+    2,
+    5,
+    6,
+    13,
+    17
+   ],
+   "reason": "TRUTH states that RAN2 should study dynamic QoS aspects for scenarios including XR and mobile AI traffic; candidates 2 (dynamic/service-aware QoS evolution), 5 (AI/ML + XR prioritized), 6 (all diverse applications including AI/ML and XR), 13 (study dynamic QoS in listed scenarios with PDU-set level detail), and 17 (dynamic mapping based on classification within the same scenario list) all cover this decision as part of broader statements."
+  }
+ },
+ "8412db1d760c3be95d68c32c": {
+  "matches": [
+   "c-I5.c",
+   "c-I6.d"
+  ],
+  "reason": "Candidates 13 and 17 both contain the exact TRUTH statement 'An application may dynamically switch its traffic between a set of QoS flows' as part of their broader scenario/solution descriptions.",
+  "raw": {
+   "matches": [
+    13,
+    17
+   ],
+   "reason": "Candidates 13 and 17 both contain the exact TRUTH statement 'An application may dynamically switch its traffic between a set of QoS flows' as part of their broader scenario/solution descriptions."
+  }
+ },
+ "9b344792907da669fa29fe80": {
+  "matches": [
+   "c-I5.c",
+   "c-I6.d"
+  ],
+  "reason": "Candidates 13 and 17 both reference the scenario 'A QoS flow may dynamically change one of its QoS attributes' as part of their study scope descriptions, matching the TRUTH decision that a QoS flow may dynamically change one of its QoS attributes.",
+  "raw": {
+   "matches": [
+    13,
+    17
+   ],
+   "reason": "Candidates 13 and 17 both reference the scenario 'A QoS flow may dynamically change one of its QoS attributes' as part of their study scope descriptions, matching the TRUTH decision that a QoS flow may dynamically change one of its QoS attributes."
+  }
+ },
+ "fe7ee0bb6dff0eeeef68501b": {
+  "matches": [
+   "c-I5.c"
+  ],
+  "reason": "Candidate 13 states that packet/PDU-set-level importance and inter-dependency information within a QoS flow should be exposed, which directly corresponds to the TRUTH decision that PDUs (PDU sets) within the same QoS flow may have varying QoS attributes RAN awareness.",
+  "raw": {
+   "matches": [
+    13
+   ],
+   "reason": "Candidate 13 states that packet/PDU-set-level importance and inter-dependency information within a QoS flow should be exposed, which directly corresponds to the TRUTH decision that PDUs (PDU sets) within the same QoS flow may have varying QoS attributes RAN awareness."
+  }
+ },
+ "532cc90c156e623ee24a5ee6": {
+  "matches": [
+   "c-I5.b"
+  ],
+  "reason": "Candidate 12 agrees that service-awareness information (including packet/burst-level) should be exposed for both UL and DL, matching TRUTH's decision that RAN awareness of burst information is beneficial for both directions with continued study and coordination with SA2.",
+  "raw": {
+   "matches": [
+    12
+   ],
+   "reason": "Candidate 12 agrees that service-awareness information (including packet/burst-level) should be exposed for both UL and DL, matching TRUTH's decision that RAN awareness of burst information is beneficial for both directions with continued study and coordination with SA2."
+  }
+ },
+ "0ffefdc98a7bdc1e3ce42a58": {
+  "matches": [
+   "c-I5.b",
+   "c-I18.a"
+  ],
+  "reason": "Candidate 12 supports a service-awareness framework applicable to various applications (covering XR-like awareness) which aligns with TRUTH's conclusion that such awareness is beneficial; Candidate 41 matches the coordination aspect by sending an LS to SA2 regarding the service-awareness framework.",
+  "raw": {
+   "matches": [
+    12,
+    41
+   ],
+   "reason": "Candidate 12 supports a service-awareness framework applicable to various applications (covering XR-like awareness) which aligns with TRUTH's conclusion that such awareness is beneficial; Candidate 41 matches the coordination aspect by sending an LS to SA2 regarding the service-awareness framework."
+  }
+ },
+ "297b13c2ebe14361de0ec469": {
+  "matches": [],
+  "reason": "None of the candidates address the specific observation that the legacy 5G QoS framework based on GBR resource types and uniform PDB/PER enforcement is optimized for deterministic services leading to spectral inefficiency and resource over-provisioning; they instead cover baseline framework choices, use case prioritization, or study item decisions.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific observation that the legacy 5G QoS framework based on GBR resource types and uniform PDB/PER enforcement is optimized for deterministic services leading to spectral inefficiency and resource over-provisioning; they instead cover baseline framework choices, use case prioritization, or study item decisions."
+  }
+ },
+ "eeff2158fe5bc2aae765f50c": {
+  "matches": [
+   "e-I1.b"
+  ],
+  "reason": "Candidate 2 matches the TRUTH by stating that QoS flow remains the finest granularity but with flexible mapping to RBs (1:1 and N:1) plus enhanced RAN handling, which aligns with the baseline assumption of QoS flow granularity reception and support for flexible 1:1/N:1 mapping with FFS on other mechanisms.",
+  "raw": {
+   "matches": [
+    2
+   ],
+   "reason": "Candidate 2 matches the TRUTH by stating that QoS flow remains the finest granularity but with flexible mapping to RBs (1:1 and N:1) plus enhanced RAN handling, which aligns with the baseline assumption of QoS flow granularity reception and support for flexible 1:1/N:1 mapping with FFS on other mechanisms."
+  }
+ },
+ "1196184ce2e0f78854e3e9c5": {
+  "matches": [
+   "e-I2.c"
+  ],
+  "reason": "Candidate 6's broader statement about studying the evolution of the 6G QoS mechanism toward a dynamic and service-aware model to accommodate multi-dimensional variability encompasses TRUTH's observation that existing static QoS cannot adapt to dynamically variable requirements of services like Mobile AI and XR.",
+  "raw": {
+   "matches": [
+    6
+   ],
+   "reason": "Candidate 6's broader statement about studying the evolution of the 6G QoS mechanism toward a dynamic and service-aware model to accommodate multi-dimensional variability encompasses TRUTH's observation that existing static QoS cannot adapt to dynamically variable requirements of services like Mobile AI and XR."
+  }
+ },
+ "60856f33c302e36cbde4da1f": {
+  "matches": [
+   "e-I2.b",
+   "e-I2.c"
+  ],
+  "reason": "TRUTH states RAN2 will study dynamic QoS for scenarios including XR and mobile AI traffic; candidates 5 and 6 both identify these as prioritized use cases/traffic types for the study, with candidate 6 being a broader superset that encompasses TRUTH's content.",
+  "raw": {
+   "matches": [
+    5,
+    6
+   ],
+   "reason": "TRUTH states RAN2 will study dynamic QoS for scenarios including XR and mobile AI traffic; candidates 5 and 6 both identify these as prioritized use cases/traffic types for the study, with candidate 6 being a broader superset that encompasses TRUTH's content."
+  }
+ },
+ "6ff17f6699afabf364a973a7": {
+  "matches": [
+   "e-I5.c",
+   "e-I6.d"
+  ],
+  "reason": "Candidates 13 and 17 both include the scenario 'An application may dynamically switch its traffic between a set of QoS flows' as part of their broader study scope statements, matching the TRUTH decision.",
+  "raw": {
+   "matches": [
+    13,
+    17
+   ],
+   "reason": "Candidates 13 and 17 both include the scenario 'An application may dynamically switch its traffic between a set of QoS flows' as part of their broader study scope statements, matching the TRUTH decision."
+  }
+ },
+ "8e27d61e76f0da82ea191c20": {
+  "matches": [
+   "e-I5.c",
+   "e-I6.d"
+  ],
+  "reason": "Candidates 13 and 17 both explicitly include the statement 'A QoS flow may dynamically change one of its QoS attributes' as part of their broader scope descriptions for studying dynamic QoS scenarios.",
+  "raw": {
+   "matches": [
+    13,
+    17
+   ],
+   "reason": "Candidates 13 and 17 both explicitly include the statement 'A QoS flow may dynamically change one of its QoS attributes' as part of their broader scope descriptions for studying dynamic QoS scenarios."
+  }
+ },
+ "7e2f7b6a507912e4bea6ee1c": {
+  "matches": [
+   "e-I5.c"
+  ],
+  "reason": "Candidate 13 explicitly states that packet/PDU-set-level importance and inter-dependency information exists within a QoS flow, which directly matches the TRUTH that PDUs (PDU sets) within the same QoS flow may have varying QoS attributes RAN awareness.",
+  "raw": {
+   "matches": [
+    13
+   ],
+   "reason": "Candidate 13 explicitly states that packet/PDU-set-level importance and inter-dependency information exists within a QoS flow, which directly matches the TRUTH that PDUs (PDU sets) within the same QoS flow may have varying QoS attributes RAN awareness."
+  }
+ },
+ "8ad96f09668b11562c642126": {
+  "matches": [
+   "e-I12.a"
+  ],
+  "reason": "Candidate 29 matches TRUTH's decision that RAN awareness of burst information (size, time) for UL is beneficial and should be studied further via enhanced uplink scheduling assistance.",
+  "raw": {
+   "matches": [
+    29
+   ],
+   "reason": "Candidate 29 matches TRUTH's decision that RAN awareness of burst information (size, time) for UL is beneficial and should be studied further via enhanced uplink scheduling assistance."
+  }
+ },
+ "aaf7febdffbacc112ab91221": {
+  "matches": [
+   "e-I5.b",
+   "e-I18.a"
+  ],
+  "reason": "TRUTH states service characteristic awareness (e.g., XR-like) is beneficial with FFS on details and coordination with SA2/SA4 needed; candidate 12 agrees the service-awareness framework should be applicable to various applications including immersive communication/XR, and candidate 41 agrees to send an LS to SA2 for coordination on the service-awareness framework.",
+  "raw": {
+   "matches": [
+    12,
+    41
+   ],
+   "reason": "TRUTH states service characteristic awareness (e.g., XR-like) is beneficial with FFS on details and coordination with SA2/SA4 needed; candidate 12 agrees the service-awareness framework should be applicable to various applications including immersive communication/XR, and candidate 41 agrees to send an LS to SA2 for coordination on the service-awareness framework."
+  }
+ },
+ "d5c325f2179ddd22b6c4a417": {
+  "matches": [
+   "c-I1.d",
+   "c-I2.c",
+   "c-I4.c",
+   "c-I5.c",
+   "c-I7.d",
+   "c-I8.a",
+   "c-I8.b",
+   "c-I9.a",
+   "c-I11.a",
+   "c-I14.a"
+  ],
+  "reason": "These candidates collectively cover the same decisions as TRUTH: KPIs include latency (data burst and/or BSR), resource efficiency (UL PRB utilization), and collision ratio; DMRS can be dedicated or shared; RNTI can be C-RNTI or common; no restriction on beam usage; contention resolution via positive NW response within timer with re-attempt on failure; HARQ retransmission not used (new transmission after failure); questions to RAN1 on blind decoding complexity; and all colliding PUSCHs fail when collision occurs.",
+  "raw": {
+   "matches": [
+    4,
+    8,
+    13,
+    16,
+    23,
+    24,
+    25,
+    26,
+    31,
+    36
+   ],
+   "reason": "These candidates collectively cover the same decisions as TRUTH: KPIs include latency (data burst and/or BSR), resource efficiency (UL PRB utilization), and collision ratio; DMRS can be dedicated or shared; RNTI can be C-RNTI or common; no restriction on beam usage; contention resolution via positive NW response within timer with re-attempt on failure; HARQ retransmission not used (new transmission after failure); questions to RAN1 on blind decoding complexity; and all colliding PUSCHs fail when collision occurs."
+  }
+ },
+ "7f9f13bcd6743cbb3efcfdf9": {
+  "matches": [
+   "c-I11.a",
+   "c-I11.b"
+  ],
+  "reason": "The TRUTH records that RAN2 discussed DMRS, scrambling code, and UE ID for differentiating UEs under collision and wants to ask RAN1 their view on feasibility; candidates 31 and 32 both capture this decision to pose questions to RAN1 about DMRS/scrambling multiplexing and the feasibility of detecting payload under collision.",
+  "raw": {
+   "matches": [
+    31,
+    32
+   ],
+   "reason": "The TRUTH records that RAN2 discussed DMRS, scrambling code, and UE ID for differentiating UEs under collision and wants to ask RAN1 their view on feasibility; candidates 31 and 32 both capture this decision to pose questions to RAN1 about DMRS/scrambling multiplexing and the feasibility of detecting payload under collision."
+  }
+ },
+ "ed2925176c417d55d49cc1fa": {
+  "matches": [],
+  "reason": "The TRUTH is a generic request for feedback, not a specific technical decision on any of the candidate topics (KPIs, DMRS, RNTI, etc.), so no candidate matches.",
+  "raw": {
+   "matches": [],
+   "reason": "The TRUTH is a generic request for feedback, not a specific technical decision on any of the candidate topics (KPIs, DMRS, RNTI, etc.), so no candidate matches."
+  }
+ },
+ "4a450e18d0184c49ff734bce": {
+  "matches": [
+   "e-I1.c",
+   "e-I1.d",
+   "e-I1.e",
+   "e-I2.c",
+   "e-I4.c",
+   "e-I5.c",
+   "e-I7.d",
+   "e-I8.a",
+   "e-I8.b",
+   "e-I9.a",
+   "e-I11.a",
+   "e-I13.a",
+   "e-I14.a"
+  ],
+  "reason": "These candidates cover the same decisions as TRUTH regarding KPIs (both latency and resource efficiency, with collision ratio), DMRS/RNTI/beam flexibility, contention resolution mechanism, HARQ behavior, questions to RAN1 on blind decoding, TN scenario, and collision handling assumption.",
+  "raw": {
+   "matches": [
+    3,
+    4,
+    5,
+    8,
+    13,
+    16,
+    23,
+    24,
+    25,
+    26,
+    31,
+    36,
+    38
+   ],
+   "reason": "These candidates cover the same decisions as TRUTH regarding KPIs (both latency and resource efficiency, with collision ratio), DMRS/RNTI/beam flexibility, contention resolution mechanism, HARQ behavior, questions to RAN1 on blind decoding, TN scenario, and collision handling assumption."
+  }
+ },
+ "66dd2f0512f2c763798de7f0": {
+  "matches": [
+   "e-I11.a",
+   "e-I11.b"
+  ],
+  "reason": "TRUTH describes RAN2 asking RAN1 about DMRS/scrambling code/UE ID for differentiating UEs and decoding payload under collision; candidates 31 and 32 both capture the decision to send questions to RAN1 about multiplexing options (DMRS, scrambling sequence) and feasibility of detecting payload under collision / blind decoding complexity.",
+  "raw": {
+   "matches": [
+    31,
+    32
+   ],
+   "reason": "TRUTH describes RAN2 asking RAN1 about DMRS/scrambling code/UE ID for differentiating UEs and decoding payload under collision; candidates 31 and 32 both capture the decision to send questions to RAN1 about multiplexing options (DMRS, scrambling sequence) and feasibility of detecting payload under collision / blind decoding complexity."
+  }
+ },
+ "cb338abd416bdade008497c2": {
+  "matches": [],
+  "reason": "The TRUTH is a generic request for feedback, not a specific technical decision, and none of the candidates express the same content or direction.",
+  "raw": {
+   "matches": [],
+   "reason": "The TRUTH is a generic request for feedback, not a specific technical decision, and none of the candidates express the same content or direction."
+  }
+ },
+ "aa7db455ec2a1fcf50546f1d": {
+  "matches": [
+   "c-I2.b"
+  ],
+  "reason": "TRUTH states studying both 2-step and 4-step RA for unification/simplification, with CB-PUSCH deferred (FFS) pending further progress; candidate [4] matches by supporting unification of at least 2-step and 4-step CBRA while explicitly excluding CB-PUSCH from the unification discussion.",
+  "raw": {
+   "matches": [
+    4
+   ],
+   "reason": "TRUTH states studying both 2-step and 4-step RA for unification/simplification, with CB-PUSCH deferred (FFS) pending further progress; candidate [4] matches by supporting unification of at least 2-step and 4-step CBRA while explicitly excluding CB-PUSCH from the unification discussion."
+  }
+ },
+ "5692e9fae01e13a34e6c54ba": {
+  "matches": [
+   "c-I14.a"
+  ],
+  "reason": "Candidate 35 explicitly states support for both CBRA and CFRA (along with other RACH features), which directly matches the TRUTH decision that both CBRA and CFRA random access procedures are supported.",
+  "raw": {
+   "matches": [
+    35
+   ],
+   "reason": "Candidate 35 explicitly states support for both CBRA and CFRA (along with other RACH features), which directly matches the TRUTH decision that both CBRA and CFRA random access procedures are supported."
+  }
+ },
+ "736ea46ebeb52e9b37c6b543": {
+  "matches": [],
+  "reason": "The TRUTH is an incomplete fragment ('From RAN2 point of view, at least the following principles are used:') that does not state a complete decision with specific technical content and direction, making it impossible to match against any candidate.",
+  "raw": {
+   "matches": [],
+   "reason": "The TRUTH is an incomplete fragment ('From RAN2 point of view, at least the following principles are used:') that does not state a complete decision with specific technical content and direction, making it impossible to match against any candidate."
+  }
+ },
+ "3076c2fe1b4723dc63c7ca07": {
+  "matches": [
+   "c-I4.a"
+  ],
+  "reason": "Candidate 9 states that Msg1 indication is only needed for features affecting RAR/Msg3 scheduling (e.g., repetitions), with other features handled via Msg3 or not indicated in RA, which matches the TRUTH's decision that Msg1 indication is only applied to use cases affecting msg1 transmission/RAR/Msg3 scheduling.",
+  "raw": {
+   "matches": [
+    9
+   ],
+   "reason": "Candidate 9 states that Msg1 indication is only needed for features affecting RAR/Msg3 scheduling (e.g., repetitions), with other features handled via Msg3 or not indicated in RA, which matches the TRUTH's decision that Msg1 indication is only applied to use cases affecting msg1 transmission/RAR/Msg3 scheduling."
+  }
+ },
+ "0d780545213fc4b36f521a60": {
+  "matches": [
+   "c-I4.a"
+  ],
+  "reason": "Candidate 9 states that Msg1 early indication should only be used for features affecting RAR/Msg3 scheduling, which aligns with the TRUTH's decision that Msg3 early indication is only applied to use cases affecting Msg4 scheduling and/or related procedures.",
+  "raw": {
+   "matches": [
+    9
+   ],
+   "reason": "Candidate 9 states that Msg1 early indication should only be used for features affecting RAR/Msg3 scheduling, which aligns with the TRUTH's decision that Msg3 early indication is only applied to use cases affecting Msg4 scheduling and/or related procedures."
+  }
+ },
+ "1f26d36f52a037f78c5ff017": {
+  "matches": [
+   "c-I9.a",
+   "c-I10.a"
+  ],
+  "reason": "Candidates 22 and 25 collectively cover the same CG study aspects as TRUTH: candidate 22 addresses immediate activation (Type 1), dynamic DCI-based activation/deactivation, and dynamic adjustment of resource allocation (MCS, timing offset), while candidate 25 addresses unused resource indication for higher resource efficiency and support for different traffic types (bursty traffic).",
+  "raw": {
+   "matches": [
+    22,
+    25
+   ],
+   "reason": "Candidates 22 and 25 collectively cover the same CG study aspects as TRUTH: candidate 22 addresses immediate activation (Type 1), dynamic DCI-based activation/deactivation, and dynamic adjustment of resource allocation (MCS, timing offset), while candidate 25 addresses unused resource indication for higher resource efficiency and support for different traffic types (bursty traffic)."
+  }
+ },
+ "0ac8a271384a67e2c08fb00f": {
+  "matches": [],
+  "reason": "None of the candidates address the decision to inform RAN1 about agreements and further agreements in the May meeting; all candidates concern technical decisions on RACH, CG, MAC PDU, or LCP topics.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the decision to inform RAN1 about agreements and further agreements in the May meeting; all candidates concern technical decisions on RACH, CG, MAC PDU, or LCP topics."
+  }
+ },
+ "3d70d9ab9bab7dd0ea01cdfe": {
+  "matches": [
+   "e-I2.b"
+  ],
+  "reason": "Candidate 4 matches the TRUTH decision to study unification of 2-step and 4-step CBRA while explicitly excluding CB-PUSCH from the unification discussion, consistent with the TRUTH's FFS on CB-PUSCH inclusion pending further progress.",
+  "raw": {
+   "matches": [
+    4
+   ],
+   "reason": "Candidate 4 matches the TRUTH decision to study unification of 2-step and 4-step CBRA while explicitly excluding CB-PUSCH from the unification discussion, consistent with the TRUTH's FFS on CB-PUSCH inclusion pending further progress."
+  }
+ },
+ "02e4424cdcc6e3692e2c4006": {
+  "matches": [
+   "e-I14.a"
+  ],
+  "reason": "Candidate 37 explicitly states that both CBRA and CFRA should be supported as part of the comprehensive RACH scope for 6G Day 1, matching the TRUTH decision.",
+  "raw": {
+   "matches": [
+    37
+   ],
+   "reason": "Candidate 37 explicitly states that both CBRA and CFRA should be supported as part of the comprehensive RACH scope for 6G Day 1, matching the TRUTH decision."
+  }
+ },
+ "4fcdf61c54f64e5486040c1f": {
+  "matches": [],
+  "reason": "The TRUTH is a vague, incomplete statement ('at least the following principles are used') with no specific technical content or direction that can be matched against any of the detailed candidate decisions.",
+  "raw": {
+   "matches": [],
+   "reason": "The TRUTH is a vague, incomplete statement ('at least the following principles are used') with no specific technical content or direction that can be matched against any of the detailed candidate decisions."
+  }
+ },
+ "4ef898b57338a544654bea73": {
+  "matches": [
+   "e-I4.a"
+  ],
+  "reason": "Candidate 9 matches TRUTH by stating that Msg1 indication should only be used for features affecting RAR/Msg3 scheduling (e.g., Msg1/Msg3 repetitions), with other features handled via Msg3 or not indicated in RA.",
+  "raw": {
+   "matches": [
+    9
+   ],
+   "reason": "Candidate 9 matches TRUTH by stating that Msg1 indication should only be used for features affecting RAR/Msg3 scheduling (e.g., Msg1/Msg3 repetitions), with other features handled via Msg3 or not indicated in RA."
+  }
+ },
+ "e900be97af2af35edda54937": {
+  "matches": [
+   "e-I4.a"
+  ],
+  "reason": "Candidate 9 states that Msg1 early indication should only be used for features affecting RAR/Msg3 scheduling, which aligns with TRUTH's decision that Msg3 early indication is only applied to use cases affecting Msg4 scheduling and/or related procedures.",
+  "raw": {
+   "matches": [
+    9
+   ],
+   "reason": "Candidate 9 states that Msg1 early indication should only be used for features affecting RAR/Msg3 scheduling, which aligns with TRUTH's decision that Msg3 early indication is only applied to use cases affecting Msg4 scheduling and/or related procedures."
+  }
+ },
+ "844096bfc4cb21c1a15bfb80": {
+  "matches": [
+   "e-I8.a",
+   "e-I9.a"
+  ],
+  "reason": "Candidates 21 and 24 together cover the same CG study decision as TRUTH: candidate 21 establishes both CG Type 1 (immediately activated after configuration) and Type 2 (dynamic activation/deactivation via DCI) as baseline, while candidate 24 adds dynamic adjustment of resource allocation parameters (MCS, timing offset, etc.) without RRC reconfiguration; candidate 29 also partially covers the unused-resource/resource-efficiency aspect but frames it differently.",
+  "raw": {
+   "matches": [
+    21,
+    24
+   ],
+   "reason": "Candidates 21 and 24 together cover the same CG study decision as TRUTH: candidate 21 establishes both CG Type 1 (immediately activated after configuration) and Type 2 (dynamic activation/deactivation via DCI) as baseline, while candidate 24 adds dynamic adjustment of resource allocation parameters (MCS, timing offset, etc.) without RRC reconfiguration; candidate 29 also partially covers the unused-resource/resource-efficiency aspect but frames it differently."
+  }
+ },
+ "4cf1f76da7d8d84bf90f1d53": {
+  "matches": [],
+  "reason": "None of the candidates address informing RAN1 about agreements and further agreements in the May meeting; all candidates concern technical decisions on RACH, CG, MAC PDU, or LCP topics.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address informing RAN1 about agreements and further agreements in the May meeting; all candidates concern technical decisions on RACH, CG, MAC PDU, or LCP topics."
+  }
+ },
+ "7c160582ccdaab68eb3be6da": {
+  "matches": [
+   "c-I1.a"
+  ],
+  "reason": "Candidate 1 supports explicit HARQ success ACK in DCI for early L2 buffer clearing, which matches the TRUTH's decision that an ACK indication in DCI is beneficial and RAN1 should consider it when designing the NACK.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 supports explicit HARQ success ACK in DCI for early L2 buffer clearing, which matches the TRUTH's decision that an ACK indication in DCI is beneficial and RAN1 should consider it when designing the NACK."
+  }
+ },
+ "70b8ec5cfc85d5e5806202f7": {
+  "matches": [],
+  "reason": "None of the candidates address the specific assumption about there being no network requirement on when a message is sent; they all concern different technical topics like HARQ feedback, HOL blocking, or cross-carrier HARQ.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific assumption about there being no network requirement on when a message is sent; they all concern different technical topics like HARQ feedback, HOL blocking, or cross-carrier HARQ."
+  }
+ },
+ "19e25260c81ce4eec22f17d3": {
+  "matches": [
+   "c-I1.a"
+  ],
+  "reason": "Candidate [1] supports explicit HARQ success ACK to enable early L2/HARQ buffer clearing, which aligns with the TRUTH decision that upon reception of ACK the corresponding HARQ buffer can be cleared.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate [1] supports explicit HARQ success ACK to enable early L2/HARQ buffer clearing, which aligns with the TRUTH decision that upon reception of ACK the corresponding HARQ buffer can be cleared."
+  }
+ },
+ "fa7b7396f7fd16d430f2f55d": {
+  "matches": [
+   "c-I2.c"
+  ],
+  "reason": "Candidate 5 matches TRUTH because it defers the DL FARQ NACK-to-ACK error handling discussion to RAN1 (gNB implementation / RAN1 study), consistent with TRUTH's decision to revisit the need for enhancement after RAN1 final design.",
+  "raw": {
+   "matches": [
+    5
+   ],
+   "reason": "Candidate 5 matches TRUTH because it defers the DL FARQ NACK-to-ACK error handling discussion to RAN1 (gNB implementation / RAN1 study), consistent with TRUTH's decision to revisit the need for enhancement after RAN1 final design."
+  }
+ },
+ "0192c042685d96e84d9bf170": {
+  "matches": [],
+  "reason": "No candidate addresses the specific decision to inform RAN1 about agreements from RAN2#133/133bis for both UL and DL FARQ via an LS, including the DCI overhead concerns and reliability preference.",
+  "raw": {
+   "matches": [],
+   "reason": "No candidate addresses the specific decision to inform RAN1 about agreements from RAN2#133/133bis for both UL and DL FARQ via an LS, including the DCI overhead concerns and reliability preference."
+  }
+ },
+ "5f9b8ac6dbb5911dd6c6ae27": {
+  "matches": [
+   "c-I8.a"
+  ],
+  "reason": "Candidate 18 explicitly states that HOL blocking solutions should not introduce multiple PDCP sequence number spaces within the DRB, which directly matches the TRUTH decision that the study will not consider multiple PDCP SN spaces within a DRB.",
+  "raw": {
+   "matches": [
+    18
+   ],
+   "reason": "Candidate 18 explicitly states that HOL blocking solutions should not introduce multiple PDCP sequence number spaces within the DRB, which directly matches the TRUTH decision that the study will not consider multiple PDCP SN spaces within a DRB."
+  }
+ },
+ "3ad9197cbcefab70fa0a781b": {
+  "matches": [
+   "c-I7.a"
+  ],
+  "reason": "Candidate 13 describes studying selective treatment (out-of-order forwarding) of specific PDCP SDUs to alleviate receiver HOL blocking, which matches the TRUTH's decision to study selective treatment of some PDCP SDUs for HOL blocking at the receiver.",
+  "raw": {
+   "matches": [
+    13
+   ],
+   "reason": "Candidate 13 describes studying selective treatment (out-of-order forwarding) of specific PDCP SDUs to alleviate receiver HOL blocking, which matches the TRUTH's decision to study selective treatment of some PDCP SDUs for HOL blocking at the receiver."
+  }
+ },
+ "f9b80bb00d84d7e49ed95f34": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision to study Type 3 (Intra-DRB HOL blocking of PDCP control PDU by PDCP data PDU at RLC Tx side) and Type 4 (Inter DRB HOL blocking between control PDU and data PDU at Tx side); the closest topics (lower-layer HOL blocking, higher-layer HOL blocking) focus on different problem types.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision to study Type 3 (Intra-DRB HOL blocking of PDCP control PDU by PDCP data PDU at RLC Tx side) and Type 4 (Inter DRB HOL blocking between control PDU and data PDU at Tx side); the closest topics (lower-layer HOL blocking, higher-layer HOL blocking) focus on different problem types."
+  }
+ },
+ "53e22f067055b27caeb4bc61": {
+  "matches": [
+   "e-I1.a"
+  ],
+  "reason": "Candidate 1 supports explicit HARQ success ACK in DCI for early L2 buffer clearing, which aligns with TRUTH's position that an ACK indication in DCI is beneficial and should be considered when designing the NACK mechanism.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 supports explicit HARQ success ACK in DCI for early L2 buffer clearing, which aligns with TRUTH's position that an ACK indication in DCI is beneficial and should be considered when designing the NACK mechanism."
+  }
+ },
+ "ac2df08c07f78f25dfa7bb55": {
+  "matches": [],
+  "reason": "The TRUTH states an assumption that there is no network requirement on when a message is sent, but none of the candidates address this specific assumption; they all concern other topics such as HARQ ACK mechanisms, NACK-to-ACK error handling, HOL blocking solutions, or cross-carrier HARQ.",
+  "raw": {
+   "matches": [],
+   "reason": "The TRUTH states an assumption that there is no network requirement on when a message is sent, but none of the candidates address this specific assumption; they all concern other topics such as HARQ ACK mechanisms, NACK-to-ACK error handling, HOL blocking solutions, or cross-carrier HARQ."
+  }
+ },
+ "6043d4a0c04593b7ca4e0a6f": {
+  "matches": [
+   "e-I1.a"
+  ],
+  "reason": "Candidate [1] matches the TRUTH by supporting explicit HARQ ACK for buffer clearing, which aligns with the decision that upon reception of ACK the HARQ buffer can be cleared.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate [1] matches the TRUTH by supporting explicit HARQ ACK for buffer clearing, which aligns with the decision that upon reception of ACK the HARQ buffer can be cleared."
+  }
+ },
+ "86ba8428703921d3d5718701": {
+  "matches": [
+   "e-I2.c"
+  ],
+  "reason": "Candidate 5 states that for DL FARQ, it is up to gNB implementation and improvements for NACK-to-ACK errors can be left to RAN1 study, which aligns with the TRUTH decision to revisit the discussion after RAN1 final design.",
+  "raw": {
+   "matches": [
+    5
+   ],
+   "reason": "Candidate 5 states that for DL FARQ, it is up to gNB implementation and improvements for NACK-to-ACK errors can be left to RAN1 study, which aligns with the TRUTH decision to revisit the discussion after RAN1 final design."
+  }
+ },
+ "3022b1613d0738913ac71fd2": {
+  "matches": [
+   "e-I2.c"
+  ],
+  "reason": "Candidate 5 aligns with the TRUTH in stating that DL FARQ design (including NACK-to-ACK error handling) is left to RAN1/gNB implementation, consistent with informing RAN1 about agreements and indicating it is up to RAN1 how to design the feedback.",
+  "raw": {
+   "matches": [
+    5
+   ],
+   "reason": "Candidate 5 aligns with the TRUTH in stating that DL FARQ design (including NACK-to-ACK error handling) is left to RAN1/gNB implementation, consistent with informing RAN1 about agreements and indicating it is up to RAN1 how to design the feedback."
+  }
+ },
+ "202ff3539c66a24ef783844d": {
+  "matches": [
+   "e-I8.a"
+  ],
+  "reason": "Candidate 21 explicitly prohibits multiple PDCP SN spaces within a DRB, matching the TRUTH decision that the study will not consider multiple PDCP sequence number spaces within the DRB.",
+  "raw": {
+   "matches": [
+    21
+   ],
+   "reason": "Candidate 21 explicitly prohibits multiple PDCP SN spaces within a DRB, matching the TRUTH decision that the study will not consider multiple PDCP sequence number spaces within the DRB."
+  }
+ },
+ "d1b776b46f7d19f9b80aa637": {
+  "matches": [
+   "e-I7.a"
+  ],
+  "reason": "Candidate 16 matches the TRUTH by proposing to study selective treatment (out-of-order forwarding) of certain PDCP SDUs at the receiver to alleviate HOL blocking, with criteria to be further studied, which aligns with the TRUTH's direction of studying selective treatment of some PDCP SDUs together with QoS/differentiated treatment considerations.",
+  "raw": {
+   "matches": [
+    16
+   ],
+   "reason": "Candidate 16 matches the TRUTH by proposing to study selective treatment (out-of-order forwarding) of certain PDCP SDUs at the receiver to alleviate HOL blocking, with criteria to be further studied, which aligns with the TRUTH's direction of studying selective treatment of some PDCP SDUs together with QoS/differentiated treatment considerations."
+  }
+ },
+ "83e2261532121f536d4f92d9": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision to study Type 3 (Intra-DRB HOL blocking of PDCP control PDU by PDCP data PDU at RLC Tx side) and Type 4 (Inter DRB HOL blocking between control PDU and data PDU at Tx side); the closest candidates (16–20) focus on higher-layer/receiver-side HOL blocking solutions rather than these specific Tx-side types.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision to study Type 3 (Intra-DRB HOL blocking of PDCP control PDU by PDCP data PDU at RLC Tx side) and Type 4 (Inter DRB HOL blocking between control PDU and data PDU at Tx side); the closest candidates (16–20) focus on higher-layer/receiver-side HOL blocking solutions rather than these specific Tx-side types."
+  }
+ },
+ "be20da3e056e1653a9133c73": {
+  "matches": [
+   "c-I1.a",
+   "c-I2.a"
+  ],
+  "reason": "Candidates 1 and 4 both describe the same separate PDCP/RLC architecture with SN-based functionality assignments matching TRUTH: PDCP handles security, in-order delivery, header compression, duplicate detection, retransmission; RLC handles segmentation/reassembly, duplicate detection, and ARQ.",
+  "raw": {
+   "matches": [
+    1,
+    4
+   ],
+   "reason": "Candidates 1 and 4 both describe the same separate PDCP/RLC architecture with SN-based functionality assignments matching TRUTH: PDCP handles security, in-order delivery, header compression, duplicate detection, retransmission; RLC handles segmentation/reassembly, duplicate detection, and ARQ."
+  }
+ },
+ "25f30015b99d8a3223b51fb7": {
+  "matches": [
+   "c-I1.c"
+  ],
+  "reason": "Candidate 3 describes the merged PDCP-RLC layer architecture with a single common SN and studying unified window/retransmission under that design, which aligns with TRUTH's description of the merged layer performing security, in-order delivery, header compression, duplicate detection, retransmission FFS, and handling segmentation/reassembly.",
+  "raw": {
+   "matches": [
+    3
+   ],
+   "reason": "Candidate 3 describes the merged PDCP-RLC layer architecture with a single common SN and studying unified window/retransmission under that design, which aligns with TRUTH's description of the merged layer performing security, in-order delivery, header compression, duplicate detection, retransmission FFS, and handling segmentation/reassembly."
+  }
+ },
+ "ecabea5dca0d8ee41c142fab": {
+  "matches": [],
+  "reason": "None of the candidates address the decision that RAN2 should use a common protocol stack for PDCP/RLC regardless of deployment options/architectures as determined by RAN plenary.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the decision that RAN2 should use a common protocol stack for PDCP/RLC regardless of deployment options/architectures as determined by RAN plenary."
+  }
+ },
+ "88193edf37704c117fd5a29d": {
+  "matches": [
+   "c-I1.b"
+  ],
+  "reason": "Candidate 2 explicitly discusses the impact of Single SN on overhead and processing, including header reduction by up to 2 bytes and layering/merged window considerations, which directly matches the TRUTH's observation about Single SN impacts.",
+  "raw": {
+   "matches": [
+    2
+   ],
+   "reason": "Candidate 2 explicitly discusses the impact of Single SN on overhead and processing, including header reduction by up to 2 bytes and layering/merged window considerations, which directly matches the TRUTH's observation about Single SN impacts."
+  }
+ },
+ "5a37811cd0e7d81d86446857": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that a single SN requires additional complexity to support 6G-6G split bearer DC with separate layer and single SN; candidate [2] discusses single SN overhead/processing generally but does not mention split bearer DC complexity.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision that a single SN requires additional complexity to support 6G-6G split bearer DC with separate layer and single SN; candidate [2] discusses single SN overhead/processing generally but does not mention split bearer DC complexity."
+  }
+ },
+ "43de964ad033a04079354e59": {
+  "matches": [
+   "c-I11.b"
+  ],
+  "reason": "Candidate 31 states that SN should be assigned to control PDUs (under single SN design), which aligns with TRUTH's decision that RAN2 should discuss how an SN can be assigned to PDCP control PDU for segmentation/ARQ support, covering the same technical content and direction.",
+  "raw": {
+   "matches": [
+    31
+   ],
+   "reason": "Candidate 31 states that SN should be assigned to control PDUs (under single SN design), which aligns with TRUTH's decision that RAN2 should discuss how an SN can be assigned to PDCP control PDU for segmentation/ARQ support, covering the same technical content and direction."
+  }
+ },
+ "1876602da99783986056b6cd": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that a new RLC window initialization procedure is needed to align with continuing PDCP SN during RLC re-establishment.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision that a new RLC window initialization procedure is needed to align with continuing PDCP SN during RLC re-establishment."
+  }
+ },
+ "4c4827dea91a7f968b1b13f5": {
+  "matches": [
+   "c-I1.b"
+  ],
+  "reason": "Candidate 2 discusses the single SN architecture with separate PDCP and RLC layers, which aligns with TRUTH's note that 'Single SN with separate layers is possible with CU-DU split'.",
+  "raw": {
+   "matches": [
+    2
+   ],
+   "reason": "Candidate 2 discusses the single SN architecture with separate PDCP and RLC layers, which aligns with TRUTH's note that 'Single SN with separate layers is possible with CU-DU split'."
+  }
+ },
+ "3930f9b56b1a4e5aaeb40ca2": {
+  "matches": [
+   "c-I8.b"
+  ],
+  "reason": "Candidate 23 mentions SN gap reporting which is closely related to the TRUTH's decision about studying how RLC SN gaps are handled, and both involve SN gap mechanisms in the context of discard/congestion scenarios.",
+  "raw": {
+   "matches": [
+    23
+   ],
+   "reason": "Candidate 23 mentions SN gap reporting which is closely related to the TRUTH's decision about studying how RLC SN gaps are handled, and both involve SN gap mechanisms in the context of discard/congestion scenarios."
+  }
+ },
+ "1d28d6d523887820a8d0f0cb": {
+  "matches": [
+   "c-I7.b"
+  ],
+  "reason": "Candidate 20 explicitly mentions reducing memory usage at high DL throughput and adapting to application QoE needs as goals for enhancing PDCP reordering, which directly captures the TRUTH's shortcoming about high Rx memory requirements at DL peak throughput and lack of ability to adapt to QoE.",
+  "raw": {
+   "matches": [
+    20
+   ],
+   "reason": "Candidate 20 explicitly mentions reducing memory usage at high DL throughput and adapting to application QoE needs as goals for enhancing PDCP reordering, which directly captures the TRUTH's shortcoming about high Rx memory requirements at DL peak throughput and lack of ability to adapt to QoE."
+  }
+ },
+ "2a2585387cc46f1ab0aadde0": {
+  "matches": [
+   "c-I7.a"
+  ],
+  "reason": "TRUTH decides to study simple reordering mechanisms, and candidate 19 matches by agreeing to keep NR PDCP reordering as baseline while studying enhancements, covering the same decision direction.",
+  "raw": {
+   "matches": [
+    19
+   ],
+   "reason": "TRUTH decides to study simple reordering mechanisms, and candidate 19 matches by agreeing to keep NR PDCP reordering as baseline while studying enhancements, covering the same decision direction."
+  }
+ },
+ "3afaaf446fd0ab80add75a23": {
+  "matches": [
+   "c-I3.a"
+  ],
+  "reason": "Candidate 7 affirms keeping PDCP and RLC retransmissions separate as in NR, which encompasses the TRUTH's statement that there are two independent retransmission triggers (RLC for Uu losses, PDCP for reestablishment/recovery) rather than a unified mechanism.",
+  "raw": {
+   "matches": [
+    7
+   ],
+   "reason": "Candidate 7 affirms keeping PDCP and RLC retransmissions separate as in NR, which encompasses the TRUTH's statement that there are two independent retransmission triggers (RLC for Uu losses, PDCP for reestablishment/recovery) rather than a unified mechanism."
+  }
+ },
+ "2fe9d2aaba9b2167674b069d": {
+  "matches": [
+   "c-I2.a"
+  ],
+  "reason": "Candidate 4 places segmentation at RLC (or merged PDCP-RLC) as in NR, which implies retaining the NR-style retransmission of both SDUs and SDU-segments at that layer, matching TRUTH's conclusion.",
+  "raw": {
+   "matches": [
+    4
+   ],
+   "reason": "Candidate 4 places segmentation at RLC (or merged PDCP-RLC) as in NR, which implies retaining the NR-style retransmission of both SDUs and SDU-segments at that layer, matching TRUTH's conclusion."
+  }
+ },
+ "51fe7652b6c1ad88bb13b076": {
+  "matches": [
+   "c-I3.d"
+  ],
+  "reason": "Candidate 10 states that unified L2 retransmission is only feasible under a merged-layer architecture (implying single SN), which matches the TRUTH's conclusion that a common L2 retransmission function is only possible with a single SN.",
+  "raw": {
+   "matches": [
+    10
+   ],
+   "reason": "Candidate 10 states that unified L2 retransmission is only feasible under a merged-layer architecture (implying single SN), which matches the TRUTH's conclusion that a common L2 retransmission function is only possible with a single SN."
+  }
+ },
+ "0f7de4628d89aab5da85eda8": {
+  "matches": [
+   "e-I1.a",
+   "e-I2.a"
+  ],
+  "reason": "Candidate 1 directly states the same decision about separate PDCP/RLC layers with SN-based functionality matching TRUTH's listed functions; Candidate 4 matches on the segmentation/resegmentation placement at RLC layer consistent with TRUTH's description.",
+  "raw": {
+   "matches": [
+    1,
+    4
+   ],
+   "reason": "Candidate 1 directly states the same decision about separate PDCP/RLC layers with SN-based functionality matching TRUTH's listed functions; Candidate 4 matches on the segmentation/resegmentation placement at RLC layer consistent with TRUTH's description."
+  }
+ },
+ "268d99fe2da260ba12a1363b": {
+  "matches": [
+   "e-I1.c"
+  ],
+  "reason": "Candidate 3 addresses the merged PDCP-RLC layer architecture with a unified window and retransmission mechanism, which aligns with TRUTH's description of the merged layer handling security, in-order delivery, header compression, duplicate detection, and FFS on retransmission/re-segmentation under a single SN framework.",
+  "raw": {
+   "matches": [
+    3
+   ],
+   "reason": "Candidate 3 addresses the merged PDCP-RLC layer architecture with a unified window and retransmission mechanism, which aligns with TRUTH's description of the merged layer handling security, in-order delivery, header compression, duplicate detection, and FFS on retransmission/re-segmentation under a single SN framework."
+  }
+ },
+ "86c16a37b7a32684f2cfc857": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that RAN2 should use a common protocol stack for PDCP/RLC regardless of deployment options/scenarios as determined by RAN plenary; they all focus on individual technical design choices rather than this overarching principle.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision that RAN2 should use a common protocol stack for PDCP/RLC regardless of deployment options/scenarios as determined by RAN plenary; they all focus on individual technical design choices rather than this overarching principle."
+  }
+ },
+ "9973f6b1780174b3c7cd5333": {
+  "matches": [
+   "e-I1.b"
+  ],
+  "reason": "Candidate 2 directly matches TRUTH by describing the impact of Single SN on overhead and processing, including header reduction by up to 2 bytes in the combined L2 header for the first segment of the PDU and the impact depending on layering/merged window operation.",
+  "raw": {
+   "matches": [
+    2
+   ],
+   "reason": "Candidate 2 directly matches TRUTH by describing the impact of Single SN on overhead and processing, including header reduction by up to 2 bytes in the combined L2 header for the first segment of the PDU and the impact depending on layering/merged window operation."
+  }
+ },
+ "bfb68803cd54dd63502e1238": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision about noting that a single SN requires additional complexity to support 6G-6G split bearer DC with separate layer and single SN; candidate [2] discusses single SN overhead/processing benefits but not this complexity note for split bearer DC.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision about noting that a single SN requires additional complexity to support 6G-6G split bearer DC with separate layer and single SN; candidate [2] discusses single SN overhead/processing benefits but not this complexity note for split bearer DC."
+  }
+ },
+ "61e4f845841b9c775027c1ea": {
+  "matches": [
+   "e-I11.b"
+  ],
+  "reason": "Candidate 31 matches the TRUTH decision by agreeing that SN should be assigned to control PDUs (and implicitly supporting segmentation/ARQ for PDCP Control PDU under a separate-layer architecture), with RAN2 needing to discuss further details.",
+  "raw": {
+   "matches": [
+    31
+   ],
+   "reason": "Candidate 31 matches the TRUTH decision by agreeing that SN should be assigned to control PDUs (and implicitly supporting segmentation/ARQ for PDCP Control PDU under a separate-layer architecture), with RAN2 needing to discuss further details."
+  }
+ },
+ "0bdff92c06678171198061fb": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that a new RLC window initialization procedure is needed to align with continuing PDCP SN during RLC re-establishment.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision that a new RLC window initialization procedure is needed to align with continuing PDCP SN during RLC re-establishment."
+  }
+ },
+ "ba682283a7930347db818056": {
+  "matches": [
+   "e-I2.a"
+  ],
+  "reason": "Candidate 4 places segmentation at the RLC (or merged PDCP-RLC) layer, which aligns with TRUTH's decision that segmentation, (re)segmentation, and reassembly functions should reside in the DU (i.e., at the lower L2 layer), supporting the same function placement direction.",
+  "raw": {
+   "matches": [
+    4
+   ],
+   "reason": "Candidate 4 places segmentation at the RLC (or merged PDCP-RLC) layer, which aligns with TRUTH's decision that segmentation, (re)segmentation, and reassembly functions should reside in the DU (i.e., at the lower L2 layer), supporting the same function placement direction."
+  }
+ },
+ "e3bf3d50593d8de39986ab86": {
+  "matches": [],
+  "reason": "No candidate specifically addresses the decision to study how RLC SN gaps are handled (e.g., due to PDCP discard) for the separate window case; candidates discuss related topics like architecture, discard mechanisms, or congestion but none capture this specific study item about RLC SN gap handling in the separate PDCP/RLC window scenario.",
+  "raw": {
+   "matches": [],
+   "reason": "No candidate specifically addresses the decision to study how RLC SN gaps are handled (e.g., due to PDCP discard) for the separate window case; candidates discuss related topics like architecture, discard mechanisms, or congestion but none capture this specific study item about RLC SN gap handling in the separate PDCP/RLC window scenario."
+  }
+ },
+ "80837c566462ad2e53af6a05": {
+  "matches": [
+   "e-I7.b"
+  ],
+  "reason": "Candidate 20 explicitly mentions enhancing PDCP reordering to adapt to application QoE needs and reduce memory usage at high DL throughput, which directly captures the TRUTH's shortcoming about high Rx memory requirements at DL peak throughput, latency, and lack of QoE adaptability.",
+  "raw": {
+   "matches": [
+    20
+   ],
+   "reason": "Candidate 20 explicitly mentions enhancing PDCP reordering to adapt to application QoE needs and reduce memory usage at high DL throughput, which directly captures the TRUTH's shortcoming about high Rx memory requirements at DL peak throughput, latency, and lack of QoE adaptability."
+  }
+ },
+ "46c93947fb4a7ada543f7609": {
+  "matches": [
+   "e-I7.a"
+  ],
+  "reason": "Candidate 19 covers studying reordering enhancements as a broader statement that encompasses the TRUTH's decision to study simple reordering mechanisms for L2 retransmission shortcomings.",
+  "raw": {
+   "matches": [
+    19
+   ],
+   "reason": "Candidate 19 covers studying reordering enhancements as a broader statement that encompasses the TRUTH's decision to study simple reordering mechanisms for L2 retransmission shortcomings."
+  }
+ },
+ "e87c0d4206ec156ffd5c6ab6": {
+  "matches": [
+   "e-I3.a"
+  ],
+  "reason": "Candidate 7 states keeping PDCP and RLC retransmissions separate as in NR, which matches the TRUTH's decision that there are two distinct triggers for retransmission (RLC for Uu losses, PDCP for reestablishment/recovery), preserving the NR dual-retransmission architecture.",
+  "raw": {
+   "matches": [
+    7
+   ],
+   "reason": "Candidate 7 states keeping PDCP and RLC retransmissions separate as in NR, which matches the TRUTH's decision that there are two distinct triggers for retransmission (RLC for Uu losses, PDCP for reestablishment/recovery), preserving the NR dual-retransmission architecture."
+  }
+ },
+ "af4193bcc55451f8151696e8": {
+  "matches": [
+   "e-I2.a"
+  ],
+  "reason": "Candidate 4 states that segmentation is placed at the RLC (or merged PDCP-RLC) layer as in NR, which implies retaining NR's retransmission mechanisms for both SDUs and SDU-segments, matching TRUTH's decision that retransmissions of both are necessary.",
+  "raw": {
+   "matches": [
+    4
+   ],
+   "reason": "Candidate 4 states that segmentation is placed at the RLC (or merged PDCP-RLC) layer as in NR, which implies retaining NR's retransmission mechanisms for both SDUs and SDU-segments, matching TRUTH's decision that retransmissions of both are necessary."
+  }
+ },
+ "8230fe3380fca3e8078c46f1": {
+  "matches": [
+   "e-I3.d"
+  ],
+  "reason": "Candidate 10 states that unified L2 retransmission is only feasible under a merged-layer architecture (implying single SN), which matches the TRUTH's conclusion that a common L2 retransmission function is only possible with a single SN.",
+  "raw": {
+   "matches": [
+    10
+   ],
+   "reason": "Candidate 10 states that unified L2 retransmission is only feasible under a merged-layer architecture (implying single SN), which matches the TRUTH's conclusion that a common L2 retransmission function is only possible with a single SN."
+  }
+ },
+ "cdfcfc4452190fda3c6aec58": {
+  "matches": [
+   "c-I3.b",
+   "c-I3.c"
+  ],
+  "reason": "Candidates 8 and 9 both describe dynamic switching/adaptation of L2 parameters within pre-configured ranges/values (QoS profiles), matching the TRUTH's decision to study dynamic adaptation based on pre-configured ranges regardless of QoS profile change; candidate 8 explicitly covers RAN-CN coordination for profile changes while candidate 9 covers UE-autonomous selection within configured ranges.",
+  "raw": {
+   "matches": [
+    8,
+    9
+   ],
+   "reason": "Candidates 8 and 9 both describe dynamic switching/adaptation of L2 parameters within pre-configured ranges/values (QoS profiles), matching the TRUTH's decision to study dynamic adaptation based on pre-configured ranges regardless of QoS profile change; candidate 8 explicitly covers RAN-CN coordination for profile changes while candidate 9 covers UE-autonomous selection within configured ranges."
+  }
+ },
+ "cfa7f152b9c84ac85d47addc": {
+  "matches": [
+   "c-I3.c"
+  ],
+  "reason": "Candidate 9 matches TRUTH by stating that the UE can autonomously adapt QoS parameters within network-configured ranges, and includes FFS on which parameters can be adapted, aligning with TRUTH's core decision about dynamic adaptation of L2 parameters within signalled ranges.",
+  "raw": {
+   "matches": [
+    9
+   ],
+   "reason": "Candidate 9 matches TRUTH by stating that the UE can autonomously adapt QoS parameters within network-configured ranges, and includes FFS on which parameters can be adapted, aligning with TRUTH's core decision about dynamic adaptation of L2 parameters within signalled ranges."
+  }
+ },
+ "6c789c2bcb9ab4154399a9e9": {
+  "matches": [],
+  "reason": "TRUTH defers discussion of 1 QoS flow to N DRB/LCH mapping until SA2 clarifies QoS flow/profile modelling; all candidates either propose supporting such mappings, choosing specific mechanisms, or addressing different topics without matching the defer-and-ask-SA2 decision.",
+  "raw": {
+   "matches": [],
+   "reason": "TRUTH defers discussion of 1 QoS flow to N DRB/LCH mapping until SA2 clarifies QoS flow/profile modelling; all candidates either propose supporting such mappings, choosing specific mechanisms, or addressing different topics without matching the defer-and-ask-SA2 decision."
+  }
+ },
+ "b28510887a7c7d25bba7148f": {
+  "matches": [
+   "c-I8.b"
+  ],
+  "reason": "Candidate 23 supports reporting both buffered and predicted burst information to the scheduler (via MAC CE and/or UAI), which aligns with the TRUTH decision that burst information is useful to report to the scheduler for both 5G and 6G discussions.",
+  "raw": {
+   "matches": [
+    23
+   ],
+   "reason": "Candidate 23 supports reporting both buffered and predicted burst information to the scheduler (via MAC CE and/or UAI), which aligns with the TRUTH decision that burst information is useful to report to the scheduler for both 5G and 6G discussions."
+  }
+ },
+ "9c2b111ca9420963b5a9adb2": {
+  "matches": [
+   "c-I8.b"
+  ],
+  "reason": "TRUTH specifies the decision to report burst size of data already in the AS buffer, which is covered by candidate 23's broader statement supporting reporting of both buffered and predicted burst information (including bursts already arrived).",
+  "raw": {
+   "matches": [
+    23
+   ],
+   "reason": "TRUTH specifies the decision to report burst size of data already in the AS buffer, which is covered by candidate 23's broader statement supporting reporting of both buffered and predicted burst information (including bursts already arrived)."
+  }
+ },
+ "269ca3e966534cb7b5f34249": {
+  "matches": [
+   "c-I8.b"
+  ],
+  "reason": "Candidate 23 supports reporting both buffered and predicted burst information (including bursts not yet generated by application), which encompasses the TRUTH's focus on burst size of current data in non-AS buffer (higher layer buffer already generated but not yet in AS buffer).",
+  "raw": {
+   "matches": [
+    23
+   ],
+   "reason": "Candidate 23 supports reporting both buffered and predicted burst information (including bursts not yet generated by application), which encompasses the TRUTH's focus on burst size of current data in non-AS buffer (higher layer buffer already generated but not yet in AS buffer)."
+  }
+ },
+ "78a9b4a53e14294c7dda0dfe": {
+  "matches": [
+   "c-I8.b"
+  ],
+  "reason": "Candidate 23 matches TRUTH by supporting UE reporting of both buffered and predicted uplink bursts, where the predicted burst corresponds to data not yet generated (not yet in AS or non-AS buffer).",
+  "raw": {
+   "matches": [
+    23
+   ],
+   "reason": "Candidate 23 matches TRUTH by supporting UE reporting of both buffered and predicted uplink bursts, where the predicted burst corresponds to data not yet generated (not yet in AS or non-AS buffer)."
+  }
+ },
+ "8fc9407435f1bce8845f021e": {
+  "matches": [
+   "c-I8.b"
+  ],
+  "reason": "Candidate 23 supports reporting both buffered and predicted burst information (including bursts not yet in AS buffer), which aligns with TRUTH's decision that burst timing can include expected time of first packet available for transmission and there is a desire to indicate data stuck in non-AS buffer.",
+  "raw": {
+   "matches": [
+    23
+   ],
+   "reason": "Candidate 23 supports reporting both buffered and predicted burst information (including bursts not yet in AS buffer), which aligns with TRUTH's decision that burst timing can include expected time of first packet available for transmission and there is a desire to indicate data stuck in non-AS buffer."
+  }
+ },
+ "336cde59eb9a38ba5e743ae2": {
+  "matches": [],
+  "reason": "None of the candidates state a decision to 'FFS how this information is signalled to the network'; they all address different specific technical topics with concrete proposals or directions.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates state a decision to 'FFS how this information is signalled to the network'; they all address different specific technical topics with concrete proposals or directions."
+  }
+ },
+ "75f1c842e2b64f925b99ada4": {
+  "matches": [
+   "e-I4.a"
+  ],
+  "reason": "Candidate 11 describes pre-configuring multiple L2 parameter values linked to QoS attribute profiles, which aligns with the TRUTH's decision to study dynamic adaptation of L2 parameters based on pre-configured ranges/values for both no-QoS-profile-change and QoS-profile-change cases.",
+  "raw": {
+   "matches": [
+    11
+   ],
+   "reason": "Candidate 11 describes pre-configuring multiple L2 parameter values linked to QoS attribute profiles, which aligns with the TRUTH's decision to study dynamic adaptation of L2 parameters based on pre-configured ranges/values for both no-QoS-profile-change and QoS-profile-change cases."
+  }
+ },
+ "c0d8705bfb9a71999703a9d9": {
+  "matches": [
+   "e-I3.c"
+  ],
+  "reason": "Candidate 9 matches the TRUTH by stating that the network configures ranges and the UE can autonomously adapt parameters within those ranges, with further discussion on which parameters benefit from dynamic adaptation.",
+  "raw": {
+   "matches": [
+    9
+   ],
+   "reason": "Candidate 9 matches the TRUTH by stating that the network configures ranges and the UE can autonomously adapt parameters within those ranges, with further discussion on which parameters benefit from dynamic adaptation."
+  }
+ },
+ "1b46426a0b10037f484d86f8": {
+  "matches": [],
+  "reason": "TRUTH defers 1 QoS flow to N DRB/LCH mapping pending SA2 understanding of QoS profiles, while candidates either support such mappings (2,3,4) or address related but different aspects without capturing the deferral decision.",
+  "raw": {
+   "matches": [],
+   "reason": "TRUTH defers 1 QoS flow to N DRB/LCH mapping pending SA2 understanding of QoS profiles, while candidates either support such mappings (2,3,4) or address related but different aspects without capturing the deferral decision."
+  }
+ },
+ "31ee6cc4a57437fc7c735e94": {
+  "matches": [
+   "e-I8.b"
+  ],
+  "reason": "TRUTH states that burst information useful to report to scheduler should be supported for both 5G and 6G; candidate 23 matches by agreeing to support UE reporting of both buffered and predicted uplink burst information via MAC CE and/or UAI, which encompasses reporting burst information useful to the scheduler.",
+  "raw": {
+   "matches": [
+    23
+   ],
+   "reason": "TRUTH states that burst information useful to report to scheduler should be supported for both 5G and 6G; candidate 23 matches by agreeing to support UE reporting of both buffered and predicted uplink burst information via MAC CE and/or UAI, which encompasses reporting burst information useful to the scheduler."
+  }
+ },
+ "e4f745c18999917cade0c25a": {
+  "matches": [
+   "e-I8.b"
+  ],
+  "reason": "Candidate 23 covers reporting of uplink bursts that have already arrived in the buffer (along with predicted bursts), which encompasses TRUTH's decision to report burst size of data already in the AS buffer.",
+  "raw": {
+   "matches": [
+    23
+   ],
+   "reason": "Candidate 23 covers reporting of uplink bursts that have already arrived in the buffer (along with predicted bursts), which encompasses TRUTH's decision to report burst size of data already in the AS buffer."
+  }
+ },
+ "85b2b2d880171720bf51b86c": {
+  "matches": [
+   "e-I8.b"
+  ],
+  "reason": "TRUTH defines burst size as current data in non-AS buffer (higher layer), which aligns with candidate 23's decision to support reporting both buffered and predicted bursts (including data not yet in AS buffer), while other candidates either exclude non-AS buffer data or address unrelated topics.",
+  "raw": {
+   "matches": [
+    23
+   ],
+   "reason": "TRUTH defines burst size as current data in non-AS buffer (higher layer), which aligns with candidate 23's decision to support reporting both buffered and predicted bursts (including data not yet in AS buffer), while other candidates either exclude non-AS buffer data or address unrelated topics."
+  }
+ },
+ "eea3df66b2409b5afc880690": {
+  "matches": [
+   "e-I8.b"
+  ],
+  "reason": "Candidate 23 explicitly supports reporting both buffered and predicted burst information including bursts not yet generated by the application, which matches TRUTH's decision that burst size of expected data not yet in AS or non-AS buffer (not yet generated) should be considered.",
+  "raw": {
+   "matches": [
+    23
+   ],
+   "reason": "Candidate 23 explicitly supports reporting both buffered and predicted burst information including bursts not yet generated by the application, which matches TRUTH's decision that burst size of expected data not yet in AS or non-AS buffer (not yet generated) should be considered."
+  }
+ },
+ "c06c7d7f750d41d381770033": {
+  "matches": [
+   "e-I8.b"
+  ],
+  "reason": "Candidate 23 supports reporting both buffered and predicted burst information, which encompasses the TRUTH's point that burst timing should include expected time of first packet available for transmission and the desire to indicate data exists outside AS buffer (e.g., stuck), as it covers bursts not yet in the standard L2 buffer.",
+  "raw": {
+   "matches": [
+    23
+   ],
+   "reason": "Candidate 23 supports reporting both buffered and predicted burst information, which encompasses the TRUTH's point that burst timing should include expected time of first packet available for transmission and the desire to indicate data exists outside AS buffer (e.g., stuck), as it covers bursts not yet in the standard L2 buffer."
+  }
+ },
+ "1f3165c717a0b2a35740ba31": {
+  "matches": [],
+  "reason": "None of the candidates address the specific decision that the signalling method for certain information to the network is left For Further Study (FFS); they all concern other technical topics like QoS mapping, dynamic adaptation, or AL-FEC awareness.",
+  "raw": {
+   "matches": [],
+   "reason": "None of the candidates address the specific decision that the signalling method for certain information to the network is left For Further Study (FFS); they all concern other technical topics like QoS mapping, dynamic adaptation, or AL-FEC awareness."
+  }
+ },
+ "776a2c6795c9a933f211cdd7": {
+  "matches": [
+   "c-I9.a",
+   "c-I9.b",
+   "c-I9.c"
+  ],
+  "reason": "TRUTH calls for studying LCP procedures and scheduling granularity to support diverse 6G traffic; candidates 23, 24, and 25 all describe studying new/adaptive LCP designs with enhanced granularity (dynamic parameters, sub-LCH prioritization, or both) to support diverse traffic types, covering the same technical content and direction.",
+  "raw": {
+   "matches": [
+    23,
+    24,
+    25
+   ],
+   "reason": "TRUTH calls for studying LCP procedures and scheduling granularity to support diverse 6G traffic; candidates 23, 24, and 25 all describe studying new/adaptive LCP designs with enhanced granularity (dynamic parameters, sub-LCH prioritization, or both) to support diverse traffic types, covering the same technical content and direction."
+  }
+ },
+ "48ee85adf4b6ed052b924fe5": {
+  "matches": [
+   "e-I9.b"
+  ],
+  "reason": "Candidate 24 covers studying adaptive LCP designs with dynamic parameter adaptation and increased UE flexibility in channel selection/prioritization to better support 6G use cases, which encompasses the TRUTH's decision to study LCP procedure and scheduling granularity for various types of 6G traffic.",
+  "raw": {
+   "matches": [
+    24
+   ],
+   "reason": "Candidate 24 covers studying adaptive LCP designs with dynamic parameter adaptation and increased UE flexibility in channel selection/prioritization to better support 6G use cases, which encompasses the TRUTH's decision to study LCP procedure and scheduling granularity for various types of 6G traffic."
+  }
+ },
+ "d796697df53f23ef2c43a878": {
+  "matches": [
+   "c-I1.a"
+  ],
+  "reason": "Candidate 1 supports a unified RACH framework for both 2-step and 4-step RA with common design elements, which aligns with the TRUTH's direction of supporting both RA types and finding MAC commonalities to unify them while ensuring 4-step RA can work independently.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 supports a unified RACH framework for both 2-step and 4-step RA with common design elements, which aligns with the TRUTH's direction of supporting both RA types and finding MAC commonalities to unify them while ensuring 4-step RA can work independently."
+  }
+ },
+ "5bca0926b43ac4339d46e8c0": {
+  "matches": [],
+  "reason": "No candidate addresses the specific decision to support both 2-step and 4-step RA, inform RAN1 of this, and ask RAN1 whether 2-step and 4-step can be done without RACH partitioning.",
+  "raw": {
+   "matches": [],
+   "reason": "No candidate addresses the specific decision to support both 2-step and 4-step RA, inform RAN1 of this, and ask RAN1 whether 2-step and 4-step can be done without RACH partitioning."
+  }
+ },
+ "d3457d5be1317cd668756295": {
+  "matches": [
+   "c-I6.a"
+  ],
+  "reason": "Candidate 15 covers studying RACH designs for more efficient resource use, which encompasses the TRUTH's focus on RA load management and energy saving as specific purposes of efficient resource utilization.",
+  "raw": {
+   "matches": [
+    15
+   ],
+   "reason": "Candidate 15 covers studying RACH designs for more efficient resource use, which encompasses the TRUTH's focus on RA load management and energy saving as specific purposes of efficient resource utilization."
+  }
+ },
+ "48a4b4e263c5f5d9e0431f99": {
+  "matches": [
+   "c-I7.a",
+   "c-I8.a"
+  ],
+  "reason": "TRUTH states UE can be configured with one or multiple CG configurations using RRC and/or DCI for activation/deactivation, with only one active at a time per cell; candidate 17 covers the unified RRC+DCI activation/deactivation scheme and candidate 20 covers support for multiple simultaneous CG configurations, together matching TRUTH's broader statement.",
+  "raw": {
+   "matches": [
+    17,
+    20
+   ],
+   "reason": "TRUTH states UE can be configured with one or multiple CG configurations using RRC and/or DCI for activation/deactivation, with only one active at a time per cell; candidate 17 covers the unified RRC+DCI activation/deactivation scheme and candidate 20 covers support for multiple simultaneous CG configurations, together matching TRUTH's broader statement."
+  }
+ },
+ "901487bea34d2e50718d11d7": {
+  "matches": [
+   "e-I1.a"
+  ],
+  "reason": "Candidate 1 supports a unified RACH framework for 2-step and 4-step RA with common design elements, matching the TRUTH's direction of supporting both RA types and finding MAC commonalities to unify them.",
+  "raw": {
+   "matches": [
+    1
+   ],
+   "reason": "Candidate 1 supports a unified RACH framework for 2-step and 4-step RA with common design elements, matching the TRUTH's direction of supporting both RA types and finding MAC commonalities to unify them."
+  }
+ },
+ "debf0850885fb75c9ffc7e83": {
+  "matches": [
+   "e-I2.a"
+  ],
+  "reason": "Candidate 4 supports shared PRACH resources (common pool) for both 2-step and 4-step RA, which aligns with TRUTH's decision to support both types together and ask RAN1 whether it is possible without RACH partitioning.",
+  "raw": {
+   "matches": [
+    4
+   ],
+   "reason": "Candidate 4 supports shared PRACH resources (common pool) for both 2-step and 4-step RA, which aligns with TRUTH's decision to support both types together and ask RAN1 whether it is possible without RACH partitioning."
+  }
+ },
+ "2c1ee600f498c6dbc2b2db0a": {
+  "matches": [
+   "e-I6.a"
+  ],
+  "reason": "Candidate 15 covers studying RACH designs for more efficient use of resources, which encompasses the TRUTH's focus on efficient resource use for RA load management and energy saving.",
+  "raw": {
+   "matches": [
+    15
+   ],
+   "reason": "Candidate 15 covers studying RACH designs for more efficient use of resources, which encompasses the TRUTH's focus on efficient resource use for RA load management and energy saving."
+  }
+ },
+ "b756f3cae1f39f30e02e7a4b": {
+  "matches": [
+   "e-I8.a",
+   "e-I8.b"
+  ],
+  "reason": "TRUTH states UE can be configured with multiple CG configurations with more than one active at a time but transmitting on only one per cell; candidate [20] supports multiple simultaneous active CG configurations and candidate [21] supports single active CG at a time (both covering the same topic of multiple CG configurations with differing emphasis), while candidates [17]-[19] address activation mechanisms and [23] addresses multi-PUSCH occasions rather than the specific decision about multiple CG configurations and transmission behavior.",
+  "raw": {
+   "matches": [
+    20,
+    21
+   ],
+   "reason": "TRUTH states UE can be configured with multiple CG configurations with more than one active at a time but transmitting on only one per cell; candidate [20] supports multiple simultaneous active CG configurations and candidate [21] supports single active CG at a time (both covering the same topic of multiple CG configurations with differing emphasis), while candidates [17]-[19] address activation mechanisms and [23] addresses multi-PUSCH occasions rather than the specific decision about multiple CG configurations and transmission behavior."
+  }
+ },
+ "9177901203df2ec51a959092": {
+  "matches": [
+   "c-I8.a"
+  ],
+  "reason": "Candidate 21 states that intra-DRB HOL blocking between PDCP control and data PDUs at RLC is fully handleable by UE implementation with no new RAN2 mechanism needed, which matches the TRUTH decision that there is no need to address HOL blocking for RLC/PDCP control PDUs specifically in study.",
+  "raw": {
+   "matches": [
+    21
+   ],
+   "reason": "Candidate 21 states that intra-DRB HOL blocking between PDCP control and data PDUs at RLC is fully handleable by UE implementation with no new RAN2 mechanism needed, which matches the TRUTH decision that there is no need to address HOL blocking for RLC/PDCP control PDUs specifically in study."
+  }
+ },
+ "63075deff2b8ceaf11b18f53": {
+  "matches": [
+   "c-I8.a"
+  ],
+  "reason": "TRUTH states that a solution designed for upper-layer data can also apply to PDCP/RLC control PDUs (no separate mechanism needed), which aligns with candidate 21's conclusion that Tx HOL blocking between control and data PDUs is fully handled by UE implementation with no new RAN2 mechanism required.",
+  "raw": {
+   "matches": [
+    21
+   ],
+   "reason": "TRUTH states that a solution designed for upper-layer data can also apply to PDCP/RLC control PDUs (no separate mechanism needed), which aligns with candidate 21's conclusion that Tx HOL blocking between control and data PDUs is fully handled by UE implementation with no new RAN2 mechanism required."
+  }
+ },
+ "99886d987e7d2613641d8fad": {
+  "matches": [
+   "e-I8.a"
+  ],
+  "reason": "Candidate 21 states that intra-DRB HOL blocking between PDCP control and data PDUs at RLC can be handled by UE implementation with no new mechanism needed, which aligns with TRUTH's decision that there is no need to specifically address HOL blocking for RLC/PDCP control PDUs in the study.",
+  "raw": {
+   "matches": [
+    21
+   ],
+   "reason": "Candidate 21 states that intra-DRB HOL blocking between PDCP control and data PDUs at RLC can be handled by UE implementation with no new mechanism needed, which aligns with TRUTH's decision that there is no need to specifically address HOL blocking for RLC/PDCP control PDUs in the study."
+  }
+ },
+ "ac070ba971b86491b0b456fb": {
+  "matches": [
+   "e-I10.a",
+   "e-I10.b"
+  ],
+  "reason": "TRUTH describes studying HOL blocking issues from both RX and TX perspectives with QoS framework consideration; candidates 27 and 28 are part of the broader Rx-side HOL blocking study (selective out-of-order delivery criteria considering QoS flow awareness and UE-based traffic classification), which collectively covers the same direction of studying upper-layer data solutions applicable to control PDUs with QoS taken into account.",
+  "raw": {
+   "matches": [
+    27,
+    28
+   ],
+   "reason": "TRUTH describes studying HOL blocking issues from both RX and TX perspectives with QoS framework consideration; candidates 27 and 28 are part of the broader Rx-side HOL blocking study (selective out-of-order delivery criteria considering QoS flow awareness and UE-based traffic classification), which collectively covers the same direction of studying upper-layer data solutions applicable to control PDUs with QoS taken into account."
+  }
  }
 }

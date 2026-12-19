@@ -1,0 +1,97 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-CG resource control should account for inter-UE traffic correlation to reduce structurally elevated collision probability that reactive mechanisms cannot address.",
+   "quote": "UEs with similar traffic profiles (e.g., similar periodicity or burst behaviour) tend to transmit at correlated times and therefore experience structurally elevated collision probability that is not addressed by purely reactive mechanisms."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current CB-CG resource assignment is static and does not adapt to inter-UE traffic correlation or short-term collision conditions.",
+   "quote": "CB-CG resource assignment is largely static and does not adapt to inter-UE traffic correlation or short-term collision conditions."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-timescale control enables both slow-loop pattern-based adaptation and fast-loop reactive handling of collisions.",
+   "quote": "Control can naturally operate on multiple timescales: a slower loop driven by traffic-pattern and correlation observations, and a faster loop reacting to short-term collision conditions."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Correlation inference can use coarser per-UE traffic profile information already available at the network, reducing implementation cost.",
+   "quote": "Correlation can be inferred either from observed transmission events or, more economically, from coarser per-UE traffic profile information already available at the network."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without graceful transition, reassignment causes lost transmission opportunities and ambiguous UE behaviour.",
+   "quote": "there is no defined behaviour for handling a BSR or other PDU that has already been prepared on the previous CB-CG resource, which can result in lost transmission opportunities or additional latency."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current NR retransmissions are performed for PDUs that cannot meet deadlines, wasting resources and exacerbating head-of-line blocking.",
+   "quote": "retransmissions are performed for PDUs that cannot meet their delivery deadlines, consuming PRBs, control signalling, and UE power, while exacerbating head-of-line blocking."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "TB-level multiplexing of heterogeneous latency PDUs creates ambiguity in retransmission decisions.",
+   "quote": "TB-level multiplexing of heterogeneous latency PDUs introduces ambiguity in retransmission decisions."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Retransmission gating requires no new reporting mechanism since the needed per-LCG delay information is already produced and reported via DSR MAC CE.",
+   "quote": "the proposed direction therefore does not require new reporting and is consistent with current scheduling information reporting."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Suppressing infeasible retransmissions across RLC, MAC/HARQ, and gNB scheduling saves PRBs, signalling, and UE power.",
+   "quote": "retransmissions can be suppressed when delivery within the relevant deadline is no longer feasible, regardless of whether retransmission credit (e.g., HARQ or RLC retx attempts) remains available."
+  }
+ ],
+ "reported": []
+}

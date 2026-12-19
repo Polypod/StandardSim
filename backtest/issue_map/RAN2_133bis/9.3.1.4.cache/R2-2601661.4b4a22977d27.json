@@ -1,0 +1,101 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy RLC polling already handles window stalling, making HARQ-based feedback redundant.",
+   "quote": "Legacy RLC is already equipped with mechanism to cope with such issue by, e.g., RLC polling operations, rendering the extra gain by HARQ feedback marginal, compared to the additional complexity caused by inter-layer signalling."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Inter-layer signaling between HARQ and RLC introduces unnecessary complexity for marginal gain.",
+   "quote": "compared to the additional complexity caused by inter-layer signalling"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The NACK-to-ACK error probability is already rigorously controlled below 10^-3 in 5G PUCCH design.",
+   "quote": "In 5G, RAN1 has rigorously controlled the probability of NACK-to-ACK error below 10<sup>-3</sup> in the PUCCH design, rendering this issue an extreme corner case."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN1's lack of significant effort on this issue in 5G implies it does not considerably impact system performance.",
+   "quote": "Even RAN1, which is more familiar with the underlying rationale of this issue, has not invested significant efforts in 5G to address the NACK-to-ACK error (which has persisted for a long time), implying that it does not considerably impact system performance."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RAN2 lacks justification to proactively study NACK-to-ACK mitigation when 6G PUCCH design is uncertain.",
+   "quote": "At the early stage of 6G, RAN2 has no justification to proactively pursue studies aimed at mitigating the side effects of the NACK-to-ACK error, given that it remains uncertain how robust RAN1 will design the PUCCH in 6G."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,135 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK prevents redundant higher-layer retransmissions and saves radio resources",
+   "quote": "Without a timely ACK, the upper layers might trigger redundant retransmissions if their respective timers expire, leading to wastage of radio resources."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Ensures reliable delivery confirmation for MAC CEs at UE",
+   "quote": "an explicit ACK let UE understand the reliable transmission of MAC CEs."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No new standardized procedures needed; existing RLC mechanisms suffice",
+   "quote": "These are purely matters of network implementation and do not require new standardized procedures."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network can optimize scheduling, polling, and timers to mitigate reliability gaps",
+   "quote": "the network can minimize ARQ latency by optimizing its scheduling and feedback policies by frequent polling, shortening the status report triggers (e.g., t-Reordering or t-StatusProhibit), or utilizing DL repetition and duplication."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-order delivery within DRB reduces HOL blocking impact for latency-sensitive services",
+   "quote": "enabling out-of-order delivery within a DRB can reduce the impact of HOL blocking issue."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early CBG delivery avoids unnecessary processing delays from waiting for full TB recovery",
+   "quote": "even if CBG1 and CBG3 are successfully decoded at the physical layer, it is currently held back until the failed CBG2 is recovered through HARQ retransmissions to complete the entire TB. This sequential dependency causes unnecessary processing delays."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate metadata forces transmitter to buffer entire MAC PDU before first bit, creating real-time burden",
+   "quote": "Introducing metadata at the start of a TB would force the transmitter to pre-calculate or buffer the entire contents of MAC PDU before the first bit can be sent. This creates another implementation burden and introduces additional processing latency."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,113 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Diverse 6G services beyond XR (AI, multi-modal, immersive) will emerge requiring a generalized service-aware framework",
+   "quote": "Looking toward 6G, it is expected that diverse services beyond XR will emerge, such as AI-driven applications, multi-modal interactions, and immersive communication, all of which demand a more generalized and scalable service-aware framework."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Current XR-specific mechanisms are difficult to extend to other service types",
+   "quote": "The current service-awareness mechanisms are largely tailored to XR, the signaling and procedures (e.g., PDU Set parameters) are specific to video-frame structures, making it challenging to support diverse service types."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current QoS granularity is too coarse for dynamic traffic within same flow",
+   "quote": "the QoS granularity is relatively coarse, i.e., the scheduling and prioritization are same for an entire QoS flow, making it difficult to distinguish packets with dynamic requirements within the same flow."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current QoS adaptation involves slow CN-RAN-UE coordination limiting responsiveness",
+   "quote": "the current QoS adaptation typically involves coordination across CN, RAN, and UE (e.g., QoS flow reconfiguration or mapping updates), which results in relatively slow responsiveness and limits the capability to react to fast traffic dynamics."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Ignoring congestion control leads to unrealistic assumptions about packet dropping benefits",
+   "quote": "Had congestion control been considered, RAN2 likely would have noticed that there is no need or benefit to drop a significant percentage of IP packets or entire video frames (PDU Sets) from a real-time video stream to trim its media rate to the available link."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "End-to-end performance assessment requires considering transport protocol behavior",
+   "quote": "To assess and optimize 6G's end-to-end performance it is therefore necessary to take end-to-end application and transport protocol behaviour into account, for both non-AI and AI traffic."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Most discussions so far have ignored interaction with transport-layer mechanisms",
+   "quote": "Most of the discussions have primarily focused on AI traffic characteristics and QoS handling aspects, without considering the interaction with transport-layer mechanisms."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two-sided AI model transmission exhibits intrinsic error resilience beyond bit-perfect requirement",
+   "quote": "This kind of transmission exhibits an intrinsic resilience to errors towards specific task instead of requiring bit perfect."
+  }
+ ],
+ "reported": []
+}

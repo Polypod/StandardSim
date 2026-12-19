@@ -1,0 +1,358 @@
+[
+ {
+  "id": "I1",
+  "title": "CB-PUSCH scope: BSR-only vs. general-purpose",
+  "question": "Should CB-PUSCH be limited to scheduling information (BSR/DSR) reporting, or should it also support other MAC CEs and/or user data?",
+  "options": [
+   {
+    "id": "I1.a",
+    "label": "CB-PUSCH for BSR/scheduling info only"
+   },
+   {
+    "id": "I1.b",
+    "label": "CB-PUSCH for BSR plus other MAC CEs and/or small delay-constrained data"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I2",
+  "title": "Contention-based UL access framework design",
+  "question": "What is the baseline framework for contention-based UL access in 6G?",
+  "options": [
+   {
+    "id": "I2.a",
+    "label": "Reuse/enhance NR 2-step RACH as unified RACH framework baseline"
+   },
+   {
+    "id": "I2.b",
+    "label": "New standalone CB-PUSCH mechanism based on CG transmission"
+   },
+   {
+    "id": "I2.c",
+    "label": "Discuss trade-offs of multiple approaches (CB-PUSCH, CG, 2-step RACH-like, SR) without committing to one baseline yet"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I3",
+  "title": "UE identity in CB-PUSCH transmissions",
+  "question": "How should UE identity be conveyed in contention-based PUSCH transmissions for contention resolution?",
+  "options": [
+   {
+    "id": "I3.a",
+    "label": "DMRS sequence randomization per attempt for implicit identification"
+   },
+   {
+    "id": "I3.b",
+    "label": "Limited DMRS set with explicit UE ID (e.g., C-RNTI) in payload"
+   },
+   {
+    "id": "I3.c",
+    "label": "Combination: DMRS randomization complemented by alternative UE identification mechanisms"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I4",
+  "title": "CB-PUSCH fallback mechanism",
+  "question": "What fallback mechanism applies when CB-PUSCH fails or reaches capacity?",
+  "options": [
+   {
+    "id": "I4.a",
+    "label": "Fallback to legacy SR/RACH after retransmission counter threshold"
+   },
+   {
+    "id": "I4.b",
+    "label": "Network configures dedicated SR alongside CB-PUSCH; UE selects latest available resource"
+   },
+   {
+    "id": "I4.c",
+    "label": "Both fallback to SR/RACH and co-configured dedicated SR supported"
+   }
+  ],
+  "exclusive": false
+ },
+ {
+  "id": "I5",
+  "title": "Unified BSR/DSR reporting format",
+  "question": "Should buffer status and delay status be merged into a single unified MAC CE for 6G?",
+  "options": [
+   {
+    "id": "I5.a",
+    "label": "Unified MAC CE merging BSR and DSR with joint triggering/cancellation"
+   },
+   {
+    "id": "I5.b",
+    "label": "Keep separate BSR and DSR MAC CEs but allow conditional augmentation (e.g., delay info added to BSR when triggered)"
+   },
+   {
+    "id": "I5.c",
+    "label": "Separate BSR and DSR reporting retained as-is from 5G"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I6",
+  "title": "Additional scheduling information beyond BSR/DSR",
+  "question": "Beyond buffer and delay status, what additional scheduling information should be studied for inclusion in 6G UL scheduling reports?",
+  "options": [
+   {
+    "id": "I6.a",
+    "label": "Data importance/priority information included in unified report"
+   },
+   {
+    "id": "I6.b",
+    "label": "Expected size of pending MAC CEs reported via BSR"
+   },
+   {
+    "id": "I6.c",
+    "label": "Defer additional information types until core BSR/DSR unification is resolved"
+   }
+  ],
+  "exclusive": false
+ },
+ {
+  "id": "I7",
+  "title": "PHR integration with unified scheduling information reporting",
+  "question": "Should PHR be combined into the unified BSR/DSR reporting framework or kept separate?",
+  "options": [
+   {
+    "id": "I7.a",
+    "label": "PHR kept separate from unified BSR/DSR reporting"
+   },
+   {
+    "id": "I7.b",
+    "label": "PHR combined into unified scheduling information reporting framework"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I8",
+  "title": "BSR granularity and quantization",
+  "question": "What granularity and quantization approach should 6G BSR support?",
+  "options": [
+   {
+    "id": "I8.a",
+    "label": "Per-LCG reporting with exponential code-point distribution and separate B_max for L2 buffer vs. early/predicted data"
+   },
+   {
+    "id": "I8.b",
+    "label": "Finer granularity (per-LCH, per-QoS flow, or hybrid LCG+LC) with improved quantization"
+   },
+   {
+    "id": "I8.c",
+    "label": "Hybrid: per-LCG baseline with optional finer granularity for specific service types"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I9",
+  "title": "LCP enhancement direction",
+  "question": "What is the primary direction for LCP enhancement in 6G?",
+  "options": [
+   {
+    "id": "I9.a",
+    "label": "Dynamic adjustment of LCP parameters (priority, PBR, token bucket) within existing two-phase framework"
+   },
+   {
+    "id": "I9.b",
+    "label": "Sub-LCH / QoS-logical-channel granularity prioritization with dynamic mapping"
+   },
+   {
+    "id": "I9.c",
+    "label": "Both dynamic parameter adaptation and sub-LCH granularity"
+   }
+  ],
+  "exclusive": false
+ },
+ {
+  "id": "I10",
+  "title": "UL grant granularity",
+  "question": "Should 6G support finer-granularity UL grants beyond the current per-UE level?",
+  "options": [
+   {
+    "id": "I10.a",
+    "label": "Support per-LCH or per-LCG UL grant indications"
+   },
+   {
+    "id": "I10.b",
+    "label": "Support separated UL grants for MAC CE vs. user data"
+   },
+   {
+    "id": "I10.c",
+    "label": "Retain UE-level UL grant with resource utilization determined by LCP"
+   }
+  ],
+  "exclusive": false
+ },
+ {
+  "id": "I11",
+  "title": "CB-PUSCH operation without valid TA",
+  "question": "Should CB-PUSCH support transmission when UE does not have a valid timing advance?",
+  "options": [
+   {
+    "id": "I11.a",
+    "label": "Support CB-PUSCH without pre-configured TA, subject to timing misalignment tolerance"
+   },
+   {
+    "id": "I11.b",
+    "label": "Require valid TA for CB-PUSCH; otherwise fall back to RACH"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I12",
+  "title": "CB-PUSCH power control",
+  "question": "Should dedicated power control mechanisms be configured for CB-PUSCH?",
+  "options": [
+   {
+    "id": "I12.a",
+    "label": "Configure dedicated max/min transmit power limits and support power ramping"
+   },
+   {
+    "id": "I12.b",
+    "label": "Use standard open-loop power control without CB-PUSCH-specific enhancements"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I13",
+  "title": "Round-Trip Grant concept",
+  "question": "Should Round-Trip Grants (jointly allocating DL and UL resources) be studied for 6G?",
+  "options": [
+   {
+    "id": "I13.a",
+    "label": "Study RTG as solution to avoid SR/BSR cycles for DL-triggered UL traffic"
+   },
+   {
+    "id": "I13.b",
+    "label": "Do not study RTG; address latency through other mechanisms"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I14",
+  "title": "CB-PUSCH congestion management",
+  "question": "What mechanisms should manage contention load on CB-PUSCH resources?",
+  "options": [
+   {
+    "id": "I14.a",
+    "label": "Multiple contention domains differentiated by latency/QoS priority with distinct backoff and persistence parameters"
+   },
+   {
+    "id": "I14.b",
+    "label": "Single contention domain with network-controlled activation/deactivation, prohibit timers, and backoff"
+   },
+   {
+    "id": "I14.c",
+    "label": "Both multi-domain differentiation and network-side load adaptation"
+   }
+  ],
+  "exclusive": false
+ },
+ {
+  "id": "I15",
+  "title": "Latency-aware HARQ and retransmission gating",
+  "question": "Should 6G support delay-aware HARQ procedures that suppress retransmissions when deadline feasibility is lost?",
+  "options": [
+   {
+    "id": "I15.a",
+    "label": "Support cross-layer latency-aware retransmission gating at RLC/MAC/HARQ using per-LCG delay state"
+   },
+   {
+    "id": "I15.b",
+    "label": "Do not introduce latency-aware retransmission gating; rely on PDCP discard and scheduling"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I16",
+  "title": "CB-PUSCH evaluation assumptions",
+  "question": "What MAC-level assumptions apply for CB-PUSCH BSR evaluation in the TR?",
+  "options": [
+   {
+    "id": "I16.a",
+    "label": "Attempted CB-PUSCH does not complete BSR reporting; reattempt uses current BSR; clarify post-response UE behaviour"
+   },
+   {
+    "id": "I16.b",
+    "label": "Capture simulation results and observations in TR without prescribing specific UE-side assumptions"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I17",
+  "title": "SR efficiency improvements",
+  "question": "Should 6G enhance SR resource efficiency independently of CB-PUSCH?",
+  "options": [
+   {
+    "id": "I17.a",
+    "label": "Study efficient SR reuse (dynamic de-/activation, PUCCH inactivity timer, SR config linked to buffer/delay range)"
+   },
+   {
+    "id": "I17.b",
+    "label": "Retain legacy SR configuration; rely on CB-PUSCH to offload SR usage"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I18",
+  "title": "Slow-start acceleration for congestion-controlled flows",
+  "question": "Should 6G study Layer-2 methods to accelerate TCP/QUIC slow-start phase?",
+  "options": [
+   {
+    "id": "I18.a",
+    "label": "Study methods (burst detection, new-flow prioritization in LCP) to reduce slow-start latency"
+   },
+   {
+    "id": "I18.b",
+    "label": "Do not study slow-start acceleration at Layer 2"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I19",
+  "title": "Burst latency support in Layer-2",
+  "question": "Should 6G Layer-2 procedures explicitly target burst latency KPIs (e.g., dynamic bandwidth allocation, burst remaining-time awareness)?",
+  "options": [
+   {
+    "id": "I19.a",
+    "label": "Study Layer-2 procedures for burst latency (dynamic BW allocation, burst time indication)"
+   },
+   {
+    "id": "I19.b",
+    "label": "Address burst latency through general QoS/scheduling enhancements without burst-specific procedures"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I20",
+  "title": "CB-PUSCH for RRC_IDLE/INACTIVE UEs",
+  "question": "Should CB-PUSCH be extended to support BSR or connection resume for UEs in IDLE/INACTIVE state?",
+  "options": [
+   {
+    "id": "I20.a",
+    "label": "Study longer CB-PUSCH resources accommodating larger payloads (RRC setup/resume + BSR) for IDLE/INACTIVE"
+   },
+   {
+    "id": "I20.b",
+    "label": "Limit CB-PUSCH to CONNECTED-mode UEs only"
+   }
+  ],
+  "exclusive": true
+ }
+]

@@ -1,0 +1,57 @@
+{
+ "links": [
+  {
+   "item": "P5",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The existing 5G PIN solution cannot adapt to dynamically changing non-3GPP delay, so RAN-level solutions are needed for proper E2E latency compensation.",
+   "quote": "5G PIN non-3GPP delay solution cannot fully utilize and timely adapt to the dynamically changed delay experienced by a packet on the non-3GPP link."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Non-3GPP link delay varies dramatically (10ms–50ms), making static CN-side compensation insufficient.",
+   "quote": "the non-3GPP link delay can vary dynamically and dramatically from e.g. 10ms~50ms"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN needs non-3GPP PER information to properly configure 3GPP link PER for target E2E reliability.",
+   "quote": "RAN/CN needs to know the non-3GPP link PER in order to properly set 3GPP link PER, which is not supported by 5G PIN."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The 5G PIN PDU session modification procedure introduces significant signalling latency and only represents maximum delay over a period.",
+   "quote": "The non-3GPP delay budget report via UE requested PDU session modification procedure can only represents the maximum delay in a time period and introduces significant signalling latency."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,7 @@
+{
+ "p": {
+  "I3.a": 0.15,
+  "I3.b": 0.2
+ },
+ "reason": "The issue is nearly evenly split (53% vs 47%) with a significant reliability concern about false HARQ ACK feedback (NACK-to-ACK flips) that no backer of I3.a can fully dismiss; without broad consensus and given the technical risk acknowledged even by proponents, RAN2#134 is likely to leave this unresolved or defer it as FFS pending further discussion on reliable HARQ-ACK handling."
+}

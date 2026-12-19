@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I11.c": 0.52
+ },
+ "reason": "The majority (52%) backs deferring to SA2/WG3 for identification mechanisms before RAN2 acts, a classic RAN2 pattern of waiting on another WG; however, Futurewei's objection and the inherent complexity of intra-DRB differentiation make even this outcome uncertain, leaving substantial probability (~48%) that no agreement is reached and the issue remains FFS."
+}

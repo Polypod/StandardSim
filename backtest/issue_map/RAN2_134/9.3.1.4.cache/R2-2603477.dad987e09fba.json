@@ -1,0 +1,167 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I18",
+   "option": "I18.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Alt 2 provides clearer UE behaviors than leaving cross-layer interaction to implementation.",
+   "quote": "In our understanding, the UE behaviours in Alt 2 are more clearly compared with Alt 1."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DCI transmission cannot achieve 100% reliability so TX window should not be updated based on HARQ ACK.",
+   "quote": "regardless of the DCI design adopted by RAN1, DCI transmission cannot achieve 100% reliability. Therefore, it is preferable not to update the transmission window for RLC AM logical channels."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "No dedicated reliability enhancement exists in legacy 5G for MAC CE/UM/control PDU, so none is needed in 6G either.",
+   "quote": "Since no dedicated reliability enhancement is introduced in 5G, there is no strong motivation to introduce corresponding enhancements in 6G either."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network triggers HARQ-assisted ARQ only after exhausting HARQ retransmissions, keeping reliability comparable to legacy.",
+   "quote": "the aNB will trigger HARQ assisted ARQ only when it considers further HARQ retransmissions ineffective, for example, after four HARQ retransmission attempts."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fast RLC retransmission based on HARQ status alone cannot replace timely RLC retransmission mechanisms.",
+   "quote": "Although fast RLC retransmission based on HARQ status can reduce the latency in a certain degree, it cannot instead of RLC timely retransmission."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Timely RLC retransmission should be supported from 6G Day 1 given delay-critical services.",
+   "quote": "RLC timely retransmission should be supported from 6G DAY1."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Type 3 HOL blocking can be solved by UE implementation as already done in 5G without new protocol mechanisms.",
+   "quote": "Type 3 (Intra-DRB HOL blocking of PDCP control PDU by PDCP data PDU at RLC Tx side) can be solved by implementation as 5G;"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Type 4 is already addressed by existing LCP and starvation avoidance with no new concerns.",
+   "quote": "Type 4 shall be addressed via LCP and starvation avoidance in MAC, with no new concerns identified."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Large TB sizes in 6G make early CB/CBG delivery beneficial for performance.",
+   "quote": "With the potential large TB sizes in 6G, delivering successfully decoded portions of TB would offer performance benefits."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB/CBG level delivery disrupts operational consistency between CB CRC and TB CRC.",
+   "quote": "The CB/CBG level delivery disrupts the operational consistency between CB CRC and TB CRC."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Additional implementation complexity must be weighed against achievable latency reduction.",
+   "quote": "The additional implementation complexity at both transmitter and receiver must be weighed against the achievable latency reduction, particularly given the misalignment between CBG boundaries and MAC subPDU structures."
+  }
+ ],
+ "reported": []
+}

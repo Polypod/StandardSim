@@ -1,0 +1,263 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.4",
+ "method": "merit-rule",
+ "predictions": [
+  {
+   "id": "c-I1.a",
+   "text": "Explicit HARQ success ACK for UL L2 buffer clearing: Support explicit HARQ success ACK in DCI to enable early L2 buffer clearing (e.g. The HARQ process status feedback can include either ACK or NACK.)",
+   "status": "agreed",
+   "p": 0.94,
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "c-I1.b",
+   "text": "Explicit HARQ success ACK for UL L2 buffer clearing: Do not introduce explicit ACK; rely on legacy HARQ feedback and RLC status (e.g. In HARQ-assisted ARQ, 1) explicit ACK indication in addition to HARQ process failure indication is not essential, 2) the tracking of LCHs/RLC PDUs within a MAC PDU is left to UE implementation, and 3))",
+   "status": "agreed",
+   "p": 0.06,
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "c-I2.a",
+   "text": "HARQ NACK-to-ACK error detection and handling: RAN2 studies UE-side N2A/DTX2A detection and reporting behaviour (e.g., LS to RAN1, new MAC CE) (e.g. RAN2 to send an LS requesting RAN1 to investigate how the UE can best detect HARQ Nack-to-Ack and DTX-to-Ack errors with low latency.)",
+   "status": "agreed",
+   "p": 0.513,
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "c-I2.b",
+   "text": "HARQ NACK-to-ACK error detection and handling: Do not pursue N2A/DTX2A handling unless requested by RAN1; treat as extreme corner case (e.g. RAN2 to not study how to handle HARQ NACK-to-ACK error, unless requested by RAN1.)",
+   "status": "agreed",
+   "p": 0.222,
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "c-I2.c",
+   "text": "HARQ NACK-to-ACK error detection and handling: Leave entirely to gNB implementation with robust RAN1 PUCCH design (e.g. For DL, FARQ is already feasible and is up to gNB implementation and improvements for NACK to ACK errors for HARQ feedback can be left to RAN1 study)",
+   "status": "agreed",
+   "p": 0.265,
+   "issue": "I2",
+   "option": "I2.c"
+  },
+  {
+   "id": "c-I3.a",
+   "text": "DL fast ARQ standardization approach: Standardize DL FARQ with UE assistance information (e.g., abort HARQ retransmissions and trigger RLC retransmission via UE indication) (e.g. For downlink fast ARQ, when UE detects a NACK-to-ACK error might have happened, its MAC layer notifies AM RLC entity(ies) with t-Reassembly running to trigger a status report.)",
+   "status": "agreed",
+   "p": 0.698,
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "c-I3.b",
+   "text": "DL fast ARQ standardization approach: Leave DL fast ARQ to gNB implementation; no new standardized UE behaviour needed (e.g. DL Fast ARQ is purely up to NW implementation. No specification impact is expected.)",
+   "status": "agreed",
+   "p": 0.302,
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "c-I4.a",
+   "text": "UL HARQ failure indication granularity and triggering: TB-level failure indication; UE triggers RLC retransmission for all AM SDUs/segments in the failed TB (e.g. Upon receiving the indication of the unsuccessful termination of an uplink HARQ process, UE triggers RLC retransmission for the RLC SDU(s)/RLC SDU segment(s) of RLC AM entity(s) included in the MAC PD)",
+   "status": "agreed",
+   "p": 0.389,
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "c-I4.b",
+   "text": "UL HARQ failure indication granularity and triggering: CBG-level granularity; only RLC SDUs impacted by failed CBGs are retransmitted",
+   "status": "agreed",
+   "p": 0.306,
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "c-I4.c",
+   "text": "UL HARQ failure indication granularity and triggering: Details of DCI signalling left to RAN1; RAN2 defines UE-triggered RLC retransmission procedure (e.g. Upon receiving a HARQ process failure indication for a TB, it is up to UE implementation to determine which RLC AM PDUs in the TB should be retransmitted and when to trigger the retransmissions.)",
+   "status": "agreed",
+   "p": 0.306,
+   "issue": "I4",
+   "option": "I4.c"
+  },
+  {
+   "id": "c-I5.a",
+   "text": "Positive HARQ feedback-assisted RLC enhancement: Pursue positive HARQ feedback-assisted RLC enhancement",
+   "status": "agreed",
+   "p": 0.368,
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "c-I5.b",
+   "text": "Positive HARQ feedback-assisted RLC enhancement: Do not pursue; expected gain is marginal over legacy RLC (e.g. RAN2 to not pursue positive HARQ feedback assisted RLC enhancement, due to the expected gain is insignificant/marginal on top of legacy RLC.)",
+   "status": "agreed",
+   "p": 0.632,
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "c-I7.a",
+   "text": "Higher-layer HOL blocking solution approach: Selective out-of-order delivery: allow UE/NW to forward certain PDCP SDUs out-of-order based on criteria (e.g. To alleviate PDCP Rx HOL blocking, RAN2 to study if UE can forward some PDCP SDUs selectively out-of-order to upper layers. FFS on how those PDCP SDUs are identified and the criteria to forward them.)",
+   "status": "agreed",
+   "p": 0.42,
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "c-I7.b",
+   "text": "Higher-layer HOL blocking solution approach: Multiple queues per QoS flow within a DRB at receiver side (e.g. RAN2 to study the following approaches for avoiding HOL blocking at receiver: - Option 1: Receiving PDCP entity maintains different queues for different QoS flows or QoS flow groups. - Option 2: QoS f)",
+   "status": "agreed",
+   "p": 0.127,
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "c-I7.c",
+   "text": "Higher-layer HOL blocking solution approach: Add QFI to PDCP Data PDU header to enable QoS-aware processing (e.g. To address the higher layer HOL blocking issue, QoS flow awareness in PDCP layer is supported by the following options: - Option 1: Use in-band signaling, i.e., QFI is included in the header of PDCP D)",
+   "status": "agreed",
+   "p": 0.204,
+   "issue": "I7",
+   "option": "I7.c"
+  },
+  {
+   "id": "c-I7.d",
+   "text": "Higher-layer HOL blocking solution approach: Split one PDCP entity into multiple RLC bearers for different QoS flows/groups (e.g. To address the higher layer HOL blocking issue, QoS flow awareness in PDCP layer is supported by the following options: - Option 1: Use in-band signaling, i.e., QFI is included in the header of PDCP D)",
+   "status": "agreed",
+   "p": 0.171,
+   "issue": "I7",
+   "option": "I7.d"
+  },
+  {
+   "id": "c-I7.e",
+   "text": "Higher-layer HOL blocking solution approach: No new mechanism; solve by mapping different QoS flows to different DRBs (implementation)",
+   "status": "agreed",
+   "p": 0.078,
+   "issue": "I7",
+   "option": "I7.e"
+  },
+  {
+   "id": "c-I8.a",
+   "text": "Prohibition of multiple PDCP SN spaces within a DRB: Yes, prohibit multiple PDCP SN spaces within a DRB (e.g. HOL blocking solutions should not introduce multiple PDCP sequence number spaces within the DRB.)",
+   "status": "agreed",
+   "p": 0.632,
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "c-I8.b",
+   "text": "Prohibition of multiple PDCP SN spaces within a DRB: Do not preclude; allow if proven beneficial",
+   "status": "agreed",
+   "p": 0.368,
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "c-I9.a",
+   "text": "Lower-layer HOL blocking direction: Align CB/CBG boundaries with MAC subPDU boundaries (e.g. RAN2 to agree on the general broad direction of optimization for solving the lower layer HoL blocking issue: - Option A: Align boundaries between CB/CBG with boundary of each MAC subPDU - Option B: In)",
+   "status": "agreed",
+   "p": 0.154,
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "c-I9.b",
+   "text": "Lower-layer HOL blocking direction: Indicate location of next MAC subPDU header within each CB/CBG unit (e.g. RAN2 to agree on the general broad direction of optimization for solving the lower layer HoL blocking issue: - Option A: Align boundaries between CB/CBG with boundary of each MAC subPDU - Option B: In)",
+   "status": "agreed",
+   "p": 0.196,
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "c-I9.c",
+   "text": "Lower-layer HOL blocking direction: Enable early delivery of correctly decoded CBGs without waiting for full TB decode (no metadata change required) (e.g. For the type 1 HOL blocking issue at lower layer, if the TB is not successfully decoded, MAC SDUs mapped to successfully decoded CBs/CBGs can still be delivered to upper layer.)",
+   "status": "agreed",
+   "p": 0.65,
+   "issue": "I9",
+   "option": "I9.c"
+  },
+  {
+   "id": "c-I10.a",
+   "text": "Separate metadata in MAC PDU: Introduce separate metadata in MAC PDU for hardware-friendly early forwarding",
+   "status": "agreed",
+   "p": 0.515,
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "c-I10.b",
+   "text": "Separate metadata in MAC PDU: No separate metadata; design solutions that do not impact TB-to-CB splitting (e.g. For hardware-friendly design, no separate meta-data in MAC PDU is introduced.)",
+   "status": "agreed",
+   "p": 0.485,
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "c-I11.a",
+   "text": "LS to SA2 on traffic/QoS differentiation within flows: Send LS to SA2 requesting traffic/service identification capabilities (e.g. Ask SA2 if traffic from different services/applications can be ensured to be mapped to different RBs or if services/applications information related to a QoS flow can be provided to RAN.)",
+   "status": "agreed",
+   "p": 0.589,
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "c-I11.b",
+   "text": "LS to SA2 on traffic/QoS differentiation within flows: Do not send LS; handle within RAN using existing QoS framework (e.g. For type 1/2 HOL blocking issue, RAN2 should address the scenario that CN cannot provide QoS mapping rule to RAN due to no deployment of AF.)",
+   "status": "agreed",
+   "p": 0.411,
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "c-I12.a",
+   "text": "Robustness of UL HARQ/CSI feedback transmission scheme: Evaluate PUSCH-payload-based HARQ/CSI feedback as alternative to PUCCH UCI",
+   "status": "agreed",
+   "p": 0.966,
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "c-I12.b",
+   "text": "Robustness of UL HARQ/CSI feedback transmission scheme: Retain NR-style PUCCH-based UCI for HARQ/CSI feedback",
+   "status": "agreed",
+   "p": 0.034,
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "c-I13.a",
+   "text": "Cross-carrier HARQ support for 6G: Study cross-carrier HARQ support (e.g. RAN2 to should study support of cross carrier HARQ for 6G)",
+   "status": "agreed",
+   "p": 0.574,
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "c-I13.b",
+   "text": "Cross-carrier HARQ support for 6G: Do not study cross-carrier HARQ now",
+   "status": "agreed",
+   "p": 0.426,
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "c-I14.a",
+   "text": "Faster UL ARQ procedure applicability to NTN: Support faster UL ARQ for both TN and NTN with harmonized design (e.g. The faster UL ARQ procedure agreed at RAN2-133 should be supported for both TN and NTN for harmonized TN/NTN design.)",
+   "status": "agreed",
+   "p": 0.632,
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "c-I14.b",
+   "text": "Faster UL ARQ procedure applicability to NTN: Support faster UL ARQ for TN only; NTN handled separately",
+   "status": "agreed",
+   "p": 0.368,
+   "issue": "I14",
+   "option": "I14.b"
+  }
+ ]
+}

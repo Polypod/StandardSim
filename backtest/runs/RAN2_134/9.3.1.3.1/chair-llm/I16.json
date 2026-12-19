@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I16.b": 0.85
+ },
+ "reason": "Option I16.b has overwhelming weighted support (84%) from major players including Nokia, CMCC, and Fraunhofer with no objectors, while the alternative I16.a has only marginal backing (16%) from a single company; RAN2 TRs routinely adopt the approach of capturing simulation results without prescribing specific UE behaviour, making broad agreement on I16.b highly likely."
+}

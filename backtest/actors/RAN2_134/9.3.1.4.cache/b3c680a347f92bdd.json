@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues with a measured, authoritative tone grounded in deployment-level reasoning and system-level dependencies, repeatedly citing implementation realities, protocol layer interactions, and cross-working-group prerequisites to justify why premature decisions are unwarranted. Holds its line firmly when others push for immediate specification, insisting that study phases must precede normative conclusions, but is willing to acknowledge marginal impacts (e.g., quantifying small delays) when those concessions do not undermine its broader sequencing argument."
+  }
+ ]
+}

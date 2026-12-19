@@ -1,0 +1,6193 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.4",
+ "params": {
+  "delegates_cap": 3,
+  "delegates_at_lead_tdocs": [
+   2,
+   4
+  ],
+  "volume_saturation_tdocs": 4,
+  "persona_budget_chars": 3000
+ },
+ "companies": {
+  "1Finity": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601769"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.2,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601769 P2"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4,
+      "I2.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601769 P3"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601769 P3"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.8,
+      "I4.b": -0.4,
+      "I4.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601769 P1"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": -0.4,
+      "I7.b": -0.4,
+      "I7.c": 0.8,
+      "I7.d": -0.4,
+      "I7.e": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I7.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601769 P4",
+       "R2-2601769 P5"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Ericsson": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Lenovo": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2602042"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.1,
+    "complexity": 0.3
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.4,
+      "I1.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2602042 P2"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4,
+      "I2.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602042 O1",
+       "R2-2602042 P4"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602042 P3"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.8,
+      "I6.b": -0.4,
+      "I6.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I6.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602042 P1"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": -0.7
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I7.e",
+      "stance": "oppose",
+      "evidence": [
+       "R2-2602042 P5"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": -0.4,
+      "I9.b": -0.4,
+      "I9.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I9.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602042 P6",
+       "R2-2602042 P7"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "MediaTek": {
+   "class": "chipset",
+   "weight": 0.875,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601503",
+    "R2-2602347",
+    "R2-2602599"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {
+    "T-Mobile USA": 2,
+    "Xiaomi": 1,
+    "CMCC": 1,
+    "Sony": 1,
+    "Ericsson": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.09,
+    "complexity": 0.27
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602599 O1",
+       "R2-2602599 O2",
+       "R2-2602599 O3",
+       "R2-2602599 O4",
+       "R2-2602599 O5",
+       "R2-2602599 P1",
+       "R2-2602599 P2"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4,
+      "I2.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602599 P3"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602599 O6",
+       "R2-2602599 O7",
+       "R2-2602599 P4"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": -0.7
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I7.e",
+      "stance": "oppose",
+      "evidence": [
+       "R2-2601503 P1",
+       "R2-2601503 P4"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": -0.4,
+      "I9.b": -0.4,
+      "I9.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I9.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601503 P6",
+       "R2-2601503 P7"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": -0.4,
+      "I11.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601503 P2"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Nokia": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601715"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.5,
+    "market": 0.07,
+    "complexity": 0.43
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601715 P4"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4,
+      "I2.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601715 P5"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.8,
+      "I4.b": -0.4,
+      "I4.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I4.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601715 P4",
+       "R2-2601715 P7"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": -0.4,
+      "I9.b": -0.4,
+      "I9.c": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I9.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601715 O1",
+       "R2-2601715 P1",
+       "R2-2601715 P2"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": -0.4,
+      "I10.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I10.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601715 P2"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.8,
+      "I11.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601715 P3"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.8,
+      "I14.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I14.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601715 P6"
+      ]
+     }
+    }
+   }
+  },
+  "Qualcomm": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601467"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.62,
+    "market": 0.08,
+    "complexity": 0.31
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601467 P2"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4,
+      "I2.c": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601467 O2",
+       "R2-2601467 O3",
+       "R2-2601467 P3",
+       "R2-2601467 P4"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601467 O1"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601467 P1"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": -0.4,
+      "I7.b": -0.4,
+      "I7.c": -0.4,
+      "I7.d": -0.4,
+      "I7.e": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I7.e",
+      "stance": "support",
+      "evidence": [
+       "R2-2601467 O4",
+       "R2-2601467 P6"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601467 O6",
+       "R2-2601467 P5"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "RAN2": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2602813"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.5,
+    "market": 0.12,
+    "complexity": 0.38
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Samsung": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601661"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {
+    "Verizon": 1
+   },
+   "expertise": {
+    "technical": 0.5,
+    "market": 0.12,
+    "complexity": 0.38
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": 0.8,
+      "I2.c": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I2.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601661 O1",
+       "R2-2601661 O2",
+       "R2-2601661 O3",
+       "R2-2601661 P6"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601661 P1",
+       "R2-2601661 P2",
+       "R2-2601661 P4"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601661 P5"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": -0.4,
+      "I6.b": 0.8,
+      "I6.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I6.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601661 P3"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Sharp": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601575"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.1,
+    "complexity": 0.3
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601575 O1",
+       "R2-2601575 P1"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": -0.4,
+      "I3.b": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I3.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601575 O2",
+       "R2-2601575 P2"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.8,
+      "I7.b": -0.4,
+      "I7.c": -0.4,
+      "I7.d": -0.4,
+      "I7.e": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I7.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601575 O4",
+       "R2-2601575 P4"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": -0.4,
+      "I9.b": -0.4,
+      "I9.c": 0.8
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I9.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601575 O5",
+       "R2-2601575 O6",
+       "R2-2601575 P5",
+       "R2-2601575 P6"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": -0.4,
+      "I10.b": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I10.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601575 O7",
+       "R2-2601575 P7"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Xiaomi": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601503"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {
+    "MediaTek": 1,
+    "CMCC": 1,
+    "Sony": 1
+   },
+   "expertise": {
+    "technical": 0.54,
+    "market": 0.15,
+    "complexity": 0.31
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": -0.7
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I7.e",
+      "stance": "oppose",
+      "evidence": [
+       "R2-2601503 P1",
+       "R2-2601503 P4"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": -0.4,
+      "I9.b": -0.4,
+      "I9.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I9.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601503 P6",
+       "R2-2601503 P7"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": -0.4,
+      "I11.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601503 P2"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "ZTE": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601779"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {
+    "Sanechips": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.13,
+    "complexity": 0.27
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 P3"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": -0.4,
+      "I3.b": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I3.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 O1",
+       "R2-2601779 P3"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 P1",
+       "R2-2601779 P2"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": -0.4,
+      "I6.b": 0.8,
+      "I6.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 O2",
+       "R2-2601779 P2"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": -0.4,
+      "I7.b": -0.4,
+      "I7.c": -0.4,
+      "I7.d": -0.4,
+      "I7.e": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I7.e",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 O3"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.8,
+      "I9.b": -0.4,
+      "I9.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I9.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 P5"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.8,
+      "I11.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 P4"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.8,
+      "I13.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I13.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 P6",
+       "R2-2601779 P7"
+      ]
+     }
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "ASUSTeK": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "AUMOVIO": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Anterix": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Bell Mobility": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "CEWiT": {
+   "class": "research",
+   "weight": 0.25,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "CMCC": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601503"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Xiaomi": 1,
+    "MediaTek": 1,
+    "Sony": 1
+   },
+   "expertise": {
+    "technical": 0.54,
+    "market": 0.15,
+    "complexity": 0.31
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": -0.7
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I7.e",
+      "stance": "oppose",
+      "evidence": [
+       "R2-2601503 P1",
+       "R2-2601503 P4"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": -0.4,
+      "I9.b": -0.4,
+      "I9.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I9.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601503 P6",
+       "R2-2601503 P7"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": -0.4,
+      "I11.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601503 P2"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Charter Communications": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Deutsche Telekom": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "ESA": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "III": {
+   "class": "research",
+   "weight": 0.25,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Jio Platforms": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "KDDI": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Kyocera": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "LG Uplus": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "NTHU": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Ofinno": {
+   "class": "ip",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Sanechips": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601779"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "ZTE": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.13,
+    "complexity": 0.27
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 P3"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": -0.4,
+      "I3.b": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I3.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 O1",
+       "R2-2601779 P3"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 P1",
+       "R2-2601779 P2"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": -0.4,
+      "I6.b": 0.8,
+      "I6.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 O2",
+       "R2-2601779 P2"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": -0.4,
+      "I7.b": -0.4,
+      "I7.c": -0.4,
+      "I7.d": -0.4,
+      "I7.e": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I7.e",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 O3"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.8,
+      "I9.b": -0.4,
+      "I9.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I9.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 P5"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.8,
+      "I11.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 P4"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.8,
+      "I13.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I13.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601779 P6",
+       "R2-2601779 P7"
+      ]
+     }
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Sony": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601503"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Xiaomi": 1,
+    "MediaTek": 1,
+    "CMCC": 1
+   },
+   "expertise": {
+    "technical": 0.54,
+    "market": 0.15,
+    "complexity": 0.31
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": -0.7
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I7.e",
+      "stance": "oppose",
+      "evidence": [
+       "R2-2601503 P1",
+       "R2-2601503 P4"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": -0.4,
+      "I9.b": -0.4,
+      "I9.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I9.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601503 P6",
+       "R2-2601503 P7"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": -0.4,
+      "I11.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601503 P2"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "T-Mobile USA": {
+   "class": "operator",
+   "weight": 0.675,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347",
+    "R2-2602599"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "MediaTek": 2,
+    "Ericsson": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.65,
+    "market": 0.09,
+    "complexity": 0.26
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602599 O1",
+       "R2-2602599 O2",
+       "R2-2602599 O3",
+       "R2-2602599 O4",
+       "R2-2602599 O5",
+       "R2-2602599 P1",
+       "R2-2602599 P2"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.8,
+      "I2.b": -0.4,
+      "I2.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602599 P3"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602599 O6",
+       "R2-2602599 O7",
+       "R2-2602599 P4"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Telstra": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Thales": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Turkcell": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Turkcell": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2602347"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Ericsson": 1,
+    "MediaTek": 1,
+    "Charter Communications": 1,
+    "Jio Platforms": 1,
+    "Kyocera": 1,
+    "T-Mobile USA": 1,
+    "Ofinno": 1,
+    "III": 1,
+    "Anterix": 1,
+    "CEWiT": 1,
+    "Telstra": 1,
+    "Deutsche Telekom": 1,
+    "ASUSTeK": 1,
+    "AUMOVIO": 1,
+    "Thales": 1,
+    "ESA": 1,
+    "LG Uplus": 1,
+    "KDDI": 1,
+    "NTHU": 1,
+    "Bell Mobility": 1
+   },
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0,
+      "I4.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602347 O1",
+       "R2-2602347 O10",
+       "R2-2602347 O11",
+       "R2-2602347 O12",
+       "R2-2602347 O13",
+       "R2-2602347 O2",
+       "R2-2602347 O3",
+       "R2-2602347 O4",
+       "R2-2602347 O5",
+       "R2-2602347 O6",
+       "R2-2602347 O7",
+       "R2-2602347 O8",
+       "R2-2602347 O9",
+       "R2-2602347 P1"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Verizon": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601661"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "Samsung": 1
+   },
+   "expertise": {
+    "technical": 0.5,
+    "market": 0.12,
+    "complexity": 0.38
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": 0.8,
+      "I2.c": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I2.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601661 O1",
+       "R2-2601661 O2",
+       "R2-2601661 O3",
+       "R2-2601661 P6"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": -0.4,
+      "I4.c": 0.8
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I4.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601661 P1",
+       "R2-2601661 P2",
+       "R2-2601661 P4"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601661 P5"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": -0.4,
+      "I6.b": 0.8,
+      "I6.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I6.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601661 P3"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0,
+      "I7.c": 0.0,
+      "I7.d": 0.0,
+      "I7.e": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0,
+      "I9.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  }
+ },
+ "delegates": [
+  {
+   "name": "1Finity delegate 1",
+   "company": "1Finity",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues in a measured, authoritative tone grounded in detailed protocol-level analysis and cross-layer reasoning; presents multi-option frameworks to demonstrate thoroughness rather than pushing a single answer, yet holds firm on its positions by citing specification complexity and implementation feasibility. Yields only when convinced that another party's approach reduces overall system complexity or avoids redundant signalling effort.",
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.2,
+    "complexity": 0.2
+   },
+   "positions": "- Explicit HARQ success ACK for UL L2 buffer clearing: supports \"Do not introduce explicit ACK; rely on legacy HARQ feedback and RLC status\" (R2-2601769 P2)\n- HARQ NACK-to-ACK error detection and handling: supports \"RAN2 studies UE-side N2A/DTX2A detection and reporting behaviour (e.g., LS to RAN1, new MAC CE)\" (R2-2601769 P3)\n- DL fast ARQ standardization approach: supports \"Standardize DL FARQ with UE assistance information (e.g., abort HARQ retransmissions and trigger RLC retransmission via UE indication)\" (R2-2601769 P3)\n- UL HARQ failure indication granularity and triggering: supports \"TB-level failure indication; UE triggers RLC retransmission for all AM SDUs/segments in the failed TB\" (R2-2601769 P1)\n- Higher-layer HOL blocking solution approach: supports \"Add QFI to PDCP Data PDU header to enable QoS-aware processing\" (R2-2601769 P4, R2-2601769 P5)"
+  },
+  {
+   "name": "Ericsson delegate 1",
+   "company": "Ericsson",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "bridge",
+   "how": "Argues from practical deployment experience and system-level simulation results, framing problems as real-world implementation pain points rather than theoretical concerns; presents trade-offs candidly (acknowledging minor costs alongside benefits) to build credibility for its preferred solutions. Tends to yield on secondary evaluation criteria or scope details when the core architectural direction is accepted by the group, but repeatedly returns to concrete performance evidence if pushed to aba",
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.07,
+    "complexity": 0.33
+   },
+   "positions": "- Robustness of UL HARQ/CSI feedback transmission scheme: supports \"Evaluate PUSCH-payload-based HARQ/CSI feedback as alternative to PUCCH UCI\" (R2-2602347 O1, R2-2602347 O10, R2-2602347 O11 ...)"
+  },
+  {
+   "name": "Lenovo delegate 1",
+   "company": "Lenovo",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Lenovo argues persistently by pointing to concrete operational failure modes and their downstream consequences, framing each point as a gap that RAN2 must formally address. It repeats its evidence across multiple contribution items rather than softening its language, and only yields when another working group's progress is explicitly acknowledged as a prerequisite.",
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.1,
+    "complexity": 0.3
+   },
+   "positions": "- Explicit HARQ success ACK for UL L2 buffer clearing: supports with conditions \"Support explicit HARQ success ACK in DCI to enable early L2 buffer clearing\" (R2-2602042 P2)\n- HARQ NACK-to-ACK error detection and handling: supports \"RAN2 studies UE-side N2A/DTX2A detection and reporting behaviour (e.g., LS to RAN1, new MAC CE)\" (R2-2602042 O1, R2-2602042 P4)\n- DL fast ARQ standardization approach: supports \"Standardize DL FARQ with UE assistance information (e.g., abort HARQ retransmissions and trigger RLC retransmission via UE indication)\" (R2-2602042 P3)\n- Handling of MAC CEs in failed HARQ process: supports \"MAC CEs are retriggered/retransmitted at MAC layer upon HARQ failure indication\" (R2-2602042 P1)\n- Higher-layer HOL blocking solution approach: opposes \"No new mechanism; solve by mapping different QoS flows to different DRBs (implementation)\" (R2-2602042 P5)\n- Lower-layer HOL blocking direction: supports \"Enable early delivery of correctly decoded CBGs without waiting for full TB decode (no metadata change required)\" (R2-2602042 P6, R2-2602042 P7)"
+  },
+  {
+   "name": "MediaTek delegate 1",
+   "company": "MediaTek",
+   "class": "chipset",
+   "lead": true,
+   "seniority": "senior",
+   "style": "bridge",
+   "how": "This senior delegate argues primarily through simulation results and quantitative performance comparisons, backing each position with measured metrics such as delay percentages, buffer reduction ratios, and resource utilization figures. It frames proposals as practical implementation concerns drawn from deployment experience, often highlighting complexity or scalability pain points observed in current systems. As a bridge-style delegate, it consistently separates what RAN2 should study from how ",
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.09,
+    "complexity": 0.27
+   },
+   "positions": "- Explicit HARQ success ACK for UL L2 buffer clearing: supports \"Support explicit HARQ success ACK in DCI to enable early L2 buffer clearing\" (R2-2602599 O1, R2-2602599 O2, R2-2602599 O3 ...)\n- HARQ NACK-to-ACK error detection and handling: supports \"RAN2 studies UE-side N2A/DTX2A detection and reporting behaviour (e.g., LS to RAN1, new MAC CE)\" (R2-2602599 P3)\n- DL fast ARQ standardization approach: supports \"Standardize DL FARQ with UE assistance information (e.g., abort HARQ retransmissions and trigger RLC retransmission via UE indication)\" (R2-2602599 O6, R2-2602599 O7, R2-2602599 P4)\n- Higher-layer HOL blocking solution approach: opposes \"No new mechanism; solve by mapping different QoS flows to different DRBs (implementation)\" (R2-2601503 P1, R2-2601503 P4)\n- Lower-layer HOL blocking direction: supports \"Enable early delivery of correctly decoded CBGs without waiting for full TB decode (no metadata change required)\" (R2-2601503 P6, R2-2601503 P7)\n- LS to SA2 on traffic/QoS differentiation within flows: supports \"Do not send LS; handle within RAN using existing QoS framework\" (R2-2601503 P2)\n- Robustness of UL HARQ/CSI feedback transmission scheme: supports \"Evaluate PUSCH-payload-based HARQ/CSI feedback as alternative to PUCCH UCI\" (R2-2602347 O1, R2-2602347 O10, R2-2602347 O11 ...)"
+  },
+  {
+   "name": "Nokia delegate 1",
+   "company": "Nokia",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues from detailed specification analysis and cross-layer deployment reasoning, systematically identifying limitations in current procedures and backing each claim with concrete protocol-level evidence; maintains a firm, persistent tone across multiple working groups (RAN1, RAN2, SA2), restating the same structural gaps until acknowledged, and only yields on implementation-level details when the broader architectural argument is accepted.",
+   "expertise": {
+    "technical": 0.5,
+    "market": 0.07,
+    "complexity": 0.43
+   },
+   "positions": "- Explicit HARQ success ACK for UL L2 buffer clearing: supports \"Do not introduce explicit ACK; rely on legacy HARQ feedback and RLC status\" (R2-2601715 P4)\n- HARQ NACK-to-ACK error detection and handling: supports \"RAN2 studies UE-side N2A/DTX2A detection and reporting behaviour (e.g., LS to RAN1, new MAC CE)\" (R2-2601715 P5)\n- UL HARQ failure indication granularity and triggering: supports \"TB-level failure indication; UE triggers RLC retransmission for all AM SDUs/segments in the failed TB\" (R2-2601715 P4, R2-2601715 P7)\n- Lower-layer HOL blocking direction: supports \"Enable early delivery of correctly decoded CBGs without waiting for full TB decode (no metadata change required)\" (R2-2601715 O1, R2-2601715 P1, R2-2601715 P2)\n- Separate metadata in MAC PDU: supports \"No separate metadata; design solutions that do not impact TB-to-CB splitting\" (R2-2601715 P2)\n- LS to SA2 on traffic/QoS differentiation within flows: supports \"Send LS to SA2 requesting traffic/service identification capabilities\" (R2-2601715 P3)\n- Faster UL ARQ procedure applicability to NTN: supports \"Support faster UL ARQ for both TN and NTN with harmonized design\" (R2-2601715 P6)"
+  },
+  {
+   "name": "Qualcomm delegate 1",
+   "company": "Qualcomm",
+   "class": "chipset",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues with a measured, authoritative tone grounded in implementation flexibility and cross-layer efficiency arguments; repeatedly restates its positions with supporting rationale from deployment-level reasoning about latency and protocol overhead. Frames objections as clear technical trade-offs rather than blanket opposition, and signals willingness to defer specific sub-problems to other working groups or leave details to implementation, but does not retreat on core structural positions once s",
+   "expertise": {
+    "technical": 0.62,
+    "market": 0.08,
+    "complexity": 0.31
+   },
+   "positions": "- Explicit HARQ success ACK for UL L2 buffer clearing: supports \"Support explicit HARQ success ACK in DCI to enable early L2 buffer clearing\" (R2-2601467 P2)\n- HARQ NACK-to-ACK error detection and handling: supports \"RAN2 studies UE-side N2A/DTX2A detection and reporting behaviour (e.g., LS to RAN1, new MAC CE)\" (R2-2601467 O2, R2-2601467 O3, R2-2601467 P3 ...)\n- DL fast ARQ standardization approach: supports \"Standardize DL FARQ with UE assistance information (e.g., abort HARQ retransmissions and trigger RLC retransmission via UE indication)\" (R2-2601467 O1)\n- UL HARQ failure indication granularity and triggering: supports \"Details of DCI signalling left to RAN1; RAN2 defines UE-triggered RLC retransmission procedure\" (R2-2601467 P1)\n- Higher-layer HOL blocking solution approach: supports \"No new mechanism; solve by mapping different QoS flows to different DRBs (implementation)\" (R2-2601467 O4, R2-2601467 P6)\n- Prohibition of multiple PDCP SN spaces within a DRB: supports \"Yes, prohibit multiple PDCP SN spaces within a DRB\" (R2-2601467 O6, R2-2601467 P5)"
+  },
+  {
+   "name": "RAN2 delegate 1",
+   "company": "RAN2",
+   "class": "other",
+   "lead": true,
+   "seniority": "mid",
+   "style": "concede",
+   "how": "Argues from specification impact and existing normative text, citing concrete clause-level consequences to support its position in measured terms. Will yield on secondary details or wording once the core argument is acknowledged by the group, but holds firm when a concession would introduce inconsistency with already-agreed baseline.",
+   "expertise": {
+    "technical": 0.5,
+    "market": 0.12,
+    "complexity": 0.38
+   },
+   "positions": "- (no position of its own in this agenda item)"
+  },
+  {
+   "name": "Samsung delegate 1",
+   "company": "Samsung",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "bridge",
+   "how": "This delegate argues in a measured, pragmatic tone, building its case through structured reasoning about specification effort and cross-group dependencies rather than aggressive advocacy. It acknowledges the practical realities of other working groups' designs and uses their lack of investment as evidence that certain issues are not worth pursuing at this stage. It is willing to concede on items where the evidence for action is weak or premature, but frames these concessions as logical deferrals",
+   "expertise": {
+    "technical": 0.5,
+    "market": 0.12,
+    "complexity": 0.38
+   },
+   "positions": "- HARQ NACK-to-ACK error detection and handling: supports \"Do not pursue N2A/DTX2A handling unless requested by RAN1; treat as extreme corner case\" (R2-2601661 O1, R2-2601661 O2, R2-2601661 O3 ...)\n- UL HARQ failure indication granularity and triggering: supports \"Details of DCI signalling left to RAN1; RAN2 defines UE-triggered RLC retransmission procedure\" (R2-2601661 P1, R2-2601661 P2, R2-2601661 P4)\n- Positive HARQ feedback-assisted RLC enhancement: supports \"Do not pursue; expected gain is marginal over legacy RLC\" (R2-2601661 P5)\n- Handling of MAC CEs in failed HARQ process: supports \"MAC CE handling is left to Stage 3 specification (FFS)\" (R2-2601661 P3)"
+  },
+  {
+   "name": "Sharp delegate 1",
+   "company": "Sharp",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Argues firmly from deployment-driven analysis of processing bottlenecks and real-time constraints, repeating concrete latency and reliability evidence across multiple contributions without softening its stance; yields only when a point falls squarely outside its working group's scope.",
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.1,
+    "complexity": 0.3
+   },
+   "positions": "- Explicit HARQ success ACK for UL L2 buffer clearing: supports \"Support explicit HARQ success ACK in DCI to enable early L2 buffer clearing\" (R2-2601575 O1, R2-2601575 P1)\n- DL fast ARQ standardization approach: supports \"Leave DL fast ARQ to gNB implementation; no new standardized UE behaviour needed\" (R2-2601575 O2, R2-2601575 P2)\n- Higher-layer HOL blocking solution approach: supports \"Selective out-of-order delivery: allow UE/NW to forward certain PDCP SDUs out-of-order based on criteria\" (R2-2601575 O4, R2-2601575 P4)\n- Lower-layer HOL blocking direction: supports \"Enable early delivery of correctly decoded CBGs without waiting for full TB decode (no metadata change required)\" (R2-2601575 O5, R2-2601575 O6, R2-2601575 P5 ...)\n- Separate metadata in MAC PDU: supports \"No separate metadata; design solutions that do not impact TB-to-CB splitting\" (R2-2601575 O7, R2-2601575 P7)"
+  },
+  {
+   "name": "Xiaomi delegate 1",
+   "company": "Xiaomi",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "object",
+   "how": "Argues in a methodical, evidence-driven manner, building detailed problem taxonomies and supporting claims with simulation results and real-world application traffic characterization to justify sustained objections. Maintains persistent objection posture across multiple layers of the stack, systematically raising concerns about scalability and practical deployment constraints, and does not easily yield when its analysis shows a proposed approach is insufficient.",
+   "expertise": {
+    "technical": 0.54,
+    "market": 0.15,
+    "complexity": 0.31
+   },
+   "positions": "- Higher-layer HOL blocking solution approach: opposes \"No new mechanism; solve by mapping different QoS flows to different DRBs (implementation)\" (R2-2601503 P1, R2-2601503 P4)\n- Lower-layer HOL blocking direction: supports \"Enable early delivery of correctly decoded CBGs without waiting for full TB decode (no metadata change required)\" (R2-2601503 P6, R2-2601503 P7)\n- LS to SA2 on traffic/QoS differentiation within flows: supports \"Do not send LS; handle within RAN using existing QoS framework\" (R2-2601503 P2)"
+  },
+  {
+   "name": "ZTE delegate 1",
+   "company": "ZTE",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "bridge",
+   "how": "Argues in a measured, conciliatory tone, carefully distinguishing between what is feasible and what is not across directions, then explicitly deferring open details to other groups or later stages rather than insisting on full specification. Relies on practical deployment reasoning about asymmetries between uplink and downlink scenarios, and frames positions as broad directions with acknowledged caveats (e.g., certain elements are FFS or left to implementation), yielding on specifics when the br",
+   "expertise": {
+    "technical": 0.6,
+    "market": 0.13,
+    "complexity": 0.27
+   },
+   "positions": "- HARQ NACK-to-ACK error detection and handling: supports \"Leave entirely to gNB implementation with robust RAN1 PUCCH design\" (R2-2601779 P3)\n- DL fast ARQ standardization approach: supports \"Leave DL fast ARQ to gNB implementation; no new standardized UE behaviour needed\" (R2-2601779 O1, R2-2601779 P3)\n- UL HARQ failure indication granularity and triggering: supports \"Details of DCI signalling left to RAN1; RAN2 defines UE-triggered RLC retransmission procedure\" (R2-2601779 P1, R2-2601779 P2)\n- Handling of MAC CEs in failed HARQ process: supports \"MAC CE handling is left to Stage 3 specification (FFS)\" (R2-2601779 O2, R2-2601779 P2)\n- Higher-layer HOL blocking solution approach: supports \"No new mechanism; solve by mapping different QoS flows to different DRBs (implementation)\" (R2-2601779 O3)\n- Lower-layer HOL blocking direction: supports \"Align CB/CBG boundaries with MAC subPDU boundaries\" (R2-2601779 P5)\n- LS to SA2 on traffic/QoS differentiation within flows: supports \"Send LS to SA2 requesting traffic/service identification capabilities\" (R2-2601779 P4)\n- Cross-carrier HARQ support for 6G: supports \"Study cross-carrier HARQ support\" (R2-2601779 P6, R2-2601779 P7)"
+  }
+ ],
+ "audit": []
+}

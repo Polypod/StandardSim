@@ -1,0 +1,131 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Sending UTO-UCI in every CG-PUSCH TO is complicated for the UE and introduces signalling overhead.",
+   "quote": "Sending UTO-UCI in each CG-PUSCH TO is complicated for the UE and it introduces signalling overhead."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A more efficient method of signalling TO usage should be considered beyond NR UTO-UCI.",
+   "quote": "a more efficient method of signalling TO usage should be considered"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment of CG parameters allows resources to adapt to varying uplink traffic characteristics in 6G.",
+   "quote": "the allocated CG resources can adapt to the UE's uplink bursty traffic"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current Type 2 CG flexibility is insufficient for dynamic traffic patterns expected in 6G.",
+   "quote": "the network cannot update the resource allocation for Type 2 CG to match dynamic uplink traffic requirements"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-initiated reporting of preferred CG parameters enables fast and dynamic network adaptation to real-time needs.",
+   "quote": "This fast and dynamic UE reporting of information enables the network to quickly adapt resource allocation based on the UE's real-time needs, ensuring efficient utilization of uplink resources and minimizing latency."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "UE-requested CG change has lower overhead than per-TO UTO-UCI since it only triggers on parameter changes.",
+   "quote": "the signaling overhead could be low, and the complexity of UE processing can be reduced compared to UTO-UCI reporting"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple simultaneous CG configurations are needed to support different traffic types at the UE.",
+   "quote": "including support for multiple CG configurations and for multi-PUSCH Configured Grant at the UE"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 1 CG suits periodic fixed-size services like URLLC while Type 2 CG suits flexible services like voice.",
+   "quote": "Type 1 CG could be used for periodic services with fixed packet size and periodicity, such as URLLC service, as in NR. Type 2 CG with more flexibility in resource allocation could be used for voice service or other similar services."
+  }
+ ],
+ "reported": []
+}

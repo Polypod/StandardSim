@@ -1,0 +1,181 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified RAR improves DL capacity and resource efficiency by allowing a single response for all RACH types.",
+   "quote": "it is beneficial to design a unified RAR to support all RACH types, e.g., a single DL response is used to provide feedbacks for UEs using different RACH resources, thereby improving DL capacity and resource efficiency."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate DL responses reduce scheduling flexibility and multiplexing efficiency.",
+   "quote": "It requires the NW to schedule sperate PDCCH/PDSCH transmission for RAR and MsgB which reduces scheduling flexibility and multiplexing efficiency."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Distinct RNTIs for each RACH type consume limited RNTI resource space.",
+   "quote": "Distinct RNTIs (i.e., RA-RNTI for 4-step RACH and MsgB-RNTI for 2-step RACH) are needed to differentiate the PDCCH scheduling different RA responses which consumes the limited RNTI resource space."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common RACH pool covering PRACH and PUSCH can serve both 4-step RACH and CB-PUSCH configurations.",
+   "quote": "2-step RACH configuration includes PRACH resources and PUSCH resources, which can cover both 4-step RACH configuration and CB-PUSCH configuration."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Postponing feature-based partition avoids premature decisions before other WGs complete their designs.",
+   "quote": "Whether to support RA partition for other features is postponed until further progress is made in RAN1/RAN2/SA2 design, i.e., CE, UE type, slicing, SDT."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Msg1-based OD-SIB1 reduces power consumption and access latency since SIB1 is critical for cell selection.",
+   "quote": "Msg1-based OD-SIB1 can be taken as baseline in 6G for reducing UE/NW power consumption and access latency."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR fallback mechanism disregards dynamic load and link quality changes, increasing access latency.",
+   "quote": "The mechanism disregards dynamic change of resource load and UE radio link quality, which may increase access latency and prevents the UE from selecting more suitable RACH resources."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing CG Type 1 and Type 2 mechanisms already align well with 6G CG requirements for immediate activation, dynamic activation/deactivation, and dynamic parameter adjustment.",
+   "quote": "the current mechanisms of CG type 1 and CG type 2 are much aligned with the 6G CG requirements mentioned in the top three bullets above."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment of MCS, TBS, and start time via L1 signaling is needed for 6G CG.",
+   "quote": "6G CG is required to support 1) CG resource immediately activated (e.g. for delay critical service) after configuration, 2) dynamic activation/deactivation, and 3) dynamic adjustment of resource allocation (e.g. MCS, TBS, and start time)."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple CG PUSCH occasions per period match the high data rate of XR service.",
+   "quote": "Rel-18 XR has introduced the configuration of multiple CG PUSCH transmission occasions within a single CG period to match the high data rate of the XR service."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current UTO-UCI design increases signalling overhead because bits are sent on every occasion even when state does not change.",
+   "quote": "once the UTO-UCI mechanism is enabled, the UTO-UCI bits should be carried on each CG PUSCH occasion, even if the used/unused state of the CG occasion does not change."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Current UTO-UCI mechanism complicates UE behaviours.",
+   "quote": "Obviously, the current design increases the signalling overhead and complicates the UE behaviours."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,169 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB BSR achieves substantially better application performance and latency than any SR configuration at all load points.",
+   "quote": "When combining the application performance for both FDD and TDD, at all load points the CB BSR scheme is by far superior to any of the SR configurations."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB BSR improves performance without increasing UL resource utilization and reduces PDCCH load compared to SR.",
+   "quote": "The CB BSR substantially improves application performance without increasing overall uplink resource utilization, and—compared with SR—reduces PDCCH load in nearly all cases."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Including UE identity in payload limits blind-decoding attempts at gNB producing a low-complexity solution.",
+   "quote": "A fixed number of DMRS hypotheses and inclusion of the UE identity in the payload limit the number of blind-decoding attempts at the gNB, producing a low-complexity solution."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Restricting CB access to BSR-only keeps activity minimal and naturally reduces collisions.",
+   "quote": "The number of transmissions per CB occasion—and consequently the collision rate—remains low because usage is limited to BSRs and only when no dedicated UL‑SCH resources are available."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Limiting DMRS and including UE ID in payload minimizes blind decoding attempts.",
+   "quote": "Limiting the number of DMRS and including the UE identity in the payload keeps the number of blind-decoding attempts to minimum"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Pure DMRS-based identification does not scale and introduces complexity that grows with number of UEs.",
+   "quote": "A pure DMRS based solution is not scalable and introduce high complexity that increases with number of UEs."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CG-based solution increases resource consumption compared to CB BSR approach.",
+   "quote": "CG based solution increases resource consumption."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CG does not natively support required functionalities such as restriction to BSR and separate retransmission timer needed for CB BSR.",
+   "quote": "CG does not natively support required functionalities that is needed for the CB BSR."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent SR allocations consume prohibitively many UL resources reducing capacity and triggering unnecessary grants due to false positive rates.",
+   "quote": "Frequent allocations cost prohibitively many UL resources that could not be used for user data, thus effectively reducing the uplink capacity."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "polarity": "con",
+   "criterion": "technical",
+   "claim": "SR enhancements cannot match the gains of a contention-based approach for general latency reduction.",
+   "quote": "The SR enhancements are not scalable among other issues thus suboptimal to a CB solution"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DMRS randomization at each attempt provides better collision resolution for contention-based transmission.",
+   "quote": "Randomization of DMRS selection at each CB attempt results in a better contention resolution"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Web bitrate is 40-47% higher and upload bitrate 66-68% higher with CB-PUSCH compared to typical 20ms SR configuration.",
+   "quote": "Comparing with the typical MBB configuration of 20 ms, the web bitrate is 40% higher and the upload bitrate is 66% higher."
+  }
+ ],
+ "reported": []
+}

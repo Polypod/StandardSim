@@ -1,0 +1,171 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "NR RA procedure became overly complex due to feature additions and backwards compatibility requirements, motivating simplification.",
+   "quote": "NR RA procedure became complex due to additions of new features and feature combinations in later releases of NR while there was a need to retain backwards compatibility with the legacy UEs."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Msg1 indication does not need to support all possible feature combinations, reducing unnecessary complexity.",
+   "quote": "Msg1 indication does not need to support all possible feature combinations for which Msg1 early indication is supported and configured."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "In NR, preamble partitioning was configured for features that did not actually differentiate Msg3 grant size or scheduling, making it wasteful.",
+   "quote": "Depending on the feature indicated early, Msg3 grant size or scheduling is not always differentiated even though preamble partition can be configured."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Msg1 indication should only be used where RAR/Msg3 scheduling is genuinely affected, limiting RACH overhead.",
+   "quote": "given RACH overhead associated with Msg1 early indications, Msg1 indication should be applied in 6GR only to use cases or feature indications which affect RAR/Msg3 scheduling and/or related procedures"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "2-step RA provides lower latency access while 4-step offers better performance across all radio conditions, so both are needed.",
+   "quote": "2-step RA provides lower latency access for example for small data transmission purposes, while 4-step does not require preserving UL data resources other than upon access, though 4-step RA offers better performance in all possible radio conditions (e.g., cell edge, high interference)."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A clean-slate design allows consolidating 2-step and 4-step RA procedures, sharing common RAR format and saving RNTI values.",
+   "quote": "A clean slate design allows the two types of RA procedures being designed together and many parts of the RA procedure can be designed to support both access types."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG Type 1 and Type 2 address different traffic types and have no considerable MAC-level overhead differentiation when activated.",
+   "quote": "There isn’t considerable overhead or differentiation in specifications between the two when activated, at least from a MAC perspective. Further, CG type 1 and type 2 can address different traffic types (e.g. predictable periodic traffic vs. voice and periodic traffic of limited durations). Therefore, both types can be beneficial to support in 6GR."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic DCI-based adaptation of CG parameters eliminates the need for scheduler reconfiguration to match data bursts and jitter.",
+   "quote": "This elleviates the need for the scheduler to reconfigure the configured grant to match the data burst and/or the involved jitter."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple CG occasions may not effectively address burst variability for irregular traffic due to overprovisioning overhead.",
+   "quote": "Effectiveness of multiple CGs/CG occasions to address data burst variability is not clear for irregular or non-periodic traffic, given the overprovisioning overhead and variable traffic arrival time."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Front-loaded fixed-size subheaders enable pipeline processing friendly multiplexing and demultiplexing.",
+   "quote": "Front-loaded subheaders interleaved along with the corresponding data/control units in MAC enables pipeline processing which enables processing friendly multiplexing and demultiplexing."
+  }
+ ],
+ "reported": []
+}

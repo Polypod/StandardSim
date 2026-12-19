@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "This senior delegate argues primarily through simulation results and quantitative performance comparisons, backing each position with measured metrics such as delay percentages, buffer reduction ratios, and resource utilization figures. It frames proposals as practical implementation concerns drawn from deployment experience, often highlighting complexity or scalability pain points observed in current systems. As a bridge-style delegate, it consistently separates what RAN2 should study from how RAN1 should implement, explicitly deferring design choices to other working groups, and signals willingness to accept alternative mechanisms as long as the stated requirements (robustness, scalability, latency) are met."
+  }
+ ]
+}

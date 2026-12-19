@@ -1,0 +1,83 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified non-transparent RLC mode avoids rigid separation between AM and UM where retransmission/feedback behaviour is fixed for the RB's entire lifetime, enabling flexibility for mixed traffic and QoS adaptation.",
+   "quote": "a strict split between AM and UM may not be the most scalable design, since the choice between reliable and non-reliable is currently tied to the configured RLC mode"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Using a sufficiently long SN with re-establishment before wrap-around could avoid complex window management related to SN wrap-around.",
+   "quote": "using a sufficiently long SN, together with re-establishment at RLC before SN wrap-around, could avoid the need for complex window management related to SN wrap-around issue"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Low-overhead UM operation without feedback remains useful for services like voice, so any unified mode must still support no or limited feedback.",
+   "quote": "the low-overhead operation of RLC UM, especially without feedback channel, remains useful for e.g., voice, and even with unified non-transparent mode, there could be different procedures, headers, window management"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC retransmission provides local fast recovery over the radio link while PDCP retransmission serves higher-layer recovery such as mobility; their purposes differ fundamentally.",
+   "quote": "RLC retransmission provides local and relatively fast recovery over the radio link. In contrast, PDCP retransmission supports higher-layer data recovery, for example, in relation to mobility scenarios."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Placing a common retransmission function in CU is unsuitable for fast local ARQ when segmentation remains at DU; placing it in DU is unsuitable for PDCP-level mobility recovery requiring state exchange.",
+   "quote": "If a common retransmission function is placed in the CU, it may be good for PDCP-level recovery but it may be less suitable for fast local ARQ especially when any other RLC functions, e.g., segmentation, remain at DU."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging L2 retransmission introduces additional complexity and risks without understanding functional boundaries and architectural options.",
+   "quote": "merging them without understanding of functional boundaries and architectural options may only introduce additional complexity and risks"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Even with a single SN, RLC still needs segmentation-level recovery and local ARQ while PDCP is still needed for mobility/re-establishment recovery, so merging is not justified.",
+   "quote": "RLC would still need to support segmentation-level recovery and local ARQ, while PDCP would still be needed for mobility/re-establishment related recovery"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merging L2 retransmission is more challenging when PDCP and RLC use separate SNs, so that option should not be considered.",
+   "quote": "we think merging L2 retransmission is more challenging when PDCP and RLC use separate SN, so no need to consider that option"
+  }
+ ],
+ "reported": []
+}

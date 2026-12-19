@@ -1,0 +1,227 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O9",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O10",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O11",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against"
+  },
+  {
+   "item": "O13",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible Msg3/MsgA size via preamble partition is forward extensible for RRC messages and beneficial for small data transmission.",
+   "quote": "Flexible Msg3/MsgA size is forward extensible for the accommodated RRC messages and beneficial to support small data transmission."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CCCH segmentation introduces UE implementation complexity and additional contention resolution delay due to multiple-round Msg2 reception.",
+   "quote": "This multiple-round Msg2 reception and segment transmission introduces complexity UE implementation as well as additional delay for contention resolution."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CCCH segmentation requires additional indication bits in Msg3 for segment sequencing.",
+   "quote": "CCCH segmentation requires additional indication in Msg3 to indicate if there is more segment or not and/or the sequence number of each segment."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Feature-based RACH partitioning creates extremely complex resource set selection procedures.",
+   "quote": "In NR, support of feature/feature combinations introduces significant complexity on RACH resource set selection procedure, especially when there are multiple resources supporting a subset of all features triggering this RACH procedure."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple fallback types with feature dependencies introduce complexity on both protocol interpretation and UE implementation.",
+   "quote": "In NR, multiple types of RACH fallback mechanism was supported and various fallback conditions were defined with the consideration of RACH type/Msg1 repetition (un)availability/feature partition etc., introducing complexity on both protocol interpretation and UE implementation."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single response window increases power consumption for 4-step RACH UEs by extending unnecessary monitoring.",
+   "quote": "Single response window for 2-step RACH and 4-step RACH extends the unnecessary monitoring and increases the power consumption for UEs initiating 4-step RACH."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single RNTI introduces additional DCI design impact for SFN LSBs indication.",
+   "quote": "Single RNTI for 2-step RACH and 4-step RACH introduces additional impact on DCI design in respect of LSBs of SFN indication."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Single RNTI causes false alarms between 2-step and 4-step RA, increasing RAR decoding work.",
+   "quote": "Single RNTI also leads false alarm between 2-step and 4-step RA, resulting in increased RAR decoding work."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uneven RACH resources per SSB balance loading across beams and alleviate gNB detection complexity.",
+   "quote": "Allowing uneven RACH resources per SSB could balance RACH resource loading across different SSBs, increasing the resource utilization efficiency and alleviating the NW detection complexity."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "No use case exists where periodic traffic changes its periodicity dynamically.",
+   "quote": "There is no use case that periodic traffic changes periodicity dynamically."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UTO-UCI improves radio resource efficiency for bursty traffic using CG.",
+   "quote": "If CG is to be used for bursty traffic, to improve radio efficiency, UTO-UCI and early report can be utilized."
+  }
+ ],
+ "reported": []
+}

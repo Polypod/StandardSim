@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, synthesis-oriented tone, grounding its positions in detailed technical observations drawn from real-world protocol behavior and deployment experience; it lays out multiple facets of a problem before proposing that the working group study a unified framework rather than insisting on one approach. It readily acknowledges where existing mechanisms are sufficient or where trade-offs exist (e.g., noting when delays are not significant), and yields on specific implementation details when other parties provide strong counter-evidence, but consistently steers discussion back toward alignment across layers and holistic evaluation criteria."
+  }
+ ]
+}

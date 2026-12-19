@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from architectural complexity analysis and cross-layer interaction concerns, systematically enumerating expected issues with a given design to justify its position; repeats the same structural reasoning across multiple contributions without softening when counterarguments arise."
+  },
+  {
+   "how": "Relies on concrete deployment-level observations of protocol behavior and standardization effort already invested in prior releases to reinforce its proposals; maintains a firm, matter-of-fact tone and restates its positions in successive documents rather than conceding ground on contested points."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit DCI ACK enables 60-80% reduction in UE L2 buffer memory requirements",
+   "quote": "With an ACK provided in the DCI upon HARQ process success, there is a 60-80% reduction in L2 buffer needs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The ACK indication requires no additional signalling overhead since it reuses the same bit as NACK with opposite value",
+   "quote": "the same bit that is used to indicate NACK on HARQ process failure can be used to indicate ACK in case of HARQ process success using the Boolean opposite value of the signalled NACK"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "DCI-based ACK is robust to misinterpretation due to comparable CRC protection as RLC status report",
+   "quote": "If the ACK is provided in the DCI upon HARQ process success, it would be robust to misinterpretation and can be relied upon to clear the L2 buffer."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without early ACK, NR design forces unnecessarily buffering successfully delivered data for over 30ms waiting for RLC status report",
+   "quote": "data is required to remain in the RLC buffer for the RLC RTT period (>30ms), despite successful transmission of >90% of this data"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Reducing memory requirements addresses a key agreed user-plane design target for 6G",
+   "quote": "Keeping memory requirements low is a key user-plane design target that was agreed at the very first RAN2 meeting for 6G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Memory requirement reduction from ACK signalling is essentially free with no additional processing or resource cost",
+   "quote": "there is no additional processing or resource cost incurred with the indication of an ACK, and the observed >60% reduction in memory requirements can essentially be had for free"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Robust UL HARQ feedback enables gNB to safely trigger fast DL retransmissions and clear buffers without risk of permanent data loss",
+   "quote": "If the NACK indicated by the UE is designed to be robust to misinterpretation, it can be used by the aNB to trigger fast L2 retransmissions and reduce DL tail latency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current NR PUCCH HARQ feedback has NACK-to-ACK misinterpretation probability of only 10^-3 which is insufficient for reliable FARQ operation",
+   "quote": "The PUCCH channel that is used to carry HARQ feedback in NR has been designed to meet a NACK to ACK misinterpretation probability of 10^-3"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reliable DL HARQ feedback enables both reduced tail latency and 60-80% aNB buffer size reduction",
+   "quote": "If the ACK indicated by the UE is designed to be robust to misinterpretation, it can be used by the aNB to clear its L2 buffers leading to 60-80% reduction in aNB's L2 buffer needs."
+  }
+ ],
+ "reported": []
+}

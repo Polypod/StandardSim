@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I8.a": 0.25,
+  "I8.b": 0.1,
+  "I8.c": 0.3
+ },
+ "reason": "With no single option commanding a majority and the top two (rate control at 47% and combination at 27%) pulling in different directions, RAN2#134 is likely to either agree on I8.c as a working assumption for 6G study scope or leave the issue without agreement and defer detailed mechanism selection to a dedicated 6G study item; the fragmented support and coexisting-options nature of this issue make any full agreement uncertain."
+}

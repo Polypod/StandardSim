@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, authoritative tone, building detailed step-by-step procedural arguments grounded in specification mechanics and cross-layer interaction analysis; repeats its reasoning across multiple contribution points to reinforce consistency, citing the practical consequences of design choices within existing protocol structures. Politely flags open issues as requests for discussion rather than outright objections, but returns repeatedly to the same evidence until the working group engages with it; yields on granular wording when the broader procedural logic is accepted."
+  }
+ ]
+}

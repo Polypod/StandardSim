@@ -1,0 +1,143 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CEs should generally be retriggered and included in the next available MAC PDU after HARQ failure",
+   "quote": "we think in general the MAC CEs should be triggered again and included in the next available MAC PDU"
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Indicating last HARQ transmission enables UE to flush soft buffer, yielding greater power savings than UL case since DL stores soft bits",
+   "quote": "Since the UE stores soft bits in the HARQ RX buffer, the potential power saving may be greater than in the UL case, where the HARQ Tx buffer stores only hard bits."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing DCI size parity between UL and DL means a status bit can signal last-transmission without additional overhead",
+   "quote": "Assuming identical DCI size for UL and DL grants as in NR, the HARQ process status bit indicating HARQ success/failure could be used to signal that the corresponding DL transmission is the last HARQ transmission."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Not extending DRX ActiveTime for potential retransmissions provides further power savings beyond soft-buffer flushing",
+   "quote": "Further power saving gains for DL transmission could be obtained by not extending the DRX ActiveTime for potential DL retransmissions"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PUCCH errors and missed DCIs cause residual HARQ errors that force higher-layer RLC retransmission, adding latency",
+   "quote": "In DL, PUCCH errors and missed DCIs lead to residual HARQ errors, requiring an RLC retransmission at NW."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Improving HARQ feedback reliability reduces need for complex higher-layer recovery, enabling lighter protocol design",
+   "quote": "By improving HARQ feedback robustness, the need for complex retransmission handling at higher layers (e.g., RLC ARQ) can be reduced, allowing for a more efficient and lightweight protocol design."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can detect certain NACK-to-ACK errors when rescheduled with initial transmission in response to its own NACK",
+   "quote": "UE may identify a potential NACK-to-ACK when being scheduled by NW with an initial PDSCH transmission in response to the transmission of a NACK."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can mark packets based on application layer knowledge within a protocol header to enable selective out-of-order delivery",
+   "quote": "One option would be that UE marks those packets, e.g. based on some application layer knowledge, within some protocol header"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Strict 1-to-1 mapping between QoS flows and DRBs raises scalability concerns due to linear growth in processing burden and signalling overhead",
+   "quote": "If each connection were mapped to an individual DRB, a very large number of DRBs might need to be established, which is not cost-efficient."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TB-level CRC dependency introduces HOL blocking even when parts of data are already successfully decoded",
+   "quote": "This dependency at TB/CB granularity effectively introduces HOL blocking on the lower layers, even when part of the data has already been successfully decoded."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early delivery of correctly received MAC SDUs avoids unnecessary retransmission of already-decoded data",
+   "quote": "We see some advantages in enabling a behavior at the receiving side, where correctly received MAC SDUs can be delivered to RLC layer even also for cases when the entire TB is not successfully decoded."
+  }
+ ],
+ "reported": []
+}

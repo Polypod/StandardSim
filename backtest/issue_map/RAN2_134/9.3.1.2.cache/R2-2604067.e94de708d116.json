@@ -1,0 +1,140 @@
+{
+ "links": [
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HOLB from HARQ jitter is negligible compared to transport and queuing delays, making selective out-of-order delivery unnecessary",
+   "quote": "HARQ jitter and resulting HOLB in the receiver is not significant for E2E performance compared to transport delays and transmitter queuing delays."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping services to different QoS flows already avoids HOLB without needing selective out-of-order delivery",
+   "quote": "It can be completely avoided by mapping services to different QoS flows, or the option to configure out-of-order delivery."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Modern congestion control algorithms (RACK in TCP, QUIC) and dejitter buffers already handle out-of-order packets gracefully",
+   "quote": "we should acknowledge evolved congestion control algorithms with features such as RACK in TCP"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Treating all packets equally within the out-of-order phase keeps implementation simple; finer granularity adds complexity only when justified",
+   "quote": "all packets may be treated the same, which ensures low-complexity implementations. Only if justified, one should go beyond that"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Selective out-of-order delivery must be operator-controlled to protect services requiring strict in-order delivery on the same DRB",
+   "quote": "To ensure operator control of performance for one service within one DRB with a strict in-order delivery requirement, the option of selective-out-of-order must be a configurable option, i.e., under network and operator control."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A single generic solution addressing dynamic QoS, service differentiation, and HOLB reduces overall specification complexity",
+   "quote": "Whenever possible, RAN2 should aim at finding one solution that solves all the above cases, i.e., a solution should be generic to cope with any solution that SA2 agrees to."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-configured thresholds and rules allow UE to select scheduling treatment per packet based on dynamically changing QoS attributes within a flow",
+   "quote": "The network could configure the UE with thresholds for a given CN-derived QFI, and map each range to a scheduling treatment"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Service awareness enables UE to dynamically prioritize traffic from actively used applications over background ones",
+   "quote": "service awareness could be used by the UE to dynamically prioritize traffic for applications that are most relevant to user experience, at that time."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Current 5G delay measurement across multiple layers introduces considerable complexity and estimation errors",
+   "quote": "This introduces considerable complexity and may lead to estimation errors across protocol layers."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Average delay values reported in 5G are insufficient for assessing service performance against CSP commitments",
+   "quote": "the RAN delay performance reporting is limited to average values, which are not so relevant from a QoS fulfilment perspective."
+  }
+ ]
+}

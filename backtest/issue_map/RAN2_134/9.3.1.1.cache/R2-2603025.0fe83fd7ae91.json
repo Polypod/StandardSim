@@ -1,0 +1,71 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Retransmission of stale packets wastes resources and increases latency for subsequent traffic",
+   "quote": "The retransmission of stale packets further increases the latency of data already queued at PDCP and results in even more discards. It results in wasted network resources as well as UE power consumption."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current 5G discard is limited to transmit PDCP only; once submitted to lower layers, RLC SDU cannot be discarded",
+   "quote": "once a RLC SN is assigned and RLC PDU is created to be submitted to lower layers, it cannot be discarded as it results in RLC SN gap which is prohibited by spec."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Semi-static RRC configuration of discard timer cannot adapt to dynamic conditions without excessive signalling overhead",
+   "quote": "since the PDCP discard timer is signaled via RRC configuration, there will be lot of signaling overheads to constantly adapt it to the dynamic radio and network conditions."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Timer misconfiguration leads to either excessive discards or stale packet delivery",
+   "quote": "A shorter PDCP discard timer may result in undesired excessive packet discards while a longer PDCH PDCP discard timer may result in stale packets being transmitted."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "E2E discard timer captures total delay across all layers and avoids wasteful transmission of stale packets",
+   "quote": "6G should thus study enhancing the packet discard functionality to capture the packet delay throughout its journey in the 6G protocol stack starting from Tx PDCP entity until the Rx PDCP entity delivers it to upper layers."
+  }
+ ],
+ "reported": []
+}

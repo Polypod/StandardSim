@@ -1,0 +1,187 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O13",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR's HARQ feedback for CA requires tight inter-scheduler coordination that is very challenging in practice",
+   "quote": "NR’s HARQ feedback for carrier aggregation requires tight coordination among involved schedulers which is very challenging in practical implementation."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiplexing HARQ FB and CSI into PUCCH/PUSCH is complex and error-prone",
+   "quote": "Multiplexing HARQ feedback and CSI reports into PUCCH or PUSCH is complex and error-prone due to multiplexing rules and timeline restrictions."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR's UCI complexity became one of the biggest pain points for network and UE implementation",
+   "quote": "The complexity of HARQ-FB and CSI reports and the way they are transmitted in NR became one of the biggest pain points for network and UE implementation."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC already offers a generic framework for multiplexing control info with user data",
+   "quote": "MAC offers a generic framework of multiplexing control information and user data."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit IDs make reports self-contained, eliminating timeline restrictions, inter-carrier dependencies and race conditions",
+   "quote": "Explicit IDs for HARQ processes and CSI reports would make the reports self-contained which is a prerequisite for avoiding timeline- and multiplexing restrictions, inter-carrier dependencies and race conditions that were observed with NR’s L1 UCI."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PUSCH CRC and HARQ avoid ACK/NACK errors reducing end-to-end latency spikes vs RLC retransmissions",
+   "quote": "The PUSCH’s in-built CRC and HARQ would avoid ACK⬄NACK errors in UL HARQ feedback and thereby reduce end-to-end latency spikes compared to NR’s RLC retransmissions."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "File download performance improves by ~10% when mapping HARQ/CSI feedback into MAC PDUs",
+   "quote": "Multiplexing UL HARQ- and CSI feedback into MAC PDUs improves the file download performance compared to NR’s complex “L1 UCI on PUCCH” scheme."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Free-ride effect accelerates data transfers and avoids excessive control signalling",
+   "quote": "When UEs multiplex UL HARQ- and CSI feedback into MAC PDUs the network sends PUSCH grants when it expects UL HARQ- or CSI feedback. In many cases the UE can piggyback UL data and/or BSRs into the same PUSCH transport block. This free-ride effect accelerates data transfers and avoids excessive control signalling."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Additional delays from occasional UL HARQ retransmissions have no noticeable negative impact on e2e performance",
+   "quote": "Additional delays of HARQ- and CSI reports due to occasional UL HARQ retransmissions have no noticeable negative impact on the e2e performance."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Overall UL resource utilization decreases noticeably with PUSCH-payload-based feedback",
+   "quote": "The overall UL resource utilization decreases noticeably when 6G UEs send their UL HARQ- and CSI feedback in the PUSCH payload."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Better link budget of NR PUCCH does not translate into better service coverage even for low-data-rate traffic",
+   "quote": "Even for low-data-rate traffic the coverage is limited by the link budget of the uplink data channel capacity. The better link budget of NR’s PUCCH does not translate into better service coverage."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Proposal asks to evaluate schemes and choose one that avoids NR's complicated timeline and multiplexing restrictions",
+   "quote": "Choose a transmission scheme that offers the best performance/complexity trade-off and that avoids NR’s complicated timeline- and multiplexing restrictions."
+  }
+ ],
+ "reported": []
+}

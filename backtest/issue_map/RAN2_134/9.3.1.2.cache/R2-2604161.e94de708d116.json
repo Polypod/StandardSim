@@ -1,0 +1,74 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Range-based QoS parameters allow dynamic resource adjustment without per-change CN signaling, reducing latency and overhead for fast-changing traffic.",
+   "quote": "The gNB and core network side can dynamically adjust resources for transmission based on range-based QoS parameters."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The zone concept relaxes static QoS parameter limitations by defining a flexible performance region rather than fixed values.",
+   "quote": "The proposed \"QoS zone\" defines a flexible performance zone through an equivalent zone formula, rather than relying solely on QoS values, thereby relaxing the limitations of static QoS parameters."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different GFBR/PDB combinations achieving equivalent service capability can be treated as interchangeable within the same zone.",
+   "quote": "different QoS combinations —such as high GFBR with low PDB or low GFBR with high PDB—can achieve the same zone, meaning they provide equivalent overall service capability."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Range-based parameters better handle mobile AI data that combines different traffic types in one flow.",
+   "quote": "the range-based QoS parameters provide better QoS handling for mobile AI data, which combines different types of traffic in one flow."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Control-plane signaling for QoS adjustment results in prohibitive latency for real-time adaptation needs.",
+   "quote": "QoS adjustment relies on control-plane signaling (e.g., PDU session modification), leading to high latency and overhead."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Even preconfigured multiple QoS profiles still require control-plane signaling for switching, making them too slow for fast-changing conditions.",
+   "quote": "Profile switching still requires control-plane signaling, Resulting latency is too high for fast-changing traffic conditions."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Pre-configuration does not eliminate signaling overhead nor meet real-time adaptation needs.",
+   "quote": "pre-configuration does not eliminate signaling overhead nor meet real-time adaptation needs."
+  }
+ ]
+}

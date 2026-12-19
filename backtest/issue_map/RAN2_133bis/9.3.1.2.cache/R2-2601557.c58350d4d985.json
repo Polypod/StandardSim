@@ -1,0 +1,113 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A generic framework is needed to handle diverse services with dynamic/adaptive QoS requirements, not just XR.",
+   "quote": "the 6G network should be more agile to handle the differentiated packet transmission for various services with a generic framework to handle current and futuristic services."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Diverse emerging applications (immersive communication, mobile AI) require broad service-awareness beyond XR-specific handling.",
+   "quote": "With the emerging of diverse services (e.g. immersive communication and mobile AI traffic), the 6G network should be more agile to handle the differentiated packet transmission for various services"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both QoS-flow-level and packet/burst-level information are needed as the baseline granularity for service-awareness.",
+   "quote": "RAN2 assumes that the service-awareness for both UL and DL include: - QoS flow level differentiated QoS requirement - Packet/burst level differentiated QoS requirement within a QoS flow"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The existing 5G PDU set concept is too narrow, designed only for XR, and insufficient for broader 6G services.",
+   "quote": "the PDU set concept is designed specifically for XR, as the packets from the same I-frame or P-frame should be discarded together since one packet loss from a single frame will cause the decoding error of the whole frame."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SA2 has not addressed the out-of-order delivery issue when multiple QoS flows serve one application, so an LS is needed to coordinate.",
+   "quote": "SA2 has not discussed the out-of-order delivery issue when multiple QoS flows are used for one service, as the out-of-order delivery from AS to upper layer depends on the L2 protocol design in RAN2."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Cross-SA/RAN coordination via LS avoids duplicated or conflicting work on service-awareness framework definitions.",
+   "quote": "we consider the 6G should design a generic service-awareness framework with the coordination between RAN and SA."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple QoS flows mapped to different DRBs cause out-of-order delivery that degrades TCP performance significantly.",
+   "quote": "When different QoS flows with different QoS requirements from the same service are mapped to different DRBs, the packets delivered from AS to upper layer will be out-of-order, which causes throughput reduction, extra signalling overheads and redundant packet transmission"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Using multiple QoS flows per service leads to TCP fast retransmission and reduced throughput due to out-of-order delivery at AS-to-upper-layer interface.",
+   "quote": "The out-of-order arrival of packets at the receiving side will impact the data throughput and cause lots of signalling overhead and redundant retransmission due to the gap created by the out-of-order packet arrival at the upper layer protocols, e.g. TCP."
+  }
+ ],
+ "reported": []
+}

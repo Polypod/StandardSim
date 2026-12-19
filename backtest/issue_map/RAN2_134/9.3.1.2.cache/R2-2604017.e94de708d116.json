@@ -1,0 +1,115 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CN-involved QoS change procedure has too much latency for dynamic 6G QoS needs",
+   "quote": "the whole procedure will involve Core Network entities to complete the procedure, the latency may not meet 6G requirements"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE providing service-level info directly to RAN enables faster QoS adaptation without CN involvement",
+   "quote": "UE can provide service level information to aNB for better scheduler efficiency and user experience and the information can be used by aNB for corresponding QoS flow/DRB mapping and/or establishment"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Third-party SLAs are rarely deployed so UE-side information provision is more practical alternative",
+   "quote": "the current SLAs in first bullet with third party service providers are seldom used in the real network"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Leaving burst detection method to UE implementation accommodates diverse OS platforms",
+   "quote": "due to rapid evolving of new services and diversity of OS (e.g., iOS, Android), how to obtain the information should up to UE implementation"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN awareness of burst information at finer time granularity than NAS level improves scheduling",
+   "quote": "The difference is the time granularity used by RAN is much smaller than NAS level"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CE is suitable signaling for reporting burst information characteristics",
+   "quote": "The RAN awareness of \"burst\" information (e.g., size of burst and time information) can be reported via MAC CE"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UAI is suitable for carrying service-level information from UE",
+   "quote": "For service level information, UAI is one option."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different services within same app have different QoS needs that UE can identify and report",
+   "quote": "Those different services (e.g., text, audio call, video call, etc) might also have different QoS requirements"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "XR UE can identify traffic types and report characteristics for better scheduling",
+   "quote": "in XR, UE can identify how many different types of traffic are running and its corresponding characteristics (e.g., Haptic, voice and video traffic) and report to aNB for better scheduling"
+  }
+ ],
+ "reported": []
+}

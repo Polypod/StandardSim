@@ -1,0 +1,80 @@
+{
+ "_doc": "D4 weights: class base (companies.json) x (0.5 + 0.5 x min(1, Tdocs / volume_saturation_tdocs)). Edit class/weight per company or params; a rebuild keeps them.",
+ "params": {
+  "delegates_cap": 3,
+  "delegates_at_lead_tdocs": [
+   2,
+   4
+  ],
+  "volume_saturation_tdocs": 4,
+  "persona_budget_chars": 3000
+ },
+ "companies": {
+  "Ericsson": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "HONOR": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 1,
+   "total": 1
+  },
+  "HiSilicon": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead": 0,
+   "total": 1
+  },
+  "Huawei": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "InterDigital": {
+   "class": "ip",
+   "weight": 0.312,
+   "lead": 1,
+   "total": 1
+  },
+  "Lenovo": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 1,
+   "total": 1
+  },
+  "Nokia": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "OPPO": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 1,
+   "total": 1
+  },
+  "Sanechips": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead": 0,
+   "total": 1
+  },
+  "Xiaomi": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 1,
+   "total": 1
+  },
+  "ZTE": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  }
+ }
+}

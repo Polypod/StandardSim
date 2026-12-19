@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I1.a": 0.45
+ },
+ "reason": "The issue is nearly evenly split (48% vs 52%) with no major objectors on either side, but the broader scope in I1.b introduces acknowledged complexity concerns (HARQ support, collision risk with data), and RAN2 typically gravitates toward simpler, lower-risk solutions when consensus is elusive, making a BSR-only agreement plausible but not certain."
+}

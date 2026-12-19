@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I1.a": 0.55
+ },
+ "reason": "Separate PDCP-RLC with separate SNs (NR baseline) has broad backing from 44% of weighted companies including major players (Nokia, Qualcomm, Samsung, Apple, Sony) with no major objectors, while the merged-layer option (56%) faces CATT's objection and the single-common-SN variant has zero backers; RAN2 conventionally gravitates toward maintaining a proven baseline when it has cross-company support and avoids controversy, making I1.a the most likely agreement point."
+}

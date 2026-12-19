@@ -1,0 +1,165 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Shared PRACH resources improve resource utilization compared to separate allocation",
+   "quote": "It results in lower RACH resource utilization rate and complex configuration."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate RA types with different RNTIs, windows, and formats increase UE implementation complexity",
+   "quote": "It results in more options for same function and increase complexity for UE implementation."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "4-step RACH is universally applicable across all scenarios while 2-step is limited to small coverage",
+   "quote": "The 4-step RACH is more universally applicable and suitable for various scenarios."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Supporting 72-bit Msg3 in all cells reduces day-one specification complexity",
+   "quote": "RAN2 assumes 72bit MSG3 size can be supported in any cell (i.e., coverage cell, capacity cell etc.) to reduce the complexity in 6G from day one"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "24-bit short I-RNTI will not work in 6G with single paging area making 72-bit Msg3 necessary",
+   "quote": "The 24bit short I-RNTI will not work in 6G if RAN2 agree to use a single area for both RRC_INACTIVE and RRC_IDLE UE"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "RA type selection and reselection based on RSRP threshold adds procedural complexity",
+   "quote": "It results in complexity during/before RACH procedure due to RA type selection and reselection."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple PUSCH occasions within a CG period support variable packet sizes and prevent resource waste",
+   "quote": "Multiple PUSCH transmission occasions within a single CG period and UTO-UCI introduced in R18 XR is supported for services featuring variable packet size and low latency, and meanwhile prevent resource utilization waste."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UTO-UCI mitigates resource waste from unused CG occasions for XR traffic",
+   "quote": "To further mitigate resource waste caused by unused CG occasions, Unused Transmission Occasion Uplink Control Information (UTO-UCI) is introduced, allowing the UE to explicitly indicate unused PUSCH occasions to the gNB."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Timely RACH activation based on real load helps network energy saving beyond Rel-19 approach",
+   "quote": "The timely RACH activation based on real RACH load will be more helpful for the network energy saving."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both CG Type 1 and Type 2 are useful for different traffic types so keeping them separate is appropriate",
+   "quote": "the CG type 1 and CG type 2 are useful in different traffic. So both CG type 1 and CG type 2 can be supported in 6G."
+  }
+ ],
+ "reported": []
+}

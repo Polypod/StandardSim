@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CN pre-configured alternative QoS profiles or range-based parameters enable rapid local AS-level adaptation bypassing slow CN signaling loops.",
+   "quote": "By leveraging CN pre-configurations (e.g., alternative QoS profiles or range-based QoS parameters), the Access Stratum should be empowered to execute rapid, closed-loop QoS adjustments locally based on real-time congestion and service awareness, thereby bypassing slow CN signaling loops."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Control-plane QoS modification procedures incur latencies exceeding 200 ms, incompatible with millisecond-scale traffic dynamics of mobile AI.",
+   "quote": "Current QoS modification procedures necessitate multi-hop NAS/NG signaling and RRC reconfiguration, typically incurring latencies exceeding 200 ms."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy semi-static QoS framework cannot adapt to dynamic QoS requirement variations within a session.",
+   "quote": "The legacy 5G QoS framework, which enforces uniform packet forwarding treatment across an entire QoS flow based on semi-statically configured QoS profiles, lacks sufficient responsiveness to adapt to these rapid traffic dynamics."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RTT-aware scheduling at gNB enables deadline-aware resource allocation accounting for UL-DL coupling and server inference time.",
+   "quote": "RAN2 to study mechanisms enabling the gNB to be aware of the overall round-trip delay requirements to perform scheduling based on the remaining round-trip delay budget and burst information"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Incorporating RTT as RvQoE metric establishes closed-loop assessment for optimizing end-user experience.",
+   "quote": "investigate incorporating round-trip delay as a new RAN-visible QoE (RvQoE) metric to establish a closed-loop assessment for QoE optimization"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current 5G QoE framework has no metrics to quantify round-trip delay, limiting RAN's ability to optimize interactive AI experience.",
+   "quote": "The current 5G QoE framework lacks metrics to directly quantify the round-trip delay, limiting the RAN's ability to assess and optimize the actual user experience for interactive AI applications."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without AL-FEC awareness, RAN wastes resources on redundant repair PDUs that are no longer needed for reconstruction.",
+   "quote": "the lack of RAN/UE awareness regarding the AL-FEC structure within a PDU Set leads to significant resource inefficiency"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC-aware proactive discard saves power and radio resources while mitigating buffer bloat and HOL blocking.",
+   "quote": "This would not only save UL/DL power and resources but also mitigate buffer bloat and reduce head-of-line blocking in the transmission buffers."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For error-resilient semantic traffic, aggressive HARQ/RLC retransmissions waste resources on data the AI model can already reconstruct.",
+   "quote": "the MAC layer's HARQ and RLC ARQ processes may aggressively retransmit data that the receiver's AI model could already reconstruct. This results in unnecessary \"Resource Inefficiency,\" increased latency, and higher UE power consumption."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Semantic integrity as evaluation metric better reflects actual application performance than raw PLR for AI-native traffic.",
+   "quote": "a new monitoring metric such as Semantic Integrity may be explored to allow the RAN to report the actual reconstruction potential to the application/Core Network, rather than just raw packet loss."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "User Plane-based QoS indication enables real-time MAC-layer prioritization without Control Plane latency.",
+   "quote": "Introducing a User Plane-based QoS indication mechanism empowers the MAC layer to execute real-time QoS adaptation, thereby bypassing the prohibitive latencies associated with Control Plane-driven reconfigurations."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Legacy GBR static resource reservation causes severe over-provisioning when applied to unpredictable AI bursts.",
+   "quote": "if this static resource reservation mechanism is applied to the unpredictable data bursts of mobile AI, the reserved resources cannot be utilized by other UEs during the periods when the mobile AI application is not transmitting data. Consequently, this will easily lead to severe resource waste due to over-provisioning."
+  }
+ ],
+ "reported": []
+}

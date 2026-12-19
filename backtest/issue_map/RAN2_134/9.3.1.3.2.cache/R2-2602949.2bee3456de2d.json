@@ -1,0 +1,133 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate 2-step and 4-step designs force UEs to monitor two RNTIs simultaneously, increasing PDCCH blind detection complexity and power consumption.",
+   "quote": "UEs operating in 2-step RA need to monitor two RNTIs (RA-RNTI and MsgB-RNTI) simultaneously during the response reception phase, increasing PDCCH blind detection complexity and power consumption"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Fallback from 2-step to 4-step RA requires resetting core RA parameters, adding state machine maintenance complexity.",
+   "quote": "during the fallback from 2-step RA to 4-step RA, UEs have to reset and update core RA parameters (e.g., power ramping step), introducing additional complexity for RA state machine maintenance"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common design ensures consistent RA behavior and use case applicability across both procedures.",
+   "quote": "ensure consistent RA behavior and use case applicability"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified design avoids repeated standardization work and inconsistent enhancement progress between the two procedures.",
+   "quote": "avoiding repeated standardization work and inconsistent enhancement progress between the two procedures"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "New 6G RACH enhancements can be simultaneously applied to both procedures under a unified framework.",
+   "quote": "simultaneously adapt new 6G RACH enhancement features to both procedures"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cell-specific RACH configuration cannot adapt to differentiated coverage requirements across beam areas within a cell.",
+   "quote": "This design cannot adapt to the differentiated coverage requirements and load distribution across distinct coverage regions within a cell"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic per-beam RACH resource allocation can mitigate access congestion in high-density areas.",
+   "quote": "the network temporarily allocates additional RACH resources to alleviate access congestion"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's rigid RACH partition prevents UEs from switching partitions after failed attempts due to load surges or degraded radio conditions.",
+   "quote": "once a UE selects a specific RACH partition, it cannot fall back to use other RACH partitions even after multiple failed RACH attempts"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible partition selection allows UEs to adapt to real-time network conditions and improve RA success rates.",
+   "quote": "UE should be allowed to select different RACH partitions for RACH attempts based on real-time network conditions (e.g., pathloss level) and their own service requirements"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple active CG configurations allow immediate switching without long re-activation delay when interference or blockage occurs.",
+   "quote": "UE can immediately be switched to utilize another CG without a long delay for re-activation or re-configuration"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "XR traffic with concurrent data flows having similar delay requirements benefits from multiple co-existing CG configurations.",
+   "quote": "this traffic requires a UE to handle multiple data flows concurrently, which may have distinct characteristics but sharing the similar delay requirement"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR UTO-UCI still consumes CG-PUSCH resources even when no data is available, incurring overhead for unused occasion indication.",
+   "quote": "if no data is available, there should be necessary resource costs for the \"Unused Transmission Occasion\" indication in an in-band manner of CG"
+  }
+ ],
+ "reported": []
+}

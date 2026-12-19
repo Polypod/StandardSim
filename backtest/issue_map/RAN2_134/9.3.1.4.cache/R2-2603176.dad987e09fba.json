@@ -1,0 +1,117 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "MAC-to-RLC association tracking can be left to UE implementation, avoiding new specification mandates.",
+   "quote": "This can be accomplished by UE implementation."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Using HARQ ACK to advance the RLC Tx window reduces HOL blocking at the RLC Tx side.",
+   "quote": "This may address the head-of-line blocking issue at RLC Tx side to some extent."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate SN spaces for PDCP Control and Data PDUs are precluded by existing agreement, limiting solution options.",
+   "quote": "it is unlikely to use separate SN space for PDCP Control PDU and PDCP Data PDU."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple approaches (prioritization, window exemption, fast ACK) should be studied as they are not exclusive.",
+   "quote": "RAN2 need to study the feasibility of all potential enhancements."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCP enhancement is needed because control PDUs from one LCH can be blocked by higher-priority data from another LCH.",
+   "quote": "The PDCP Control PDU and/or RLC Control PDU from one logical channel may be blocked by data PDU from another logical channel with higher priority."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "LCP enhancement has standard impact and implementation complexity that must be carefully evaluated.",
+   "quote": "The standard impact and implementation complexity will need to be carefully studied."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN2 should wait for RAN1 CB/CBG design progress before studying lower-layer HOL blocking.",
+   "quote": "Since RAN1 has not progressed on the CB/CBG discussion, RAN2 may wait until RAN1 has made more progress on the CB/CBG transmission design to study the lower layer HOL blocking issue."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reflective QoS requires the UE to monitor each downlink packet to generate mapping rules, which is complex for UE implementation.",
+   "quote": "This feature requires the UE to monitor each downlink packet to generate the corresponding mapping rule, which can be quite complicated for UE implementation."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Reflective QoS is not widely deployed in the field.",
+   "quote": "Furthermore, it is not widely deployed in the field."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping one QoS flow to multiple DRBs is more straightforward since a DRB is configured for specific radio treatment across L2 stacks.",
+   "quote": "By definition, a DRB is configured to provide a specific radio treatment across different L2 protocol stacks to fulfil certain targeted requirements including delay and reliability, so this seems to be more straightforward to enable QoS adaptation by allowing one QoS flow to map to multiple DRBs"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple pipes within one DRB complicate L2 protocol procedures such as RLC SN gap handling under Single SN framework.",
+   "quote": "This avoids complexity of introducing multiple pipes within one DRB that can potentially complicate L2 protocol procedures."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SN Gap Report mechanism needed for Option 2 results in excessive signalling overhead when PDCP switches leg frequently.",
+   "quote": "it also results in excessive signalling overhead, as the TX may need to send such report to the RX very often"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Out-of-order delivery from multi-DRB mapping is acceptable because many modern applications like XR do not require strict in-sequence delivery at lower layers.",
+   "quote": "many of the modern applications, especially the ones that require adaptive QoS (such as XR), in-sequence delivery is not always a must"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic adjustment of L2 parameters within one DRB enables prioritization changes based on application modality importance for AI tasks.",
+   "quote": "procedures such as prioritization and/or discarding among multiple traffic flows may have to be changed dynamically, such that we can ensure the Application can deliver the best user experience by prioritizing the most important modality to the task that is currently being executed"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Tethering link jitter significantly reduces effective AN PDB for packets, requiring dynamic QoS compensation to maintain end-to-end latency bounds.",
+   "quote": "the jitter experienced by each UL packet in the tethering link effectively reduce their AN PDB"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The amount of jitter in tethering links varies significantly with long-tailed distribution, making static compensation insufficient.",
+   "quote": "Since the amount of jitter can vary significantly (e.g. with a long-tailed distribution), the resultant PDB among packets on one QoS flow can change significantly from time to time."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "C-DRX OFF duration prevents timely DL scheduling of interactive responses, degrading round-trip delay and user experience.",
+   "quote": "if the UE happens to be in C-DRX OFF duration when the response is ready for transmission, the RAN scheduler cannot allocate the DL resource as the UE is not monitoring PDCCH"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE application awareness can identify which QoS flows are actually in foreground use, enabling better DL priority decisions than static configuration.",
+   "quote": "An application traffic may be mapped to a higher priority QoS flow, but the application corresponding to this QoS flow may not be consumed by the user in the foreground."
+  }
+ ],
+ "reported": []
+}

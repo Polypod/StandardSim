@@ -1,0 +1,161 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current design causes significant latency when correctly decoded CBs must wait for full TB retransmission",
+   "quote": "This results in significant latency in HARQ retransmission scenarios, when the relevant CB has already been decoded correctly."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Early-forwarding solutions should not require changes to PHY-layer TB-to-CB splitting mechanisms",
+   "quote": "There is no reason why TB to CB splitting or any other RAN1-defined PHY mechanisms shall be changed."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Aligning all MAC subPDU boundaries with CB boundaries would introduce excessive padding and be counterproductive",
+   "quote": "While aligning all boundaries may introduce excessive padding and be counterproductive, aligning for a limited set of CBs (e.g. the first CB in DL or the last CB in UL) carrying ex. MAC CEs may be beneficial"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "LTE-style metadata approach is susceptible to incorrect decoding of the CB containing metadata",
+   "quote": "However, this method is susceptible to correct decoding of a CB containing metadata information."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping traffic from different services to separate RBs naturally decouples L2 operations across services, significantly reducing HOL blocking",
+   "quote": "If traffic requiring separate L2 handling can be mapped to separate RBs (e.g., via appropriate QoS flow to RB mapping), the HOL blocking across services can be significantly reduced."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Resolving HOL by introducing per-packet handling such as exceptional out-of-order delivery would be complex in both implementation and specification",
+   "quote": "resolving the issue by introducing per-packet handling, e.g., exceptional Out-of-Order delivery of specific packets, would be complex, both in terms of implementation and specification."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK indication is not essential because once HARQ failure is indicated, recovery is handled by RLC regardless of underlying reason",
+   "quote": "once the network indicates that the HARQ process has failed and no longer continued, recovery is handled by RLC regardless of the underlying reason."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Tracking which LCHs/RLC PDUs are in each TB can be left to UE implementation without additional restrictions on multiplexing",
+   "quote": "additional restrictions on multiplexing may not be necessary, as the impact can be handled at the UE without requiring explicit control in gNB scheduling or restrictions in LCP at the UE side."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early detection of NACK-to-ACK errors is beneficial to avoid unnecessary delay in initiating RLC retransmission for DL fast ARQ",
+   "quote": "early detection NACK-to-ACK errors would be beneficial to avoid unnecessary delay in initiating RLC retransmission."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Supporting faster UL ARQ for both TN and NTN enables harmonized design avoiding divergent procedures",
+   "quote": "To support a harmonized TN/NTN design, RAN2 should consider supporting the faster uplink ARQ procedure for NTN as well."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "For 6G NTN GEO with RTT up to 540 ms, both UL HARQ modes should be supported with faster ARQ to avoid stalling",
+   "quote": "For 6G NTN, especially for NTN GEO where the RTT can be up to 540 ms, both UL modes should be supported to avoid HARQ stalling."
+  }
+ ],
+ "reported": []
+}

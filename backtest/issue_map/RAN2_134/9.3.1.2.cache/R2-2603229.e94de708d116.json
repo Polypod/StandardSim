@@ -1,0 +1,191 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst time information (arrival time, inter-arrival time) is critical for proactive scheduling and DRX optimization beyond just burst size.",
+   "quote": "burst arrival time and inter-arrival time enable RAN to be aware of burst dynamics, which is critical for proactive scheduling, DRX optimization, and resource reservation."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping one QoS flow to multiple DRBs enables flexible independent L2 configuration per packet group within the same flow.",
+   "quote": "Flexible QoS differentiation and transmission handling at DRB granularity with minimal impact on L2 architecture."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple DRBs for one QoS flow can cause out-of-order delivery that negatively impacts transport-layer protocols.",
+   "quote": "Potential out-of-order delivery across DRBs for one QoS flow;"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple DRBs require additional SDAP mechanisms for packet distribution and increase bearer management complexity.",
+   "quote": "Increased complexity for DRB mapping and bearer management."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Single DRB with multiple LCHs avoids out-of-order delivery because PDCP reordering is maintained.",
+   "quote": "No risk of out-of-order delivery;"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple LCHs within one DRB significantly increases LCP and MAC scheduling complexity for intra-DRB differentiation.",
+   "quote": "this option may significantly increase the complexity of LCP and MAC scheduling procedures."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE possesses comprehensive service information across protocol stack layers that can enhance RAN awareness beyond current XR-specific mechanisms.",
+   "quote": "the UE inherently possesses richer information on service requirements, QoE, etc."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Tethering delay/jitter is invisible to RAN and leads to inaccurate delay budget estimation and incorrect scheduling decisions.",
+   "quote": "Some factors such as tethering delay and/or jitter introduce additional latency uncertainty, but are not visible to the RAN, which may lead to inaccurate estimation of remaining delay budget and further resulting in incorrect scheduling or prioritization."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ACK packets do not require strict in-order delivery with UL data and could bypass PDCP reordering if RAN is aware of them.",
+   "quote": "If RAN is aware of which PDCP SDU carries ACK packet, the receiving PDCP entity could bypass the reordering procedure and then deliver this kind of SDU to upper layer directly without waiting for reordering."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Ignoring congestion control in evaluation leads to unrealistic assumptions about traffic behavior and unnecessary packet drops.",
+   "quote": "Had congestion control been considered, RAN2 likely would have noticed that there is no need or benefit to drop a significant percentage of IP packets or entire video frames (PDU Sets) from a real-time video stream to trim its media rate to the available link."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Application-layer synchronization gap among multi-modal flows is measurable and reporting it to RAN enables better coordinated scheduling.",
+   "quote": "If the measurement metric could be reported to RAN, it would enable RAN to better schedule the dependent multi-flow transmission."
+  }
+ ],
+ "reported": []
+}

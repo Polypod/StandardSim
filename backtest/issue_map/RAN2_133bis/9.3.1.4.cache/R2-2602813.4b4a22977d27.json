@@ -1,0 +1,83 @@
+{
+ "links": [
+  {
+   "item": "Agreement1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "Agreement3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "Agreement5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "DL FARQ paragraph",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "DL Agreement1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "Final paragraph",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK in DCI enables clearing of HARQ buffer upon successful reception",
+   "quote": "Upon reception of ACK, the correspond HARQ buffer can be cleared."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Some companies are concerned about DCI overhead of ACK indication",
+   "quote": "Some companies raised concerns on the DCI overhead of the ACK indication"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "ACK indication may come at no additional cost if NACK is already introduced",
+   "quote": "others thought it would come for free with the introduction of NACK indication on HARQ process failure"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reliable HARQ feedback design is left to RAN1 as a design decision",
+   "quote": "However, this is a RAN1 design decision."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Networks can use existing UE HARQ feedback to trigger DL fast ARQ without new standardization",
+   "quote": "RAN2 expects that networks can consider the HARQ feedback from the UE to trigger fast ARQ retransmissions."
+  }
+ ],
+ "reported": []
+}

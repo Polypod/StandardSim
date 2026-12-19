@@ -1,0 +1,193 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Combined protocol eliminates redundant state variables and timers between PDCP and RLC",
+   "quote": "Simplification is achieved as it enables maintaining single window state, single protocol header, reduced state variables and timers."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SN reuse is straightforward in combined protocol without inter-layer synchronization",
+   "quote": "For combined protocol, SN reuse is straight forward in the combined protocol."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate protocols can achieve overhead advantages with single over-the-air header",
+   "quote": "Overhead advantages can be achieved if only a single header is transmitted over air."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate protocols require complex inter-layer interactions to synchronize state variables for SN reuse",
+   "quote": "For separate protocols, SN reuse requires inter-layer interactions to synchronize state variables."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common L2 retransmission becomes feasible when protocol states are aligned through SN reuse",
+   "quote": "Common L2 retransmission and status reporting behaviour becomes feasible if with SN reuse the protocol states (e.g., SN reception status) of the protocols are aligned."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Status report information becomes identical at SN/packet level enabling unified status reporting",
+   "quote": "the information provided by the respective status reports would become the same on SN/packet level"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Consolidating AM and UM into common framework streamlines specification",
+   "quote": "We should study if these separated AM and UM algorithms could be consolidated into a common one, where AM and UM modes would differ only by configuring support for polling, status reports, and retransmissions, but not in their algorithms."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configuration of status reporting and timers determines latency vs reliability tradeoff in common framework",
+   "quote": "configuration of status reporting and timers can determine the latency vs reliability target tradeoff"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both ECN marking and SN gap indication needed for comprehensive congestion management covering ECN-capable and non-ECN traffic",
+   "quote": "to support faster congestion management for both ECN capable and not ECN capable traffic"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L2 header ECN flag avoids conflict with pre-processing encryption that prevents access to IP ECN fields",
+   "quote": "After pre-processing, AQM can no longer access the IP packets' ECN fields to set the ECN congestion experienced (ECN-CE) bit, as they are already ciphered."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing reduces processing burden during time-critical scheduling loop",
+   "quote": "protocol stacks and implementations supporting pre-processing essentially helps to reduce processing burden during the time-critical scheduling loop"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-processing is essential for achieving 6G targets on minimizing processing and memory transfers",
+   "quote": "Pre-processing capability on transmitter side is essential to achieve the 6G target of minimizing processing and memory transfers."
+  }
+ ],
+ "reported": []
+}

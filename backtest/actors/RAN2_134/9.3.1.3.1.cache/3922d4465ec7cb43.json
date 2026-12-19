@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, consensus-oriented tone, framing positions as necessary trade-offs and frequently proposing that evaluation results be captured in TRs so the group can compare options objectively; relies heavily on simulation-based performance comparisons across load points and deployment scenarios to justify its views, while remaining willing to soften language around proposals if the working group signals resistance."
+  },
+  {
+   "how": "Supports the senior delegate's line with detailed system-level reasoning grounded in scalability analysis and complexity arguments, often quantifying resource consumption or collision rates under specific conditions; maintains a constructive but firm tone when defending design choices, and tends to yield on wording of agreements when the substantive technical concern has been acknowledged by the group."
+  }
+ ]
+}

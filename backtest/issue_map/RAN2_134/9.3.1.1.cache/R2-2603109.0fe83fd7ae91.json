@@ -1,0 +1,111 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged layer reduces implementation complexity by eliminating redundant state variables, timers, and duplicate detection procedures between PDCP and RLC.",
+   "quote": "The implementation complexity is also dropped, by using a single Tx window, single Rx window, single duplication detection and single retransmission procedure for SDU/segments."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer reduces header overhead by eliminating overlapping D/C fields in both PDCP and RLC.",
+   "quote": "The merged layer can reduce header overheads (e.g., D/C field in both PDCP and RLC), simplifies Tx/Rx procedures and implementation complexity"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified window management eliminates cross-layer misalignment and simplifies timer handling.",
+   "quote": "Merging PDCP and RLC unifies window management, eliminating cross-layer window misalignment and simplifying timer handling."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Integrity verification before window update prevents malicious manipulation of receiving windows.",
+   "quote": "It also enables integrity-protected state updates to prevent malicious window manipulation."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Merged layer enables flexible functional partitioning between CU and DU based on deployment scenarios.",
+   "quote": "The merged PDCP-RLC layer enables flexible functional re-partitioning between CU and DU (e.g. play the PDCP-role at the CU and play the RLC-role at the DU)."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging PDCP and RLC requires significant redesign effort for both UE and gNB developers including new state designs and test cases.",
+   "quote": "Both UE and gNB developers would need to invest effort to develop a new protocol layer, redefine state designs, and establish comprehensive test cases for the new layer."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "In single SN DC architecture, receiver cannot distinguish SN gaps from data splitting vs actual packet loss.",
+   "quote": "the 6G merged layer may observe SN discontinuities that do not indicate packet loss on the secondary leg, but rather reflect traffic diverted to the other branch"
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I14.a": 0.65
+ },
+ "reason": "Nokia is the sole backer but with strong technical rationale (GEO RTT up to 540 ms causing stalling) and no objections; however, NTN HARQ enhancements are complex and RAN2 may prefer to defer NTN-specific details FFS rather than fully agree a harmonized design at this stage."
+}

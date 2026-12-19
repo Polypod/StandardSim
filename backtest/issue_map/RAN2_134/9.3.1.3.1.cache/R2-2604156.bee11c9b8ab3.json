@@ -1,0 +1,71 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dedicated DRB/LCH per QoS flow is not scalable due to limited number of DRBs/LCHs and significant configuration overhead",
+   "quote": "this approach may not be scalable since the max number of DRBs/LCHs can be limited and configuration overhead is significant"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Semi-static LCP parameters cannot adapt to dynamic application-driven QoS requirements",
+   "quote": "priority, PBR, and BSD are basically configured semi-statically via RRC. Therefore, it is difficult for UE to optimize UL grant usage in accordance with dynamic, application-driven QoS requirements."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer granularity than LCH level mitigates inter-DRB HoL blocking by allowing UE to prioritize control PDUs",
+   "quote": "UL scheduling with finer granularity than LCH-level LCP (e.g., per-PDU selection) can mitigate inter-DRB HoL blocking by enabling the UE to prioritize control PDUs when allocating the UL resource."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Short BSR maximum reportable size creates a bottleneck causing long residence time of UL data",
+   "quote": "there are cases where the maximum reportable buffer size of a Short BSR becomes a bottleneck, resulting in a long residence time of UL data in the UE"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Residual UL data causes transport layer congestion detection leading to window reduction and throughput degradation",
+   "quote": "This can be detected as traffic congestion at the transport layer, leading to a reduction of the transmission window. As a result, users may experience throughput degradation, which again deteriorates service experience."
+  }
+ ],
+ "reported": []
+}

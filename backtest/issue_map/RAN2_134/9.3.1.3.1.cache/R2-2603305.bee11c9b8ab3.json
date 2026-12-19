@@ -1,0 +1,145 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH eliminates the SR round-trip entirely, providing the lowest latency for the first UL transmission when no active grant exists.",
+   "quote": "CB-PUSCH eliminates the SR round-trip entirely, providing the lowest latency for the first UL transmission when the UE has no active grant."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH introduces contention that must be carefully managed.",
+   "quote": "However, it introduces contention that must be managed carefully."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CB-PUSCH scalability degrades under high collision load.",
+   "quote": "Good at low load; degrades under high collision"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG resources may underutilize allocated PUSCH resources when traffic is unpredictable.",
+   "quote": "CG Resources eliminate explicit UE-side contention signaling but may underutilize allocated PUSCH resources when traffic is unpredictable and require RRC-based configuration limiting flexibility for new UEs."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "2-step RACH-like scheme relies on SIB-based configuration which is less UE-specific and slower to optimize.",
+   "quote": "2-step RACH-like scheme leverages known RAN1 designs but relies on SIB-based resource configuration which is less UE-specific and slower to optimize than RRC-configured CG."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate BSR/DSR procedures create redundant overhead and complex co-existence rules.",
+   "quote": "Maintaining two independent procedures creates unnecessary overhead and complex co-existence rules."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Independent cancellation conditions leave inconsistent pending states leading to suboptimal scheduling.",
+   "quote": "BSR and DSR have independent cancellation conditions. When a joint report is sent, this can leave inconsistent pending states and lead to suboptimal scheduling."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCG-level granularity is insufficient because logical channels within the same LCG may have vastly different latency urgency.",
+   "quote": "multiple logical channels within the same LCG may have vastly different latency urgency. LCG-level reporting is insufficient for accurate per-LCH scheduling."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Integrating PHR with BSR/DSR would create complex incompatible trigger conditions.",
+   "quote": "PHR has fundamentally different triggering conditions from BSR/DSR: it is triggered by pathloss change or periodically, not by buffer status. Integrating PHR with BSR/DSR would create complex, incompatible trigger conditions."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PHR should remain separate as in NR due to fundamentally different triggering mechanisms.",
+   "quote": "PHR should therefore be supported in 6G as a separate report from BSR/DSR, maintaining the same separation as in NR."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Data importance reporting allows prioritization of high-importance data independently of delay urgency for services like AI inference.",
+   "quote": "An importance information report would allow the aNB to prioritize scheduling for logical channels carrying high-importance data, independently of delay urgency."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH reporting enables the network to identify delay-critical data without loss of resolution from LCG aggregation.",
+   "quote": "Per-LCH reporting: reporting buffer status and/or delay status per individual logical channel, enabling the network to identify delay-critical data at the LCH level without loss of resolution from LCG aggregation."
+  }
+ ],
+ "reported": []
+}

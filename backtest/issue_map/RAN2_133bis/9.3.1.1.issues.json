@@ -1,0 +1,270 @@
+[
+ {
+  "id": "I1",
+  "title": "PDCP/RLC layer structure for single SN",
+  "question": "Should PDCP and RLC be merged into a single layer or remain as separate layers for 6G?",
+  "options": [
+   {
+    "id": "I1.a",
+    "label": "Merge PDCP and RLC into a single layer"
+   },
+   {
+    "id": "I1.b",
+    "label": "Keep PDCP and RLC as separate layers with unified SN"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I2",
+  "title": "SN assignment location under separate layers",
+  "question": "If PDCP and RLC remain separate, where should the unified SN be assigned and carried?",
+  "options": [
+   {
+    "id": "I2.a",
+    "label": "SN assigned by PDCP, carried in PDCP header (reused by RLC internally)"
+   },
+   {
+    "id": "I2.b",
+    "label": "SN assigned by PDCP, carried in RLC header"
+   },
+   {
+    "id": "I2.c",
+    "label": "Separate SNs per layer (retain 5G design)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I3",
+  "title": "L2 ARQ scope expansion",
+  "question": "Should L2 retransmission functionality integrate RLC ARQ and PDCP retransmissions into a single mechanism?",
+  "options": [
+   {
+    "id": "I3.a",
+    "label": "Integrate RLC ARQ and PDCP retransmission into a single L2 retransmission mechanism"
+   },
+   {
+    "id": "I3.b",
+    "label": "Retain separate retransmission mechanisms at PDCP and RLC"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I4",
+  "title": "PDCP control PDU handling under single SN",
+  "question": "How should PDCP control PDUs be handled when a single SN is used?",
+  "options": [
+   {
+    "id": "I4.a",
+    "label": "Assign SN to PDCP control PDUs from the same sequence space"
+   },
+   {
+    "id": "I4.b",
+    "label": "Assign separate SN space for PDCP control PDUs"
+   },
+   {
+    "id": "I4.c",
+    "label": "Transmit PDCP control PDUs on SRB instead of DRB"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I5",
+  "title": "SN gap handling under single SN",
+  "question": "What mechanism should handle SN gaps caused by SDU discard or duplication activation/deactivation?",
+  "options": [
+   {
+    "id": "I5.a",
+    "label": "SN gap report from PDCP to RLC to advance receive window"
+   },
+   {
+    "id": "I5.b",
+    "label": "Reset RLC receiving window based on PDCP state variables"
+   },
+   {
+    "id": "I5.c",
+    "label": "Other mechanism (to be studied)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I6",
+  "title": "RLC mode unification",
+  "question": "Should 6G adopt a common framework unifying RLC AM and UM modes?",
+  "options": [
+   {
+    "id": "I6.a",
+    "label": "Common configurable framework replacing separate AM and UM modes"
+   },
+   {
+    "id": "I6.b",
+    "label": "Retain separate AM and UM modes as in 5G"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I7",
+  "title": "SDU discard enhancement",
+  "question": "How should SDU discard be enhanced for diverse QoS requirements in 6G?",
+  "options": [
+   {
+    "id": "I7.a",
+    "label": "Enhanced dynamic discard adapting to application QoE and path latency variations"
+   },
+   {
+    "id": "I7.b",
+    "label": "Retain 5G baseline discard (timer-based, PDU Set, PSI) pending SA service requirements"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I8",
+  "title": "Reordering enhancement",
+  "question": "How should reordering be enhanced for 6G to address memory and QoE needs?",
+  "options": [
+   {
+    "id": "I8.a",
+    "label": "Enhanced adaptive reordering reducing memory usage and supporting multiple flows with different requirements"
+   },
+   {
+    "id": "I8.b",
+    "label": "Retain 5G PDCP reordering mechanism as baseline"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I9",
+  "title": "Pre-processing support",
+  "question": "Should pre-processing functionality be supported in 6G L2?",
+  "options": [
+   {
+    "id": "I9.a",
+    "label": "Support pre-processing in 6G L2"
+   },
+   {
+    "id": "I9.b",
+    "label": "Do not introduce pre-processing / not needed now"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I10",
+  "title": "RLC segmentation approach",
+  "question": "Should 6G introduce an atomic RLC mode disabling segmentation for high data rates?",
+  "options": [
+   {
+    "id": "I10.a",
+    "label": "Introduce atomic RLC mode where segmentation is disabled and IP packets are delivered whole"
+   },
+   {
+    "id": "I10.b",
+    "label": "Retain existing RLC segmentation as in 5G"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I11",
+  "title": "L2 multiplexing architecture",
+  "question": "Should L2 multiplexing be split into MAC-level inter-LCH and upper-layer intra-LCH multiplexing?",
+  "options": [
+   {
+    "id": "I11.a",
+    "label": "Split multiplexing: MAC handles inter-LCH, upper layer handles intra-LCH"
+   },
+   {
+    "id": "I11.b",
+    "label": "Retain current single-layer multiplexing approach"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I12",
+  "title": "Intra-UE prioritization for 6G",
+  "question": "Should 6G support intra-UE prioritization across logical channels?",
+  "options": [
+   {
+    "id": "I12.a",
+    "label": "Support intra-UE prioritization in 6G"
+   },
+   {
+    "id": "I12.b",
+    "label": "Do not support intra-UE prioritization"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I13",
+  "title": "QoS flow to DRB remapping",
+  "question": "Should 6G enable dynamic QoS flow to DRB remapping in a simpler way than reflective QoS?",
+  "options": [
+   {
+    "id": "I13.a",
+    "label": "Study simplified QoS flow to DRB remapping mechanism"
+   },
+   {
+    "id": "I13.b",
+    "label": "Do not support dynamic QoS flow to DRB remapping"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I14",
+  "title": "Packet duplication for 6G",
+  "question": "Should packet duplication be supported for 6G use cases requiring high reliability/low latency?",
+  "options": [
+   {
+    "id": "I14.a",
+    "label": "Support packet duplication (at least over 2 legs) in 6G"
+   },
+   {
+    "id": "I14.b",
+    "label": "Defer decision pending further use case analysis"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I15",
+  "title": "Queue management and congestion notification in L2",
+  "question": "Should 6G L2 support faster queue management via SN gap indication and congestion notification in the L2 header?",
+  "options": [
+   {
+    "id": "I15.a",
+    "label": "Support SN gap indication and congestion notification in L2 header"
+   },
+   {
+    "id": "I15.b",
+    "label": "Do not add congestion notification to L2 header"
+   }
+  ],
+  "exclusive": false
+ },
+ {
+  "id": "I16",
+  "title": "Flexible routing within a QoS flow to separate LCHs",
+  "question": "Should upper UP support routing packets within a QoS flow to separate LCHs based on varying delay/reliability/importance?",
+  "options": [
+   {
+    "id": "I16.a",
+    "label": "Support flexible intra-QoS-flow routing to separate LCHs"
+   },
+   {
+    "id": "I16.b",
+    "label": "Do not support intra-QoS-flow routing to separate LCHs"
+   }
+  ],
+  "exclusive": true
+ }
+]

@@ -1,0 +1,187 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.c",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified RA design depends on RAN1 progress on whether and how 2-step RA will be supported in 6G.",
+   "quote": "the detailed design is dependent on RAN1 agreements on whether and how 2-step RA will be supported in 6G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A unified RNTI monitoring scheme could simplify receiver design and control channel monitoring.",
+   "quote": "a unified RNTI monitoring scheme could simplify aNB receiver design and control channel monitoring"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Shared RO with preamble-based differentiation reduces configuration complexity compared to full partitioning.",
+   "quote": "a shared RO with preamble-based differentiation could be sufficient to indicate the RA type while reducing configuration complexity"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The artificial split into two CG types causes unnecessary limitations such as static resource allocation and lack of automatic activation for Type 2.",
+   "quote": "This artificial split into two CG types, caused some unnecessary limitations"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single unified scheme allows full network configurability to match envisioned scenarios.",
+   "quote": "6G CG design shall strive to support both functionalities within a single scheme, to allow full aNB configurability to match the envisioned scenarios and requirements agreed in last RAN2 meeting."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combining CG and dynamic grant achieves the same goal as multi-occasion per period with better resource efficiency since DG size matches buffer size.",
+   "quote": "more efficient transmission scheme can be taken (as it is dynamic grant (DG) based), also the UL grant size will match well with the buffer size, comparing to potentially over dimensioned CG resources"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multi-occasion CG resources are potentially over-dimensioned compared to dynamic grants matched to actual buffer size.",
+   "quote": "comparing to potentially over dimensioned CG resources"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Studying new indication mechanisms increases overall spectral efficiency by avoiding blind detection and unnecessary retransmissions.",
+   "quote": "Certain indication from UE side could help to avoid/reduce such problems and increase the overall spectral efficiency."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR-style UTO-UCI introduces overhead and does not address fixed transmission schemes like conservative MCS selection.",
+   "quote": "this solution is not perfect and it is kind of overhead. In addition, it does not affect the RRC configured transmission schemes (e.g. fixed TB size, conservative MCS selection etc.)."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible LCID configuration avoids wasting reserved values for features not configured or supported by the UE.",
+   "quote": "many of the LCID or eLCID values reserved for the MAC CEs appear unnecessarily reserved for the UE not supporting or not configured with a certain feature"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static LCID reservation causes inefficiency and overhead that grows with increasing UE-specific features.",
+   "quote": "reducing inefficiency and overhead caused by the static reservation of LCID/eLCID values, given the increasing number of UE-specific features in 6G"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple simultaneous CG configurations enable supporting heterogeneous traffic types with different periodicities and parameters.",
+   "quote": "simultaneously supporting heterogeneous traffic types (e.g. voice, low-latency burst traffic, different traffic flows for the same XR use case)"
+  }
+ ],
+ "reported": []
+}

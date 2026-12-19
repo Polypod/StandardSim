@@ -1,0 +1,74 @@
+{
+ "_doc": "D4 weights: class base (companies.json) x (0.5 + 0.5 x min(1, Tdocs / volume_saturation_tdocs)). Edit class/weight per company or params; a rebuild keeps them.",
+ "params": {
+  "delegates_cap": 3,
+  "delegates_at_lead_tdocs": [
+   2,
+   4
+  ],
+  "volume_saturation_tdocs": 4,
+  "persona_budget_chars": 3000
+ },
+ "companies": {
+  "Ericsson": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead": 1,
+   "total": 1
+  },
+  "Kyocera": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 0,
+   "total": 1
+  },
+  "LG Electronics": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 0,
+   "total": 1
+  },
+  "OPPO": {
+   "class": "device",
+   "weight": 0.525,
+   "lead": 1,
+   "total": 2
+  },
+  "RAN2": {
+   "class": "other",
+   "weight": 0.312,
+   "lead": 1,
+   "total": 1
+  },
+  "Sharp": {
+   "class": "device",
+   "weight": 0.438,
+   "lead": 0,
+   "total": 1
+  },
+  "T-Mobile USA": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead": 0,
+   "total": 1
+  },
+  "Turkcell": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead": 0,
+   "total": 1
+  },
+  "Verizon": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead": 0,
+   "total": 1
+  },
+  "WILUS": {
+   "class": "ip",
+   "weight": 0.312,
+   "lead": 0,
+   "total": 1
+  }
+ }
+}

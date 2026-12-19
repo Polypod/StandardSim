@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues from established deployment maturity and specification precedent, restating its position with structured requirement lists until the working group accepts the framing; tone is firm and authoritative, yielding only when a competing delegate provides equally concrete implementation evidence that directly contradicts a factual claim."
+  },
+  {
+   "how": "Reinforces the senior delegate's positions by citing protocol design complexity and existing baseline architectures, repeating key objections across agenda items to maintain pressure; tone is persistent and detail-oriented, conceding minor wording adjustments but never abandoning the core argument without clear counter-evidence from multiple delegations."
+  }
+ ]
+}

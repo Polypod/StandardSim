@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Selective out-of-order delivery cannot guarantee in-order delivery within an SDF because the receiver does not know which SDF missing packets belong to.",
+   "quote": "As the receiver doesn't know which SDFs these missing packets belong to, it cannot decide whether SN = 2 is a previous packet from SDF2 or not."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Determining whether a received packet can be delivered out of order requires new signalling, adding complexity at the receiver.",
+   "quote": "It may be complicated for the RX to determine whether a received packet can be delivered to upper layer without waiting for reordering timer, due to potential need of new signalling."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Determining whether a received packet can be delivered out of order requires new signalling, adding complexity at the receiver.",
+   "quote": "It may be complicated for the RX to determine whether a received packet can be delivered to upper layer without waiting for reordering timer, due to potential need of new signalling."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple default DRBs reduce latency by more than 50% compared to single default DRB mapping.",
+   "quote": "By setting up multiple default DRBs, the latency can be reduced by more than 50% ."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Enhanced default DRB experience differentiates 6G from 5G and accelerates market adoption.",
+   "quote": "the enhanced default DRB user experience can serve as a key performance differentiator between 6G and 5G baseline services, thereby accelerating the market adoption of 6G."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating SDFs into different default DRBs removes PDCP receiver HOL blocking entirely.",
+   "quote": "As different SDFs can be separated in different DRBs, the PDCP receiver side HOL blocking issue is removed."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "The multiple default DRB solution is simple compared to selective out-of-order delivery alternatives.",
+   "quote": "Option 3 is simple."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic setup/release of default DRBs based on number of active SDFs reduces buffer consumption.",
+   "quote": "To reduce the buffer consumption and allow dynamic distribution of maximum supported number of DRBs among default DRBs and non-default DRBs, the actual number of default DRB instances can be adjusted dynamically based on the number of SDFs."
+  }
+ ],
+ "reported": []
+}

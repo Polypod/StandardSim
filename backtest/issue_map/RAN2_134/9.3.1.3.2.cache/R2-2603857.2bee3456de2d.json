@@ -1,0 +1,101 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Payload-based early indication has lower bit overhead than current Msg3/MsgA contents.",
+   "quote": "Carrying the early indication of UE features or feature combinations as part of the PUSCH payload results in lower bit overhead compared to the current payload contents."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Payload-based indication avoids separate discussion and simplifies handling of future 6G features.",
+   "quote": "Carrying early indication in payload can avoid separate discussion largely, and for potential future features of 6G, extension or reuse the reserved indication bits in the payload can avoid redundant and complex discussion on early indication."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Avoiding RA resource partitioning by using payload indication reduces specification complexity.",
+   "quote": "RAN2 is suggested to consider early indication in payload of PUSCH to avoid RA resource partitioning."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE indication on CG skipping allows network to reallocate unused resources improving efficiency.",
+   "quote": "UE indication on CG skipping status to the network to reallocate the unused CG resource to other UEs."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "L1/L2 signaling enables dynamic adjustment of CG parameters beyond RRC static configuration.",
+   "quote": "CG parameters modification based on L1/L2 signaling, including parameters currently configured by RRC as well as PUSCH transmission related parameters."
+  }
+ ],
+ "reported": []
+}

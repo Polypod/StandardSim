@@ -1,0 +1,59 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Semi-static RRC configuration leads to resource inefficiency and inability to adapt to varying data traffic",
+   "quote": "With the semi-static resource configuration schemes, there are some drawbacks in current NR CG configurations including resource inefficiency and inability to dynamically adapt data traffic for different data sizes and data types."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-based information enables dynamic adjustment of CG parameters to suit incoming data patterns",
+   "quote": "it would be beneficial to leverage UE-based information to support dynamic adjustment of resource allocation"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple Type 1/Type 2 CGs for different traffics lead to complicated LCP and SR procedures",
+   "quote": "Multiple Type 1/Type 2 configured uplink grant configured for different traffics (e.g., configurations allowing only specific URLLC LCHs to use Type-1 CG) can also lead to complicated LCP and Scheduling request procedures."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-initiated activation/deactivation reduces waste from unused CG occasions without frequent UTO-UCI signaling",
+   "quote": "the NW can recycle a sequence of unused resource without the need of frequent UTO-UCI from the UE."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UTO-UCI causes additional UL transmission overhead when multiple occasions are unused",
+   "quote": "UTO-UCI could lead to further UE transmission overhead due to multiple UL signaling for multiple unused transmission occasions."
+  }
+ ],
+ "reported": []
+}

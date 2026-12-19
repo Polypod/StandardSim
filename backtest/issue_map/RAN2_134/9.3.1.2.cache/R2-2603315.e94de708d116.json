@@ -1,0 +1,125 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Options A and B together can address all three dynamic QoS scenarios including intra-flow variation via PDU Set mechanisms.",
+   "quote": "Option A (1:1 mapping) and Option B (N:1 mapping) are collectively sufficient to support all three dynamic QoS scenarios agreed in RAN2 #133bis, specifically intra-flow QoS variation can be addressed by PDU Set-based mechanisms with Option A or Option B."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Option C introduces substantial AS-level complexity for a capability already achievable under the existing framework.",
+   "quote": "The normative additions required by Option C—split criteria signalling, per-RB HARQ/RLC configuration, and cross-RB in-order PDCP delivery—introduce substantial AS-level complexity for a capability that is already achievable under the existing bearer framework."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-packet RB selection introduces non-trivial UE-side processing overhead not present in Options A or B.",
+   "quote": "This per-packet decision-making requires the UE to continuously evaluate packet level indicators for all active RBs within the same QoS Flow, introducing non-trivial UE-side processing overhead that does not exist in Option A or Option B."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "PDCP reordering becomes substantially more complex when packets from the same flow arrive via different RBs with different delays.",
+   "quote": "Since a single QoS Flow is distributed across multiple RBs operating under independent HARQ processes and potentially different RLC modes, PDCP sequence number management and reordering become substantially more complex."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic updates under Option C incur overhead comparable to DRB reconfiguration under Options A or B, negating its advantage.",
+   "quote": "Critically, any update to QoS attribute under Option C necessitates revising the RB-selection rules and redistributing in-flight packets across RBs—a process whose overhead is comparable to DRB reconfiguration under Options A or B."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SA2 adaptive QoS solutions do not require a new mapping paradigm; existing Options A/B suffice.",
+   "quote": "none of these solutions necessitate a new QoS Flow to RB mapping paradigm. The existing framework with Option A (1:1 mapping) and Option B (N:1 mapping), is fully capable of supporting these adaptive QoS solutions."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "5G XR L2 enhancements form a solid baseline that should be adapted and enhanced for 6G services.",
+   "quote": "AS-level functionalities developed for XR in 5G NR—including assistance information for service awareness, latency-aware scheduling (LCP prioritization, prediction-based scheduling), delay-aware ARQ, early packet discard, and finer BSR granularity—form a solid baseline for 6GR and should be adapted and enhanced to address the broader requirements of mobile AI and immersive communication services."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDU Set-based handling originally for XR can be effectively reused for AI and immersive services in 6G.",
+   "quote": "PDU Set-based QoS handling, initially developed for 5G XR, can be effectively reused and enhanced for AI and immersive communication services in 6G, supported by per-PDU and per-PDU Set information for adaptive QoS management."
+  }
+ ],
+ "reported": []
+}

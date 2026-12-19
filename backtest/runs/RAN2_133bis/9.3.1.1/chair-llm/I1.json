@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I1.a": 0.25
+ },
+ "reason": "Although merging has majority weighted support (63%), Huawei and HiSilicon raise sustained, substantive objections spanning DC data splitting, CU-DU split architecture impact, handover window reset, and data duplication—these are architectural concerns that RAN2 cannot dismiss; Ericsson's objection to option I1.b is weaker and more limited in scope, but neither option can command broad agreement without major-company consensus, so the issue most likely ends without agreement or is deferred pending further study."
+}

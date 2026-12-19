@@ -1,0 +1,335 @@
+{
+ "meeting": "RAN2#134",
+ "agenda_item": "9.3.1.1",
+ "method": "merit-rule",
+ "predictions": [
+  {
+   "id": "c-I1.a",
+   "text": "PDCP/RLC architecture and SN framework: Separate PDCP and RLC layers with separate SNs (NR baseline) (e.g. For a separate PDCP and RLC layer architecture, take the following 5G PDCP and RLC SN-based functionality as a baseline: - PDCP performs security, in-order delivery, header compression, duplicate dete)",
+   "status": "agreed",
+   "p": 0.579,
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "c-I1.b",
+   "text": "PDCP/RLC architecture and SN framework: Separate PDCP and RLC layers with a single common SN (e.g. The impact of Single SN on overhead and processing is as follows: - Header reduction by up to 2 bytes in the combined L2 header (for the first segment of the PDU). - Depending on layering (e.g., merge)",
+   "status": "agreed",
+   "p": 0.236,
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "c-I1.c",
+   "text": "PDCP/RLC architecture and SN framework: Merged PDCP-RLC layer with a single common SN (e.g. RAN2 to study unified window and retransmission mechanism under the assumption of a merged layer protocol design rather than under separate PDCP-RLC layer design.)",
+   "status": "agreed",
+   "p": 0.185,
+   "issue": "I1",
+   "option": "I1.c"
+  },
+  {
+   "id": "c-I2.a",
+   "text": "Segmentation function placement: At RLC (or merged PDCP-RLC) layer as in NR (e.g. PDCP and RLC support the following functionalities respectively: - PDCP: SN assignment, security protection, header compression, SDU discard, duplicate detection and discard, reordering, PDCP re-estab)",
+   "status": "agreed",
+   "p": 0.186,
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "c-I2.b",
+   "text": "Segmentation function placement: Moved to MAC sublayer (e.g. To move the segmentation and reassembly from the RLC to the MAC sublayer.)",
+   "status": "agreed",
+   "p": 0.383,
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "c-I2.c",
+   "text": "Segmentation function placement: Disabled (atomic mode): SDUs delivered without segmentation at least when grant exceeds SDU size (e.g. 6G can deliver packets of 1500 octets, at IP level, without causing any fragmentation.)",
+   "status": "agreed",
+   "p": 0.431,
+   "issue": "I2",
+   "option": "I2.c"
+  },
+  {
+   "id": "c-I3.a",
+   "text": "L2 retransmission unification: Keep PDCP and RLC retransmissions separate (NR baseline) (e.g. Do not support unified L2 retransmission: Keep PDCP and RLC retransmissions separate.)",
+   "status": "agreed",
+   "p": 0.831,
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "c-I3.b",
+   "text": "L2 retransmission unification: Unified L2 retransmission at PDCP level (e.g. All L2 retransmission mechanisms are integrated into PDCP for common L2 retransmission functionality.)",
+   "status": "agreed",
+   "p": 0.002,
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "c-I3.c",
+   "text": "L2 retransmission unification: Unified L2 retransmission at RLC level",
+   "status": "agreed",
+   "p": 0.012,
+   "issue": "I3",
+   "option": "I3.c"
+  },
+  {
+   "id": "c-I3.d",
+   "text": "L2 retransmission unification: Unified L2 retransmission only feasible under merged-layer architecture (e.g. RAN2 to study unified window and retransmission mechanism under the assumption of a merged layer protocol design rather than under separate PDCP-RLC layer design.)",
+   "status": "agreed",
+   "p": 0.155,
+   "issue": "I3",
+   "option": "I3.d"
+  },
+  {
+   "id": "c-I4.a",
+   "text": "Unified L2 status report: Support unified L2 status report (e.g. RAN2 to study how RLC Status control PDU can be efficiently adapted to small grants.)",
+   "status": "agreed",
+   "p": 0.962,
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "c-I4.b",
+   "text": "Unified L2 status report: Keep separate RLC and PDCP status reports (NR baseline)",
+   "status": "agreed",
+   "p": 0.038,
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "c-I5.a",
+   "text": "RLC mode design: Keep separate AM and UM modes as in NR (TM also retained) (e.g. Legacy AM and UM can be as baseline of 6G data transfer modes. Further enhancements to AM or UM can be studied case by case.)",
+   "status": "agreed",
+   "p": 0.135,
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "c-I5.b",
+   "text": "RLC mode design: Unified RLC mode combining AM and UM functionality (e.g. Study common framework in 6G RLC for AM and UM operation, where retransmissions may be triggered based on FARQ or polled RLC status reporting, if configured.)",
+   "status": "agreed",
+   "p": 0.182,
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "c-I5.c",
+   "text": "RLC mode design: Enhanced AM as primary mode with flexible reliability-latency configuration; keep simple UM for low-latency services (e.g. RLC UM is kept in 6G as a simple RLC mode with no feedback or complex window management)",
+   "status": "agreed",
+   "p": 0.683,
+   "issue": "I5",
+   "option": "I5.c"
+  },
+  {
+   "id": "c-I6.a",
+   "text": "SDU/PDU discard enhancement: 5G timer-based discard as baseline with minor enhancements (e.g. 5G SDU discarding mechanism can be a baseline for 6GR, i.e. including timer based SDU discard, PDU Set discard and PSI based SDU discard. Further enhancement and more granular discarding and congestio)",
+   "status": "agreed",
+   "p": 0.004,
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "c-I6.b",
+   "text": "SDU/PDU discard enhancement: Adaptive discard based on remaining delay budget, application awareness, and QoE (e.g. RAN2 to study how to enhance PDCP/RLC discarding mechanisms in 6G to achieve the following goals, if possible - Adapt to application QoE and path latency variations in determining what to discard. - S)",
+   "status": "agreed",
+   "p": 0.869,
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "c-I6.c",
+   "text": "SDU/PDU discard enhancement: RAN end-to-end packet discard timer spanning full L2 delivery (e.g. RAN2 to consider defining a RAN end-to-end (e2e) packet discard timer, which in the broadest scope is defined from the packet enters the Tx PDCP entity until the Rx PDCP entity delivers PDCP SDU to up)",
+   "status": "agreed",
+   "p": 0.127,
+   "issue": "I6",
+   "option": "I6.c"
+  },
+  {
+   "id": "c-I7.a",
+   "text": "Reordering enhancement: NR PDCP reordering as baseline with study of enhancements (e.g., reduce excessive delays, support multi-flow DRBs) (e.g. PDCP and RLC support the following functionalities respectively: - PDCP: SN assignment, security protection, header compression, SDU discard, duplicate detection and discard, reordering, PDCP re-estab)",
+   "status": "agreed",
+   "p": 0.138,
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "c-I7.b",
+   "text": "Reordering enhancement: Configurable per-bearer or per-packet in-order vs. out-of-order delivery policy (e.g. RAN2 to study how to enhance PDCP reordering in 6G to achieve the following goals, if possible: - Adapt to application QoE needs - Reduce memory usage at high DL throughput - Support multiple flows in)",
+   "status": "agreed",
+   "p": 0.405,
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "c-I7.c",
+   "text": "Reordering enhancement: Selective ordering: only reorder packets that require it (e.g. 6GR supports selective ordering of packets where reordering and in-order delivery is only applicable for packets that require ordering.)",
+   "status": "agreed",
+   "p": 0.457,
+   "issue": "I7",
+   "option": "I7.c"
+  },
+  {
+   "id": "c-I8.a",
+   "text": "Congestion management mechanisms: Rate control (extend R19 UL rate control, study DL rate control); no per-packet L2 overhead (e.g. For congestion management, RAN2 focuses on solutions that do not introduce per-packet overhead. Control signaling to indicate flow congestion can be further studied to assess performance benefits.)",
+   "status": "agreed",
+   "p": 0.306,
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "c-I8.b",
+   "text": "Congestion management mechanisms: ECN marking in L2 header plus discarding/SN gap reporting (e.g. 6GR supports SN gap report for congestion scenario.)",
+   "status": "agreed",
+   "p": 0.389,
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "c-I8.c",
+   "text": "Congestion management mechanisms: Combination of rate control, ECN, and discarding mechanisms (e.g. Support faster queue management as an component of 6G RAN, i.e. a) for packet drops, support SN gap indication, and b) for packet marking, support explicit congestion notification in L2 header.)",
+   "status": "agreed",
+   "p": 0.306,
+   "issue": "I8",
+   "option": "I8.c"
+  },
+  {
+   "id": "c-I9.a",
+   "text": "Compression framework: ROHC only (NR baseline)",
+   "status": "agreed",
+   "p": 0.005,
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "c-I9.b",
+   "text": "Compression framework: Unified compression framework including ROHC, UDC, EHC, and SCHC (e.g. RAN2 to study a unified compression framework including ROHC, UDC, EHC and SCHC.)",
+   "status": "agreed",
+   "p": 0.775,
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "c-I9.c",
+   "text": "Compression framework: Study UDC and SCHC in addition to ROHC (without full unification) (e.g. Study compression mechanism for 6G including UDC and SCHC, in addition to ROHC.)",
+   "status": "agreed",
+   "p": 0.22,
+   "issue": "I9",
+   "option": "I9.c"
+  },
+  {
+   "id": "c-I10.a",
+   "text": "PDCP duplication support: Support CA duplication and split bearer as in NR (e.g. 6G UP supports spectrum aggregation based PDCP duplication (i.e. CA duplication as in NR).)",
+   "status": "agreed",
+   "p": 0.603,
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "c-I10.b",
+   "text": "PDCP duplication support: Do not support PDCP duplication; rely on MAC-layer alternatives (e.g. 6GR does not need to support PDCP packet duplication.)",
+   "status": "agreed",
+   "p": 0.397,
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "c-I11.a",
+   "text": "Control PDU SN assignment and transport: No SN for control PDUs (NR baseline); same LCH as data (e.g. L2 control PDU does not have SN, same as NR.)",
+   "status": "agreed",
+   "p": 0.265,
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "c-I11.b",
+   "text": "Control PDU SN assignment and transport: Assign SN to control PDUs; same LCH as data (e.g. With single SN design, SN should also be assigned to Control PDUs.)",
+   "status": "agreed",
+   "p": 0.454,
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "c-I11.c",
+   "text": "Control PDU SN assignment and transport: No SN for control PDUs; separate LCH for control vs. data (e.g. Design separate paths for L2 control signal and user data.)",
+   "status": "agreed",
+   "p": 0.281,
+   "issue": "I11",
+   "option": "I11.c"
+  },
+  {
+   "id": "c-I12.a",
+   "text": "L2 header format complexity: Simplify header formats; avoid complex fragmented structures even at some overhead cost (e.g. The Layer 2 PDU format/header design philosophy largely aimed at optimizing overhead “down to the last bit”. While this approach minimizes signaling overhead, it has resulted in complex and fragmented)",
+   "status": "agreed",
+   "p": 0.365,
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "c-I12.b",
+   "text": "L2 header format complexity: Introduce lower-layer header indication so receiver can parse variable sub-layer header structures (e.g. RAN2 consider introducing header indication at the lower layer to indicate the header structure of each sub-layer, such that the receiver can determine the header structure of a PDU before processing )",
+   "status": "agreed",
+   "p": 0.365,
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "c-I12.c",
+   "text": "L2 header format complexity: Maintain optimized overhead down to bit-level as in NR (e.g. RAN2 to study splitting L2 multiplexing function into a MAC-level inter-LCH multiplexing and an upper layer intra-LCH multiplexing for 6GR, for the sake of both pre-processing and reduced L2 header ov)",
+   "status": "agreed",
+   "p": 0.27,
+   "issue": "I12",
+   "option": "I12.c"
+  },
+  {
+   "id": "c-I13.a",
+   "text": "Pre-processing support: Support pre-processing functionality in 6G (e.g. RAN2 to study splitting L2 multiplexing function into a MAC-level inter-LCH multiplexing and an upper layer intra-LCH multiplexing for 6GR, for the sake of both pre-processing and reduced L2 header ov)",
+   "status": "agreed",
+   "p": 0.746,
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "c-I13.b",
+   "text": "Pre-processing support: Do not specifically target pre-processing; defer to implementation",
+   "status": "agreed",
+   "p": 0.254,
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "c-I14.a",
+   "text": "XR functions from Day-1: Yes, support existing XR functions plus further enhancements from Day-1 (e.g. 5G SDU discarding mechanism can be a baseline for 6GR, i.e. including timer based SDU discard, PDU Set discard and PSI based SDU discard. Further enhancement and more granular discarding and congestio)",
+   "status": "agreed",
+   "p": 0.659,
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "c-I14.b",
+   "text": "XR functions from Day-1: Use as baseline but prioritize new enhanced mechanisms over legacy ones (e.g. PDCP SDU discarding mechanism for R18 XR is baseline for L2 SDU discarding in 6G.)",
+   "status": "agreed",
+   "p": 0.341,
+   "issue": "I14",
+   "option": "I14.b"
+  },
+  {
+   "id": "c-I15.a",
+   "text": "Segmentation security vulnerability: Yes, study mitigation (e.g., move segmentation above integrity protection or reconsider segmentation support) (e.g. RAN2 to study the potential vulnerability issue associated with segmentation/reassembly without integrity protection/verification.)",
+   "status": "agreed",
+   "p": 0.382,
+   "issue": "I15",
+   "option": "I15.a"
+  },
+  {
+   "id": "c-I15.b",
+   "text": "Segmentation security vulnerability: Not needed now; rely on lower-layer security or accept residual risk",
+   "status": "agreed",
+   "p": 0.618,
+   "issue": "I15",
+   "option": "I15.b"
+  }
+ ]
+}

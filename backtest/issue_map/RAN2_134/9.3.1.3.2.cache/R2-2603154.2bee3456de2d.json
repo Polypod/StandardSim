@@ -1,0 +1,149 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Common RNTI and RAR format reduce both network complexity and UE processing effort.",
+   "quote": "The common RNTI can reduce both RNTI space utilization, the UE PDCCH monitoring complexity, and UE power consumption."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A common RAR format enables the network to combine responses for different RA types into a single MAC PDU.",
+   "quote": "the network can combine responses for various UEs into a single MAC PDU regardless of their RA type."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate RNTIs in NR limited gNB flexibility to multiplex different RA responses.",
+   "quote": "it limited the gNB's flexibility to multiplex different RA responses within a single DL control message or data unit."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback from 2-step to 4-step prevents severe performance degradation from a single payload decoding failure.",
+   "quote": "This ensures that a single payload decoding failure does not result in a severe degradation of the user's service quality."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Msg3 offers much larger payload capacity than Msg1 for early indications.",
+   "quote": "Compared to Msg1, it will offer a much larger payload capacity if the first phase of 6GR considers the extensibility of the early indication."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR Type-1 and Type-2 CG are duplicated functionalities with similar purposes.",
+   "quote": "these two types may be considered as duplicated functionalities with similar purposes."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified CG combines stability of Type 1 with agility of Type 2 for efficient resource management.",
+   "quote": "This hybrid approach combines the stability of Type 1 with the agility of Type 2. It allows efficient resource management regardless of the traffic burstiness or periodicity."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL skipping minimizes inter-cell and intra-cell interference by avoiding unnecessary transmissions when buffer is empty.",
+   "quote": "By making UL skipping a baseline feature, 6G can naturally minimize both inter-cell and intra-cell interference."
+  }
+ ],
+ "reported": []
+}

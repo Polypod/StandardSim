@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I3.a": 0.85
+ },
+ "reason": "Separation has the strongest weighted backing (55%) from major implementers, while unification options suffer from fundamental architectural objections—especially CU-DU split latency and security-key-change complications—and no single unification option can achieve broad support without sustained objections from multiple major companies."
+}

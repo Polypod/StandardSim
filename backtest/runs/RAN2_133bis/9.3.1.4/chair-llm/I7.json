@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I7.e": 0.35
+ },
+ "reason": "Option I7.e (map different QoS flows to different DRBs as an implementation matter) has the strongest backing at 33% from Qualcomm/ZTE/Sanechips, aligns with existing 1:1 or N:1 mapping principles already defined by RAN2/SA2, and avoids new PDCP complexity; however Xiaomi/MediaTek/CMCC raise strong practical counterarguments about dynamic short-lived connections and scalability making full agreement unlikely, so the meeting most likely records this as a working assumption while leaving room for further discussion or FFS on edge cases."
+}

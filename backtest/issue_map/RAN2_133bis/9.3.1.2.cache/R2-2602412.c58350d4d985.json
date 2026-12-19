@@ -1,0 +1,201 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "item": "O4a",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4b",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5a",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5b",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5c",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5a",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5b",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing static QoS cannot adapt to dynamically variable requirements of emerging 6G services.",
+   "quote": "The existing static QoS mechanism is inherently incapable of adapting to such dynamicity."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN direct adjustment of QoS ensures timeliness and reliability for time-critical services like AI/ML.",
+   "quote": "the RAN directly adjusts the QoS requirements of services according to real-time conditions and adapts to the frequent changes of IP addresses and 5‑tuples, so as to ensure the timeliness and reliability of data transmission and processing"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent IP 5-tuple changes cause unpredictable QoS rule changes that challenge scalability of existing mechanisms.",
+   "quote": "Dynamically varying IP 5‑tuples directly leads to frequent and unpredictable changes in the corresponding QoS rules and mappings."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoE metrics alone are insufficient because they do not directly reflect user perceived experience unlike QoS which only captures transport performance.",
+   "quote": "Although QoS can characterize objective network performance, e.g., throughput, latency, and packet loss rate, it does not provide a direct or stable reflection of the user perceived experience."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reusing the existing QMC framework avoids building new measurement infrastructure from scratch.",
+   "quote": "QoE measurement collection can be reused in service awareness information collection in 6G."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Abstracted standardized metrics allow RAN service-aware management without needing full application semantics.",
+   "quote": "Abstracted and standardized metrics on round-trip time, synchronization tightness and update urgency allow RAN2 to perform service‑aware resource management without requiring full application semantics."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RVQoE enables RAN to evolve from transport-only awareness to service state-aware optimization.",
+   "quote": "The introduction of RVQoE enables the network to evolve from being transport performance-aware only towards service state-aware, thereby allowing the RAN to gradually acquire service-oriented awareness capabilities."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Operators need QoE-based optimization to evaluate and improve service quality beyond raw KPIs.",
+   "quote": "QoE has been extensively studied in academia and has gradually become an important basis for PLMN operator to evaluate service quality and perform network optimization"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple mapping options (A-D) are needed to support differentiated PDU set/data burst handling within single or multiple QoS flows.",
+   "quote": "No matter one or multiple QFI flows assigned in CN, the gNB/UE is expected differentiated a cluster of PDU set or data burst in single dynamic QoS flow with different DRBs/LCHs to execute QoS processing."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN should study QoS architecture options in coordination with SA2 decisions rather than unilaterally.",
+   "quote": "RAN2 needs to study the options for service-awareness QoS architecture with considering the SA2 decision on QoS framework enhancement"
+  }
+ ],
+ "reported": []
+}

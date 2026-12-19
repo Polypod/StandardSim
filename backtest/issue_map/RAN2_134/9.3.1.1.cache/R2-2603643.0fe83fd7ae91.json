@@ -1,0 +1,89 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged sub-layer reduces header overhead and prevents duplicated SN space",
+   "quote": "a merged sub-layer is more beneficial to reduce the header overhead as well as prevent duplicated SN space"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merging ensures PDCP and RLC functionalities are tightly-bound enabling more efficient processing",
+   "quote": "Such merging would also ensure that the current functionalities of PDCP and RLC are tightly-bound enabling more efficient processing of user data."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merged layer avoids need for inter-layer communication for SN reuse",
+   "quote": "Such a new sub-layer also avoids the need for any inter-layer communication that may be required to ensure that the SN is reused."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unified retransmission at higher L2 (PDCP) degrades FARQ latency benefit due to F1 interface delay",
+   "quote": "if such a unified L2 retransmission function lies in a higher L2 (e.g., PDCP) – it may degrade the latency benefit offered by FARQ due to the added latency of the F1 interface."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Placing PDCP retransmissions at lower L2 (RLC) adds complexity during inter-DU handover",
+   "quote": "Placing the PDCP retransmissions at a lower L2 (e.g., RLC) may bring additional complexity during handover specifically relating to the inter-DU scenario."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Designing unified L2 retransmissions at higher L2 is simpler despite FARQ trade-off",
+   "quote": "it would be simpler to design a unified L2 retransmissions at a higher L2 layer although the trade-off between the FARQ benefits must then be carefully considered."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Designing a unified status report format is not very difficult given segment info is only included when needed",
+   "quote": "since the segment information is only included when missing segments are identified at the RLC receiving entity, it is not very difficult to design a unified status report format."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Common status report is particularly beneficial under merged layer architecture",
+   "quote": "This may be particularly beneficial if a merged layer (PDCP and RLC) is supported in 6G."
+  }
+ ],
+ "reported": []
+}

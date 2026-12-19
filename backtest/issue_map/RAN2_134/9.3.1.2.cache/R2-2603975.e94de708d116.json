@@ -1,0 +1,71 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static QoS mechanisms cannot adapt to dynamically varying requirements of 6G services like XR and mobile AI",
+   "quote": "The existing static QoS mechanism is inherently incapable of adapting to such dynamicity."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Different data types within a service require different PDB values, necessitating multiple pre-configured discard timer values per DRB",
+   "quote": "text may require higher reliability, while images may require lower latency. Therefore, the PDB may vary dynamically resulting in different packet discard mechanisms."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current LCP transmission rate cannot adapt when traffic bit rate changes dynamically (e.g., from text to image)",
+   "quote": "Currently, the transmission rate supported by LCP cannot be dynamically changed. As the traffic of a service changes, e.g. from text to image, its bit rate also changes, thus requiring a dynamic LCP to adapt to this type of service."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ARQ/HARQ selection should be dynamically switchable based on PER requirement changes within a flow",
+   "quote": "When the PER requirement drops, reliability can be achieved solely by relying on HARQ. Conversely, the reliability needs to be guaranteed by ARQ."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A single DRB may carry packets with different QoS requirements, so intra-DRB differentiation via L2 functions is needed rather than 1:N mapping",
+   "quote": "For the last two options, a QoS flow maps to one DRB. Therefore, one DRB may carry different packets with different QoS requirements."
+  }
+ ],
+ "reported": []
+}

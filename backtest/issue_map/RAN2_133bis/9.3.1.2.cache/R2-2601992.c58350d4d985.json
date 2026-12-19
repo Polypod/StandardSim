@@ -1,0 +1,231 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O13",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "O14",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O15",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O16",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O17",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN-based classification enables detection of burst patterns and efficient resource allocation, demonstrated by 3x RB usage reduction.",
+   "quote": "Experiment results on a real-time wireless platform with an AI-enabled application exhibiting uplink data bursts, shows up to a 3x reduction in RB usage per slot for burst data packets between a high priority flow compared to another flow configured with burst-aware scheduling."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet granularity enables more lightweight and efficient differentiated treatment than per-DRB granularity.",
+   "quote": "QoS handling at per-packet or per-packet-group granularity can enable more lightweight and efficient differentiated treatment compared to per-DRB granularity."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer QoS granularity reduces resource over-provisioning by matching allocation to instantaneous traffic characteristics.",
+   "quote": "Finer QoS granularity can reduce resource over-provisioning by allowing resource allocation to better match the instantaneous traffic characteristics."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Burst information in BSR enables up to 4x latency improvement and 1.6x resource efficiency gain.",
+   "quote": "Scheduler timely knowledge of burst information for the uplink in a BSR enables up to 4x improvement in burst transmission latency, and up to 1.6x in resource usage efficiency per slot compared to best effort and high priority QoS flow respectively."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS parameter ranging with network control enables fast and low-overhead adjustments without frequent reconfiguration signaling.",
+   "quote": "6GR supports QoS parameter ranging with dynamic network control of applicable configuration to enable fast and low-overhead QoS adjustments."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static QoS configurations lead to suboptimal performance under time-varying conditions.",
+   "quote": "Static QoS configurations (e.g., fixed QoS parameters per flow or DRB) may lead to suboptimal performance under time-varying conditions."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent QoS reconfiguration via higher-layer signaling introduces latency and overhead limiting responsiveness.",
+   "quote": "Frequent QoS reconfiguration via higher-layer signaling may introduce latency and signaling overhead, limiting responsiveness to fast traffic or channel variations."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoE degradation is not always observable from QoS metrics alone, motivating incorporation of QoE measurements.",
+   "quote": "QoE degradation may not always be directly observable from QoS metrics alone, motivating mechanisms that incorporate QoE-related measurements."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic mapping of PDUs to QoS configurations based on classification outcome improves resource efficiency and responsiveness.",
+   "quote": "Flexible and dynamic mapping of packets to QoS treatment based on packet classification results enables the RAN to efficiently support highly dynamic and irregular changes in traffic characteristics, including intra-flow QoS differentiation."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE-autonomous selection within configured range leverages real-time UE awareness to improve responsiveness.",
+   "quote": "6GR supports UE-autonomous selection of QoS parameters within network-configured range to improve latency and responsiveness."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,141 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "1:N mapping is premature because RAN2 lacks common view on SN operation and PDCP/RLC functions, making impact assessment difficult.",
+   "quote": "Considering that RAN2 is still discussing PDCP/RLC functions and that there is not yet a common view on the SN operation, it is difficult to properly assess the impact of such architecture at this stage."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fast L2 adaptation can be achieved through dynamic RB parameter adaptation instead of pre-configuring multiple RBs with different L2 parameters.",
+   "quote": "if the motivation is fast L2 adaptation, e.g. changing the L2 treatment depending on load, congestion, or channel conditions, this appears to be a problem that may be addressed by dynamic RB parameter adaptation instead of pre-configuring multiple RBs with different L2 parameters and switching between them."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current 1:1 and N:1 mappings already provide sufficient flexibility for many cases where different QoS flows can be mapped to the same RB.",
+   "quote": "In our view, this already provides sufficient flexibility for many cases where different QoS flows can be mapped to the same RB."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Defining RAN mechanisms based on transport-specific packet identities like TCP ACK introduces unnecessary complexity without clear benefit.",
+   "quote": "we do not yet see a strong scenario or clear benefit that would justify introducing application- or transport- specific packet handling as a 6G Day-1 baseline."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "TCP ACK differentiated treatment can already be handled via existing 5G QoS framework principles with separate QoS flows and OOD delivery.",
+   "quote": "If TCP ACK packets do not carry TCP payload, i.e., TCP ACKs are irrelevant to the TCP data packets on the same direction, a specific QoS Flow configured for TCP ACKs and DRB with out-or-order delivery (OOD) for TCP ACKs could be configured based on the principles of 5G QoS framework."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-configured L2 parameter sets allow UE to select suitable parameters while keeping RB structure unchanged and network in control.",
+   "quote": "pre-configuring multiple L2 parameter sets may be a useful direction to support more flexible QoS adaptation compared to preparing multiple RB/RLCs because it could allow the UE to select the most suitable parameter set depending on the situation, while keeping the basic RB structure unchanged, i.e., still the network has control of it."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Pre-configured parameter sets avoid unnecessary complexity in RB switching and associated PDCP/RLC operations.",
+   "quote": "pre-configuring multiple L2 parameter sets would provide sufficient flexibility for dynamic L2 adaptation while avoiding unnecessary complexity in RB switching and associated PDCP/RLC operations."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Parameter ranges cover wider radio conditions without requiring separate RB/RLC configuration per case.",
+   "quote": "parameter ranges could also be configured, so that a wider set of radio conditions, load levels, or congestion situations can be covered without requiring a separate RB/RLC configuration for each case."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple RBs/RLCs for switching require significant impacts on both UE and RAN node implementation.",
+   "quote": "they will require more impacts in UE and RAN node. From RAN node side, it needs to determine in advance how the traffic within the QoS Flow or DRB will be multiplexed through different L2 user plane paths. From UE side, it needs to perform a more sophisticated classification action to determine the required switching per packet."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-configured parameter sets linked to QoS attribute profiles enable dynamic selection without CN-driven flow switching overhead.",
+   "quote": "pre-configuring multiple L2 parameter sets may be a useful direction to support more flexible QoS adaptation compared to preparing multiple RB/RLCs because it could allow the UE to select the most suitable parameter set depending on the situation, while keeping the basic RB structure unchanged, i.e., still the network has control of it."
+  }
+ ],
+ "reported": []
+}

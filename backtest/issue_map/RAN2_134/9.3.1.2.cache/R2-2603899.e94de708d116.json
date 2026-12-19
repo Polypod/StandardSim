@@ -1,0 +1,103 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Frequent RRC reconfigurations should be avoided to reduce signaling overhead and mitigate performance impact, motivating dynamic switching of RAN configurations instead.",
+   "quote": "Frequent reconfigurations in RAN should be avoided to reduce the signaling overhead and mitigate impact on performance."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "5G lacks packet-level synchronized transmission in AS layer, making it unable to adequately support multi-modal service synchronization.",
+   "quote": "5G cannot support synchronization transmission well among QoS flows of one multi-modal Service due to lack of packet level synchronized transmission in AS layer."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Application-level synchronization only works well when underpinned by packet-level synchronized transmission in AS.",
+   "quote": "Even if the application level synchronized transmission can be applied, it can only work well based on the achieved packet level synchronized transmission in AS layer."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet-level synchronization across QoS flows is needed to guarantee user experience for immersive communication use cases.",
+   "quote": "the packet level synchronization across QoS flows of multi-modality service needs to be achieved in 6GR to guarantee user experience."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Immersive Communication has similar or higher QoS requirements than NR XR, so existing XR features are a natural baseline for 6G.",
+   "quote": "The Immersive Communication service has a similar or higher QoS requirements than XR in NR, as a result, these XR features of NR can be considered in 6GR possibly combined with other new features in 6G"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Whether per-packet in-order delivery within a QoS flow is needed depends on SA2 output, so RAN2 should not commit prematurely.",
+   "quote": "whether in order delivery requirement per packet level within one QoS flow exists or not depends on SA2 output. So we can wait for more information from SA2 according to its status."
+  }
+ ],
+ "reported": []
+}

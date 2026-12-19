@@ -1,0 +1,205 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "1:N mapping enables differentiated L2 parameter configuration per DRB for packets with different importance within the same QoS flow",
+   "quote": "By allowing a single QoS flow to be split and mapped into multiple DRBs based on packet characteristics (e.g., importance or reliability requirements), the network can configure differentiated L2 parameters for each DRB."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "1:N mapping resolves HOL blocking by isolating packets with different requirements into separate DRBs",
+   "quote": "Since packets with different delay or reliability requirements are isolated into separate DRBs, the loss or delayed delivery of a less important packet in one DRB will not block the in-order delivery of critical packets in another DRB."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "1:N mapping may cause out-of-order delivery but this is acceptable for XR/AI applications",
+   "quote": "Although 1:N mapping may result in out-of-order delivery to the upper layers at the receiver side, this is generally acceptable for XR or AI applications, as the application layer is capable of handling reordering."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Under legacy mapping all packets in a QoS flow get identical L2 treatment forcing the most stringent configuration",
+   "quote": "If a single QoS flow contains a mix of high important packets (e.g., XR I-frames, TCP ACKs, or critical AI tokens) and non-important packets (e.g., P/B-frames, regular data packets, or error-tolerant AI tokens), the network is forced to configure the DRB to meet the most stringent requirement."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "UE autonomously changing parameters without reporting impacts network scheduling alignment",
+   "quote": "If the UE implicitly applies a new set of LCP parameters, the network resource allocation may become misaligned with the UE's actual transmission behavior, leading to inefficient resource utilization or unexpected QoS degradation."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CE request for pre-configured set activation ensures predictable network scheduling while maintaining dynamic QoS adaptation",
+   "quote": "to ensure predictable and efficient network scheduling while maintaining the dynamic nature of the QoS adaptation, it is desirable for the UE to explicitly request the activation of a specific pre-configured set"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Reporting only buffered data is insufficient; network needs total future data amount for efficient scheduling",
+   "quote": "Unlike the BSR, which only indicates the data currently available in the UE's buffer, reporting the data burst information allows the network to identify the total amount of future data."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predictive burst reporting via MAC CE prior to first packet allows proactive UL resource reservation",
+   "quote": "the network receives the information in advance, allowing it to proactively prepare for UL resource allocation"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Pre-arrival prediction may lead to severe system-wide uplink resource wastage if predictions are inaccurate across multiple UEs",
+   "quote": "it is likely that multiple UEs within a cell will report their data burst information. If the expected information from these UEs is inaccurate, Option 1 could lead to severe uplink resource wastage across the system."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC-aware discard avoids unnecessary transmission of redundant packets once reconstruction target is met",
+   "quote": "Avoiding the transmission of these redundant packets over the radio interface can significantly reduce unnecessary radio resource usage."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS flow level synchronization is insufficient; packet-level synchronization needed to meet inter-modality thresholds",
+   "quote": "The QoS flow level support for multi-modal traffic (e.g., to apply the same QoS handling for associated QoS flows or to ensure same average transmission delay for data in associated QoS flows) may not be sufficient and packet level support for multi-modal traffic would be needed to ensure the synchronization between two data units"
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CN-only compensation insufficient for dynamic NTN tethering delay components; RAN needs dynamic info for service-aware operation",
+   "quote": "handling all delay components only through CN-side PDB compensation may not be sufficient to support dynamic service-aware RAN operation"
+  }
+ ],
+ "reported": []
+}

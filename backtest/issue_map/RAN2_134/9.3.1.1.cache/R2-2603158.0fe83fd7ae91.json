@@ -1,0 +1,209 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "AM has unique characteristics (status reporting, retransmission, polling) that cannot be meaningfully unified with UM",
+   "quote": "AM has status reporting and retransmission mechanisms whereas UM does not. Also, AM has a polling mechanism to request a status report whereas UM does not."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Unification gain is questionable because AM requires more complicated variable and RX window mechanism for ARQ",
+   "quote": "However, AM needs more complicated variable and RX window mechanism for ARQ. It is questionable how much unification gain can be achieved."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Placing unified retransmission in one location causes performance degradation for the other function",
+   "quote": "Thus, either RLC retransmission and PDCP retransmission will have some performance degradation or even infeasible."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The two retransmission mechanisms lack commonality in operation beyond the act of retransmission itself",
+   "quote": "Moreover, those two retransmission mechanisms do not have much commonality in operation (e.g. triggering, timer, counter, etc) except retransmission."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC retransmission is tightly coupled with MAC scheduling for quick recovery while PDCP retransmission handles event-triggered scenarios like HO",
+   "quote": "In NR CU-DU split, RLC retransmission is performed by DU to minimize latency, while PDCP-level recovery is more suited for the CU."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Independent compression features with overlapping goals create specification complexity; unification simplifies the standard",
+   "quote": "For the sake of 6GR simplification, it is advisable to adopt a unified compression mechanism framework, to avoid independent features with overlapping goals."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without explicit SN gap notification, receiver reordering stalls increase end-to-end latency and buffer occupancy",
+   "quote": "Without an explicit notification, the receiver reordering window remains stalled, or L2 latency will be increased up to two times of the reordering timer duration, by waiting for missing packets that will never be retransmitted."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet duplication enhances reliability and reduces L2 latency by eliminating ARQ delay, relevant for higher frequency bands",
+   "quote": "Also, the reliability tool can reduce the L2 latency by eliminating ARQ delay. This remains highly relevant for 6G under the consideration of potential link instability in higher frequency bands."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Split bearer in CA enables dynamic throughput boosting without dependence on DC architecture",
+   "quote": "By associating a single PDCP entity with two or more RLC entities (i.e., multiple logical channels) on different serving cells, the network can dynamically choose to either use a single reliable link for regular throughput or split the data stream for throughput boosting."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Assigning SNs to control PDUs introduces unnecessary complexity in SN management and header overhead without functional benefit",
+   "quote": "Applying a single SN framework to control PDUs would introduce unnecessary complexity in SN management and increase header overhead due to the SN without providing clear functional benefits."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SN for control PDUs causes head-of-line blocking at receiver when control PDU is lost",
+   "quote": "Also, SN for control PDU may lead to unnecessary receiver side head-of-line delay when the control PDU is not successfully delivered."
+  }
+ ],
+ "reported": []
+}

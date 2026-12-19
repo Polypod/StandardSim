@@ -1,0 +1,91 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP retransmissions and RLC ARQ serve fundamentally different purposes (mobility/RLF recovery vs. real-time ARQ) with different triggers, making unification unnecessary.",
+   "quote": "the triggers of PDCP retransmissions and RLC ARQ are different"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separating the procedures avoids redundant retransmission mechanisms across layers under a single SN scheme being premature to adopt.",
+   "quote": "we propose that the two procedures should remain separate in 6GR"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "If common L2 retransmission is in the CU under split architecture, RLC ARQ feedback traverses the backhaul link causing congestion.",
+   "quote": "if the common L2 retransmission function is located in the CU, RLC ARQ retransmissions and feedback may need to be transmitted in the backhaul link, and thus the backhaul link may become congested"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate PDCP and RLC status reports carry similar information (ACK/NACK SNs) making them redundant; unification simplifies signalling.",
+   "quote": "separate PDCP and RLC status report procedures seem redundant and would be beneficial to unify these two status reports into a single message or into a single format"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Under a merged layer architecture, a single status report naturally emerges without additional design effort.",
+   "quote": "If the PDCP layer and the RLC layer are merged into a single layer in 6GR, there would naturally be one status report for duplicate detection and/or ARQ retransmissions."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Keeping separate status reports adds unnecessary signalling complexity when both carry essentially the same ACK/NACK information.",
+   "quote": "the PDCP and the RLC status reports may carry similar information, i.e., SNs with ACK and/or SNs with NACK"
+  }
+ ],
+ "reported": []
+}

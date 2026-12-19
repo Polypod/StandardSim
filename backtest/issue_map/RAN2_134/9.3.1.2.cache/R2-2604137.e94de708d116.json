@@ -1,0 +1,57 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID alone cannot ensure synchronization requirements between different media components of a multi-modal service can be met",
+   "quote": "we do not think that the MMSID alone can help ensure that the synchronization requirements between the different media components of a multi-modal service can be met."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "MMSID does not provide inter-dependency information at finer granularity between data within or between QoS flows",
+   "quote": "the MMSID only indicates that some QoS flows belong to the same multi-modal service. In other words, the MMSID does not provide any inter-dependency information with finer granularity, e.g., between the data within and/or between these QoS flows."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer-granularity packet association is needed for multi-modality awareness in RAN",
+   "quote": "Study enhancements for supporting multi-modality awareness in the RAN by introducing a finer granularity in packet association across the different media components in a multi-modal communication."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uplink scheduling enhancements are needed to keep heterogeneous media components synchronized within acceptable thresholds",
+   "quote": "Study enhancements to uplink scheduling to keep heterogeneous media components in a 6G multi-modal communication synchronized within an acceptable threshold in the RAN."
+  }
+ ],
+ "reported": []
+}

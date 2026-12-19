@@ -1,0 +1,137 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Inter-QoS flow synchronization is needed for multi-modal services and 6G has no backward compatibility constraint, enabling comprehensive investigation.",
+   "quote": "As the start of 6G does not have any requirement of backward compatibility, 6G UP design needs to comprehensively investigate synchronization between QoS flows from different media components into consideration by coordination with SA2."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "In 5G, backward compatibility constrains inter-QoS flow synchronization capabilities.",
+   "quote": "Due to the backward compatibility constraint, some limitation on inter-QoS flow synchronization exists."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "DRB-to-multiple-LCH mapping reuses existing concepts with minimal standardization impact.",
+   "quote": "It offers a more straightforward implementation with minimal standardization impact by reusing concept of logical channel to radio bearer mapping."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple LCHs per DRB enable differentiated radio treatments for service-characteristic awareness.",
+   "quote": "By leveraging multiple logical channels, the UE can apply differentiated radio treatments to achieve service-characteristic awareness."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple L2 parameter sets with dynamic switching can enhance user experience through autonomous UE selection.",
+   "quote": "While this approach potentially enhances user experience"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Multiple L2 parameter sets introduce signalling overhead and UE power consumption concerns.",
+   "quote": "the resulting signalling overhead and UE power consumption remain a significant concern"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AI/ML-based inference allows UE to predict burst arrivals without additional network signaling overhead.",
+   "quote": "This can allow the UE to predict future burst arrival times and data volumes without additional signaling overhead from the network."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-layer interaction enables explicit traffic descriptors from application layer to AS layer via internal APIs.",
+   "quote": "This involves the transfer of service-specific requirements, such as latency bounds or data generation cycles, directly to the AS layer through internal APIs."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current discard mechanisms waste resources when discarded packets are essential for FEC recovery or remaining packets suffice for reconstruction.",
+   "quote": "This can still lead to resource waste if the discarded packets are essential for FEC recovery, or if the remaining packets are already sufficient for reconstruction."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC-aware proactive discard of redundant packets is the most efficient way to maintain E2E performance while alleviating congestion.",
+   "quote": "this would be the most efficient way to maintain end-to-end performance while alleviating network congestion"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing NR XR features (PDU Set handling, PSI discard, LCH priority) avoids unnecessary architectural complexity.",
+   "quote": "To address these requirements without introducing unnecessary architectural complexity, leveraging the legacy enhancements from NR XR features is highly efficient."
+  }
+ ],
+ "reported": []
+}

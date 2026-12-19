@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I11.a": 0.75,
+  "I11.b": 0.1,
+  "I11.c": 0.0
+ },
+ "reason": "Option I11.a has unanimous weighted backing (Ericsson, OPPO at 100%) with no major objectors and is the standard approach of sending LS questions to RAN1 on physical layer design before finalizing CB-PUSCH; option I11.b has zero backing so is unlikely to be agreed as exclusive."
+}

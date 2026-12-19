@@ -1,0 +1,107 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uniform PER target within a QoS flow causes P-frames to achieve much better PSER than needed while I-frames remain under-served, wasting spectral efficiency.",
+   "quote": "As a result of the uniform PER target, the achievable PSER among the P-frames is much better than that among the I-frames, even though P-frames are generally less important and less critical than I-frames in terms of their impacts to the overall QoE."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Tokenized AI traffic introduces heterogeneous error-tolerance levels within the same stream, requiring per-PDU reliability awareness from Day 1.",
+   "quote": "it has been suggested that, for tokenized traffics, different tokens within the same traffic stream may have different levels of error-tolerance"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Blindly applying PDCP duplication to every PDU on a DRB wastes radio resources.",
+   "quote": "blindly applying PDCP duplication to every PDU on the DRB, like in 5G NR, can waste a lot of radio resources"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective per-PDU PDCP duplication based on reliability awareness boosts reliability for delay-bound traffic without wasting resources.",
+   "quote": "selectively applying PDCP duplication based on awareness of reliability related information is an important enabler to meet different target error rates for different PDUs within the same QoS flow while allowing optimal spectral efficiency"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fine-tuning ARQ retransmissions per PDU is unsuitable for delay-bound traffic such as mobile AI.",
+   "quote": "Purely relying on fine-tuning the max number of ARQ retransmissions on a per PDU or per PDU Set basis to dynamically meet different target residual error rates may not be suitable for delay-bound traffic such as mobile AI traffic."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TCP ACKs are irrelevant to TCP data packets in terms of delivery order, so selective OOD reduces RTT without harming data delivery.",
+   "quote": "TCP ACK packets received in one direction of a DRB (for acknowledging the TCP data packets sent in the opposite direction of the DRB) are irrelevant to the TCP data packets received in the same direction of the DRB as the TCP ACK packets in terms of their respective delivery order"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The transmitter-side approach enables both transmission prioritization of TCP ACKs and selective OOD at the receiver.",
+   "quote": "another benefit of the transmitter side approach is that it enables both the transmission prioritization of TCP ACKs on the transmitter side and the selective OOD on the receiver side"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The transmitter-side approach requires over-the-air signaling of per-SDU markings, adding overhead.",
+   "quote": "A major drawback of the transmitter side approach, compared to the receiver side approach, is that it requires the over-the-air signaling of the marking associated with each SDU being transmitted."
+  }
+ ],
+ "reported": []
+}

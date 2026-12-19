@@ -1,0 +1,229 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS Flow baseline ensures continuity while finer sub-flow granularity enables millisecond-level real-time QoS enforcement",
+   "quote": "maintaining the QoS Flow as a baseline concept ensures architectural continuity and backward compatibility"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Uniform per-flow treatment cannot handle differentiated packet importance within a single flow for 6G services",
+   "quote": "the current flow-level granularity is too coarse to track the rapid traffic variations and differentiated packet importance inherent in Mobile AI and multi-modal services"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy GBR model causes spectral inefficiency and over-provisioning for non-deterministic bursty 6G traffic",
+   "quote": "leading to significant spectral inefficiency and resource over-provisioning when handling the non-deterministic, bursty traffic patterns of 6G immersive services"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "User Plane QoS configuration bypasses high-latency RRC signaling enabling real-time MAC adaptation",
+   "quote": "Configuring QoS requirements directly within the User Plane allows the MAC layer to adapt to traffic fluctuations in real-time, bypassing the signaling delays associated with RRC-based reconfiguration."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uniform LCP across a DRB causes HOL blocking where less critical data stalls time-sensitive PDU Sets",
+   "quote": "Applying a uniform LCP weight to the entire DRB leads to Head-of-Line (HOL) blocking, where less critical data stalls the transmission of time-sensitive PDU Sets during periods of transient congestion."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CP-driven QoS reconfiguration latency is an order of magnitude slower than 6G traffic dynamics at sub-10ms scale",
+   "quote": "The CP latency is an order of magnitude slower than the traffic dynamics, rendering the legacy reconfiguration mechanism ineffective for 6G real-time adaptation."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AL-FEC awareness saves radio resources by discarding redundant repair PDUs once reconstruction targets are met",
+   "quote": "the uniform treatment of source and repair PDUs results in the unnecessary consumption of radio resources (e.g., PRBs, HARQ processes) for redundant packets that are no longer required for application-layer reconstruction"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-PDU multiplexing maps packets of same AL-FEC frame to uncorrelated resources improving diversity gain",
+   "quote": "cross-PDU multiplexing strategies to enhance transmission diversity by mapping packets of the same AL-FEC frame to uncorrelated radio resources"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Semantic Integrity metric aligns RAN reliability management with actual application reconstruction potential rather than raw PLR",
+   "quote": "performance evaluation and resource management should transition toward Semantic Integrity"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Traditional bit-level metrics misalign with semantic traffic where high PLR may still yield good performance if low-importance features are lost",
+   "quote": "traditional bit-level reliability metrics are insufficient"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Diverse 6G service categories including mobile AI, immersive communication, and multi-modal applications all require coordinated QoS enhancements",
+   "quote": "The evolution towards 6G introduces novel service categories, such as mobile AI, immersive communication, and multi-modal applications, which exhibit highly dynamic, heterogeneous, and interdependent traffic characteristics"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-PDU importance levels enable MAC scheduler to dynamically adjust HARQ profiles based on instantaneous data unit importance",
+   "quote": "This allows the gNB to adapt scheduling strategies and HARQ profiles at the millisecond level based on the instantaneous importance of each data unit."
+  }
+ ],
+ "reported": []
+}

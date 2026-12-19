@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I9.a": 0.72
+ },
+ "reason": "Unanimous support from a very broad and diverse set of companies (operators, vendors, Apple, NVIDIA) with no major objectors, but RAN2 typically requires further study on feasibility of measuring server-side inference delay within the RAN domain and how to close the loop, so details are likely left FFS rather than fully agreed."
+}

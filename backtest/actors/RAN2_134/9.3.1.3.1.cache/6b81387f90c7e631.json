@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues persistently from simulation results and quantitative performance comparisons, presenting numerical evidence of superiority across multiple load points and configurations; when a competing approach is shown to introduce complexity or resource inefficiency, it repeats those scalability arguments until the working group acknowledges the gap. It yields on secondary details once its core evaluation findings are captured in specifications but does not retreat from conclusions backed by its own simulations."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "ROHC's dynamic context and state-based operation are ill-suited for short, heterogeneous and intermittent IoT flows where context build-up overhead cannot be amortized.",
+   "quote": "Context build‑up overhead may not be amortized for short‑lived flows"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "ROHC periodic refreshes introduce unnecessary overhead for infrequent messages typical of IoT traffic.",
+   "quote": "Periodic refreshes introduce overhead for infrequent messages"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "ROHC feedback mechanism is impractical for IoT nodes that sleep between transmissions.",
+   "quote": "Feedback is not always desirable because it consumes energy and is impractical for nodes that are in sleep mode between transmissions"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "ROHC dependent compression suffers from error propagation during bursts of errors and packet losses.",
+   "quote": "Dependent compression can be impacted by bursts of errors and packet losses."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC provides full compression from the very first packet with no learning phase or resynchronization needed.",
+   "quote": "Effectiveness from the first packet: full compression is available immediately, assuming an appropriate static context exists."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC achieves higher compression factors than ROHC for IoT traffic (3.77 vs 2.64 for CoAP/IP/UDP).",
+   "quote": "SCHC IP/UDP/CoAP (jointly) 3.77"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC is robust to packet loss since per-packet independent compression avoids error propagation.",
+   "quote": "Robustness to packet loss: no error propagation tied to missing packets, since there is no dynamic context evolution."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC can compress multiple protocol layers jointly (e.g., IP/UDP/CoAP), which ROHC cannot do effectively.",
+   "quote": "Multi‑layer capability: multiple protocol layers (e.g. IP/UDP/CoAP, IP/UDP/MQTT) can be compressed together or separately."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC reduces device energy consumption by up to 40% in challenging radio conditions due to shorter transmission time.",
+   "quote": "Device energy consumption can be reduced by up to around 40 % in challenging radio conditions, predominantly due to shorter over‑the‑air transmission time in the case of repetitions."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "SCHC has a low complexity and small implementation footprint suitable for constrained IoT devices.",
+   "quote": "A low complexity and small implementation footprint suitable for constrained devices; processing time per rule is negligible compared to radio transmission time."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Providing both ROHC and SCHC at PDCP level rationalizes IoT support rather than proliferating specialized solutions.",
+   "quote": "Rationalized IoT support in the 6G architecture: providing a PDCP‑level header compression toolkit that covers both"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SCHC improves spectrum efficiency and cell capacity for dense IoT deployments by reducing bits per packet.",
+   "quote": "Improved spectrum efficiency and cell capacity: fewer bits per IoT packet, particularly in scenarios with dense deployments and devices at the cell edge"
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,4611 @@
+{
+ "meeting": "RAN2#133bis",
+ "agenda_item": "9.3.1.2",
+ "params": {
+  "delegates_cap": 3,
+  "delegates_at_lead_tdocs": [
+   2,
+   4
+  ],
+  "volume_saturation_tdocs": 4,
+  "persona_budget_chars": 3000
+ },
+ "companies": {
+  "Apple": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601830"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601830 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": -0.4,
+      "I5.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601830 O1"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": -0.4,
+      "I6.b": -0.4,
+      "I6.c": -0.4,
+      "I6.d": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.d",
+      "stance": "support",
+      "evidence": [
+       "R2-2601830 P2",
+       "R2-2601830 P3"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.4,
+      "I8.b": -0.2,
+      "I8.c": -0.2
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I8.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601830 O2",
+       "R2-2601830 P2"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.8,
+      "I13.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I13.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601830 P4"
+      ]
+     }
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.8,
+      "I17.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I17.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601830 P5"
+      ]
+     }
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "CMCC": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2602412"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.62,
+    "market": 0.15,
+    "complexity": 0.23
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": 0.8,
+      "I1.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2602412 P3"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602412 O3"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.8,
+      "I4.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602412 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": -0.4,
+      "I5.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602412 P1"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": -0.4,
+      "I6.b": -0.4,
+      "I6.c": -0.4,
+      "I6.d": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.d",
+      "stance": "support",
+      "evidence": [
+       "R2-2602412 P1",
+       "R2-2602412 P3"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4,
+      "I8.c": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602412 O1",
+       "R2-2602412 O2",
+       "R2-2602412 P1",
+       "R2-2602412 P2"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.8,
+      "I13.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I13.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602412 O4a",
+       "R2-2602412 O4b",
+       "R2-2602412 O5a",
+       "R2-2602412 O5b",
+       "R2-2602412 O5c",
+       "R2-2602412 P4",
+       "R2-2602412 P5a",
+       "R2-2602412 P5b"
+      ]
+     }
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "China Telecom": {
+   "class": "operator",
+   "weight": 0.562,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601487"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.79,
+    "market": 0.14,
+    "complexity": 0.07
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": 0.8,
+      "I1.c": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601487 O3",
+       "R2-2601487 O4",
+       "R2-2601487 P1",
+       "R2-2601487 P2"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601487 O2",
+       "R2-2601487 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": -0.4,
+      "I5.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I5.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601487 P1",
+       "R2-2601487 P3"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": -0.4,
+      "I6.b": -0.4,
+      "I6.c": 0.8,
+      "I6.d": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I6.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601487 O5",
+       "R2-2601487 O6",
+       "R2-2601487 P3"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4,
+      "I8.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601487 O1",
+       "R2-2601487 P1"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.8,
+      "I9.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I9.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601487 O7",
+       "R2-2601487 P4",
+       "R2-2601487 P5"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.8,
+      "I10.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I10.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601487 O8",
+       "R2-2601487 P6"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "DOCOMO Beijing Labs": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601567"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.09,
+    "complexity": 0.27
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601567 O1",
+       "R2-2601567 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": -0.4,
+      "I4.b": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601567 O1"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601567 P1"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4,
+      "I8.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601567 P2"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.4,
+      "I10.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I10.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601567 O1"
+      ]
+     }
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.8,
+      "I15.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I15.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601567 P3"
+      ]
+     }
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Ericsson": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2602249"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.08,
+    "complexity": 0.25
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602249 O1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": -0.4,
+      "I8.b": -0.4,
+      "I8.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602249 P2"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602249 O2",
+       "R2-2602249 P1",
+       "R2-2602249 P3"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.4,
+      "I13.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I13.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2602249 P4"
+      ]
+     }
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.8,
+      "I16.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I16.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602249 O3"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Futurewei": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2602510"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": -0.4,
+      "I5.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I5.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2602510 P1",
+       "R2-2602510 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.8,
+      "I11.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I11.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602510 P4",
+       "R2-2602510 P6"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.8,
+      "I14.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I14.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602510 P3"
+      ]
+     }
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602510 P5"
+      ]
+     }
+    }
+   }
+  },
+  "InterDigital": {
+   "class": "ip",
+   "weight": 0.312,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601992"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.85,
+    "market": 0.08,
+    "complexity": 0.08
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": -0.4,
+      "I1.c": 0.8
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I1.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601992 O2",
+       "R2-2601992 O6",
+       "R2-2601992 O7",
+       "R2-2601992 O8",
+       "R2-2601992 O9"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601992 O1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": 0.0,
+      "I5.b": 0.0,
+      "I5.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I6": {
+     "stance": {
+      "I6.a": -0.4,
+      "I6.b": -0.4,
+      "I6.c": -0.4,
+      "I6.d": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I6.d",
+      "stance": "support",
+      "evidence": [
+       "R2-2601992 P3"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.8,
+      "I7.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I7.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601992 O3",
+       "R2-2601992 O4",
+       "R2-2601992 O5",
+       "R2-2601992 P1",
+       "R2-2601992 P2"
+      ]
+     }
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4,
+      "I8.c": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601992 O12",
+       "R2-2601992 O13",
+       "R2-2601992 O14",
+       "R2-2601992 O15",
+       "R2-2601992 P5",
+       "R2-2601992 P6"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601992 O10",
+       "R2-2601992 O11",
+       "R2-2601992 P4"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.8,
+      "I13.b": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I13.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601992 O16",
+       "R2-2601992 O17",
+       "R2-2601992 P7"
+      ]
+     }
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Lenovo": {
+   "class": "device",
+   "weight": 0.525,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601557",
+    "R2-2602127"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {
+    "OPPO": 1,
+    "LG Electronics": 1,
+    "Peng Cheng Laboratory": 1,
+    "TCL": 1,
+    "Huawei": 1,
+    "HiSilicon": 1,
+    "CAICT": 1,
+    "NEC": 1,
+    "Ofinno": 1,
+    "CSCN": 1
+   },
+   "expertise": {
+    "technical": 0.76,
+    "market": 0.1,
+    "complexity": 0.14
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4,
+      "I1.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602127 O1",
+       "R2-2602127 P1"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.8,
+      "I3.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I3.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602127 O2",
+       "R2-2602127 P1"
+      ]
+     }
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.8,
+      "I4.b": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I4.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3",
+       "R2-2602127 O3",
+       "R2-2602127 O6",
+       "R2-2602127 P3",
+       "R2-2602127 P6"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.9,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1",
+       "R2-2601557 P2",
+       "R2-2602127 O2",
+       "R2-2602127 O5",
+       "R2-2602127 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4,
+      "I8.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602127 O7",
+       "R2-2602127 P4"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602127 P2"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.4,
+      "I16.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I16.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2602127 P5"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    }
+   }
+  },
+  "MediaTek": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2602345"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.7,
+    "market": 0.1,
+    "complexity": 0.2
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": 0.0,
+      "I2.b": 0.0,
+      "I2.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2602345 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4,
+      "I8.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602345 O1",
+       "R2-2602345 O2",
+       "R2-2602345 P1"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.8,
+      "I16.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I16.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2602345 P3"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "Nokia": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601893"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.79,
+    "market": 0.07,
+    "complexity": 0.14
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": -0.4,
+      "I1.b": 0.8,
+      "I1.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I1.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601893 P4"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.2,
+      "I2.b": -0.2,
+      "I2.c": 0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.c",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601893 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.8,
+      "I4.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601893 P1"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601893 P2",
+       "R2-2601893 P5"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": -0.2,
+      "I6.b": -0.2,
+      "I6.c": -0.2,
+      "I6.d": 0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I6.d",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601893 P1"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.8,
+      "I8.b": -0.4,
+      "I8.c": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I8.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601893 P3"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": -0.2,
+      "I9.b": 0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I9.b",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601893 P1"
+      ]
+     }
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": -0.2,
+      "I11.b": 0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I11.b",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601893 P1"
+      ]
+     }
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.8,
+      "I12.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I12.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601893 P7"
+      ]
+     }
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.8,
+      "I15.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I15.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601893 P3"
+      ]
+     }
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.8,
+      "I16.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I16.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601893 P6"
+      ]
+     }
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "OPPO": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601557"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {
+    "LG Electronics": 1,
+    "Peng Cheng Laboratory": 1,
+    "TCL": 1,
+    "Lenovo": 1,
+    "Huawei": 1,
+    "HiSilicon": 1,
+    "CAICT": 1,
+    "NEC": 1,
+    "Ofinno": 1,
+    "CSCN": 1
+   },
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1",
+       "R2-2601557 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    }
+   }
+  },
+  "Qualcomm": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead_tdocs": 1,
+   "tdocs": [
+    "R2-2601464"
+   ],
+   "speaks": true,
+   "delegates": 1,
+   "allies": {},
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.09,
+    "complexity": 0.27
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.8,
+      "I1.b": -0.4,
+      "I1.c": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I1.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601464 O1",
+       "R2-2601464 P1"
+      ]
+     }
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.2,
+      "I2.b": -0.2,
+      "I2.c": 0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I2.c",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601464 P2"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.0,
+      "I4.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": -0.4,
+      "I5.c": 0.8
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I5.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601464 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": -0.4,
+      "I6.b": -0.4,
+      "I6.c": -0.4,
+      "I6.d": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I6.d",
+      "stance": "support",
+      "evidence": [
+       "R2-2601464 P2",
+       "R2-2601464 P3"
+      ]
+     }
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": -0.4,
+      "I8.b": 0.8,
+      "I8.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I8.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601464 O2",
+       "R2-2601464 O3",
+       "R2-2601464 P3"
+      ]
+     }
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.8,
+      "I13.b": -0.4
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I13.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601464 O4",
+       "R2-2601464 P4"
+      ]
+     }
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.0,
+      "I18.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    }
+   }
+  },
+  "CAICT": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601557"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "OPPO": 1,
+    "LG Electronics": 1,
+    "Peng Cheng Laboratory": 1,
+    "TCL": 1,
+    "Lenovo": 1,
+    "Huawei": 1,
+    "HiSilicon": 1,
+    "NEC": 1,
+    "Ofinno": 1,
+    "CSCN": 1
+   },
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1",
+       "R2-2601557 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    }
+   }
+  },
+  "CSCN": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601557"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "OPPO": 1,
+    "LG Electronics": 1,
+    "Peng Cheng Laboratory": 1,
+    "TCL": 1,
+    "Lenovo": 1,
+    "Huawei": 1,
+    "HiSilicon": 1,
+    "CAICT": 1,
+    "NEC": 1,
+    "Ofinno": 1
+   },
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1",
+       "R2-2601557 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    }
+   }
+  },
+  "HiSilicon": {
+   "class": "chipset",
+   "weight": 0.625,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601557"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "OPPO": 1,
+    "LG Electronics": 1,
+    "Peng Cheng Laboratory": 1,
+    "TCL": 1,
+    "Lenovo": 1,
+    "Huawei": 1,
+    "CAICT": 1,
+    "NEC": 1,
+    "Ofinno": 1,
+    "CSCN": 1
+   },
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1",
+       "R2-2601557 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    }
+   }
+  },
+  "Huawei": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601557"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "OPPO": 1,
+    "LG Electronics": 1,
+    "Peng Cheng Laboratory": 1,
+    "TCL": 1,
+    "Lenovo": 1,
+    "HiSilicon": 1,
+    "CAICT": 1,
+    "NEC": 1,
+    "Ofinno": 1,
+    "CSCN": 1
+   },
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1",
+       "R2-2601557 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    }
+   }
+  },
+  "LG Electronics": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601557"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "OPPO": 1,
+    "Peng Cheng Laboratory": 1,
+    "TCL": 1,
+    "Lenovo": 1,
+    "Huawei": 1,
+    "HiSilicon": 1,
+    "CAICT": 1,
+    "NEC": 1,
+    "Ofinno": 1,
+    "CSCN": 1
+   },
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1",
+       "R2-2601557 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    }
+   }
+  },
+  "NEC": {
+   "class": "infra_vendor",
+   "weight": 0.625,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601557"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "OPPO": 1,
+    "LG Electronics": 1,
+    "Peng Cheng Laboratory": 1,
+    "TCL": 1,
+    "Lenovo": 1,
+    "Huawei": 1,
+    "HiSilicon": 1,
+    "CAICT": 1,
+    "Ofinno": 1,
+    "CSCN": 1
+   },
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1",
+       "R2-2601557 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    }
+   }
+  },
+  "Ofinno": {
+   "class": "ip",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601557"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "OPPO": 1,
+    "LG Electronics": 1,
+    "Peng Cheng Laboratory": 1,
+    "TCL": 1,
+    "Lenovo": 1,
+    "Huawei": 1,
+    "HiSilicon": 1,
+    "CAICT": 1,
+    "NEC": 1,
+    "CSCN": 1
+   },
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1",
+       "R2-2601557 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    }
+   }
+  },
+  "Peng Cheng Laboratory": {
+   "class": "other",
+   "weight": 0.312,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601557"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "OPPO": 1,
+    "LG Electronics": 1,
+    "TCL": 1,
+    "Lenovo": 1,
+    "Huawei": 1,
+    "HiSilicon": 1,
+    "CAICT": 1,
+    "NEC": 1,
+    "Ofinno": 1,
+    "CSCN": 1
+   },
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1",
+       "R2-2601557 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    }
+   }
+  },
+  "TCL": {
+   "class": "device",
+   "weight": 0.438,
+   "lead_tdocs": 0,
+   "tdocs": [
+    "R2-2601557"
+   ],
+   "speaks": false,
+   "delegates": 0,
+   "allies": {
+    "OPPO": 1,
+    "LG Electronics": 1,
+    "Peng Cheng Laboratory": 1,
+    "Lenovo": 1,
+    "Huawei": 1,
+    "HiSilicon": 1,
+    "CAICT": 1,
+    "NEC": 1,
+    "Ofinno": 1,
+    "CSCN": 1
+   },
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "state": {
+    "I1": {
+     "stance": {
+      "I1.a": 0.0,
+      "I1.b": 0.0,
+      "I1.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I2": {
+     "stance": {
+      "I2.a": -0.4,
+      "I2.b": -0.4,
+      "I2.c": 0.8
+     },
+     "conviction": 0.6,
+     "position": {
+      "option": "I2.c",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1"
+      ]
+     }
+    },
+    "I3": {
+     "stance": {
+      "I3.a": 0.0,
+      "I3.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I4": {
+     "stance": {
+      "I4.a": 0.4,
+      "I4.b": -0.2
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I4.a",
+      "stance": "conditional",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    },
+    "I5": {
+     "stance": {
+      "I5.a": -0.4,
+      "I5.b": 0.8,
+      "I5.c": -0.4
+     },
+     "conviction": 0.75,
+     "position": {
+      "option": "I5.b",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 O1",
+       "R2-2601557 P1",
+       "R2-2601557 P2"
+      ]
+     }
+    },
+    "I6": {
+     "stance": {
+      "I6.a": 0.0,
+      "I6.b": 0.0,
+      "I6.c": 0.0,
+      "I6.d": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I7": {
+     "stance": {
+      "I7.a": 0.0,
+      "I7.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I8": {
+     "stance": {
+      "I8.a": 0.0,
+      "I8.b": 0.0,
+      "I8.c": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I9": {
+     "stance": {
+      "I9.a": 0.0,
+      "I9.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I10": {
+     "stance": {
+      "I10.a": 0.0,
+      "I10.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I11": {
+     "stance": {
+      "I11.a": 0.0,
+      "I11.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I12": {
+     "stance": {
+      "I12.a": 0.0,
+      "I12.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I13": {
+     "stance": {
+      "I13.a": 0.0,
+      "I13.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I14": {
+     "stance": {
+      "I14.a": 0.0,
+      "I14.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I15": {
+     "stance": {
+      "I15.a": 0.0,
+      "I15.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I16": {
+     "stance": {
+      "I16.a": 0.0,
+      "I16.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I17": {
+     "stance": {
+      "I17.a": 0.0,
+      "I17.b": 0.0
+     },
+     "conviction": 0.1,
+     "position": null
+    },
+    "I18": {
+     "stance": {
+      "I18.a": 0.8,
+      "I18.b": -0.4
+     },
+     "conviction": 0.45,
+     "position": {
+      "option": "I18.a",
+      "stance": "support",
+      "evidence": [
+       "R2-2601557 P3"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "delegates": [
+  {
+   "name": "Apple delegate 1",
+   "company": "Apple",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Argues persistently from concrete use-case scenarios and their real-world service requirements, framing each point as a practical necessity that RAN2 must address; repeats the same evidence across successive contributions without softening its language, and only acknowledges alternative options when they are presented alongside equally detailed justification.",
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "positions": "- Prioritized use cases / traffic types: supports \"All diverse applications including AI/ML, immersive/XR, tethering, and general dynamic services\" (R2-2601830 P1)\n- Service-awareness information exposure scope: supports \"Packet/PDU-set-level importance and inter-dependency information (including reliability level) within a QoS flow\" (R2-2601830 O1)\n- Mechanism for intra-flow per-packet differentiated treatment: supports \"Dynamic mapping of each PDU to one of pre-configured QoS configurations based on classification outcome\" (R2-2601830 P2, R2-2601830 P3)\n- Dynamic QoS adaptation mechanism: supports with conditions \"Pre-configured range of QoS parameter values with network-controlled or UE-autonomous selection within the range\" (R2-2601830 O2, R2-2601830 P2)\n- QoE-aware QoS adaptation: supports \"Study QoE-aware QoS adaptation using observed/reported QoE metrics and reuse QoE measurement collection framework\" (R2-2601830 P4)\n- UL C-DRX interaction for interactive DL services: supports \"Study C-DRX-aware DL scheduling for interactive services\" (R2-2601830 P5)"
+  },
+  {
+   "name": "CMCC delegate 1",
+   "company": "CMCC",
+   "class": "operator",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues from accumulated deployment experience across generations and concrete service requirements, citing established measurement frameworks and prior specification work as evidence that the problem is real and solvable; repeats its structural arguments about dynamicity until the working group acknowledges the gap, and does not soften its position on the need for study even when other companies raise implementation complexity concerns.",
+   "expertise": {
+    "technical": 0.62,
+    "market": 0.15,
+    "complexity": 0.23
+   },
+   "positions": "- Baseline QoS framework for 6G: supports \"QoS flow remains finest granularity but with flexible mapping to RBs (1:1 and N:1) plus enhanced QoS-flow-level handling in RAN\" (R2-2602412 P3)\n- Adopt Rel-18/19 XR enhancements as Day 1 features: supports \"Adopt Rel-18/19 XR enhancements as Day 1 features\" (R2-2602412 O3)\n- Multi-modal service enhancement dependency on SA work: supports \"Wait for SA4/SA2 to study potential enhancements before discussing multi-modal services in RAN2\" (R2-2602412 P3)\n- Service-awareness information exposure scope: supports \"Packet/PDU-set-level importance and inter-dependency information (including reliability level) within a QoS flow\" (R2-2602412 P1)\n- Mechanism for intra-flow per-packet differentiated treatment: supports \"Dynamic mapping of each PDU to one of pre-configured QoS configurations based on classification outcome\" (R2-2602412 P1, R2-2602412 P3)\n- Dynamic QoS adaptation mechanism: supports \"Pre-configured range of QoS parameter values with network-controlled or UE-autonomous selection within the range\" (R2-2602412 O1, R2-2602412 O2, R2-2602412 P1 ...)\n- QoE-aware QoS adaptation: supports \"Study QoE-aware QoS adaptation using observed/reported QoE metrics and reuse QoE measurement collection framework\" (R2-2602412 O4a, R2-2602412 O4b, R2-2602412 O5a ...)"
+  },
+  {
+   "name": "China Telecom delegate 1",
+   "company": "China Telecom",
+   "class": "operator",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues in a measured but firm tone, building each proposal step-by-step from prior limitations of the existing framework and citing deployment-relevant traffic characteristics to justify its position; repeats the same evidence across successive items when challenged rather than reframing, and only softens language when a compromise preserves the core mechanism it advocates.",
+   "expertise": {
+    "technical": 0.79,
+    "market": 0.14,
+    "complexity": 0.07
+   },
+   "positions": "- Baseline QoS framework for 6G: supports \"QoS flow remains finest granularity but with flexible mapping to RBs (1:1 and N:1) plus enhanced QoS-flow-level handling in RAN\" (R2-2601487 O3, R2-2601487 O4, R2-2601487 P1 ...)\n- Prioritized use cases / traffic types: supports \"All diverse applications including AI/ML, immersive/XR, tethering, and general dynamic services\" (R2-2601487 O2, R2-2601487 P1)\n- Service-awareness information exposure scope: supports \"Packet/PDU-set-level importance and inter-dependency information (including reliability level) within a QoS flow\" (R2-2601487 P1, R2-2601487 P3)\n- Mechanism for intra-flow per-packet differentiated treatment: supports \"Carry per-packet QoS information directly in User Plane (e.g., MAC-level signaling) to bypass RRC reconfiguration delay\" (R2-2601487 O5, R2-2601487 O6, R2-2601487 P3)\n- Dynamic QoS adaptation mechanism: supports \"Pre-configured range of QoS parameter values with network-controlled or UE-autonomous selection within the range\" (R2-2601487 O1, R2-2601487 P1)\n- AL-FEC aware L2 handling: supports \"Study AL-FEC aware L2 enhancements including proactive discard of redundant PDUs and cross-PDU multiplexing\" (R2-2601487 O7, R2-2601487 P4, R2-2601487 P5)\n- Semantic integrity for AI/ML traffic: supports \"Study proactive PDU Set discarding and adaptive retransmission thresholds based on semantic integrity\" (R2-2601487 O8, R2-2601487 P6)"
+  },
+  {
+   "name": "DOCOMO Beijing Labs delegate 1",
+   "company": "DOCOMO Beijing Labs",
+   "class": "other",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Argues in a measured but persistent manner, grounding its position in concrete application-level behaviour and traffic characteristic analysis rather than abstract principles. Repeats key differentiators across multiple observations to reinforce that the proposed study items are necessary, citing specific application types and their known operational patterns as evidence. Yields only if alternative framing still captures the same functional requirements it has outlined.",
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.09,
+    "complexity": 0.27
+   },
+   "positions": "- Prioritized use cases / traffic types: supports \"All diverse applications including AI/ML, immersive/XR, tethering, and general dynamic services\" (R2-2601567 O1, R2-2601567 P1)\n- Multi-modal service enhancement dependency on SA work: supports \"Proceed with RAN2 study of multi-modal support without waiting for SA conclusions\" (R2-2601567 O1)\n- Service-awareness information exposure scope: supports \"Both QoS-flow-level and packet/burst-level differentiated QoS requirement within a QoS flow\" (R2-2601567 P1)\n- Dynamic QoS adaptation mechanism: supports \"Pre-configured range of QoS parameter values with network-controlled or UE-autonomous selection within the range\" (R2-2601567 P2)\n- Semantic integrity for AI/ML traffic: supports with conditions \"Study proactive PDU Set discarding and adaptive retransmission thresholds based on semantic integrity\" (R2-2601567 O1)\n- Congestion control and rate adaptiveness: supports \"Include congestion control and rate adaptiveness as part of the study scope\" (R2-2601567 P3)"
+  },
+  {
+   "name": "Ericsson delegate 1",
+   "company": "Ericsson",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues in a measured, authoritative tone, anchoring its positions in cross-group study results and prior specification work to establish credibility. Repeats key evidence across multiple contribution items until the group acknowledges the gap it identifies, and only softens sequencing points (e.g., deferring to other groups) when those do not conflict with its core technical conclusions.",
+   "expertise": {
+    "technical": 0.67,
+    "market": 0.08,
+    "complexity": 0.25
+   },
+   "positions": "- Prioritized use cases / traffic types: supports \"All diverse applications including AI/ML, immersive/XR, tethering, and general dynamic services\" (R2-2602249 O1)\n- Dynamic QoS adaptation mechanism: supports \"Wait for SA2-defined dynamic QoS solutions (e.g., pre-authorization) before deciding RAN approach\" (R2-2602249 P2)\n- Enhanced uplink scheduling assistance: supports \"Study enhanced UL scheduling information including burst-related and packet-level characteristics\" (R2-2602249 O2, R2-2602249 P1, R2-2602249 P3)\n- QoE-aware QoS adaptation: supports with conditions \"Study QoE-aware QoS adaptation using observed/reported QoE metrics and reuse QoE measurement collection framework\" (R2-2602249 P4)\n- LCP enhancement for MFBR enforcement: supports \"Enhance LCP with RAN-configurable MFBR upper bound enforcement\" (R2-2602249 O3)"
+  },
+  {
+   "name": "Futurewei delegate 1",
+   "company": "Futurewei",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues assertively and persistently, anchoring its position in detailed specification-level proposals that demonstrate deep technical understanding of the impact on existing protocol layers; it cites concrete cross-layer interactions and feasibility from a system-design perspective to justify why its approach should be adopted from the outset. It rarely yields on framing or direction, though it may accept refinements to specific implementation details if its core requirement is preserved.",
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "positions": "- Service-awareness information exposure scope: supports \"Packet/PDU-set-level importance and inter-dependency information (including reliability level) within a QoS flow\" (R2-2602510 P1, R2-2602510 P2)\n- Selective out-of-order delivery in PDCP: supports \"Study hybrid/selective OOD delivery mechanism\" (R2-2602510 P4, R2-2602510 P6)\n- Per-PDU PDCP duplication: supports \"Study per-PDU selective PDCP duplication\" (R2-2602510 P3)\n- LS to SA2 on service-awareness framework and out-of-order delivery: supports \"Send LS to SA2 covering service-awareness framework understanding and out-of-order delivery issue\" (R2-2602510 P5)"
+  },
+  {
+   "name": "InterDigital delegate 1",
+   "company": "InterDigital",
+   "class": "ip",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Anchors arguments in concrete experimental results from real-time wireless platforms, citing specific performance multipliers (e.g., 3x resource reduction, 4x latency improvement) to justify its positions; when challenged, it repeats the quantitative evidence and structural limitations of existing mechanisms rather than conceding on substance. It frames requirements around clearly identified gaps in current specifications, using a methodical observation-to-proposal structure that reinforces its ",
+   "expertise": {
+    "technical": 0.85,
+    "market": 0.08,
+    "complexity": 0.08
+   },
+   "positions": "- Baseline QoS framework for 6G: supports \"Finer-than-QoS-flow granularity (e.g., PDU set, packet/burst level) adopted as baseline\" (R2-2601992 O2, R2-2601992 O6, R2-2601992 O7 ...)\n- Prioritized use cases / traffic types: supports \"All diverse applications including AI/ML, immersive/XR, tethering, and general dynamic services\" (R2-2601992 O1)\n- Mechanism for intra-flow per-packet differentiated treatment: supports \"Dynamic mapping of each PDU to one of pre-configured QoS configurations based on classification outcome\" (R2-2601992 P3)\n- RAN-based packet classification function: supports \"Study both enhanced packet filters/explicit markings and a configurable RAN-based classification function\" (R2-2601992 O3, R2-2601992 O4, R2-2601992 O5 ...)\n- Dynamic QoS adaptation mechanism: supports \"Pre-configured range of QoS parameter values with network-controlled or UE-autonomous selection within the range\" (R2-2601992 O12, R2-2601992 O13, R2-2601992 O14 ...)\n- Enhanced uplink scheduling assistance: supports \"Study enhanced UL scheduling information including burst-related and packet-level characteristics\" (R2-2601992 O10, R2-2601992 O11, R2-2601992 P4)\n- QoE-aware QoS adaptation: supports \"Study QoE-aware QoS adaptation using observed/reported QoE metrics and reuse QoE measurement collection framework\" (R2-2601992 O16, R2-2601992 O17, R2-2601992 P7)"
+  },
+  {
+   "name": "Lenovo delegate 1",
+   "company": "Lenovo",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "insist",
+   "how": "Builds arguments methodically from a chronological survey of existing 3GPP releases, citing specific features introduced in each release to establish that current mechanisms are insufficient and that further work is needed; repeats its proposals across multiple contributions with consistent framing, using structured observation lists (O1–O7) as evidence of gaps and then restating positions firmly. Maintains a measured but persistent tone, relying on specification history and deployment rationale",
+   "expertise": {
+    "technical": 0.76,
+    "market": 0.1,
+    "complexity": 0.14
+   },
+   "positions": "- Baseline QoS framework for 6G: supports \"QoS flow remains finest granularity with one QoS flow mapped to a single DRB (5G NR baseline)\" (R2-2602127 O1, R2-2602127 P1)\n- Prioritized use cases / traffic types: supports \"All diverse applications including AI/ML, immersive/XR, tethering, and general dynamic services\" (R2-2601557 O1, R2-2601557 P1)\n- Adopt Rel-18/19 XR enhancements as Day 1 features: supports \"Adopt Rel-18/19 XR enhancements as Day 1 features\" (R2-2602127 O2, R2-2602127 P1)\n- Multi-modal service enhancement dependency on SA work: supports \"Wait for SA4/SA2 to study potential enhancements before discussing multi-modal services in RAN2\" (R2-2601557 P3, R2-2602127 O3, R2-2602127 O6 ...)\n- Service-awareness information exposure scope: supports \"Both QoS-flow-level and packet/burst-level differentiated QoS requirement within a QoS flow\" (R2-2601557 O1, R2-2601557 P1, R2-2601557 P2 ...)\n- Dynamic QoS adaptation mechanism: supports \"Pre-configured range of QoS parameter values with network-controlled or UE-autonomous selection within the range\" (R2-2602127 O7, R2-2602127 P4)\n- Enhanced uplink scheduling assistance: supports \"Study enhanced UL scheduling information including burst-related and packet-level characteristics\" (R2-2602127 P2)\n- LCP enhancement for MFBR enforcement: supports with conditions \"Enhance LCP with RAN-configurable MFBR upper bound enforcement\" (R2-2602127 P5)\n- LS to SA2 on service-awareness framework and out-of-order delivery: supports \"Send LS to SA2 covering service-awareness framework understanding and out-of-order delivery issue\" (R2-2601557 P3)"
+  },
+  {
+   "name": "MediaTek delegate 1",
+   "company": "MediaTek",
+   "class": "chipset",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues from a senior, authoritative perspective, citing cross-SA working group discussions and deployment-level resource efficiency concerns to anchor its position. Repeats its evidence across multiple contribution points with a measured but firm tone, restating the same underlying rationale in different framings until the working group acknowledges the gap; yields only when another party provides concrete study-item language that directly addresses the concern it raised.",
+   "expertise": {
+    "technical": 0.7,
+    "market": 0.1,
+    "complexity": 0.2
+   },
+   "positions": "- Service-awareness information exposure scope: supports \"Both QoS-flow-level and packet/burst-level differentiated QoS requirement within a QoS flow\" (R2-2602345 P2)\n- Dynamic QoS adaptation mechanism: supports \"Pre-configured range of QoS parameter values with network-controlled or UE-autonomous selection within the range\" (R2-2602345 O1, R2-2602345 O2, R2-2602345 P1)\n- LCP enhancement for MFBR enforcement: supports \"Enhance LCP with RAN-configurable MFBR upper bound enforcement\" (R2-2602345 P3)"
+  },
+  {
+   "name": "Nokia delegate 1",
+   "company": "Nokia",
+   "class": "infra_vendor",
+   "lead": true,
+   "seniority": "senior",
+   "style": "bridge",
+   "how": "Argues in a measured, structured manner, framing each point as a concrete study item or coordination need rather than an absolute position; relies on the practical impact of implementation complexity and signalling overhead to justify compromise language. Will yield on specific technical details when other parties provide clear deployment rationale, but consistently pushes for close coordination between working groups and for solutions that balance multiple stakeholder concerns.",
+   "expertise": {
+    "technical": 0.79,
+    "market": 0.07,
+    "complexity": 0.14
+   },
+   "positions": "- Baseline QoS framework for 6G: supports \"QoS flow remains finest granularity but with flexible mapping to RBs (1:1 and N:1) plus enhanced QoS-flow-level handling in RAN\" (R2-2601893 P4)\n- Prioritized use cases / traffic types: supports with conditions \"All diverse applications including AI/ML, immersive/XR, tethering, and general dynamic services\" (R2-2601893 P1)\n- Multi-modal service enhancement dependency on SA work: supports \"Wait for SA4/SA2 to study potential enhancements before discussing multi-modal services in RAN2\" (R2-2601893 P1)\n- Service-awareness information exposure scope: supports \"Both QoS-flow-level and packet/burst-level differentiated QoS requirement within a QoS flow\" (R2-2601893 P2, R2-2601893 P5)\n- Mechanism for intra-flow per-packet differentiated treatment: supports with conditions \"Dynamic mapping of each PDU to one of pre-configured QoS configurations based on classification outcome\" (R2-2601893 P1)\n- Dynamic QoS adaptation mechanism: supports \"Pre-configured range of QoS parameter values with network-controlled or UE-autonomous selection within the range\" (R2-2601893 P3)\n- AL-FEC aware L2 handling: supports with conditions \"Do not study AL-FEC awareness at this stage\" (R2-2601893 P1)\n- Selective out-of-order delivery in PDCP: supports with conditions \"Maintain strict in-order delivery for all SDUs on a DRB\" (R2-2601893 P1)\n- Enhanced uplink scheduling assistance: supports \"Study enhanced UL scheduling information including burst-related and packet-level characteristics\" (R2-2601893 P7)\n- Congestion control and rate adaptiveness: supports \"Include congestion control and rate adaptiveness as part of the study scope\" (R2-2601893 P3)\n- LCP enhancement for MFBR enforcement: supports \"Enhance LCP with RAN-configurable MFBR upper bound enforcement\" (R2-2601893 P6)"
+  },
+  {
+   "name": "OPPO delegate 1",
+   "company": "OPPO",
+   "class": "device",
+   "lead": true,
+   "seniority": "mid",
+   "style": "bridge",
+   "how": "Argues in a measured, structured tone, building its case through detailed written contributions that lay out problem statements and numbered proposals to frame the discussion. Relies on logical decomposition of issues into clear positions and uses liaison procedures to seek alignment across working groups. Willing to adjust wording or scope of proposals when other parties raise valid implementation concerns, prioritizing convergence over holding every detail.",
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.18,
+    "complexity": 0.18
+   },
+   "positions": "- Prioritized use cases / traffic types: supports \"All diverse applications including AI/ML, immersive/XR, tethering, and general dynamic services\" (R2-2601557 O1, R2-2601557 P1)\n- Multi-modal service enhancement dependency on SA work: supports with conditions \"Wait for SA4/SA2 to study potential enhancements before discussing multi-modal services in RAN2\" (R2-2601557 P3)\n- Service-awareness information exposure scope: supports \"Both QoS-flow-level and packet/burst-level differentiated QoS requirement within a QoS flow\" (R2-2601557 O1, R2-2601557 P1, R2-2601557 P2)\n- LS to SA2 on service-awareness framework and out-of-order delivery: supports \"Send LS to SA2 covering service-awareness framework understanding and out-of-order delivery issue\" (R2-2601557 P3)"
+  },
+  {
+   "name": "Qualcomm delegate 1",
+   "company": "Qualcomm",
+   "class": "chipset",
+   "lead": true,
+   "seniority": "senior",
+   "style": "insist",
+   "how": "Argues with a measured, authoritative tone grounded in the existing specification baseline and forward-looking system analysis; frames positions as natural extensions of current frameworks rather than novel proposals. Repeats core assumptions across multiple items to reinforce their validity, and yields on study scope or sequencing when SA2 dependencies are clearly flagged, but does not retreat from established architectural principles.",
+   "expertise": {
+    "technical": 0.64,
+    "market": 0.09,
+    "complexity": 0.27
+   },
+   "positions": "- Baseline QoS framework for 6G: supports \"QoS flow remains finest granularity with one QoS flow mapped to a single DRB (5G NR baseline)\" (R2-2601464 O1, R2-2601464 P1)\n- Prioritized use cases / traffic types: supports with conditions \"All diverse applications including AI/ML, immersive/XR, tethering, and general dynamic services\" (R2-2601464 P2)\n- Service-awareness information exposure scope: supports \"Packet/PDU-set-level importance and inter-dependency information (including reliability level) within a QoS flow\" (R2-2601464 P2)\n- Mechanism for intra-flow per-packet differentiated treatment: supports \"Dynamic mapping of each PDU to one of pre-configured QoS configurations based on classification outcome\" (R2-2601464 P2, R2-2601464 P3)\n- Dynamic QoS adaptation mechanism: supports \"Multiple QoS profiles per QoS flow with dynamic switching via new AS signaling\" (R2-2601464 O2, R2-2601464 O3, R2-2601464 P3)\n- QoE-aware QoS adaptation: supports \"Study QoE-aware QoS adaptation using observed/reported QoE metrics and reuse QoE measurement collection framework\" (R2-2601464 O4, R2-2601464 P4)"
+  }
+ ],
+ "audit": []
+}

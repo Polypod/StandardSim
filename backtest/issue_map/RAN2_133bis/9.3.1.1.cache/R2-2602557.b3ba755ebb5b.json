@@ -1,0 +1,103 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RLC segmentation creates a processing bottleneck at both transmitter and receiver sides",
+   "quote": "RLC segmentation creates a bottleneck of processing both at transmitter and receiver."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Segmentation prevents the transmitter from applying pre-processing on complete packets",
+   "quote": "The transmitter cannot apply pre-processing."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Receiver reassembly is blocked when waiting for segments, delaying processing",
+   "quote": "The receiver gets blocked at reassembly."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "At high data rates transport blocks already carry hundreds of IP packets so segmentation adds no benefit",
+   "quote": "RLC segmentation does not add any benefit at high data rates as TBs can already carry hundreds of IP packets in one piece."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Segmentation remains necessary for low data rate links where packets exceed grant size",
+   "quote": "RLC segmentation is only needed for low data rate links"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "6G can deliver full-size Internet MTU packets without fragmentation within a single TB",
+   "quote": "6G can deliver many fully sized packets (of Internet MTU size) at once, in one piece."
+  }
+ ],
+ "reported": []
+}

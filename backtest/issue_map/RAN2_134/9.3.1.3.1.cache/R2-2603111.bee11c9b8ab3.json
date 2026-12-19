@@ -1,0 +1,193 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I20",
+   "option": "I20.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy separate BSR/DSR mechanisms produce duplicated information and unnecessary overhead",
+   "quote": "The legacy BSR and DSR mechanisms may lead to duplicated information reporting and unnecessary signalling overhead."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "5G BSR and DSR formats cannot carry the complementary information needed for delay-critical and non-delay-critical data together",
+   "quote": "In 5G, BSR cannot contain the remaining time information for LCG with delay-critical data, and DSR cannot contain the buffer size information for LCG without delay-critical data."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified report avoids redundant signalling by combining buffer and delay status in one MAC CE",
+   "quote": "it would be worth allowing the reporting of the buffer status and delay status together for each LCG, with the delay status being optional"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Legacy MAC CE formats are inadequate for 6G unified reporting, requiring a new format",
+   "quote": "Thus, it is infeasible to reuse the legacy MAC CE format in 6G, and a new MAC CE format should be introduced"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Rel-19 XR enhancement already provides effective LCH priority adjustment for delay-critical data within the existing framework",
+   "quote": "Rel-19 XR introduces LCH prioritization-based LCP enhancement to ensure the in-time transmission of delay-critical data"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Allowing UE to adjust LCH parameters when QoS flow attributes change enables more adaptive scheduling",
+   "quote": "the UE can adjust the LCH parameters (e.g. priority, PBR, etc.) when the attributes of a QoS flow change, to match more adaptive QoS requirement for data and/or control PDU"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fallback to RACH/SR prevents endless retransmissions on CB-PUSCH resources and ensures UL access efficiency",
+   "quote": "To prevent UEs from endless retransmissions on CB-PUSCH resources, the UE can fallback to other resources to ensure UL access efficiency and system performance."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Co-existence of CB-PUSCH and SR resources requires clear procedure selection",
+   "quote": "for a triggered BSR, there is a case that both CB-PUSCH resources and SR resources are valid and further discussion is needed on which procedure should be prioritized"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Backoff mechanism distributes access attempts and reduces repeated collisions on shared resources",
+   "quote": "a backoff mechanism can be adopted by having UEs wait for a random backoff time before reattempting on the CB-PUSCH resources, which helps distribute the access attempts and reduce the probability of repeated collisions"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic activation/deactivation of CB-PUSCH resources enables load control balancing collision rate and resource efficiency",
+   "quote": "dynamic (de-)activation or (de-)configuration of CB-PUSCH resources can be further studied to ensure the performance of CB-PUSCH scheme"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "There is industry interest in extending CB-PUSCH beyond BSR to small data and initial access",
+   "quote": "it is observed that there is interest in extending the use of CB-PUSCH scheme to other cases, e.g., small data transmission, initial access"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH without valid TA causes failures for certain RACH triggers and should require pre-acquired TA",
+   "quote": "DL/UL data arrival when UL is non-synced | No, due to lack of valid TA"
+  }
+ ],
+ "reported": []
+}

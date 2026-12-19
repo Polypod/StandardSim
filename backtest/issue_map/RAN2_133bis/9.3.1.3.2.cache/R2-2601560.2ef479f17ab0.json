@@ -1,0 +1,141 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified RAR for all RACH types improves DL capacity and resource efficiency by enabling multiplexing of responses.",
+   "quote": "it is beneficial to design a unified RAR to support all RACH types, e.g., a single DL response is used to provide feedbacks for UEs using different RACH resources, thereby improving DL capacity and resource efficiency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate scheduling of RAR and MsgB reduces scheduling flexibility and multiplexing efficiency.",
+   "quote": "It requires the NW to schedule sperate PDCCH/PDSCH transmission for RAR and MsgB which reduces scheduling flexibility and multiplexing efficiency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Distinct RNTIs for different RACH types consume limited RNTI resource space.",
+   "quote": "Distinct RNTIs (i.e., RA-RNTI for 4-step RACH and MsgB-RNTI for 2-step RACH) are needed to differentiate the PDCCH scheduling different RA responses which consumes the limited RNTI resource space."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR fallback mechanism disregards dynamic radio link quality changes, increasing latency and preventing selection of more suitable resources.",
+   "quote": "The mechanism disregards dynamic change of radio link quality at UE side, which may increase fallback latency and prevents the UE from selecting more suitable RACH resources."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "More dynamic fallback based on latest radio link quality enables faster UE access.",
+   "quote": "6G RACH can consider to support a more dynamic and flexible fallback procedure, enabling the UE to perform fallback promptly based on the latest radio link quality."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's fixed UL carrier/BWP after initial RACH selection cannot adapt to dynamic intra-cell load variations.",
+   "quote": "In NR RACH, the UL carrier and BWP are selected during RACH initialization and remain unchanged thereafter, which cannot adapt to dynamic intra-cell load variations."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible carrier switching during RACH enables better load distribution leveraging 6G spectrum aggregation.",
+   "quote": "6G study can consider to support more dynamic load distribution for RACH, e.g., flexible carrier switching during RACH."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Both CG types are needed because many services supported in 5G must also be supported in 6G with diverse traffic characteristics.",
+   "quote": "As many services supported in 5G are also supported in 6G, including voice and other periodic traffic, we propose that, in 6G, RAN2 considers both CG type 1 and CG type 2 as the starting point."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple CG occasions per period and UE reporting of unused occasions help handle high and variable data rates like XR.",
+   "quote": "RAN2 has approved the mechanism to support multiple CG PUSCH transmission occasions within a single CG period, as the XR service may have a high data rate."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Legacy UTO-UCI reporting increases signalling overhead and complicates UE behaviour by requiring re-send even when unused occasions do not change.",
+   "quote": "if UTO-UCI is supported, the UE needs to carry UTO-UCI bits on every CG PUSCH occasion, which increases the signalling overhead and complicates the UE behaviours."
+  }
+ ],
+ "reported": []
+}

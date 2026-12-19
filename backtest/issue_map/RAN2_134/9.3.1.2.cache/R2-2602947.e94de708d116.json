@@ -1,0 +1,271 @@
+{
+ "links": [
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.b",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O12",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "against"
+  },
+  {
+   "item": "O13",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "1 DRB-to-N LCH enables differentiated QoS per flow within a single in-order DRB",
+   "quote": "Through different RLC/LCH configurations as well as differentiated scheduling policy to those LCHs, RAN could satisfy QoS requirements of the QoS flows differently."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "1:N QoS-flow-to-DRB mapping offers no clear benefit over 1 DRB-to-N LCH and adds complexity",
+   "quote": "Compared with 1 DRB-to-N LCH association, no clear benefits are found from 1:N mapping between QoS flow and DRBs. Thus, for simplicity, 1 DRB-to-N LCH association is preferrable since it could cover various requirements of applications."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Mapping QoS flows to different DRBs breaks in-order delivery guarantee at application level",
+   "quote": "Mapping QoS flows of an application to different DRBs cannot guarantee in-order delivery to the application."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy 1:1 DRB-LCH design cannot serve mobile AI traffic with varying QoS attributes efficiently",
+   "quote": "The legacy L2 protocol with 1 DRB-to-1 LCH association design is not efficient for future mobile AI traffic with varying QoS attributes."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RRC reconfiguration is too slow and heavy for frequent DRB configuration changes during dynamic QoS adaptation",
+   "quote": "If DRB configuration needs to be modified from time to time, a much faster and more lightweight method than RRC reconfiguration is preferred."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Pre-configuring multiple DRB configurations allows lightweight switching via reliable signaling instead of full RRC reconfiguration",
+   "quote": "aNB could pre-configure a set of DRB configurations based on the QoS attributes of the set of QoS flows."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Selective out-of-order delivery disrupts RoHC which requires in-order PDCP SDU delivery",
+   "quote": "Selective out-of-order delivery at Rx affects the usage of RoHC functionality, which demands in-order delivery."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Identifying TCP ACKs at receiver requires deep packet inspection or Tx-side marking adding complexity",
+   "quote": "Deep packet inspection at the Rx PDCP side is not preferred due to processing complexity."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "QUIC has overtaken TCP making TCP-specific optimization less relevant",
+   "quote": "As QUIC traffic increases rapidly recent years, TCP traffic is not the pre-dominant traffic on the Internet."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separating all QoS flows into individual DRBs would cause excessive DRB maintenance and scheduling complexity",
+   "quote": "it may result in that RAN needs to maintain an immense amount of DRBs, and cause considerable complexity to RAN scheduling."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified Day-1 RAN exposure framework enables diverse UE-side adaptations for multiple service types",
+   "quote": "there is an opportunity to define a unified framework from Day-1, i.e., by defining a unified exposure signaling structure and a common set of radio related information that can be utilized by the UE for multiple purposes"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Semi-static UAI is more signalling-efficient than periodic MAC CE for stable burst patterns",
+   "quote": "using MAC CE to report burst information per period is signalling unfriendly. A semi-static UAI message is preferrable."
+  }
+ ],
+ "reported": []
+}

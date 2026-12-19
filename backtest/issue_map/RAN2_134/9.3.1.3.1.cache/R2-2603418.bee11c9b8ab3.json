@@ -1,0 +1,222 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I19",
+   "option": "I19.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "O6",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH can carry both scheduling information and small delay-critical data for expedited transmission.",
+   "quote": "CB PUSCH resources shared among multiple UEs can enable expedited transmission of delay-critical and high priority control/data."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Small delay-critical data benefits from CB-PUSCH transmission when contention is resolvable.",
+   "quote": "In addition to BSR/DSR or combined reporting, small delay-critical data can benefit from transmission on CB-resources, assuming contention can be resolved and the data packet is not segmented."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sharing CB resources across UEs minimizes resource wastage compared to dedicated allocations.",
+   "quote": "Sharing CB resources across UEs minimizes resource wastage."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Configured grant occasions are spectrally inefficient for aperiodic traffic when unused.",
+   "quote": "For aperiodic traffic, frequent CG occasions can be spectrally inefficient, as the UE may not use many grant occasions when no data is available."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dedicated SR alongside CB-PUSCH ensures timely reporting under high contention where collisions degrade performance.",
+   "quote": "At higher contention conditions, dedicated SR resources in addition to CB-PUSCH resources are beneficial to support timely reporting of data arrival for high reliability traffic."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Relying solely on CB-PUSCH under high load leads to variable scheduling delay.",
+   "quote": "At higher cell load/contention conditions, the scheduling delay can therefore be more variable if we rely solely on CB-PUSCH for delivering BSR/DRSR."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Combined MAC CE provides simultaneous volume and urgency visibility enabling better scheduler decisions.",
+   "quote": "A combined MAC CE on the other hand provides the scheduler at the network with both data volume and remaining time information for each reported packet simultaneously, thus reducing control overhead and avoiding inconsistent and staggered reports."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate BSR and DSR create extra overhead with two MAC CEs and two subheaders.",
+   "quote": "Further, there is extra overhead associated with having two MAC CEs and two subheaders."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Finer QLCH granularity allows prioritization based on urgency rather than only aggregate bytes, reducing UL access delay.",
+   "quote": "This would provide a finer scheduling and reporting granularity than LCH/LCG constructs, allowing the UE and the scheduler to prioritize uplink data in the buffer based on urgency and priority (e.g., remaining latency budget and importance) rather than only aggregate bytes, thereby reducing UL access delay and improving latency performance for traffic with different QoS characteristics."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Uniform treatment of all packets within a flow degrades user experience for advanced services with varying packet importance.",
+   "quote": "applying uniform treatment to all packets within a data flow can result in a noticeable reduction in user experience."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "NR's incremental enhancements led to increased implementation and deployment complexity.",
+   "quote": "NR brought enhancements from one release to the other with some optional features added to the existing design to improve support for specific traffic or service scenarios, leading to increased implementation and deployment complexity."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Traffic shaping alone cannot address QoS requirements beyond guaranteed bitrates such as latency bounds and packet dependencies.",
+   "quote": "Traffic shaping only addresses fairness and guaranteed bitrate QoS requirements, e.g. for best-effort traffic types. Additional differentiation is needed to meet other QoS requirements."
+  }
+ ]
+}

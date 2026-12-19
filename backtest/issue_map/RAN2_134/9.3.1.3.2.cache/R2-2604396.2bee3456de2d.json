@@ -1,0 +1,241 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4a",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4b",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4b",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "The design should ensure 4-step RA can operate independently without dependency on 2-step RA, preserving robustness and backward compatibility.",
+   "quote": "the design should ensure that 4 step RA can work without the need for 2-step RA"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Commonalities between 2-step and 4-step RA should be explored to enable potential unification and simplify MAC design.",
+   "quote": "Find commonalities in MAC with the aim to unify (if possible)"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN2 wants to explore whether shared PRACH resources without partitioning are feasible, which would reduce resource fragmentation.",
+   "quote": "asking whether it is possible to support 2-step and 4-step RA without RACH partitioning"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Harmonizing the window length between 2-step and 4-step RA simplifies configuration and UE behavior.",
+   "quote": "Aim to have the same length of the two windows when both 2-step and 4-step RA are configured, i.e., same as 4-step RA"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Keeping separate configurable ranges for the two windows adds unnecessary complexity when they could be harmonized.",
+   "quote": "harmonize the two cases. No need for two configurable ranges for the two windows"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A longer msgB window may be needed because msgA-PUSCH requires more processing time at the network side.",
+   "quote": "msgA-PUSCH takes longer processing time"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "From the UE perspective, a shorter RAR window is preferred for power saving, arguing against unnecessarily long unified windows.",
+   "quote": "Form UE's perspective, want the RAR window to be short"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "It may be premature to discuss unification details before RAN1 completes its PHY-layer design for preamble and PUSCH transmission.",
+   "quote": "Not sure because RAN1 design for preamble and PUSCH. Might be too early to discuss"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both intra-procedure fallback (fallback RAR) and inter-attempt type switching should be supported for reliability.",
+   "quote": "Support fallback from 2-step RA to 4-step RA to msg3 transmission when the network decodes the preamble but not the msgA-PUSCH payload"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "More efficient use of RA resources can be achieved through better resource management designs.",
+   "quote": "Study RACH designs that enable more efficient use of resources for RA load management and energy saving purposes"
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "QC"
+   ],
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for",
+   "quote": "fallback within the procedure should be supported. FFS between different RACH attempts"
+  },
+  {
+   "companies": [
+    "OPPO"
+   ],
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for",
+   "quote": "similar understanding from QC, support fallback RAR"
+  },
+  {
+   "companies": [
+    "Nokia"
+   ],
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for",
+   "quote": "support both"
+  },
+  {
+   "companies": [
+    "Xiaomi"
+   ],
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional",
+   "quote": "the fallback depends also on RACH portioning"
+  },
+  {
+   "companies": [
+    "LG"
+   ],
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for",
+   "quote": "also support the two cases. Doubts on RACH partitioning's relevance"
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for",
+   "quote": "should differ between RACH type switching and fallback"
+  },
+  {
+   "companies": [
+    "SONY"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "harmonize the two cases. No need for two configurable ranges for the two windows"
+  },
+  {
+   "companies": [
+    "Xiaomi"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against",
+   "quote": "msgA-PUSCH takes longer processing time. Power saving is another issue."
+  },
+  {
+   "companies": [
+    "IDC"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional",
+   "quote": "Not sure because RAN1 design for preamble and PUSCH. Might be too early to discuss. Could ask RAN1 how the msgA-premable and PUSCH are transmitted and then design for the l1."
+  },
+  {
+   "companies": [
+    "MTK"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "10ms should be fine for both. To keep it as small as possible"
+  },
+  {
+   "companies": [
+    "QC"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for",
+   "quote": "Form UE's perspective, want the RAR window to be short. Want to avoid msgA-PUSCH is not a big problem. F1 delay is not a big problem"
+  },
+  {
+   "companies": [
+    "Ericsson"
+   ],
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional",
+   "quote": "too early to discuss"
+  },
+  {
+   "companies": [
+    "IDC"
+   ],
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for",
+   "quote": "2-step CFRA only for HO. We can agree on the principle for how it works."
+  }
+ ]
+}

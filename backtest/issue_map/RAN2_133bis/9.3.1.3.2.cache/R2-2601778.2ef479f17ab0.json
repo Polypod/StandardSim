@@ -1,0 +1,193 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework can support 4-step RACH, 2-step RACH and CB-PUSCH with flexible preamble/payload transmission",
+   "quote": "By enabling flexible transmission of the preamble, MSG3/MSGA payload parts, 6G can support 4-step RACH, 2-step RACH and CB-PUSCH using a unified framework for all these features"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified design harmonizes TN and NTN by integrating both 2-step and 4-step procedures",
+   "quote": "the fact that 6G design is supposed to harmonize the design for TN and NTN, a unified RACH design should be pursued for 6G, where both 2-step and 4-step RACH procedures are integrated"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CCCH segmentation avoids need for preamble partitioning while maintaining coverage",
+   "quote": "Allowing segmentation for CCCH channel can enable the following: Make the MSG3 payload size flexible without compromising the coverage whilst avoiding the need for preamble partitioning for MSG3/MSGA payload size indication"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Excessive RACH partitioning creates complexity that needs solving",
+   "quote": "excessive RACH partitioning is a problem that needs a solution on 6G"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CCCH segmentation enables more features to use Msg3-based indication instead of Msg1-based partitioning",
+   "quote": "Enable more features that can wait till MSG3 (e.g. early UE type, slice indication etc) to use MSG3 based indication instead of MSG1 based indication"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Features that can wait for Msg3 benefit from CCCH segmentation freeing Msg1 from multi-feature indication burden",
+   "quote": "For those features can wait for Msg3 indication, allowing segmentation for CCCH channel would bring more room for indicating the features and their combinations"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCP must account for diverse QoS requirements including GBR, priority, PDB, fairness, and dynamic changes",
+   "quote": "6G LCP should consider at least the following aspects: QoS requirement in QoS flow, such as: GBR assurance, Priority level, PDB - Fairness between different logical channels - Dynamic changes to priority between logical channels"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fairness prevents starvation of certain logical channels",
+   "quote": "Fairness among logical channels should be considered to prevent certain channels from being perpetually scheduled while others are starved of resources"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HoL blocking avoidance needed when delay-critical data queued behind non-delay-critical data",
+   "quote": "To prioritize delay-critical data that is queued behind non-delay-critical data in the same logical channel, Head-of-Line (HoL) delay should be taken into account in the LCP procedure"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "IIoT traffic periodicity expressed in Hz results in non-integer ms periods misaligned with CG/SPS",
+   "quote": "the IIoT traffic periodicity is often expressed in Hz (e.g., 60Hz, 120Hz), resulting in non-integer millisecond periods (e.g., 16.67ms for 60Hz)"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Jitter causes waste of pre-allocated CG/SPS resources",
+   "quote": "CG and SPS resources may be wasted when the data burst is delayed due to jitter"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multi-modal services create conflicts between multiple CG resource configurations",
+   "quote": "multiple CG resource may conflict in multi-modal service case"
+  }
+ ],
+ "reported": []
+}

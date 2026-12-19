@@ -1,0 +1,171 @@
+{
+ "links": [
+  {
+   "item": "Proposal#1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "Proposal#2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "Observation#3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "Observation#3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "Observation#4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "Observation#5",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "Observation#8",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "Observation#8",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "Proposal#3",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "Proposal#3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "Proposal#4",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "Proposal#5",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "Proposal#6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "Proposal#7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CCCH segmentation avoids excessive preamble partitioning and enables early indications in MSG3 segments",
+   "quote": "UL CCCH SDU included in MSG3 if segmented, then the excessive need for preamble partitioning can be avoided and early indications can be included in MSG3 segments."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "MSG3 segmentation introduces delay in completing the random-access procedure",
+   "quote": "While maintaining the UL coverage one obvious consequence of the MSG3 segmentation is the delay in successful completion of the random-access procedure."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network slicing does not require RACH partitioning since slice selection happens after RRC connection via NAS",
+   "quote": "RACH partitioning for slicing is not essential"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Excessive preamble partitioning increases resource fragmentation and complexity",
+   "quote": "excessive partitioning should be minimized"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "2-step RACH is not widely deployed and has limited benefits outside good channel conditions",
+   "quote": "2-step RACH is not widely deployed feature and benefits limited to UEs in good channel conditions"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 1 CG alone cannot be dynamically updated or deactivated requiring full RRC reconfiguration",
+   "quote": "Type 1 CG can be used immediately after RRC configuration, but it cannot be dynamically updated or deactivated. Hence, it further requires another RRC reconfiguration when NW wants to modify the configuration."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 2 CG alone introduces additional latency before first transmission due to DCI and MAC CE confirmation",
+   "quote": "it is not immediately available after configuration and may introduce additional latency before the first transmission, as it requires DCI signalling and MAC CE confirmation"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed periodicity is insufficient for diverse traffic types whose packet generation intervals change dynamically",
+   "quote": "a fixed periodicity may not be sufficient for resource utilization"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Semi-static MCS/TBS makes it difficult to support bursty traffic and varying channel conditions",
+   "quote": "the NR Type 1 CG relies on semi-static parameters such as MCS and TBS, which makes it difficult to efficiently support bursty traffic, traffic with jitter, and variable packet sizes"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Segmentation provides flexibility for conveying multiple early indications during initial access",
+   "quote": "not only avoids excessive need for preamble partitioning but also provides flexibility in conveying multiple early indications as part of initial access procedure"
+  }
+ ],
+ "reported": []
+}

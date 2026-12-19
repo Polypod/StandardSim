@@ -1,0 +1,86 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Shared CG resources for UL transmission can improve both latency and UL resource efficiency compared to dedicated-only CG or RACH-limited approaches.",
+   "quote": "We think the shared CG resources for UL transmission can extended to normal data transmission scenario to improve both latency and UL resource efficiency."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Legacy CG resources are not shared among UEs, limiting their efficiency.",
+   "quote": "for CG resources, they are provided by dedicated signalling which may not shared by UEs"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "2-step RACH is limited to the RACH procedure and cannot serve general data transmission.",
+   "quote": "for 2-step RACH scheme, although the resources for the data part of Msg A are shared by UEs and it is contention based, however it limited to the RACH procedure"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Extending shared CG resources beyond BSR to normal data transmission improves overall system performance.",
+   "quote": "the shared CG resources for UL transmission can extended to normal data transmission scenario to improve both latency and UL resource efficiency"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "CB-Msg3-EDT from R19 IoT-NTN provides a proven baseline that avoids msg1/RAR overhead.",
+   "quote": "with these UE can initiate Msg3 transmission without msg1/RAR, it is considered to be capable of improving the uplink capacity"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic LCP priority alone may not significantly help reduce latency when delay-critical traffic already has higher priority.",
+   "quote": "when the remaining time is below a configured threshold, the increased priority may not have a significantly help in reducing latency"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Other parameters such as PBR and BSD need dynamic adjustment to further improve delay performance.",
+   "quote": "the other parameter such a PRB and BSD may be need to dynamic adjust to improve the delay"
+  }
+ ]
+}

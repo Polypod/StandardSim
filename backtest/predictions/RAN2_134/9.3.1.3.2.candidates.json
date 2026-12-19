@@ -1,0 +1,327 @@
+{
+ "meeting": "RAN2#134",
+ "agenda_item": "9.3.1.3.2",
+ "method": "candidates",
+ "predictions": [
+  {
+   "id": "e-I1.a",
+   "text": "Unified RACH framework for 2-step and 4-step RA: Unified RACH framework with common configuration, response format, and RNTI (e.g. RAN2 to study the following for 2-step RA: - Common design of RNTI and msg2/msgB format. - Msg1 indication for 2-step RA by RACH partitioning.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "e-I1.b",
+   "text": "Unified RACH framework for 2-step and 4-step RA: Separate 2-step and 4-step RA procedures as in NR (separate RNTIs, formats, windows) (e.g. 4 step RACH is supported for various scenarios. The 4 step RACH procedure in 5G is baseline, i.e., MSG1: sending preamble, MSG2: receive RAR for TA, UL grant, T-C-RNTI, MSG3 for PUSCH load, MSG4 for c)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "e-I1.c",
+   "text": "Unified RACH framework for 2-step and 4-step RA: Keep NR 4-step/2-step baseline; defer unification pending RAN1 progress (e.g. 4-step contention-based RA procedure is supported as the baseline. RAN2 to wait for RAN1 progress on 2- step RA design to further study on the unified response message design of 2 step RA and 4 step R)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.c"
+  },
+  {
+   "id": "e-I2.a",
+   "text": "Shared PRACH resources between 2-step and 4-step RA: Shared PRACH resources (common pool) for both RA types (e.g. For 6G RACH, RAN2 to study a unified RACH framework including: • A common RACH pool (i.e. for Msg1) including PRACH and/or PUSCH is configured to support different UL transmission types. • The UE sele)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "e-I2.b",
+   "text": "Shared PRACH resources between 2-step and 4-step RA: Separate PRACH resources per RA type as in NR",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "e-I3.a",
+   "text": "RACH resource partitioning for features: Support feature-based RACH partitioning in 6G day one (e.g. Support RACH configuration for multiple features by RACH partitioning in 6G day1.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "e-I3.b",
+   "text": "RACH resource partitioning for features: Avoid feature-based partitioning; use early indication in Msg3/payload instead (e.g. RAN2 to study the following directions for the simplification of RACH procedure. - Simplification of the RACH resource set selection procedure - Simplification of the RACH fallback procedure)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "e-I3.c",
+   "text": "RACH resource partitioning for features: Postpone decision until further progress on related features (e.g. Whether to support RA partition for other features is postponed until further progress is made in RAN1/RAN2/SA2 design, i.e., CE, UE type, slicing, SDT.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.c"
+  },
+  {
+   "id": "e-I4.a",
+   "text": "Msg3 size support: 72-bit Msg3 size supported in all cells from day one (e.g. RAN2 assumes 72bit MSG3 size can be supported in any cell (i.e., coverage cell, capacity cell etc.) to reduce the complexity in 6G from day one, and confirm it with RAN1.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "e-I4.b",
+   "text": "Msg3 size support: Flexible Msg3 size via preamble partitioning (as in NR) (e.g. To support flexible Msg3/MsgA size (e.g., 56bits and 72bits), preamble partition as in NR is used instead of CCCH segmentation.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "e-I4.c",
+   "text": "Msg3 size support: Flexible Msg3 size via CCCH segmentation (e.g. Study solutions to enable larger UL CCCH message size without impacting coverage, by supporting segmentation for UL CCCH channel)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.c"
+  },
+  {
+   "id": "e-I5.a",
+   "text": "Early indication location: In Msg1 (preamble-based indication) for critical features (e.g. RAN2 to study the following for 2-step RA: - Common design of RNTI and msg2/msgB format. - Msg1 indication for 2-step RA by RACH partitioning.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "e-I5.b",
+   "text": "Early indication location: In Msg3/PUSCH payload for most features (e.g. Early indication for multiple features and device type can be carried in Msg3.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "e-I5.c",
+   "text": "Early indication location: Split: some in Msg1 (RA type, repetitions), rest in Msg3 (e.g. For 6G, Msg3-based OD-SI (i.e., Msg3 indication) and Msg1-based OD-SIB1 (i.e., Msg1 indication) are taken as baseline.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.c"
+  },
+  {
+   "id": "e-I6.a",
+   "text": "Dynamic RACH resource adaptation: Study dynamic RACH resource adaptation across time, frequency, and spatial domains (e.g. Study RACH designs that enable more efficient use of resources, e.g. dynamic or on-demand allocation of RACH resources, beam-specific RACH configurations, etc.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "e-I6.b",
+   "text": "Dynamic RACH resource adaptation: Use Rel-19 PRACH adaptation as starting point; study per-set level only (e.g. RAN2 to agree the PRACH resource adaptation mechanism with Rel-19 PRACH resource adaptation as the starting point and to study per set level PRACH resource adaptation. - Configured grant transmission)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "e-I7.a",
+   "text": "CG activation mechanism: Unified CG scheme supporting immediate activation after config plus dynamic DCI/MAC CE activation/deactivation (e.g. The Rel-18 Type-2 CG, enhanced with activation upon RRC configuration, can serve as the baseline for 6G CG.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "e-I7.b",
+   "text": "CG activation mechanism: Keep Type 1 (RRC-only) and Type 2 (DCI-only) as separate baselines (e.g. For CG in CG, the following points are proposed. - CG type 2 is supported. - The corresponding activation/deactivation, configuration, modification, release procedure for CG in 5G can be baseline in 6)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "e-I7.c",
+   "text": "CG activation mechanism: UE-initiated activation after initial RRC configuration (e.g. In order to reduce the latency, after initial RRC configuration, the UE must be the one which initiates the activation of the CG resource as soon as the data arrives in its buffer.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.c"
+  },
+  {
+   "id": "e-I8.a",
+   "text": "Multiple CG configurations: Support multiple simultaneous active CG configurations per BWP/cell (e.g. Study RAN2 solutions for satisfying the requirements from immersive communications services (XR/mobile AI), e.g., multiple CG configurations for non-integer periodicities.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "e-I8.b",
+   "text": "Multiple CG configurations: Single active CG at a time; reconfigure for different traffic (e.g. From RAN2 perspective, support a single CG resource that can adapt/adjust parameters (e.g. MCS, TBS) for data variability, channel variability and data reliability, and can handle different traffic ty)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "e-I9.a",
+   "text": "Multi-PUSCH CG occasions per period: Support multi-PUSCH CG as baseline (e.g. For CG in CG, the following points are proposed. - CG type 2 is supported. - The corresponding activation/deactivation, configuration, modification, release procedure for CG in 5G can be baseline in 6)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "e-I9.b",
+   "text": "Multi-PUSCH CG occasions per period: Do not support multi-PUSCH; use multiple CG configs or dynamic grant instead (e.g. RAN2 to support multiple CG configurations per UE to achieve the goal of simultaneously supporting diverse traffic types. Multiple CG PUSCH transmission occasion per period should not be taken as the )",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "e-I10.a",
+   "text": "CG unused occasion reporting (UTO-UCI): Support UTO-UCI (NR Rel-18 style) as baseline (e.g. For CG in CG, the following points are proposed. - CG type 2 is supported. - The corresponding activation/deactivation, configuration, modification, release procedure for CG in 5G can be baseline in 6)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "e-I10.b",
+   "text": "CG unused occasion reporting (UTO-UCI): Study new/enhanced indication mechanisms beyond NR UTO-UCI (e.g. For the UL traffic with high and variable data rate (e.g. XR), RAN2 discusses whether to use the mechanisms to 1) configure multiple CG PUSCH transmission occasions in a CG period, 2) allow the UE to )",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "e-I10.c",
+   "text": "CG unused occasion reporting (UTO-UCI): Not needed; rely on other mechanisms (e.g., UL skipping, dynamic reallocation)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.c"
+  },
+  {
+   "id": "e-I11.a",
+   "text": "Dynamic CG parameter adjustment: Support dynamic adjustment of CG parameters via L1/L2 signaling (e.g. 6GR supports a unified CG configuration that a CG is activated/reactivated (i.e. resource adjustment)/deactivated by both RRC signaling and DCI.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "e-I11.b",
+   "text": "Dynamic CG parameter adjustment: Parameters fixed by RRC; require full reconfiguration to change (e.g. 6G CG does not support dynamic periodicity change.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "e-I11.c",
+   "text": "Dynamic CG parameter adjustment: Study UE-triggered or network-triggered parameter adaptation (e.g. RAN2 to study procedures for the UE to request a change of CG configuration to the network.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.c"
+  },
+  {
+   "id": "e-I12.a",
+   "text": "MAC CE / MAC PDU format enhancements: Unified, scalable LCID/subheader design with parallel-processing-friendly structure (e.g. Study 6G MAC CE format that supports at least the following objectives: - It should be easy for UE to process and assemble; - It should be easy to extend, e.g. to support more MAC CEs in later release)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "e-I12.b",
+   "text": "MAC CE / MAC PDU format enhancements: Enhance existing NR MAC subheader design incrementally",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "e-I12.c",
+   "text": "MAC CE / MAC PDU format enhancements: Introduce MAC slot-based subdivision for parallel processing (e.g. 6G MAC design includes at least one mode which allows parallel processing of parts of a MAC PDU on receiver side)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.c"
+  },
+  {
+   "id": "e-I13.a",
+   "text": "PDCP layer functionality for 6G: Support PDU duplication, timer-based discard, duplicate detection, PDU-set discard, and AIML data compression/segmentation (e.g. PDU duplication functionality to transmit a given upper layer (PDCP) PDU on two different lower layer (RLC) entities is supported in 6G for CA mode of operation)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "e-I13.b",
+   "text": "PDCP layer functionality for 6G: Support only legacy NR PDCP functions (duplication, discard, duplicate detection)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "e-I14.a",
+   "text": "RLC SN for segment retransmission: Include N LSBs of PDCP SN in RLC header for middle/last segments (N configurable) (e.g. To support segment retransmission, the RLC layer should include an SN which is the “N” LSB bits of the PDCP SN into the RLC header for the middle and last segments of a segmented RLC PDU – N may be co)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "e-I14.b",
+   "text": "RLC SN for segment retransmission: Do not add PDCP SN to RLC header",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.b"
+  },
+  {
+   "id": "e-I15.a",
+   "text": "HARQ entity to serving cell mapping: One HARQ entity per serving cell (including multi-carrier cell) (e.g. One HARQ entity serves one serving cell, including a “multi-carrier cell”.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.a"
+  },
+  {
+   "id": "e-I15.b",
+   "text": "HARQ entity to serving cell mapping: Defer to RAN1/RAN4 multicarrier progress (e.g. RAN2 to postpone the discussion on multi-carrier RA until further progress has been made in RAN1/RAN4 on multicarrier operation.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.b"
+  },
+  {
+   "id": "e-I16.a",
+   "text": "LS to RAN1 on CG requirements: Send LS to RAN1 on CG requirements (e.g. Send an LS to RAN1 for informing the RAN2 agreements on CG and asking potential RAN1 solutions for satisfying the list of requirements agreed in RAN2.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.a"
+  },
+  {
+   "id": "e-I16.b",
+   "text": "LS to RAN1 on CG requirements: Do not send LS yet; wait for more RAN2 agreements",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.b"
+  }
+ ]
+}

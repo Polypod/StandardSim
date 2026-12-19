@@ -1,0 +1,149 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Network-controlled means can achieve higher CG resource efficiency than UE-side UTO reporting alone.",
+   "quote": "it is sufficient, if foremost focus is on achieving higher resource efficiency by network-controlled means."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR 2-step RA with MSGA requires guard periods and bands for unknown TA, making it resource inefficient.",
+   "quote": "In NR, 2-step RA type with MSGA is resource inefficient and complex to implement."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "2-step RA has not been implemented or deployed despite being specified since Rel-16.",
+   "quote": "This may be the reason why 2-step RA mechanism has been neither implemented nor deployed to date."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic network control of LCP parameters enables alignment of scheduling intentions with actual resource allocation.",
+   "quote": "There is a need to study improvements that enables the matching of the scheduling intentions with the actual resource allocation results and support dynamic scenarios to reach both QoE targets and avoid traffic starvation."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Static NR LCP forces configuration choices aimed at avoiding starvation rather than optimizing QoE.",
+   "quote": "with the LCP framework in NR, the LCP parameters are necessary to be configured to avoid starvation rather than optimizing the QoE for a service and is thus severely restricting configuration flexibility and performance."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-LCH UL grant indications allow the network to dynamically direct resources to specific flows meeting QoE targets.",
+   "quote": "when more resources are needed to reach some specific QoE for a certain traffic, this can be controlled by the network by indicating that a specific traffic flow should be provided with such resources."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UTO-UCI cannot effectively recycle unused short-term CG occasions due to tight scheduling timeline.",
+   "quote": "Due to the tight scheduling timeline, the base station may not be able to effectively recycle the unused short-term CG occasions reported via UTO-UCI."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG non-deterministic receiver behaviour makes it highly resource-inefficient.",
+   "quote": "This makes CG highly resource-inefficient due to its non-adaptive behaviour (fixed MCS/TBS), as it cannot track channel/traffic variations, and results in even more wastage with skip uplink."
+  }
+ ],
+ "reported": []
+}

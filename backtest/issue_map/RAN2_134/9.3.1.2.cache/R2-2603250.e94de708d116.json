@@ -1,0 +1,87 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "N:1 mapping with QoS flow level granularity causes HOL blocking, resource wasting and poor QoE",
+   "quote": "N:1 mapping combined with QoS flow level granularity in RAN may cause head of line blocking, radio resource wasting and poor QoE performances."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet filtering at DRB level enables finer granularity within a bearer to avoid HOL blocking",
+   "quote": "Adding a packet filtering function at DRB level (for example in PDCP) would allow finer granularity in RAN."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple queues per PDCP entity can handle PDUs with different QoS requirements separately",
+   "quote": "some PDCP entities may implement more than one queue to handle PDUs with different QoS requirements"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE is better positioned to detect traffic characteristic changes for uplink dynamic QoS",
+   "quote": "For the uplink direction we think that the UE is in a better position to detect traffic characteristics change."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can detect traffic changes via monitoring or internal application signalling",
+   "quote": "This can be achieved either by traffic monitoring or through internal signalling from the application layer."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Constraints must be studied to prevent UE from changing QoS parameters too often while remaining reactive",
+   "quote": "the UE shall refrain from changing the QoS parameters too often but shall still be reactive enough"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Predicted QoS parameter change notification allows network to adapt more smoothly",
+   "quote": "The QoS parameters change signalling including the predicted time of change will allow the network to adapt more smoothly to the changed QoS."
+  }
+ ],
+ "reported": []
+}

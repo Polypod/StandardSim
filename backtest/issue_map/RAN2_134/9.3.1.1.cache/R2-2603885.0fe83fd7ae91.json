@@ -1,0 +1,107 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Immersive communication is agreed to be supported from Day-1, so legacy XR discard functions must carry over.",
+   "quote": "RAN2 will ensure that eMBB (including immersive communication), Voice, ISAC and IoT requirements are met and supported from Day1."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static NR discard timer is inefficient when different QoS flows share a DRB in 6G.",
+   "quote": "We think the static SDU discard mechanism in NR is not efficient for service data transmission in 6G."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "6G carries mixed-QoS data within a single DRB or flow, necessitating adaptive discard.",
+   "quote": "In 6G, we have data of different QoS requirement within a single DRB or even within a single flow."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Per-DRB reordering configuration causes unnecessary blocking when some packets do not need in-order delivery.",
+   "quote": "the loss of packet 2 would block the delivery of packet 3. However, packet 3 does not require in-order delivery."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-SDU ordering indication allows receiver to avoid unnecessary reordering delays.",
+   "quote": "Then the receiver can behave accordingly based on the requirement of each received SDU."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate AM/UM modes per RLC entity cannot handle mixed-QoS packets within a single DRB.",
+   "quote": "LTE and NR RLC mode is configured per RLC entity and all data packets within a DRB are treated according to the configured RLC mode. Such mechanism is not suitable to 6G Mobile AI and XR service anymore."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Per-packet or per-set treatment enables flexible reliability-latency trade-offs within a bearer.",
+   "quote": "RLC should be designed to support per-packet or per-packet set treatment, based on the requirement of each data packet or each packet set."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SO-based segmentation at RLC is already sufficiently efficient for 6G.",
+   "quote": "We think the SO-based segmentation is sufficiently efficient and thus 6G should consider SO-based segmentation as basis."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merging ARQ to PDCP introduces extra F1 round-trip latency for each retransmission in CU-DU split, affecting all data recovery processes rather than only handover/split-bearer cases.",
+   "quote": "This impact will affect all data recovery processes including ARQ retransmission, rather than only affecting the relatively small number of cases involving handover and split bearer reconfigurations."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A merged layer design enables a leaner L2 protocol with one window management and unified retransmission mechanism.",
+   "quote": "L2 protocol can be simplified via one window management and a unified L2 retransmission mechanism."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "No clear benefits or motivation identified for unifying AM and UM given their fundamentally different designs for window operation and PDU header format.",
+   "quote": "Considering the complete different designs in aspects like Tx window operation, Rx window opertation and PDU header format, as well as the usage for distinct traffic, we haven't identify clear benefits and motivation to have a unifed mode to replace AM and UM."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "AM and UM serve distinctly different service requirements (reliability vs. latency) making them natural separate modes.",
+   "quote": "AM mode provides extremely high reliability through a strict window control mechanism and ARQ mechanism. It can well support the transmission requirements of control plane signalling and services like FTP download."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "5G discard mechanisms (timer-based, PDU Set, PSI-based) should serve as 6G baseline since XR remains dominant and mobile AI fits PDU set modelling.",
+   "quote": "In 6G, XR services will remain the dominant service and the mobile AI service is also considered to be applicable to the PDU set modelling."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Removing RLC concatenation enables pre-processing which reduces TB generation processing complexity after grant reception.",
+   "quote": "The benefit of NR mechanism is that the processing complexity of TB generation after grant reception could be reduced due to pre-processing of RLC PDUs."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR's removal of concatenation increases L2 header overhead because each SDU requires its own LCID and Length field.",
+   "quote": "One side effect is that Layer 2 header overhead is increased."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiplexing multiple RLC SDUs into a single RLC PDU can reduce overall L2 header overhead compared to NR.",
+   "quote": "Layer 2 header overhead could be reduced if multiple RLC SDUs can be multiplexed into a single RLC PDU."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "conditional",
+   "claim": "RLC pre-processing is feasible if subheader is interlaced with the SDU part in the PDU format.",
+   "quote": "RLC layer could perform pre-processing if subheader of a RLC SDU is interlaced with the SDU part in the PDU format."
+  }
+ ],
+ "reported": []
+}

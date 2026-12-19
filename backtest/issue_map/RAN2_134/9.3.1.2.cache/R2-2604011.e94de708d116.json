@@ -1,0 +1,107 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN-level dynamic adaptation avoids slow CN signaling overhead",
+   "quote": "RAN should be able to adjust QoS parameters (delay budget, reliability, priority) in real-time without slow CN signaling, using pre-configured profiles or local adjustments."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CN-based NAS reconfiguration is too static and slow for 6G services",
+   "quote": "the 5G QoS framework is too static (slow NAS-based reconfiguration) and too coarse (QoS flow as finest granularity)"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packets within the same QoS flow require different treatment that current 1:1 mapping cannot provide",
+   "quote": "Packets within the same QoS flow (e.g., important I-frames vs. less important P-frames, critical vs. non-critical tokens) require different treatment in terms of reliability, latency, and discard priority."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The existing QoS flow as finest granularity is too coarse for emerging 6G services",
+   "quote": "the 5G QoS framework is too static (slow NAS-based reconfiguration) and too coarse (QoS flow as finest granularity)"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static discard timers are insufficient; remaining-time-based discard linked to service characteristics is needed",
+   "quote": "Support for PDU-set-based discard and remaining-time-based discard (not just a static timer)."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptive retransmission based on packet importance enables differentiated handling for AI traffic",
+   "quote": "Adaptive ARQ/HARQ based on packet importance or error tolerance (e.g., selective PDCP duplication, or disabling ARQ for error-tolerant traffic)."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Delay-aware and importance-aware LCP is needed beyond the static token-bucket model",
+   "quote": "Delay-aware and importance-aware Logical Channel Prioritization (LCP), moving beyond the static token-bucket model."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A modular approach based on common characteristics avoids bespoke per-service solutions",
+   "quote": "Study a set of modular L2 enhancements (e.g., adaptive discard, selective duplication, dynamic LCP) that can be configured based on common service characteristics (importance, remaining time, error tolerance) to support both current and future 6G services without bespoke solutions."
+  }
+ ],
+ "reported": []
+}

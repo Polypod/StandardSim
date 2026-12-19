@@ -1,0 +1,187 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O8",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Including UE identity in payload keeps blind-decoding attempts minimal at the gNB",
+   "quote": "Limiting the number of DMRS and including the UE identity in the payload keeps the number of blind-decoding attempts to minimum"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Pure DMRS-based identification does not scale and introduces complexity that grows with the number of UEs",
+   "quote": "A pure DMRS based solution is not scalable and introduce high complexity that increases with number of UEs."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Randomizing DMRS selection at each attempt improves contention resolution among colliding UEs",
+   "quote": "Randomization of DMRS selection at each CB attempt results in a better contention resolution"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB BSR is far superior to all SR configurations across both FDD and TDD at every load point tested",
+   "quote": "When combining the application performance for both FDD and TDD, at all load points the CB BSR scheme is by far superior to any of the SR configurations."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB BSR improves application performance without increasing UL resource utilization while reducing PDCCH load compared to SR",
+   "quote": "The CB BSR substantially improves application performance without increasing overall uplink resource utilization, and—compared with SR—reduces PDCCH load in nearly all cases."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Collision rate remains low because CB usage is restricted to BSRs only when no dedicated UL-SCH resources are available",
+   "quote": "The number of transmissions per CB occasion—and consequently the collision rate—remains low because usage is limited to BSRs and only when no dedicated UL‑SCH resources are available."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Frequent SR allocations consume prohibitively many UL resources reducing capacity",
+   "quote": "Frequent allocations cost prohibitively many UL resources that could not be used for user data, thus effectively reducing the uplink capacity."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "SR false positive rate triggers unnecessary grants wasting PDCCH and UL resources",
+   "quote": "Given the non-negligible false positive rate of NR's SR, frequent PUCCH-SR allocations also trigger many unnecessary grants and thereby waste more PDCCH and uplink resource."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Capturing protocol differences and evaluation results in TR enables informed comparison of scheduling solutions",
+   "quote": "RAN2 to agree and capture the protocol differences of various scheduling solutions in the above table in the TR."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CG-based solutions increase resource consumption compared to CB approach",
+   "quote": "CG based solution increases resource consumption."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Positive NW response within timer indicates success; reattempt on failure without backoff improved latency",
+   "quote": "Due to the CB restriction leading to low activity and the use of DMRS randomization, no negative impact on performance was observed."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB BSR halves average response time versus 0.5ms SR period and yields three times lower response time than 5ms SR in FDD",
+   "quote": "CB BSR delivers substantially lower response times than SR-based uplink in both FDD and TDD."
+  }
+ ],
+ "reported": []
+}

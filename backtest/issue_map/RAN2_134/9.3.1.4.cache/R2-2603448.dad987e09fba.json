@@ -1,0 +1,99 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without UE reporting of N2A/DTX errors, recovery relies on slow RLC status reports causing long latency spikes.",
+   "quote": "recovery has to wait for the RLC status report, which leads to a long latency spike."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE can detect feedback failure from network scheduling behavior and report it via higher-layer signalling to enable fast ARQ retransmission.",
+   "quote": "the UE can in fact infer that the UL feedback was lost when the aNB schedules a new DL transmission on the HARQ process that was supposed to be used for retransmission"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current NR design lacks any mechanism for RLC to identify and prioritize PDCP Control PDUs over Data SDUs within a DRB.",
+   "quote": "there is no requirement for RLC to identify PDCP control content and prioritise it over PDCP Data SDUs."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Serial SN assignment prevents out-of-order insertion of control PDUs ahead of already-numbered data SDUs.",
+   "quote": "Inserting a later-arriving PDCP Control PDU ahead of already-numbered SDUs (out-of-order processing) would conflict with the assigned SN sequence and disturb the receiver-side PDCP reordering."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The single-RLC-entity-per-DRB structure means there is no separate path for control vs. data, so control latency grows under heavy traffic.",
+   "quote": "Because there is no separate physical path for control versus data within a DRB, control-PDU latency inevitably grows under heavy traffic that saturates the available grants."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Existing LCP cannot preempt or cancel data PDUs already prepared for transmission to replace them with newly arrived control PDUs.",
+   "quote": "There is no fine-grained mechanism at the RLC/MAC level to preempt a Data PDU that is already prepared for transmission and replace it with a newly arrived Control PDU."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Control PDU delay from inter-DRB HOL blocking can cause peer to falsely treat it as lost, triggering window stalling or unnecessary retransmissions.",
+   "quote": "The resulting delay can cause the peer to falsely treat the Control PDU as lost, leading to RLC window stalling or unnecessary retransmissions."
+  }
+ ],
+ "reported": []
+}

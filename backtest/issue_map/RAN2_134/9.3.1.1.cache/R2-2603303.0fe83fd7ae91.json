@@ -1,0 +1,175 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O2",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "No-segment mode eliminates unnecessary segmentation processing for high-throughput services where grants always exceed SDU sizes.",
+   "quote": "This eliminates transmitter and receiver segmentation processing for high-throughput services."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Moving segmentation to an upper layer would increase latency and memory usage by requiring buffering of ciphered SDUs waiting for grant information.",
+   "quote": "moving segmentation to an upper layer would require buffering ciphered SDUs in the lower layer waiting for grant information, increasing latency and memory usage, which is conflicting with 6G design goals."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Configurable delivery policy allows optimization for different service types (URLLC vs XR) without separate reordering implementations.",
+   "quote": "Support both in-order delivery (e.g., for reliability-sensitive services: URLLC, industrial IoT) and configurable out-of-order delivery (e.g., for latency-sensitive services: XR, mobile AI)."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Dual-layer reordering duplicates buffers and state machines, doubling memory footprint.",
+   "quote": "Both PDCP and RLC maintain independent reordering buffers with separate state machines, doubling memory footprint and conflicting with the 6G design goal of minimizing memory usage."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Unified status reporting reduces overhead by covering both ARQ and mobility-related retransmission needs within a single SN space.",
+   "quote": "A unified or optimized status reporting mechanism can reduce overhead by covering both ARQ and mobility-related retransmission needs within the single SN space."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Two independent status report PDU types serve overlapping purposes under single SN design, creating redundant signaling overhead.",
+   "quote": "Two independent status report PDU types (RLC Status PDU by RLC SN, PDCP Status PDU by PDCP SN) serve overlapping purposes under the single SN design where both layers track the same SN space, creating redundant signaling overhead."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptive discard incorporating buffer occupancy, delay budget, and QoS priority enables better buffer management than static timer.",
+   "quote": "Study a dynamic discard function incorporating real-time buffer occupancy, per-flow remaining delay budget, and QoS flow priority."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static discard timer does not adapt to real-time conditions and may retain SDUs too long or discard too early.",
+   "quote": "SDUs may be retained too long (delaying newer urgent SDUs and causing HOL blocking at the PDCP reordering buffer) or discarded too early (causing application-level loss before the network had a transmission opportunity)."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Flexible retransmission configuration allows intermediate reliability-latency targets suitable for diverse 6G services.",
+   "quote": "There is no intermediate configurable mode allowing a reliability or latency target, which would be suitable for 6G services with flexible but non-zero reliability requirements."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate AM/UM PDU formats increase hardware complexity.",
+   "quote": "Separate AM/UM PDU formats increase hardware complexity."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Segmentation at RLC close to MAC enables hardware-efficient real-time processing based on actual grant size known only at transmission time.",
+   "quote": "Segmentation may remain in the lower L2 layer (RLC or equivalent), close to MAC grant allocation, for hardware-efficient real-time processing."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "HOL blocking occurs when flows share PDCP buffer and a missing PDU from one flow blocks all other flows.",
+   "quote": "Multiple QoS flows mapped to one DRB share the PDCP reordering buffer. A missing PDU from one flow blocks delivery of subsequent PDUs from all other flows, introducing unnecessary latency for unaffected flows."
+  }
+ ],
+ "reported": []
+}

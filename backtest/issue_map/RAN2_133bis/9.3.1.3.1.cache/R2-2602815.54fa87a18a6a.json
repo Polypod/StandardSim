@@ -1,0 +1,163 @@
+{
+ "links": [
+  {
+   "item": "Agreements-1",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "for"
+  },
+  {
+   "item": "Agreements-2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "Agreements-4",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "Agreements-5",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "Agreements-6",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "Agreements-7a",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "Agreements-7b",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "Agreements-7d",
+   "issue": "I7",
+   "option": "I7.d",
+   "stance": "for"
+  },
+  {
+   "item": "Agreements-7e",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "Agreements-7f",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "Agreements-7g",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "Agreements-7h",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "Agreements-7i",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "Action-1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.d",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN2 agreed to evaluate CB-PUSCH against legacy SR/BSR using resource efficiency, latency, and collision ratio as KPIs.",
+   "quote": "agreed to evaluate this solution against legacy procedures such as 5G SR/BSR in terms of resource efficiency and latency reduction for 6G"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Both data burst latency and BSR latency are included as evaluation metrics.",
+   "quote": "data burst latency or/and successful-BSR latency"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Using the typical Msg3 configuration provides a well-defined starting point with known parameters.",
+   "quote": "The typical Msg3 configuration (i.e. 1 or 2 PRBs and QPSK) is used"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Allowing either dedicated or shared DMRS avoids prematurely restricting RAN1 design choices.",
+   "quote": "Either dedicated or shared DMRS can be used"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Allowing either C-RNTI or common RNTI leaves flexibility for RAN1 decisions.",
+   "quote": "Either C-RNTI or common RNTI can be used"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.d",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No restriction on beam usage keeps the evaluation open to all beam options.",
+   "quote": "No restriction on how beam information (i.e. no beam or NW-indicated or UE-selected) is used for CB-PUSCH"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Not using HARQ retransmission simplifies the CB-PUSCH procedure by relying on new transmissions after failure.",
+   "quote": "HARQ retransmission is not used, i.e. the UE uses HARQ new transmission after contention resolution failure"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Assuming all colliding PUSCHs fail provides a clear baseline consistent with TR 36.881 definition.",
+   "quote": "all colliding PUSCHs will fail when collision occurs"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN2 needs to understand whether partial payload decoding under collision is feasible before finalizing assumptions.",
+   "quote": "would like to understand probability of differentiating the UE and decoding of the payload when there is a collision"
+  }
+ ],
+ "reported": []
+}

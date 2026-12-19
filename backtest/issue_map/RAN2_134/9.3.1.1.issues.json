@@ -1,0 +1,286 @@
+[
+ {
+  "id": "I1",
+  "title": "PDCP/RLC architecture and SN framework",
+  "question": "What is the baseline PDCP-RLC layering and sequence number (SN) design for 6G?",
+  "options": [
+   {
+    "id": "I1.a",
+    "label": "Separate PDCP and RLC layers with separate SNs (NR baseline)"
+   },
+   {
+    "id": "I1.b",
+    "label": "Separate PDCP and RLC layers with a single common SN"
+   },
+   {
+    "id": "I1.c",
+    "label": "Merged PDCP-RLC layer with a single common SN"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I2",
+  "title": "Segmentation function placement",
+  "question": "Where should segmentation/reassembly be performed in the 6G protocol stack?",
+  "options": [
+   {
+    "id": "I2.a",
+    "label": "At RLC (or merged PDCP-RLC) layer as in NR"
+   },
+   {
+    "id": "I2.b",
+    "label": "Moved to MAC sublayer"
+   },
+   {
+    "id": "I2.c",
+    "label": "Disabled (atomic mode): SDUs delivered without segmentation at least when grant exceeds SDU size"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I3",
+  "title": "L2 retransmission unification",
+  "question": "Should PDCP retransmission and RLC ARQ remain separate or be unified into a common L2 retransmission mechanism?",
+  "options": [
+   {
+    "id": "I3.a",
+    "label": "Keep PDCP and RLC retransmissions separate (NR baseline)"
+   },
+   {
+    "id": "I3.b",
+    "label": "Unified L2 retransmission at PDCP level"
+   },
+   {
+    "id": "I3.c",
+    "label": "Unified L2 retransmission at RLC level"
+   },
+   {
+    "id": "I3.d",
+    "label": "Unified L2 retransmission only feasible under merged-layer architecture"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I4",
+  "title": "Unified L2 status report",
+  "question": "Should a unified/common L2 status report covering both RLC ARQ and PDCP retransmission feedback be supported?",
+  "options": [
+   {
+    "id": "I4.a",
+    "label": "Support unified L2 status report"
+   },
+   {
+    "id": "I4.b",
+    "label": "Keep separate RLC and PDCP status reports (NR baseline)"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I5",
+  "title": "RLC mode design",
+  "question": "Should 6G maintain separate AM and UM modes or adopt a unified/flexible RLC data transfer mode?",
+  "options": [
+   {
+    "id": "I5.a",
+    "label": "Keep separate AM and UM modes as in NR (TM also retained)"
+   },
+   {
+    "id": "I5.b",
+    "label": "Unified RLC mode combining AM and UM functionality"
+   },
+   {
+    "id": "I5.c",
+    "label": "Enhanced AM as primary mode with flexible reliability-latency configuration; keep simple UM for low-latency services"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I6",
+  "title": "SDU/PDU discard enhancement",
+  "question": "What discarding mechanism should be used in 6G beyond the 5G timer-based approach?",
+  "options": [
+   {
+    "id": "I6.a",
+    "label": "5G timer-based discard as baseline with minor enhancements"
+   },
+   {
+    "id": "I6.b",
+    "label": "Adaptive discard based on remaining delay budget, application awareness, and QoE"
+   },
+   {
+    "id": "I6.c",
+    "label": "RAN end-to-end packet discard timer spanning full L2 delivery"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I7",
+  "title": "Reordering enhancement",
+  "question": "How should L2 reordering and in-order/out-of-order delivery be designed for 6G?",
+  "options": [
+   {
+    "id": "I7.a",
+    "label": "NR PDCP reordering as baseline with study of enhancements (e.g., reduce excessive delays, support multi-flow DRBs)"
+   },
+   {
+    "id": "I7.b",
+    "label": "Configurable per-bearer or per-packet in-order vs. out-of-order delivery policy"
+   },
+   {
+    "id": "I7.c",
+    "label": "Selective ordering: only reorder packets that require it"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I8",
+  "title": "Congestion management mechanisms",
+  "question": "What congestion control/measurement mechanisms should RAN2 pursue for 6G?",
+  "options": [
+   {
+    "id": "I8.a",
+    "label": "Rate control (extend R19 UL rate control, study DL rate control); no per-packet L2 overhead"
+   },
+   {
+    "id": "I8.b",
+    "label": "ECN marking in L2 header plus discarding/SN gap reporting"
+   },
+   {
+    "id": "I8.c",
+    "label": "Combination of rate control, ECN, and discarding mechanisms"
+   }
+  ],
+  "exclusive": false
+ },
+ {
+  "id": "I9",
+  "title": "Compression framework",
+  "question": "Which compression mechanisms should be studied for 6G?",
+  "options": [
+   {
+    "id": "I9.a",
+    "label": "ROHC only (NR baseline)"
+   },
+   {
+    "id": "I9.b",
+    "label": "Unified compression framework including ROHC, UDC, EHC, and SCHC"
+   },
+   {
+    "id": "I9.c",
+    "label": "Study UDC and SCHC in addition to ROHC (without full unification)"
+   }
+  ],
+  "exclusive": false
+ },
+ {
+  "id": "I10",
+  "title": "PDCP duplication support",
+  "question": "Should 6G UP support PDCP packet duplication (CA duplication / split bearer)?",
+  "options": [
+   {
+    "id": "I10.a",
+    "label": "Support CA duplication and split bearer as in NR"
+   },
+   {
+    "id": "I10.b",
+    "label": "Do not support PDCP duplication; rely on MAC-layer alternatives"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I11",
+  "title": "Control PDU SN assignment and transport",
+  "question": "Should L2 control PDUs be assigned an SN, and should they share the same logical channel as data PDUs?",
+  "options": [
+   {
+    "id": "I11.a",
+    "label": "No SN for control PDUs (NR baseline); same LCH as data"
+   },
+   {
+    "id": "I11.b",
+    "label": "Assign SN to control PDUs; same LCH as data"
+   },
+   {
+    "id": "I11.c",
+    "label": "No SN for control PDUs; separate LCH for control vs. data"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I12",
+  "title": "L2 header format complexity",
+  "question": "How should the 6G L2 header/header indication be designed to balance overhead and complexity?",
+  "options": [
+   {
+    "id": "I12.a",
+    "label": "Simplify header formats; avoid complex fragmented structures even at some overhead cost"
+   },
+   {
+    "id": "I12.b",
+    "label": "Introduce lower-layer header indication so receiver can parse variable sub-layer header structures"
+   },
+   {
+    "id": "I12.c",
+    "label": "Maintain optimized overhead down to bit-level as in NR"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I13",
+  "title": "Pre-processing support",
+  "question": "Should pre-processing (e.g., SN assignment, encryption, header preparation before grant reception) be supported in 6G?",
+  "options": [
+   {
+    "id": "I13.a",
+    "label": "Support pre-processing functionality in 6G"
+   },
+   {
+    "id": "I13.b",
+    "label": "Do not specifically target pre-processing; defer to implementation"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I14",
+  "title": "XR functions from Day-1",
+  "question": "Should Rel-18/19 XR functions (PDU Set discard, PSI-based discard, etc.) be supported from 6G Day-1?",
+  "options": [
+   {
+    "id": "I14.a",
+    "label": "Yes, support existing XR functions plus further enhancements from Day-1"
+   },
+   {
+    "id": "I14.b",
+    "label": "Use as baseline but prioritize new enhanced mechanisms over legacy ones"
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "I15",
+  "title": "Segmentation security vulnerability",
+  "question": "Should RAN2 address the potential vulnerability of segmentation/reassembly without integrity protection?",
+  "options": [
+   {
+    "id": "I15.a",
+    "label": "Yes, study mitigation (e.g., move segmentation above integrity protection or reconsider segmentation support)"
+   },
+   {
+    "id": "I15.b",
+    "label": "Not needed now; rely on lower-layer security or accept residual risk"
+   }
+  ],
+  "exclusive": true
+ }
+]

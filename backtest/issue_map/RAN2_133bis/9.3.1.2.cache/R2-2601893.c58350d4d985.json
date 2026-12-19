@@ -1,0 +1,167 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I6",
+   "option": "I6.d",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Coordinated handling across multiple QoS flows should not be pursued in RAN2 unless a clear RAN-specific problem is identified beyond SA2 mechanisms.",
+   "quote": "scenario C should not be further pursued in RAN2 unless a clear RAN-specific problem, e.g., which cannot be addressed by use of MMSID and proper configuration of PDB, is identified while taking into account the SA2 conclusion of SA2 from Rel-19."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "TCP ACK prioritization within same LCH may not be feasible or necessary due to piggybacking and in-order delivery requirements.",
+   "quote": "TCP ACK is often piggybacked with payload, making such prioritization not always feasible or required due to the need of in-order delivery."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.d",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "CN already provides mechanisms to separate mixed traffic via URSP into different PDU sessions mapped to different RBs, making RAN-level differentiation potentially unnecessary.",
+   "quote": "the CN already provides mechanisms to separate such traffic into different PDU sessions via URSP, meaning that it can already be mapped to different RBs today."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current UL transmission procedures are not congestion-aware, leading to inefficiencies where low-priority signaling burdens congested systems.",
+   "quote": "a fundamental limitation remains: the procedures used for UL transmissions such as SR, BSR, LCP, and CG are not inherently congestion-aware. This may lead to inefficiencies in congested scenarios."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Semi-static RRC reconfiguration is too slow and operationally heavy to cope with real-time congestion conditions.",
+   "quote": "such semi-static RRC reconfiguration may be too slow or operationally too heavy to cope with real-time congestion conditions."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Maintaining flexible mapping without strict 1:1 enforcement allows both 1:1 and N:1 mapping between QoS flows and RBs.",
+   "quote": "it is preferred to maintain the flexibility available in 5G, i.e., without enforcing a strict 1:1 mapping between QoS flows and RBs, allowing both 1:1 and N:1 mapping."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current RAN operation below PDCP has limited visibility and differentiation of QoS flows mapped to the same RB, indicating room for improvement.",
+   "quote": "current RAN operation, especially below PDCP, has limited visibility and differentiation of QoS flows mapped to the same RB."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE being unaware of MFBR upper bound causes unnecessary transmission beyond MFBR, resulting in resource inefficiency and degrading QoS of other flows.",
+   "quote": "The UE, being unaware of this upper bound, cannot perform any necessary uplink traffic shaping (e.g., de-prioritizing, or applying an upper bound). This may cause the UE to transmit unnecessarily beyond MFBR, resulting in resource inefficiency and potentially degrading the QoS performance of other QoS flows competing for the same UL resources."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Direct UE-side MFBR configuration enhances overall resource efficiency and provides proactive QoS enforcement complementing gNB scheduling.",
+   "quote": "RAN should be able to directly configure a maximum bit rate on the UE, which not only enhances overall resource efficiency but also provides a more proactive way for QoS enforcement, complementing gNB side scheduling decision."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Fixed priority order for MAC CEs lacks adaptability and cannot be adjusted to varying network conditions or diverse service requirements.",
+   "quote": "While this provides a clear hierarchy for LCP, it lacks adaptability and cannot be adjusted to varying network condition or diverse service requirements."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Enhanced observability in 6G will increase volume and variety of UL control information, adding challenges requiring a scalable framework.",
+   "quote": "the need of enhanced observability required by the network and service-aware RAN will likely increase the volume and variety of uplink control information, adding more challenges to the prioritization and resource allocation discussed above."
+  }
+ ],
+ "reported": []
+}

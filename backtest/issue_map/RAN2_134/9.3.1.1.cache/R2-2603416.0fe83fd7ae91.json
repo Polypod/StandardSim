@@ -1,0 +1,92 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2.2-1",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Forcing in-order delivery for the whole RB may cause HOL blocking when multiple QoS flows with different ordering needs are mapped to it",
+   "quote": "Forcing in-order-delivery for the whole RB may result in HOL blocking especially when multiple QoS flows are mapped to it."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "NR provides per-bearer reordering with no possibility to bypass reordering for packets that do not require it",
+   "quote": "there is no possibility to bypass the reordering functionality in the receiver even for packets that do not require ordering as discussed above."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Emerging applications such as XR and mobile AI may provide packets that do not all require sequencing within the same flow",
+   "quote": "the emerging applications (e.g., XR, mobile AI, immersive, etc.) may provide packets which not all require sequencing with the other packets within the same flow."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static discardTimer keeps late packets in buffer unnecessarily reserving memory and transmission resources",
+   "quote": "This scheme results in keeping packets and their retransmissions in the transmission buffer that may already be late to be delivered to the receiving entity unnecessarily reserving memory and computing resources at the transmitter as well as actual transmission resources if such packets are eventually transmitted and received beyond their delay budget at the receiver."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "The static timer value is often kept large or disabled by operators to avoid unnecessary loss",
+   "quote": "The value of the timer is not selected by the application per burst but is a static policy knob which in many deployments is kept large or disabled to avoid unnecessary loss."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Adaptive discarding based on remaining time and delivery likelihood enables using radio resources only for relevant data and reduces memory requirements",
+   "quote": "This enables using the radio resources only for data still relevant to the service as well as reduces the memory requirements at the transmitter."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Current PDCP discard is specified only as an exception handling mechanism, limiting its applicability for congestion and time-sensitivity",
+   "quote": "Such a design implicitly treats discard as an error case and the procedure is designed accordingly."
+  }
+ ]
+}

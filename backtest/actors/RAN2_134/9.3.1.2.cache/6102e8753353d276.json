@@ -1,0 +1,7 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, authoritative tone, repeatedly grounding its position in the need for principled specification design rather than ad-hoc solutions; cites the risk of over-fitting mechanisms to specific transport or application details as evidence that a more general approach is required. Holds firmly to its framing across multiple contribution items, restating the same structural concerns about premature assumption and insufficient generality until the working group engages with the reasoning. Yields on individual parameter choices or implementation details when colleagues provide concrete deployment experience or simulation results that validate alternative approaches within the broader framework it advocates."
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP-level duplication avoids HARQ feedback latency that cross-carrier HARQ incurs, making it essential for ultra-low-latency high-reliability transmissions.",
+   "quote": "cross-carrier HARQ also relies on HARQ feedback which means that additional latency (HARQ feedback RTT) is incurred for duplication which may not be suitable for some ultra-low latency communications that also require high reliability"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDU set-based discard enables discarding all PDUs of a set when one packet is discarded and discarding low-importance sets during congestion.",
+   "quote": "to enable discarding of all PDUs belonging to a PDU set when one of the packets of the PDU set is discarded and to discard PDU sets with low importance during congestion"
+  },
+  {
+   "issue": "I13",
+   "option": "I13.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging RLC into PDCP does not yield protocol efficiencies but makes the PDCP specification unnecessarily complex.",
+   "quote": "such merge of functionality is unnecessary and does not result in any protocol efficiencies, whilst making the PDCP spec unnecessarily complex"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CCCH segmentation makes MSG3 payload size flexible without compromising coverage and avoids preamble partitioning for size indication.",
+   "quote": "Make the MSG3 payload size flexible without compromising the coverage whilst avoiding the need for preamble partitioning for MSG3/MSGA payload size indication"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CCCH segmentation enables more features to use Msg3-based indication instead of Msg1-based, reducing RA partitioning.",
+   "quote": "Enable more features that can wait till MSG3 (e.g. early UE type, slice indication etc) to use MSG3 based indication instead of MSG1 based indication"
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Copying only N LSBs of PDCP SN has lower overhead than copying the full PDCP SN into the RLC header.",
+   "quote": "option 2 clearly has lower overhead and matches the RLC operation in 5G where it is possible to have a smaller RLC SN than the PDCP SN"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Multiple simultaneous CG configurations are needed to support traffic with different QoS requirements within one BWP/CC.",
+   "quote": "In order to support traffic with different QoS requirements, 6G should support multiple CGs to be configured and/or activated simultaneously within one BWP/CC"
+  }
+ ],
+ "reported": []
+}

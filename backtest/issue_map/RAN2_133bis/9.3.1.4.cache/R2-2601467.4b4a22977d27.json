@@ -1,0 +1,153 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4",
+   "issue": "I7",
+   "option": "I7.e",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit ACK enables the transmitter to flush the TB from its UL HARQ buffer, enabling faster memory turnover.",
+   "quote": "the transmitter can flush the TB from its UL HARQ buffer. Faster memory turnover enables the UE to use a smaller HARQ buffer without reducing throughput."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "ACK allows UE power savings by cancelling retransmission timer and stopping PDCCH monitoring.",
+   "quote": "Since an ACK can inform the transmitter that a HARQ process is successful and complete, the UE can cancel the HARQ retransmission timer for the process and stop monitoring PDCCH immediately."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No additional overhead since DCI already uses at least one bit regardless of ACK or NACK.",
+   "quote": "These benefits can be available at no additional cost, because in either case the HARQ process status feedback uses at least one bit in DCI."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "N2A/DTX2A detection mechanism is needed because DL RLC latency is a significant problem in lossy environments.",
+   "quote": "RAN2 should initiate the work to ensure that the 6G HARQ process is designed with a robust NACK-to-ACK detection mechanism, to ensure a low-latency DL RLC that breaks the static t-reassembly barrier, known to cause long latency in lossy environments."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Simulations show up to 50% RLC latency savings with N2A detection without increasing redundant retransmissions.",
+   "quote": "The simulations provided in Annex 1 demonstrate that up to 50% RLC latency savings can be achieved by incorporating some lower-layer HARQ assistance/event detection into the RLC retransmission mechanism with no noticeable increase in redundant RLC retransmission count."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ-assisted DL ARQ significantly reduces latency without increasing RLC retransmission rate.",
+   "quote": "HARQ-assisted DL ARQ has the potential of significantly reducing latency without increasing RLC retransmission rate."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Selective out-of-order forwarding avoids HOL blocking caused by missing SDUs irrelevant to certain flows.",
+   "quote": "a more promising direction is for the PDCP Rx buffer to examine the SDUs that are already queued and optimize their forwarding behaviour based on knowing whether this QoS flow can tolerate out-of-order delivery"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Multiple SN spaces within a DRB would require N reordering buffers, security keystreams, and ARQ operations, matching the HW complexity of N DRBs.",
+   "quote": "If a single DRB need to support multiple (say N) SN spaces to alleviate HOL blocking, then 1 DRB would need to support at least N reordering buffers, security keystreams and/or ARQ operations, which means 1 DRB would have the same HW complexity of N DRBs"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "There is no advantage of single DRB with multiple SN spaces over multiple DRBs with single SN space.",
+   "quote": "there is no advantage is supporting a single DRB with multiple Sequence Number spaces (for reordering) over multiple DRBs with a single Sequence Number space from a protocol or hardware standpoint"
+  },
+  {
+   "issue": "I7",
+   "option": "I7.e",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Tx HOL blocking at PDCP is adequately handled by existing implementation flexibility without new mechanisms.",
+   "quote": "HOL Blocking at PDCP transmitter can be adequately handled by UE/NW implementation."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I20.a": 0.35
+ },
+ "reason": "Although OPPO and Google support extending CB-PUSCH for IDLE/INACTIVE with larger payloads, the concept is still in early study phase and RAN2 typically defers such scope extensions to a later release stage pending further evaluation of latency gains versus resource overhead, making no agreement or FFS the most likely outcome."
+}

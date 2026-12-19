@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I12.a": 0.75
+ },
+ "reason": "With 87% weighted backing from all major vendors (Huawei, Nokia, Qualcomm, HiSilicon, Apple, InterDigital), zero major objectors, and broad consensus that the NR LCID/subheader approach lacks scalability while a unified design addresses multiple concerns (LCID space, extensibility, processing), I12.a is the clear front-runner; the Fraunhofer slot-based proposal (I12.c) offers an interesting parallelization angle but lacks vendor support, though some of its hardware-friendly principles may be folded into I12.a's working assumptions before final agreement."
+}

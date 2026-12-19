@@ -1,0 +1,163 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O7",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Option 3 (SN in RLC header) cannot support lossless handover via PDCP status report because the SN is absent from the PDCP header.",
+   "quote": "As Option 3 has no SN added in the PDCP header, it is difficult to support the lossless handover based on the PDCP status report for Option 3."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Moving PDCP SN to RLC header weakens security because the SN is no longer integrity protected.",
+   "quote": "If the PDCP SN (which is used for integrity protection and cyphering) is moved to the RLC header (as in Option 3), the security function in 6G would be more vulnerable to security attack compared with 5G, as the SN is not integrity protected."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merging PDCP and RLC simplifies procedures by eliminating cross-layer interactions and redundant windows, timers, and retransmission mechanisms.",
+   "quote": "Merging PDCP and RLC simplifies transmission/reception procedures, e.g. removal of cross-layer interactions, a single Tx window, single Rx window, single duplication detection, single SDU discard procedure and single retransmission procedure for SDU/segments."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Dual state variable management between PDCP and RLC creates unnecessary parallel tracking; merging reduces state variables.",
+   "quote": "This dual bookkeeping creates parallel tracking systems for the same data flow, increasing the implementation complexity and the processing load."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merging requires redesigning transmission/reception mechanisms, imposing standardization effort and creating CU/DU split challenges.",
+   "quote": "Merging PDCP and RLC requires redesign of transmission and reception mechanism that imposes standardization effort and creates implementation challenges in CU/DU split architecture."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Developers of both UE and gNB need more effort to develop and test an entirely new protocol layer.",
+   "quote": "the developers of both UE and aNB would need more efforts to develop a new protocol layer and define new test cases for the new protocol layer."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Separate layers retain established 5G functional boundaries, reducing implementation and standardization effort.",
+   "quote": "Option 2 (separate layers with SN in PDCP header) retains the PDCP and RLC functions alike 5G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Separate layers with shared SN cause extra complexities including cross-layer visibility, control PDU blocking, SN gaps from discard, and RLC re-establishment issues.",
+   "quote": "Option 2 of separate layers with SN in PDCP header causes extra implementation complexities/issues, including PDCP SN visibility to RLC, the PDCP reordering window blocking for data due to the transmission loss/delay of PDCP Control PDU with SN, the SN gap caused by the PDCP discard and the differentiated handling of RLC state variable initialization at RLC reestablishment."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP must allocate the SN because PDCP COUNT derived from the SN is required for integrity protection and ciphering.",
+   "quote": "PDCP entity should be responsible for allocating the SN, as the PDCP SN is used to construct PDCP COUNT which is used as the input for integrity protection and cyphering."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I4.a": 0.55,
+  "I4.b": 0.0,
+  "I4.c": 0.3
+ },
+ "reason": "Option I4.a has overwhelming broad support (69%) with no objectors and strong technical rationale for fallback to legacy SR/RACH; option I4.c adds co-configured dedicated SR as a complement which some companies favor but lacks the breadth needed for full agreement; option I4.b is a narrow minority position unlikely to be agreed standalone."
+}

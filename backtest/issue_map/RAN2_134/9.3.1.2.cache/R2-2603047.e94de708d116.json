@@ -1,0 +1,232 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I15",
+   "option": "I15.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "O12",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.d",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CN-driven QoS switching cannot meet latency requirements of new 6G services due to additional control signalling latency.",
+   "quote": "it might not be able to fulfill the latency requirement of new 6G service, e.g., mobile AI traffic because of the additional control signalling latency in switching QoS."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN has complete information on RAN conditions and traffic characteristics enabling immediate L2 configuration adjustment upon QoS switch.",
+   "quote": "RAN based QoS profile switch is needed for efficient QoS switch where RAN has complete information on the overall RAN condition and the traffic characteristics based on UE/UPF input, and it can adjust configurations immediately upon QoS requirement switching, if needed."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN-based switching avoids NG/NAS round trip latency.",
+   "quote": "In order to avoid the latency incurred due to the NG/NAS round trip times, RAN based QoS switch is still needed since RAN has complete information"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "If all packets within a QoS flow have same QoS requirements, existing 1:1/N:1 mapping suffices as baseline with XR PDU-set enhancements only.",
+   "quote": "If so, then 1:1/N:1 mapping as in 5G can be taken as baseline with the only exception for XR, to study enhancements for PDU set based handling."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Need for 1:N mapping cannot be determined without SA2 input on whether intra-flow QoS differentiation exists.",
+   "quote": "Before discussing the need for 1:N mapping (i.e. 1 QoS flow to multiple DRBs), RAN2 first needs to understand whether for 6G QoS flow design, all packets within a QoS flow are always subject to the same QoS requirements."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Leaving UL QoS parameter identification to UE implementation creates problems for network vendors to implement features and guarantee QoS.",
+   "quote": "Unless this is the case, it is very difficult to ensure uniform implementations at the UE side and this creates problems for network to implement these features and guarantee QoS."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Standardized NAS-level configuration ensures uniform UE implementations for QoS parameter identification.",
+   "quote": "To ensure uniform implementations at the UE side and at the NW, a standardized solution is expected to allow the identification of various QoS parameters, including PDU set marking at both DL and UL."
+  },
+  {
+   "issue": "I15",
+   "option": "I15.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Dynamic tethering delay varies across scenarios and NW awareness enables better scheduling decisions for E2E latency.",
+   "quote": "UE tethering is an emerging use case in 6G where the tethering delay can change dynamically, and it is beneficial to consider dynamic tether delay report (e.g., via MAC CE) for better end-to-end latency fulfillment."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Existing CN-only initiation creates unnecessary dependencies and redundancies for RAN visible QoE.",
+   "quote": "RAN visible QoE in 5G can only be initiated when CN (MCE) initiates a container based QoE task and this creates unnecessary dependencies/redundancies for this function."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "A unified framework simplifies overall design and avoids redundancy between CN and RAN level QoE frameworks.",
+   "quote": "In order to simplify the overall design and avoid redundancy between CN and RAN level QoE framework, a unified framework should be considered for 6G where both RAN and CN can share a common mechanism for QoE reporting."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "XR L2 enhancements including PDU set QoS parameters, PSI-based discard, delay status report, and delay-based retransmission remain needed in 6G.",
+   "quote": "Below XR enhancements are still needed in 6G:"
+  }
+ ]
+}

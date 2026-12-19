@@ -1,0 +1,73 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers allow distinct reliability and security handling at RLC and PDCP without conflict during key changes.",
+   "quote": "RLC and PDCP layer serves different handling of reliability and security. The RLC layer is mainly responsible for reliable transmission while PDCP is responsible for security and header compression."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers are needed for packet duplication in dual connectivity to meet 6G reliability KPIs.",
+   "quote": "If PDCP and RLC were combined, we need to solve the issue of how to perform packet duplication which is very important to achieve the reliability KPI in 6G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate layers reduce handover interruption time and packet loss by allowing PDCP to forward unacknowledged packets without simultaneous security reset.",
+   "quote": "When UE performs handover, PDCP layer will forward the unacknowledged packets to the new RLC entity avoiding the retransmission of all the packets."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Merged layer complicates CU-DU split and interoperability due to ambiguous split point within a single protocol layer.",
+   "quote": "For a combined PDCP-RLC entity, CU-DU split may require the split somewhere in the middle of a protocol layer and it will introduce unnecessary complexity in RAN3 procedures while specifying F1 like interface."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Merged layer increases handover interruption time and packet loss by requiring simultaneous security reset and packet retransmission.",
+   "quote": "If PDCP and RLC layers were combined, a handover would require resetting the security and packets retransmission at the same time, which is going to increase the interruption time and packet loss."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Cross-layer optimization ensures L4S congestion bits remain useful by providing early indication of retransmissions before buffer buildup.",
+   "quote": "An early indication from lower layers to application layer about retransmissions may result in L4S bits being set early enough to maintain its usefulness."
+  }
+ ],
+ "reported": []
+}

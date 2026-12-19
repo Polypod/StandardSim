@@ -1,0 +1,151 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Faster MAC CE retransmission triggered by NACK reduces scheduling latency compared to waiting for timer expiry or new data arrival.",
+   "quote": "it is possible for the UE to trigger faster BSR MAC CE retransmission which can be beneficial for reducing scheduling latency."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Using DCI ACK indication for TX window advancement provides faster throughput improvement than legacy STATUS-report-based mechanism.",
+   "quote": "faster TX window advancement can be achieved by relying on the ACK indication in DCI, which is helpful for throughput improvement."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When Fast ARQ is enabled, RLC STATUS reports may become less frequent, causing even slower TX window advancement without the DCI ACK alternative.",
+   "quote": "when fast ARQ based on NACK in DCI is enabled, the RLC STATUS reporting may not be sent as frequently as in legacy, resulting in even slower TX window advancement."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Handling ARQ at MAC (Solution-1) causes functional duplication between MAC and RLC layers, unnecessarily increasing UE complexity.",
+   "quote": "Solution-1 may cause functional duplications between MAC and RLC if ARQ is supported at both layers with different triggers, unnecessarily increasing UE complexity."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Solution-2 (RLC handles ARQ with MAC providing indications) enables a lean and simple protocol design.",
+   "quote": "Solution-2 would be more desirable for having a lean and simple 6G UP protocol design."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Type 3 HOL blocking solutions depend on single SN architecture design which is still ongoing, so discussion should wait.",
+   "quote": "the existence of such an issue and the feasibility of solutions rely on the discussion on single SN architecture design, which is ongoing."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A sub-priority mechanism at packet/PDU Set level could allow critical L2 control PDUs or time-critical data to bypass buffers of high-priority but less urgent DRBs.",
+   "quote": "By assigning a finer-granularity sub-priority to L2 Control PDUs or time-critical Data PDUs (e.g., within an XR stream), the MAC scheduler can ensure these packets bypass the buffer of a high-priority but less urgent DRB."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "TB-level CRC verification requirement prevents delivery of successfully decoded CBs to MAC, blocking all streams in the TB.",
+   "quote": "even if a CB is successfully received, it still cannot be delivered to the MAC."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without boundary alignment between CBs and MAC subPDUs, MAC cannot decode content of independently delivered CBs due to missing subheaders.",
+   "quote": "Even if the CB can be independently delivered to the upper layer, the MAC is unable to decode the content due to the absence of MAC subheader or complete MAC subPDU."
+  }
+ ],
+ "reported": []
+}

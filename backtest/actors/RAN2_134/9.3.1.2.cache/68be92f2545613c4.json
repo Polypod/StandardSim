@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues in a measured, constructive tone, grounding its position in concrete deployment scenarios and quantified performance gaps (e.g., latency reduction percentages, order-of-magnitude timing differences) to justify why existing mechanisms are insufficient. It consistently frames proposals as study items rather than hard requirements, signaling willingness to accept work-item scoping or alternative solutions if the core problem is acknowledged, and frequently uses LS exchanges with other SAs to demonstrate alignment rather than unilateral insistence."
+  },
+  {
+   "how": "Adopts a collaborative, solution-oriented style, often presenting multiple design options side by side and explicitly noting which aspects are left to implementation flexibility. It leans on real-world device use cases (tethering, XR, multi-modality) and cross-SA coordination evidence to build consensus, and readily offers fallback language—such as deferring granularity decisions or consulting other groups via LS—to keep discussions moving forward without stalling."
+  }
+ ]
+}

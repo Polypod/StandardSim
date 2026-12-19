@@ -1,0 +1,139 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I17",
+   "option": "I17.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I14",
+   "option": "I14.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O4a",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O4b",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR provides stable and predictable latency compared to CB-PUSCH which suffers from collision-dependent latency increases",
+   "quote": "For SR, having no collisions and being periodically configured, exhibits nearly constant latency."
+  },
+  {
+   "issue": "I17",
+   "option": "I17.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "SR has fixed resource efficiency unlike CB-PUSCH which degrades at both low and high collision probabilities",
+   "quote": "SR naturally has a fixed resource efficiency. In contrast, CB-PUSCH exhibits low efficiency under both extremes—when there are few users, much of its allocated resources remain underutilized; when there are many users, collisions increase, causing the number of successful transmissions to drop and thus reducing efficiency again."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Without TPC, CB-PUSCH transmit power can be too low for decoding or too high causing interference",
+   "quote": "Due to the lack of TPC, the transmit power of CB-PUSCH can be too low to be successfully decoded or high enough to interfere with other UEs."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE cannot determine whether its power is too low or too high without dedicated limits",
+   "quote": "Unfortunately, the UE cannot determine which of these scenarios is occurring."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "gNB can estimate timing offset upon reception and provide TA command for subsequent alignment, enabling CB-PUSCH without pre-configured TA",
+   "quote": "the gNB can estimate the timing offset upon reception and provide a TA command for subsequent uplink alignment."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Explicit contention failure indication helps avoid congestion and system instability from excessive simultaneous retransmissions",
+   "quote": "it is beneficial for the RAN to explicitly control UE re-attempt behavior, e.g., by rejecting or deferring new transmission or retransmissions, to avoid system instability caused by excessive simultaneous CB-PUSCH transmissions."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current LCP over-prioritizes all traffic within an LCH when heterogeneous data types coexist, leading to inefficient multiplexing",
+   "quote": "scheduling decisions tend to follow the most stringent requirement, effectively over-prioritizing all traffic within that logical channel. This leads to inefficient multiplexing behavior and suboptimal resource utilization."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Token bucket regulation cannot align with instantaneous demand under bursty traffic conditions",
+   "quote": "the fixed token replenishment structure may not align with instantaneous demand. This can lead either to unnecessary queuing delays or underutilization of available uplink resources."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Sub-LCH differentiation improves latency assurance and fairness among different traffic components within the same LCH",
+   "quote": "Such intra-logical-channel differentiation improves both latency assurance and fairness among different traffic components."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,87 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  },
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "against"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "HARQ-ACK is not sufficiently reliable to directly advance the RLC TX window, as false ACK detection can cause packet loss and window desynchronization.",
+   "quote": "falsely detecting NACK as ACK may cause unsuccessfully transmitted information to be discarded and may also cause out-of-synchronization between the transmitting window and the receiving window, thereby leading to packet loss for information that requires reliable transmission."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "The existing ARQ status-report-based approach is too slow, limiting timely procedures such as window updates.",
+   "quote": "the existing ARQ function is indeed limited by the relatively low-frequency transmission of ARQ reception status reports, which results in untimely execution of procedures such as window update"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ-ACK carries useful transmission status information that can improve ARQ performance if used carefully.",
+   "quote": "the ACK in HARQ feedback information does carry an indication of the transmission status"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Independent operation of both retransmission schemes leads to duplicate retransmissions that waste radio resources.",
+   "quote": "duplicate retransmissions of the same information may cause a waste of radio interface resources"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "The existing 5G mechanism has no cross-layer coordination between ARQ and HARQ feedback, making it fundamentally unable to handle multiple triggering schemes.",
+   "quote": "in 5G, the RLC layer entity only considers the feedback from the ARQ reception status report, and therefore there is no cross-layer coordination"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Different feedback types have different reliability levels, complicating how much trust to place in each.",
+   "quote": "the two types of transmission feedback information may have different levels of reliability, which also makes the ARQ function place different levels of trust in these two types of feedback information"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Faster FARQ-triggered retransmissions can exhaust the maximum retransmission count sooner, causing premature RLF.",
+   "quote": "different ARQ retransmission triggering schemes, especially the newly introduced FARQ procedure, may cause the maximum number of ARQ retransmissions to be reached within a shorter period, which may lead to frequent triggering of RLF-related procedures"
+  }
+ ],
+ "reported": []
+}

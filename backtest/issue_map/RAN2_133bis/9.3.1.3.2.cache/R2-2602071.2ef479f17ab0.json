@@ -1,0 +1,185 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I4",
+   "option": "I4.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O7",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "2-step RA provides fast access and energy efficiency while 4-step provides wider coverage and reliability, so both are needed",
+   "quote": "For 6G systems targeting low latency and massive connectivity, 2-step RA offers benefits in fast access and UE energy efficiency, while 4-step RA provides wider coverage and higher reliability."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "2-step RA cannot fully replace 4-step due to fallback and resource wastage issues",
+   "quote": "Pre-allocation of PRACH and PUSCH resources may also cause resource wastage. Therefore, 2-step RA cannot fully replace 4-step RA and should be considered a supplementary mechanism."
+  },
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MsgA/Msg3 carrying data reduces signaling overhead for small data scenarios as proven in 5G",
+   "quote": "Both mechanisms have been standardized and proven effective in minimizing signaling overhead and improving efficiency for small data scenarios."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Multiple features in RACH partitioning increase partitions and reduce resources per partition, raising overload risk",
+   "quote": "As partitions are configured based on various combinations of these features, the number of partitions increases, reducing the preambles and RACH occasions available per partition."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Static partitioning leads to uneven load distribution across partitions",
+   "quote": "this static partitioning mechanism may lead to uneven load distribution across partitions (e.g. some partitions may become overloaded while others remain lightly loaded)"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing backoff procedure cannot address partition-specific overload",
+   "quote": "this mechanism cannot effectively address partition-specific overload"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Repetitions require Msg1 indication because network needs info for preamble detection and RAR UL grant sizing",
+   "quote": "Msg1-Repetitions needs to be indicated in Msg1, since the network requires this information for preamble detection."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "NSAG has not been well deployed in 5G so indicating it in msg1 is not beneficial",
+   "quote": "NSAG has not been well deployed in 5G, so the benefit of indicating it in msg1 is limited."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RO clustering allows deep sleep between clusters avoiding frequent wake-ups for energy saving",
+   "quote": "allowing the network to enter the deep sleep status between RO clusters, avoiding frequent wake-ups and achieving network energy saving"
+  },
+  {
+   "issue": "I6",
+   "option": "I6.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Energy-saving RA adjustments can increase UE energy consumption due to congestion from fewer ROs",
+   "quote": "RACH adaptation reduces the number of ROs per unit time, so that congestion or collision will occur due to a large number of UEs accessing in long-period ROs."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "5G RACH adaptation requires two sets of RACH resources causing additional signaling overhead",
+   "quote": "network needs to configure two sets of RACH resources for legacy UE and NES UE and notifies the NES UEs when additional RACH resources is activated, which brings additional signaling overhead to the network"
+  }
+ ],
+ "reported": []
+}

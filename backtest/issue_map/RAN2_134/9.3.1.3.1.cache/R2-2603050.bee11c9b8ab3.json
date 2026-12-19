@@ -1,0 +1,175 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I2",
+   "option": "I2.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I9",
+   "option": "I9.c",
+   "stance": "conditional"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Reusing 2-step RACH configuration for CB-PUSCH is the simplest option since most mechanisms are already inherited.",
+   "quote": "supporting CB-PUSCH based on 2-step RACH configuration seems the simplest option"
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MSGA payload implicitly provides all needed information including SR/BSR/DSR, UE ID, DMRS, retransmission/backoff, and beam association.",
+   "quote": "MSGA implicitly provides all the above information that is mentioned i.e."
+  },
+  {
+   "issue": "I2",
+   "option": "I2.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Retransmission and backoff mechanisms come for free from the 2-step RACH procedure.",
+   "quote": "Retransmission and backoff mechanisms are inherited from the 2-step RACH procedure, thus these come for free"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Separate BSR and DSR in NR redundantly include buffer size information, which should be avoided.",
+   "quote": "both include the buffer size information, i.e. the BSR includes the all the buffer size of one LCG, while the DSR includes the buffer size with remaining time below a remaining time threshold, which are redundant, this redundancy in reporting should be avoided in 6G"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Exponential distribution provides a good balance between relative quantization error and overhead.",
+   "quote": "This provides a good balance between the relative quantization error from the BSR reports and the overhead of the BSR size"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "B_max for early reporting depends on application-layer data and should be designed independently from L2 BSR B_max.",
+   "quote": "the design of this buffer size should be considered independently from the BSR for L2 buffer sizes"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Final B_max values depend on 6G parameters not yet finalized and should be left to stage-3.",
+   "quote": "Given that these values are not yet finalized for 6G, the final value of the maximum buffer size in 6G should be left to stage-3"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCP should adapt dynamically to changing QoS requirements within a flow carrying diverse service types.",
+   "quote": "As the requirements may change dynamically, the LCP procedure should be capable of adapting to such variations"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HoL blocking within a logical channel must be addressed by considering delay-critical data queued behind non-delay-critical data.",
+   "quote": "To prioritize delay-critical data that is queued behind non-delay-critical data in the same logical channel, Head-of-Line (HoL) delay should be taken into account in the LCP procedure"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UL grant usage restriction at logical channel or LCG granularity enables prioritized resource allocation in 6G.",
+   "quote": "the network can control UL grant usage for a priority, a specific logical channel or a logical channel group"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "CB-PUSCH capacity is sensitive to offered load so logical channel restrictions are needed regardless of whether data transmission is allowed.",
+   "quote": "the capacity of this channel is very sensitive to offered load"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Data transmission on CB-PUSCH requires HARQ support adding complexity.",
+   "quote": "For data transmission however, we need to support HARQ"
+  }
+ ],
+ "reported": []
+}

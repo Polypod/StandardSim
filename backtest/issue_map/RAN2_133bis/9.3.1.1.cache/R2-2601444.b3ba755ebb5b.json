@@ -1,0 +1,217 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "O4",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "O5",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "O7",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P3",
+   "issue": "I7",
+   "option": "I7.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "O9",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O10",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O11",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Separate layers with shared SN face difficulty supporting ARQ retransmission and segmentation for PDCP control PDUs.",
+   "quote": "Difficulty to support ARQ retransmission and RLC segmentation for PDCP control PDUs."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Dynamic CA duplication causes non-consecutive SNs in RLC, breaking ARQ function.",
+   "quote": "Dynamic activation/deactivation of CA PDCP duplcation will result in non-consecutive SNs in RLC, which affects ARQ function."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Fake PDCP PDUs can update RLC variables deliberately and block authentic packets in separate layer design.",
+   "quote": "A potential robustness issue for separate layer design is observed that fake PDCP PDUs may update RLC variables deliberately and block authentic packets to be processed later."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Merging PDCP and RLC eliminates duplicated functions like reordering, window maintenance, status report and SDU discard.",
+   "quote": "The duplicated functions, such as re-ordering, window maintenance, status report and SDU discard, can be designed in a more efficient manner by merging PDCP and RLC."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer provides higher robustness against fake base station attacks via security verification before ARQ state updates.",
+   "quote": "In merged layer, fake PDUs could be idenfitied by security function and will not update ARQ state and SN status variables deliberately. Authentic packets can still be processed when received later."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer with single SN is feasible even with CU-DU functional split.",
+   "quote": "Merged layer with a single sequence numbering functionality is feasible even in function split scenarios."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Merged layer achieves the most significant overhead reduction through header savings and byte-alignment.",
+   "quote": "Merging into one layer, not only saving one SN field but also common byte-alignment can lead to the most significant reduction in header overhead."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Two layers with shared SN reduce L2 header overhead by saving one SN field compared to NR.",
+   "quote": "Reduced L2 header overhead, e.g., saving one SN field in most cases."
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Assigning L2 SN to PDCP control PDUs enables unified receive operations without distinguishing control from data PDUs.",
+   "quote": "Assigning an L2 SN to PDCP control PDUs helps enable unified receive operations at the RLC receive side, since L2 SN can be allocated uniformly without distinguishing between PDCP control and data PDUs."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.b",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Detailed QoS framework and service requirements should wait for other working groups before enhancing discard mechanisms.",
+   "quote": "The detailed QoS framework and service requirements being discussed can be waited from other working groups, e.g. SA4 and SA2."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Splitting multiplexing into MAC-level inter-LCH and upper-layer intra-LCH enables both pre-processing and reduced L2 header overhead.",
+   "quote": "RAN2 to study splitting L2 multiplexing function into a MAC-level inter-LCH multiplexing and an upper layer intra-LCH multiplexing for 6GR, for the sake of both pre-processing and reduced L2 header overhead."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Legacy 1 DRB-to-1 LCH mapping cannot provide variable QoS within a QoS flow for diverse mobile AI traffic.",
+   "quote": "Through one DRB with one RLC/LCH, it would be difficult for RAN to provide variable QoS for a QoS flow."
+  }
+ ],
+ "reported": []
+}

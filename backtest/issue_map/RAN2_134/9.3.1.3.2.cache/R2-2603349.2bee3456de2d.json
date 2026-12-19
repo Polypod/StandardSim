@@ -1,0 +1,77 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "LCID-based indication avoids increasing Msg3 size, preserving coverage performance.",
+   "quote": "the LCID field in the MAC subheader of UL-SCH, which has the advantage of enabling indication without increasing the message size, thereby having a minimal impact on coverage performance."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Alternative solutions like dedicated MAC CE would increase Msg3 size and degrade coverage.",
+   "quote": "increasing the size of Msg3 may degrade the service coverage performance in 6G."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Dedicated RACH resources for 2-step RA are impractical due to resource fragmentation with 4-step RA.",
+   "quote": "the most significant one is the requirement to allocate dedicated RACH resources for the 2-step RA. In typical real-world NR deployments, RACH resources are already allocated to 4-step CBRA and CFRA, and there has been insufficient motivation to allocate RACH resources to the 2-step RA at the expense of degrading the performance of 4-step RA or CFRA."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "2-step RA reduces latency by eliminating one round-trip compared to 4-step RA.",
+   "quote": "Since the 2-step RA eliminates one round-trip compared to the 4-step RA, the procedure can be completed faster."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "2-step RA has higher collision probability because retransmissions are triggered on both preamble and payload collisions.",
+   "quote": "in the 2-step RACH, retransmissions are triggered when collisions occur on both the preamble and payload (i.e., MsgA). This implies that the probability of retransmission may be higher in the 2-step RA than in the 4-step RA."
+  }
+ ],
+ "reported": []
+}

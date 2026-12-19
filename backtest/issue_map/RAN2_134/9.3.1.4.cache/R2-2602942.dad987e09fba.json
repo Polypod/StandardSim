@@ -1,0 +1,220 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I1",
+   "option": "I1.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O1",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I18",
+   "option": "I18.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I13",
+   "option": "I13.d",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "O5",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I13",
+   "option": "I13.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I17",
+   "option": "I17.b",
+   "stance": "against"
+  },
+  {
+   "item": "O6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I10",
+   "option": "I10.b",
+   "stance": "for"
+  },
+  {
+   "item": "O8",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Specifying explicit retransmission rules for all scenarios is not trivial; UEs have better contextual knowledge.",
+   "quote": "Since it is not trivial to specify explicit rules for all such scenarios and UEs usually possess better contextual knowledge about the relative importance among PDUs, we believe it is more practical and simpler to leave this decision to the UE implementation."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "MAC CEs carry time-sensitive information and existing timers add unnecessary delay.",
+   "quote": "If fast ARQ feedback indicates that HARQ transmission of a MAC PDU which contains MAC CEs has failed, then these MAC CEs should be triggered again, instead of waiting for their associated procedure to use timers to trigger a new one."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Timers for re-triggering MAC CEs add unnecessary delay in delivering time-sensitive information.",
+   "quote": "Such timers add unnecessary delay in delivering time-sensitive information to network."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Using HARQ ACK as RLC ACK enables faster TX window advancement.",
+   "quote": "doing so can enable the RLC transmitter to advance its transmission window more quickly, leading to higher throughout and smaller RLC buffer."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "False feedback from NACK-to-ACK flips can cause unrecoverable packet loss.",
+   "quote": "false feedback (due to NACK to ACK flip) can lead to unrecoverable packet loss and reduced reliability."
+  },
+  {
+   "issue": "I18",
+   "option": "I18.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "HARQ feedback on status report TB success/failure reduces latency compared to legacy timer-based inference.",
+   "quote": "With the availability of HARQ information on the success/failure of a TB, transmitter knows if a status report was successfully received at the receiver. Thus, there is an opportunity to reduce latency by incorporating such information in triggering an RLC status report."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Splitting TB into sub-TB segments with independent multiplexing limits HoL blocking scope and reduces throughput impact.",
+   "quote": "Although HoL blocking can still occur, the blocking is limited within a single sub-TB segment (which is smaller than a TB) and hence has less impact on the throughput."
+  },
+  {
+   "issue": "I13",
+   "option": "I13.c",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No significant increase in complexity or processing overhead expected.",
+   "quote": "There would not be significant increase in complexity or processing overhead, as we do not expect there would be many sub-TB segments in a TB, and the segmentation does not change the total number of bytes to multiplex and demultiplex."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Type 3 has never caused issues in 5G field deployments because UE implementation handles prioritization.",
+   "quote": "Type 3 Intra-DRB HOL Blocking can be fully handled by UE implementation. In 5G, there are no instances of type 3 HOL Blocking causing any issues in the field."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "When Bj goes deeply negative, control PDUs are gated for a long time severely degrading throughput.",
+   "quote": "If PBR is low, this LCH can be gated for a long time preventing any RLC/PDCP control information from being transmitted, which may severely degrade both UL and DL throughput for this DRB."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Short-lived QoS flows make NW signaling impractical; UE local knowledge is more suitable.",
+   "quote": "In many cases, we see very short-lived QoS flows (especially for AI traffic) that are only one or few packets long. In this case, RAN may not get information about their requirements in time from AF."
+  }
+ ]
+}

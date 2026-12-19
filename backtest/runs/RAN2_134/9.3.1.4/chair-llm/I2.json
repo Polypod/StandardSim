@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I2.a": 0.15,
+  "I2.b": 0.0,
+  "I2.c": 0.6
+ },
+ "reason": "Although I2.a has the broadest weighted backing (68%), Ericsson is a major objector and RAN2 rarely overrides a large incumbent on contested cross-layer design; I2.c has no major objectors, strong support from Ericsson/Nokia/OPPO/InterDigital, and aligns with the common RAN2 pattern of leaving implementation details to UE while agreeing only general principles, making it the most likely outcome."
+}

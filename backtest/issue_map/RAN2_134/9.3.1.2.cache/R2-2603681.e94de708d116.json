@@ -1,0 +1,119 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P4",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  },
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O2",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "against"
+  },
+  {
+   "item": "O3",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Selective delivery based on service characteristics requires DPI and may become obsolete as Internet protocols evolve.",
+   "quote": "Selective delivery of PDCP SDUs which are based on too many assumptions about Internet protocol implementation may not be applicable at all or lose applicability over the 6G lifetime."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "TCP ACK-only selective delivery still involves a high degree of Deep Packet Inspection and risks suboptimal handling by some implementations.",
+   "quote": "such optimization involves a high degree of Deep Packet Inspection (DPI)."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "QUIC re-ordering triggers duplicate ACKs, spurious retransmissions, and congestion control rate reduction.",
+   "quote": "re-ordering causes duplicate ACKs and excessive re-ordering (above dup ACK threshold) will be taken as packet loss causing both retransmissions and potentially congestion control (deliberate rate reduction because packet loss is taken as a congestion signal)."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "RACK (RFC 8985) remains at Proposed Standard status and widespread deployment is uncertain, making it unreliable as a design assumption for 6G.",
+   "quote": "whether RACK will ever see widespread implementation remains to be seen. RFC 8985 is still at the \"Proposed Standard\" status."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "market",
+   "polarity": "con",
+   "claim": "Designing 6G assuming all Internet hosts will adopt specific TCP/QUIC updates introduces long-term uncertainty.",
+   "quote": "Over optimizing the 6G air interface for an assumption that may not hold in the future would lead to uncertainty."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Internet principles such as independent delivery per server flow are universal and nearly immutable, providing a stable design foundation.",
+   "quote": "it will be better if RAN2 stick to Internet principles which are universal and nearly immutable."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "In-order delivery within the same IP flow must be preserved even with selective delivery across flows.",
+   "quote": "Even for selective delivery of PDCP SDUs, the in-order delivery of IP packets of the same IP flow is still the design goal for PDCP protocol."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "IP source/destination address can differentiate multiplexed IP flows without upper-layer inspection.",
+   "quote": "The IP of the remote server (even if NAT is used) – IP source on downlink or IP destination in uplink – can be used to differentiate IP flows which were multiplexed into the same DRB."
+  }
+ ],
+ "reported": []
+}

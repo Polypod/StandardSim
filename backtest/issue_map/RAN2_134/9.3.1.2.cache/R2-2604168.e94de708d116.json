@@ -1,0 +1,83 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "conditional"
+  },
+  {
+   "item": "P5",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS flow is a stable anchor that avoids creating unnecessary bearer or QoS flow proliferation for short traffic phases",
+   "quote": "It is a stable anchor and avoids creating a new bearer or QoS flow for every short traffic phase."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Inter-WG questions must be tied to concrete RAN2 design decisions rather than broad assumptions",
+   "quote": "Inter-WG questions should be tied to RAN2 design decisions, including information exposure, traffic scope, DL association, validity/end semantics, service-agnostic abstractions and exposure constraints."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN2 should avoid defining service-specific application semantics to keep the framework manageable",
+   "quote": "RAN2 should avoid defining service-specific application semantics and should focus on service-agnostic information usable by AS."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Burst information without proper applicability rules leads to retroactive or unbounded L2 treatment",
+   "quote": "without scope, applicability reference, update handling and end or validity condition, burst-related information may lead to retroactive application or open-ended L2 treatment."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN needs focused LS on what SA2/SA4 can expose regarding service characteristics for dynamic QoS work",
+   "quote": "RAN2 should consider sending focused questions to SA2 and SA4 on service-characteristic information exposure to AS, AS-usable traffic scope, DL association with matching data, validity/end semantics, service-agnostic media/application abstractions, and exposure constraints."
+  }
+ ],
+ "reported": []
+}

@@ -1,0 +1,111 @@
+{
+ "links": [
+  {
+   "item": "O2-3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5-1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5-2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5-3",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2-5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Current Uu and N6 delay measurement mechanisms cannot guarantee the round-trip delay requirement for AI services.",
+   "quote": "The current mechanism Uu and N6 delay measurement are not enough to guarantee the round-trip delay requirement."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "No existing QoE metric can evaluate round-trip delay because it was not considered important for 5G services.",
+   "quote": "No metrics can be used to evaluate the round-trip delay in the current QoE framework since it is not considered as an important metric for 5G services user experience."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN visibility of round-trip performance enables improved scheduling and RRM to enhance user experience.",
+   "quote": "It is beneficial for aNB to improve the quality of user experience if the UE can provide the round-trip performance."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Round-trip delay is critical for generative AI user experience, making it a market-relevant metric for 6G.",
+   "quote": "Generative AI applications is one of the dominant paradigms for AI applications, that would require low round-trip delay to ensure user's experience."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "UE prediction can occur at any time, so both buffered and predicted burst information should be supported.",
+   "quote": "UE may perform prediction at any time and may have uplink early scheduling information available both when there is no UL data in L2 buffer and when there is UL data in L2 buffer."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Including predicted traffic info with BSR allows network to allocate grants for both actual and upcoming data, reducing latency.",
+   "quote": "the network can acquire both the actual data volume and the predicted data volume at a specific time, and can allocate dynamic UL grants for the both accordingly, thereby reducing scheduling latency with the aid of traffic prediction information."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Multi-bit SR leverages under-utilized PUCCH payload capacity, making it an efficient signaling approach.",
+   "quote": "SR only carries a single bit, while the other information elements within the UCI, such as CSI or HARQ-ACK feedback could consist of hundreds of bits in certain cases."
+  }
+ ],
+ "reported": []
+}

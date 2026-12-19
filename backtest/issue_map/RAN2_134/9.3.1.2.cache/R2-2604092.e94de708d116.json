@@ -1,0 +1,109 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I16",
+   "option": "I16.b",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "against"
+  },
+  {
+   "item": "O4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "O5",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I16",
+   "option": "I16.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "End-to-end delay is critical for real-time AI QoE but no current metric captures it.",
+   "quote": "No metric to directly evaluate end-to-end delay, while end-to-end delay is important for the QoE of real-time mobile AI services."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN needs awareness of full round-trip delay (UL + server + DL) to determine QoE quality.",
+   "quote": "The RAN node should at least be aware of the end-to-end delay performance to determine the quality of QoE."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Tokens have differentiated importance levels that justify non-uniform transmission treatment.",
+   "quote": "Token-based AI traffic exhibit varying degrees of service-related importance differentiation, error tolerance, and contextual correlation."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Importance-aware protection improves reconstructed image quality compared to treating all tokens equally.",
+   "quote": "transmission with importance-aware protection, where tokens with higher importance are provided with stronger protection."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current retransmission treats all PDUs equally regardless of their actual service importance.",
+   "quote": "Current retransmission mechanisms treat all PDUs within a TB equally."
+  },
+  {
+   "issue": "I16",
+   "option": "I16.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Reduced retransmissions for low-importance tokens saves delay and radio resources.",
+   "quote": "For low-importance or higher-tolerance tokens, fewer retransmissions may be sufficient, which can reduce delay and resource consumption."
+  }
+ ],
+ "reported": []
+}

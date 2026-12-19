@@ -1,0 +1,107 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "I5",
+   "option": "I5.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I9",
+   "option": "I9.b",
+   "stance": "for"
+  },
+  {
+   "item": "O6",
+   "issue": "I12",
+   "option": "I12.a",
+   "stance": "conditional"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Advancing TX window on HARQ ACK eliminates unnecessary latency and buffer pressure compared to waiting for STATUS PDU round-trip.",
+   "quote": "In 5G NR, the UE must wait for a STATUS PDU before advancing the RLC TX window, which introduces unnecessary latency and buffer pressure at high data rates."
+  },
+  {
+   "issue": "I7",
+   "option": "I7.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Proactive re-inclusion of MAC CEs and RLC control PDUs in FARQ retransmission avoids relying on timer expiry, reducing latency.",
+   "quote": "the MAC and RLC entities can proactively re-include these control elements in the FARQ retransmission MAC PDU, without relying on timer expiry"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP control PDUs are time-sensitive but can be delayed by queuing behind data PDUs at RLC TX.",
+   "quote": "PDCP control PDUs (e.g., header compression feedback, ROHC context updates) may be queued behind PDCP data PDUs at the RLC TX side, delaying their delivery even though they are often time-sensitive."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Mapping PDCP control PDUs to a dedicated higher-priority LCH cleanly separates control from data scheduling within existing LCP framework.",
+   "quote": "This cleanly separates control PDU scheduling from data PDU scheduling within the existing LCP framework, without any changes to the MAC scheduling algorithm itself."
+  },
+  {
+   "issue": "I9",
+   "option": "I9.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Without LCP enhancements, deferred control PDUs can cascade into PDCP layer failures such as header decompression context mismatch or AM delivery stall.",
+   "quote": "If higher-priority data DRBs have large amounts of data queued, the control PDUs are deferred indefinitely, which can cascade into PDCP layer failures (e.g., header decompression context mismatch, AM delivery stall)."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Early CB/CBG delivery reduces latency for already correctly decoded data withheld until full TB CRC passes.",
+   "quote": "early delivery of successfully decoded CBs or CBGs to the MAC layer, before TB-level CRC verification is complete, would reduce this latency"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Feasibility of early CB/CBG delivery depends on RAN1 design decisions not yet finalized.",
+   "quote": "the feasibility depends on RAN1 decisions on the CB/CBG design for 6G, including whether CB-level CRC passing is sufficient for early delivery and whether CBG-level HARQ feedback granularity is retained"
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "No additional RAN2 protocol enhancement is needed for nominal DL HARQ failure case; it can be handled by network implementation.",
+   "quote": "For DL FARQ, the NW can already trigger DL ARQ retransmission by network implementation in the nominal HARQ failure case, with no additional RAN2 protocol enhancement required."
+  }
+ ],
+ "reported": []
+}

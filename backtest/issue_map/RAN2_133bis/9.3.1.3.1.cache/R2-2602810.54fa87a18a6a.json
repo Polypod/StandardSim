@@ -1,0 +1,248 @@
+{
+ "links": [
+  {
+   "item": "O1",
+   "issue": "",
+   "option": "",
+   "stance": ""
+  },
+  {
+   "item": "O2",
+   "issue": "I15",
+   "option": "I15.b",
+   "stance": "for"
+  },
+  {
+   "item": "O3",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I1",
+   "option": "I1.d",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I2",
+   "option": "I2.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I3",
+   "option": "I3.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I5",
+   "option": "I5.c",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "conditional"
+  },
+  {
+   "item": "P2",
+   "issue": "I7",
+   "option": "I7.d",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I8",
+   "option": "I8.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I13",
+   "option": "I13.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I14",
+   "option": "I14.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I14",
+   "option": "I14.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Collision definition follows existing TR 36.881 baseline where all colliding PUSCHs fail.",
+   "quote": "According to TR 36.881, a collision occurs when more than one UE choose the same time/frequency resource and the same DMRS sequence, and all colliding PUSCHs will fail when collision occurs."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "RAN2 needs RAN1 input on DMRS/RNTI multiplexing and blind decoding complexity for proper evaluation.",
+   "quote": "Blind decoding complexity (e.g. DMRS and scrambling sequence) and DMRS miss detection probability for the shared resource at the aNB can be decided by RAN1"
+  },
+  {
+   "issue": "I11",
+   "option": "I11.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Understanding collision decode probability is needed for evaluation.",
+   "quote": "The probability of aNB to successfully decode the payload/DMRS in case of collision (e.g. based on same/different DMRS etc.)"
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "TCP slow start modeling with different parameters could cause simulation issues.",
+   "quote": "ZTE thinks that the simulation could go wrong when TCP slow starts modeling is in different parameters."
+  },
+  {
+   "issue": "I12",
+   "option": "I12.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "TCP slow start shapes the data burst arrival pattern relevant to BSR evaluation.",
+   "quote": "Xiaomi thinks that TCP slow start shapes the data burst arrival."
+  },
+  {
+   "issue": "I11",
+   "option": "I11.a",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Simulation takes multiple meetings if configurations vary, so RAN1 inputs should be fixed first.",
+   "quote": "Nokia thinks that simulation can take several meetings, e.g. using the inputs from RAN1, to avoid variable configurations."
+  }
+ ],
+ "reported": [
+  {
+   "companies": [
+    "Samsung"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against",
+   "quote": "Samsung thinks RAN1 already know all issues."
+  },
+  {
+   "companies": [
+    "Ericsson"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "Ericsson thinks that RAN2 is the leading group, and should provide the whole picture, and there is no restriction on the RAN1 study."
+  },
+  {
+   "companies": [
+    "Samsung"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against",
+   "quote": "Samsung thinks that RAN1 can study first."
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "ZTE considers that RAN1 should provide the answers based on the RAN2 questions, for the RAN2 evaluation."
+  },
+  {
+   "companies": [
+    "Vivo"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "against",
+   "quote": "Vivo agree with Samsung."
+  },
+  {
+   "companies": [
+    "Nokia"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "Nokia thinks that simulation can take several meetings, e.g. using the inputs from RAN1, to avoid variable configurations."
+  },
+  {
+   "companies": [
+    "Samsung"
+   ],
+   "issue": "I11",
+   "option": "I11.a",
+   "stance": "for",
+   "quote": "Samsung wonders whether it is common understanding ran2 will start evaluation after receiving ran1 reply."
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against",
+   "quote": "ZTE asks why TCP is needed, as each packet will trigger BSR."
+  },
+  {
+   "companies": [
+    "Xiaomi"
+   ],
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "for",
+   "quote": "Xiaomi thinks that TCP slow start shapes the data burst arrival."
+  },
+  {
+   "companies": [
+    "ZTE"
+   ],
+   "issue": "I12",
+   "option": "I12.b",
+   "stance": "against",
+   "quote": "ZTE thinks that the simulation could go wrong when TCP slow starts modeling is in different parameters."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "delegates": [
+  {
+   "how": "Argues with a methodical, evidence-heavy tone, laying out detailed pros-and-cons analyses for each option before restating its position; relies on systematic breakdowns of existing architecture behavior and real-world application characteristics to justify why RAN2 must address specific requirements. Repeats the same foundational observations across multiple contributions until the working group acknowledges them, yielding only when a compromise still preserves the core requirement."
+  },
+  {
+   "how": "Echoes and reinforces the senior delegate's line by contributing supporting observations—often deployment- or protocol-level facts about how current systems behave—to build cumulative pressure for the company's stated positions. Maintains a persistent, fact-driven delivery, circling back to earlier points in new contributions rather than conceding ground easily."
+  }
+ ]
+}

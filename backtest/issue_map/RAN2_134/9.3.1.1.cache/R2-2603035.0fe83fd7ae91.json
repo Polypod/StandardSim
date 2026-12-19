@@ -1,0 +1,157 @@
+{
+ "links": [
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.c",
+   "stance": "against"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.d",
+   "stance": "against"
+  },
+  {
+   "item": "P2",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I6",
+   "option": "I6.a",
+   "stance": "for"
+  },
+  {
+   "item": "P4",
+   "issue": "I6",
+   "option": "I6.b",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "against"
+  },
+  {
+   "item": "P7",
+   "issue": "I5",
+   "option": "I5.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Retransmission at SDU level wastes resources compared to segment-level retransmission",
+   "quote": "Resource efficiency is impacted since retransmission granularity is SDU level."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "CU-DU split adds latency when PDCP handles all retransmissions",
+   "quote": "there is additional latency for L2 retransmission, which can result in performance impact"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "RLC-only retransmission cannot support mobility or dual connectivity where RLC entities are released",
+   "quote": "Difficulty to support dual connectivity. Similar to mobility case above, PDCP acts as an anchor for service continuity when bearer type is changed in DC."
+  },
+  {
+   "issue": "I3",
+   "option": "I3.c",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Maintaining RLC state during mobility requires substantial standardization effort",
+   "quote": "RLC state (including state variables, timers) transfer should be support in network side, which could incur substantial standardization efforts."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "PDCP duplication needed because PHY repetition alone cannot guarantee reliability under burst errors",
+   "quote": "PHY repetition alone cannot guarantee the success probability in certain situations, e.g. burst error due to sudden channel condition change, and PDCP duplication can utilize multiple carriers to improve the success probability."
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "market",
+   "polarity": "pro",
+   "claim": "Required to meet 6G URLLC requirements for Indoor Factory deployment",
+   "quote": "It is therefore proposed to support PDCP duplication to meet the requirements for Indoor Factory deployment scenario."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Static discard timer values cannot adapt to dynamic application requirements",
+   "quote": "Network configured static value may not be able to adapt to application dynamic requirement, e.g. packets delay requirement may dynamically change."
+  },
+  {
+   "issue": "I6",
+   "option": "I6.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Packet transmission delay impacts RTT measurement which affects transport-layer congestion control performance",
+   "quote": "Packet transmission delay heavily impacts the RTT measurement of TCP/QUIC, which in return impacts the overall transmission performance"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "ECN feedback packets often carry data payload, so prioritizing them causes out-of-order delivery",
+   "quote": "packets carrying ECN feedback (i.e. ECE) can be a data-carrying TCP packet, and prioritizing such packet causes out of order issue."
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "L2 congestion notification header is unnecessary because existing mechanisms handle both DL and UL congestion",
+   "quote": "UE can reduce data rate directly instead of relying on ECN."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "A single window mechanism cannot efficiently serve both high-reliability and low-latency services",
+   "quote": "It would be difficult to use a single window mechanism for different type of services."
+  },
+  {
+   "issue": "I5",
+   "option": "I5.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Unification forces longer SN size than needed for low-data-rate services like voice",
+   "quote": "Unification of RLC modes will result in longer SN size than NR RLC UM."
+  }
+ ],
+ "reported": []
+}

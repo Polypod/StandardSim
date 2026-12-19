@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I3.a": 0.25
+ },
+ "reason": "Despite broad backer support (66%) for standardizing DL FARQ with UE assistance information, sustained objections from ZTE/Sanechips on overhead and feasibility arguments, combined with the significant normative complexity of defining new UE behaviours for HARQ abort/RLC trigger interactions, make full agreement unlikely; RAN2 may agree on a narrower scope or defer pending further study."
+}

@@ -1,0 +1,199 @@
+{
+ "links": [
+  {
+   "item": "O1a",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1b",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1c",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "O1d",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I3",
+   "option": "I3.b",
+   "stance": "for"
+  },
+  {
+   "item": "P1",
+   "issue": "I4",
+   "option": "I4.a",
+   "stance": "for"
+  },
+  {
+   "item": "P2",
+   "issue": "I4",
+   "option": "I4.c",
+   "stance": "for"
+  },
+  {
+   "item": "O2",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P3",
+   "issue": "I1",
+   "option": "I1.b",
+   "stance": "against"
+  },
+  {
+   "item": "P4",
+   "issue": "I1",
+   "option": "I1.c",
+   "stance": "for"
+  },
+  {
+   "item": "P5",
+   "issue": "I9",
+   "option": "I9.a",
+   "stance": "for"
+  },
+  {
+   "item": "P6",
+   "issue": "I8",
+   "option": "I8.b",
+   "stance": "for"
+  },
+  {
+   "item": "O5a",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "O5b",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  },
+  {
+   "item": "P7",
+   "issue": "I10",
+   "option": "I10.a",
+   "stance": "for"
+  }
+ ],
+ "ledger": [
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "1:N QoS flow to DRB mapping cannot guarantee in-order delivery at the PDCP layer for the QoS flow.",
+   "quote": "the SN assignment is implemented in each DRB and in-order delivery of data in the QoS flow cannot be guaranteed by current PDCP layer"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.b",
+   "criterion": "complexity",
+   "polarity": "con",
+   "claim": "Supporting 1:N QoS flow to DRB mapping would require SDAP-like reordering enhancement, adding much complexity.",
+   "quote": "SDAP-like entity requires the enhancement to the reordering mechanism for the QoS flow, which may introduce much complexity for the QoS framework"
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Option 1 (one DRB, several LCHs) allows SN assignment per QoS flow/DRB and preserves PDCP reordering.",
+   "quote": "The SN could be assigned for the QoS flow/DRB. The RAN could implement the reordering function in PDCP."
+  },
+  {
+   "issue": "I1",
+   "option": "I1.c",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "Option 1 resolves HOL blocking by differentiating data treatment across multiple LCHs within a single DRB.",
+   "quote": "HOL blocking issue could be resolved by option 1 to differentiate the data treatments for multiple QoS flows"
+  },
+  {
+   "issue": "I3",
+   "option": "I3.b",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "QoS Profiles better capture coupling relationships among QoS parameters than simple value ranges.",
+   "quote": "compared with a simple range of QoS parameter values, QoS Profiles could better reflect such coupling relationship among QoS parameters"
+  },
+  {
+   "issue": "I4",
+   "option": "I4.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RAN can efficiently monitor network load and L2 metrics to control L2 parameter configurations like discardTimer.",
+   "quote": "RAN could efficiently monitor network load and L2 metrics to obtain a full view of the network, while the corresponding L2 parameter configurations are controlled by the network"
+  },
+  {
+   "issue": "I8",
+   "option": "I8.b",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Existing UAI and QoE reporting mechanisms lack real-time performance and only report static or statistical data.",
+   "quote": "both approaches suffer from poor real-time performance and typically report only static or statistical data, not real-time dynamics"
+  },
+  {
+   "issue": "I9",
+   "option": "I9.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "RTT should be included as a new common service awareness metric for RAN.",
+   "quote": "new potentially common parameters may include RTT (Round-Trip Time), whether the application/service is running in the foreground or background"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Current RVQoE mechanisms are fragmented across services and lack a common abstraction framework.",
+   "quote": "The current RVQoE mechanisms are service-specific, non-uniform, and lack a common abstraction framework for generalized interpretation at the NG-RAN across heterogeneous services"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "con",
+   "claim": "Absence of unified reporting prevents timely exposure of both common and service-specific KPIs to RAN.",
+   "quote": "The absence of a unified, low-latency, and scalable reporting framework prevents timely exposure of both common QoE metrics (e.g., delay variation, RTT) and service-specific KPIs (e.g., motion-to-photon latency for XR, buffer level for DASH services) to the RAN"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "technical",
+   "polarity": "pro",
+   "claim": "A unified framework enables QoE-driven scheduling based on perceived urgency rather than static QoS class identifiers.",
+   "quote": "hinders the development of intelligent, QoE-driven scheduling and resource allocation policies that could dynamically prioritize traffic based on perceived urgency rather than static QoS class identifiers"
+  },
+  {
+   "issue": "I10",
+   "option": "I10.a",
+   "criterion": "complexity",
+   "polarity": "pro",
+   "claim": "Unified framework decouples application semantics from network control via minimal common QoE metrics mappable uniformly to RAN decisions.",
+   "quote": "Such a framework should decouple application semantics from network control by defining a minimal set of common QoE metrics that can be mapped uniformly to RAN decisions regardless of whether the underlying services are"
+  }
+ ],
+ "reported": []
+}
