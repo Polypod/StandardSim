@@ -227,6 +227,29 @@ Not measured: the prompt-level effect in a live run (5 runs per arm cannot resol
 Next (Henrik 2026-12-19): decision-model baselines (d) fitted chair model and (e) LLM chair judgement, scored against
 the engine; the engine stays the explanation layer if either wins.
 
+**Decision-model baselines (2026-12-19).** `python -m backend.app.backtest.decision fit|llm <engine predictions>...`:
+(d) logistic regression on the starting state (support, backers, heavy objectors, operators, merit share, chair
+candidate, exclusive, 1/options, issue stake rank), leave-one-meeting-out; (e) one LLM call per issue as the chair
+(209 calls, 3.6 min for all 11 cases vs ~30 min per agenda item for the engine). Same candidates as the engine (its ids
+and texts), so cached judge verdicts apply and methods differ only in p. 11 cases, 526 options, 72 agreed (14 %):
+
+| method | option Brier | AUC | AP | F1 @ p 0.5 (truth level) | F1, threshold from the other meetings (options) |
+|---|---|---|---|---|---|
+| always the base rate | 0.118 | 0.50 | 0.14 | - | - |
+| (c) merit rule | 0.244 | 0.58 | 0.24 | 0.27 | 0.27 |
+| engine, gate defaults | 0.212 | 0.65 | 0.23 | 0.32 | 0.36 |
+| (d) fitted chair model | 0.112 | 0.69 | 0.28 | 0.04 | 0.32 |
+| (e) LLM chair | 0.200 | 0.65 | 0.26 | 0.28 | 0.30 |
+
+Findings: Brier as used so far misled (the engine and (c) are worse than predicting 14 % everywhere: overconfident).
+Ranking power is low for every method (AUC 0.58-0.72). Weighted Tdoc support alone ranks as well as the engine (AUC
+0.66); support + issue stake rank in a 2-feature logistic model (leave-one-meeting-out) is best: Brier 0.109, AUC 0.72
+(features picked after seeing all meetings: mild selection). Adding the engine's or the LLM's p to (d) changes nothing
+(AUC 0.69-0.70). So on these cases the discussion simulation adds no predictive information beyond who backs an option
+in the Tdocs and whether its issue gets discussed. Consequence for phase 6: predictor = a calibrated support/stake
+model with a threshold fitted on other meetings; the engine stays the explanation layer (argument trail, who moved
+whom); report AUC/AP and Brier against the base rate, not F1 at 0.5 alone.
+
 ## Phase 6: read-out, report, UI
 
 - Result per proposal: status timeline over meetings, probability, argument trail (who moved it, with which act).
