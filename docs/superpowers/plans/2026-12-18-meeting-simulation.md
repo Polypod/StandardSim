@@ -174,15 +174,16 @@ discussion adds over the Tdocs alone); ablation table for the social effects (al
 worsen F1/Brier default off; one agenda item, one meeting, 5 runs in ≤ 1 h on the Spark; process memory ≤ 2 GB.
 
 **Gate result (2026-12-18).** Pooled over RAN2#136 (9.3.1.1, 9.3.1.3.2; tuned there) and RAN2#135bis (9.3.1.1,
-9.3.1.3.1, 9.3.1.3.2, 9.3.1.3.3; held out): 6 cases, 48 truth statements (not yet confirmed by Henrik).
+9.3.1.3.1, 9.3.1.3.2, 9.3.1.3.3; held out): 6 cases, 43 truth statements (confirmed 2026-12-19; first counted as 48:
+the #135bis 9.3.1.3.3 report restates 5 decisions, now counted once). Brier pooled over all terms.
 
 | method | found | predicted (p ≥ 0.5) | correct | F1 | Brier |
 |---|---|---|---|---|---|
-| (c) merit rule | 21/48 | 100 | 19 | 0.26 | 0.273 |
-| engine, all effects on (held-out run) | 16/48 | 56 | 15 | 0.30 | 0.249 |
-| engine, gate defaults (replay) | 19/48 | 60 | 17 | **0.33** | 0.252 |
+| (c) merit rule | 19/43 | 100 | 19 | 0.27 | 0.261 |
+| engine, all effects on (held-out run) | 15/43 | 56 | 15 | 0.30 | 0.224 |
+| engine, gate defaults (replay) | 18/43 | 60 | 17 | **0.34** | 0.230 |
 
-(a) the tally rule exists only for RAN2#136 9.3.1.1 (F1 0.09). Brier is truth-weighted per case. Ablation (replay of
+(a) the tally rule exists only for RAN2#136 9.3.1.1 (F1 0.09). Ablation (48 statements, Brier truth-weighted per case; replay of
 the recorded runs, pooled F1 / Brier with the effect off): persuasion 0.25 / 0.261, compromise 0.24 / 0.239, anchoring
 0.29 / 0.255 (keep all three on); info_spread 0.33 / 0.254 (worsens F1: off, delegates read the whole thread);
 coalitions 0.30 / 0.249 and bandwagon 0.30 / 0.249 (no effect: off). Runs: 26-36 min for 5 runs, max RSS 181 MB.

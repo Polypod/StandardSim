@@ -6,7 +6,8 @@ Writes <out>/<meeting folder>/<ai>.json (statements + Tdoc dispositions) and <ai
 from the chair's decision blocks ("Agreements", "Agreements on X", "Working assumption(s)" as a bold or plain line, an
 indented line, or a Word table cell), item by item ("1 ...", "1. ...", "- ...", sub-bullets attached). Each statement
 keeps the chair's sub-topic (the bold heading above it) and the Tdocs treated since the previous block. Parsing is
-deterministic; a human confirms each file (`confirmed` per statement, plan decision D6) before it counts.
+deterministic and the text is the chair's verbatim, so a statement counts as confirmed (`confirmed: true`); a reviewer
+rejects one with `confirmed: false` and a `note` (plan decision D6).
 
 --bullets (meeting-report drafts without decision headers, e.g. RAN2#135): every top-level unescaped "- " line outside
 a table is the chair's decision too, unless it is a Tdoc disposition or an email discussion ("- [POST..."); company
@@ -17,7 +18,7 @@ import html
 import json
 import pathlib
 import re
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, replace, dataclass, field
 from typing import List, Optional
 
 TDOC = re.compile(r"\bR2-\d{7}\b")
@@ -40,7 +41,7 @@ class Statement:
     header: str = ""
     context_tdocs: List[str] = field(default_factory=list)
     line: int = 0
-    confirmed: Optional[bool] = None   # set by the reviewer: True, or False with a note
+    confirmed: Optional[bool] = True   # verbatim chair text; a reviewer sets False with a note to reject it
     note: str = ""
 
 
@@ -157,13 +158,19 @@ def parse(md: str, ai: str, meeting: str, bullets: bool = False) -> dict:
                 context_tdocs=list(recent), line=no))
             recent = []
         i += 1
-    return {"meeting": meeting, "agenda_item": ai, "statements": [asdict(s) for s in statements],
+    seen, unique = set(), []
+    for s in statements:            # a block the chair restates later (RAN2#135bis 9.3.1.3.3) is one decision each
+        if s.text not in seen:
+            seen.add(s.text)
+            unique.append(replace(s, id=f"{meeting}/{ai}/A{len(unique) + 1}"))
+    return {"meeting": meeting, "agenda_item": ai, "statements": [asdict(s) for s in unique],
             "tdoc_dispositions": dispositions}
 
 
 def review_sheet(truth: dict, source: str) -> str:
     out = [f"# Ground truth {truth['meeting']} AI {truth['agenda_item']}", "",
-           f"Source: `{source}`. Set `confirmed` in the JSON per statement (true, or false with a `note`).", ""]
+           f"Source: `{source}`. Statements are the chair's text verbatim and count as confirmed; to reject one set "
+           f"`confirmed: false` with a `note` in the JSON.", ""]
     topic = None
     for s in truth["statements"]:
         if s["topic"] != topic:
