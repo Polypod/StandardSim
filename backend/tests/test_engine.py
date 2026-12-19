@@ -166,3 +166,32 @@ def test_judge_ignores_malformed_rows():
         assert E._judge(sim, [act], lambda *a, **k: out) == {"type": "judge", "strength": {}, "rebuttals": {}}
     good = E._judge(sim, [act], lambda *a, **k: {"arguments": [{"n": 1, "strength": "evidence"}]})
     assert good["strength"] == {"1": "evidence"}
+
+
+def test_carry_forward_settled_and_excluded(tmp_path):
+    from backend.app.meeting import merit
+    agreed = {"agreements": [{"id": "M0/A1", "text": "Single SN"}, {"id": "M0/A2", "text": "No triple SN"}]}
+    m = dict(M, prior=agreed | {"settled": {"I1.a": ["M0/A1"]}, "excluded": {}})
+    def no_llm(*a, **k):
+        raise AssertionError("a settled issue needs no model call")
+    res = E.run_issue(m, ACTORS, ISSUE, cfg(), 0, no_llm, tmp_path / "I1.json")
+    assert res["outcome"] == {"decisions": [], "settled": True}
+    live = E.run_issue(M, ACTORS, ISSUE, cfg(), 0, fake_llm(script), tmp_path / "I1live.json")
+    assert E.replay(m, ACTORS, ISSUE, cfg(), live["events"]) == {"decisions": [], "settled": True}   # recorded thread ignored
+    assert E.agenda(m, ACTORS, cfg(), 0) == set()                                # outside the time budget
+    assert all(x["p"] == 0 for x in E.predictions(m, [{"I1": res["outcome"]}], "e")["predictions"])
+    assert merit.baseline_c(m)["predictions"] and all(x["p"] == 0 for x in merit.baseline_c(m)["predictions"])
+    # an excluded option leaves a non-exclusive issue; the FL opening names the earlier agreement
+    iss = dict(ISSUE, exclusive=False, options=ISSUE["options"] + [{"id": "I1.c", "label": "Triple SN"}])
+    actors = copy.deepcopy(ACTORS)
+    for v in actors["companies"].values():
+        v["state"]["I1"]["stance"]["I1.c"] = 0.9
+    m2 = dict(M, issues=[iss], prior=agreed | {"settled": {}, "excluded": {"I1.c": ["M0/A2"]}})
+    left = E.open_issue(m2, iss)
+    sim = E.IssueSim(m2, actors, left, cfg())
+    assert sim.opts == ["I1.a", "I1.b"] and set(sim.state["Nokia"]["stance"]) == {"I1.a", "I1.b"}
+    assert "No triple SN" in E._fl_text(sim, opening=True) and "No triple SN" not in E._fl_text(sim, opening=False)
+    assert E.open_issue(dict(m2, issues=[dict(iss, exclusive=True)]), dict(iss, exclusive=True)) == \
+        dict(iss, exclusive=True, options=iss["options"][:2])                    # two options still open
+    assert E.open_issue(dict(m2, prior=agreed | {"settled": {}, "excluded": {"I1.c": ["x"], "I1.b": ["x"]}}),
+                        dict(iss, exclusive=True)) is None                       # one left on an exclusive issue

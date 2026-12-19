@@ -1,6 +1,7 @@
 """Meeting engine: one agenda item, one meeting, n runs (plan phase 4).
 
   python -m backend.app.meeting.engine <issue_map.json> <actors.json> [--runs 5] [--label NAME] [--config cfg.json]
+      [--replay RUNS_LABEL]   (no model calls: predictions from the recorded runs of RUNS_LABEL, current issue map)
 
 Per issue a thread: the feature lead (FL) opens it (options, tally), k rounds of delegate turns (one model call each,
 a schema-checked act), one judge call per round (argument strength, does a rebuttal hold), code updates (ledger,
@@ -9,6 +10,10 @@ state) and the chair rule. When the chair's candidate is blocked only by sustain
 narrowest common ground (one model call: what is agreed, what stays FFS, which objections the FFS part answers); code
 accepts it when it answers every objector, and the result is "agreed_ffs". Issues where fewer than `min_debaters`
 companies hold a position are decided by the chair rule without a thread.
+
+Carry-forward: options earlier meetings' agreements settled or excluded (issue map "prior") are not decided again: an
+issue with nothing left is "settled" (no thread, outside the time budget), otherwise the thread covers the open options
+and the FL opening names the earlier agreements.
 
 Time budget: per run the chair treats only the top `issue_share` of issues by stake (summed weight of the companies
 holding a position, with per-run noise); the rest are "not discussed" (no thread, no agreement). Run diversity: per
@@ -36,6 +41,7 @@ from typing import Callable, Dict, List, Optional
 
 from . import merit as M
 from .actors import persona_text
+from .issue_map import open_issue
 
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 EFFECTS = ("info_spread", "persuasion", "anchoring", "coalitions", "bandwagon", "compromise")
@@ -99,8 +105,8 @@ class IssueSim:
         self.opts = [o["id"] for o in issue["options"]]
         self.comp = actors["companies"]
         self.stake = [c for c, v in self.comp.items() if v["state"][issue["id"]]["position"]]
-        self.state = {c: {"stance": dict(v["state"][issue["id"]]["stance"]), "conviction": v["state"][issue["id"]]["conviction"]}
-                      for c, v in self.comp.items()}
+        self.state = {c: {"stance": {o: x for o, x in v["state"][issue["id"]]["stance"].items() if o in self.opts},
+                          "conviction": v["state"][issue["id"]]["conviction"]} for c, v in self.comp.items()}
         self.anchor = {c: dict(s["stance"]) for c, s in self.state.items()}
         self.ledger: List[dict] = []
         for e in m["ledger"]:
@@ -114,6 +120,10 @@ class IssueSim:
         self.thread: List[dict] = []
         self.outcome: Optional[dict] = None
         self.fl_text = ""
+        pr = m.get("prior") or {}
+        ids = {a for kind in ("settled", "excluded") for o, x in pr.get(kind, {}).items()
+               if o.split(".")[0] == issue["id"] for a in x}
+        self.earlier = [a["text"] for a in pr.get("agreements", []) if a["id"] in ids]
 
     # --- views -------------------------------------------------------------------------------------------------
     def entry(self, eid):
@@ -175,6 +185,9 @@ class IssueSim:
 
     def _not_discussed(self, ev):
         self.outcome = {"decisions": [], "not_discussed": True}
+
+    def _settled(self, ev):
+        self.outcome = {"decisions": [], "settled": True}
 
     def _judge(self, ev):
         for n, strength in ev.get("strength", {}).items():
@@ -365,7 +378,8 @@ def _fl_text(sim: IssueSim, opening: bool) -> str:
     lab = {o["id"]: o["label"] for o in sim.iss["options"]}
     ss, ms = sim.support_shares(), M.shares(sim.neutral_merit())
     head = "Please discuss the options below and give pros/cons." if opening else "Summary so far (way forward):"
-    return head + " " + "; ".join(f"{o} {lab[o]}: support {ss[o]:.0%}, merit {ms[o]:.0%}" for o in sim.opts)
+    earlier = (" Earlier meetings agreed (not reopened): " + " | ".join(sim.earlier)) if opening and sim.earlier else ""
+    return head + " " + "; ".join(f"{o} {lab[o]}: support {ss[o]:.0%}, merit {ms[o]:.0%}" for o in sim.opts) + earlier
 
 
 def _judge(sim: IssueSim, acts: List[dict], llm: Callable) -> dict:
@@ -423,11 +437,12 @@ def seed_cfg(cfg: dict, seed: int) -> dict:
 
 
 def agenda(m: dict, actors: dict, cfg: dict, seed: int) -> set:
-    """Issues the chair treats in this run: top issue_share by stake, with rank noise."""
+    """Issues the chair treats in this run: top issue_share of the open (not settled) issues by stake, rank noise."""
     rng = random.Random(f"agenda:{seed}")
+    open_ = [i for i in m["issues"] if open_issue(m, i)]
     stake = {i["id"]: sum(v["weight"] for v in actors["companies"].values() if v["state"][i["id"]]["position"])
-             for i in m["issues"]}
-    ranked = sorted(m["issues"], key=lambda i: -stake[i["id"]] * (1 + cfg["rank_noise"] * (rng.random() - 0.5)))
+             for i in open_}
+    ranked = sorted(open_, key=lambda i: -stake[i["id"]] * (1 + cfg["rank_noise"] * (rng.random() - 0.5)))
     return {i["id"] for i in ranked[:max(1, round(cfg["issue_share"] * len(ranked)))]}
 
 
@@ -439,7 +454,8 @@ def run_issue(m: dict, actors: dict, issue: dict, cfg: dict, seed: int, llm: Cal
         if done.get("outcome"):
             return done
     rng = random.Random(f"{seed}:{issue['id']}")
-    sim = IssueSim(m, actors, issue, cfg)
+    left = open_issue(m, issue)
+    sim = IssueSim(m, actors, left or issue, cfg)
     events: List[dict] = []
 
     def emit(ev):
@@ -447,6 +463,9 @@ def run_issue(m: dict, actors: dict, issue: dict, cfg: dict, seed: int, llm: Cal
         sim.apply(ev)
         path.write_text(json.dumps({"issue": issue["id"], "seed": seed, "events": events, "outcome": sim.outcome},
                                    ensure_ascii=False, default=list))
+    if left is None:
+        emit({"type": "settled"})
+        return {"issue": issue["id"], "seed": seed, "events": events, "outcome": sim.outcome}
     if not treated:
         emit({"type": "not_discussed"})
         return {"issue": issue["id"], "seed": seed, "events": events, "outcome": sim.outcome}
@@ -487,7 +506,11 @@ def run_issue(m: dict, actors: dict, issue: dict, cfg: dict, seed: int, llm: Cal
 
 
 def replay(m: dict, actors: dict, issue: dict, cfg: dict, events: List[dict]) -> dict:
-    sim = IssueSim(m, actors, issue, cfg)
+    """Outcome of recorded events; an issue the (current) issue map settles is settled whatever was recorded."""
+    left = open_issue(m, issue)
+    if left is None:
+        return {"decisions": [], "settled": True}
+    sim = IssueSim(m, actors, left, cfg)
     for ev in events:
         sim.apply(ev)
     return sim.outcome
@@ -546,6 +569,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("issue_map"); ap.add_argument("actors"); ap.add_argument("--runs", type=int, default=5)
     ap.add_argument("--label", default="engine"); ap.add_argument("--config")
+    ap.add_argument("--replay", metavar="RUNS_LABEL", help="no model calls: replay the recorded runs of RUNS_LABEL")
     a = ap.parse_args()
     m = json.loads(pathlib.Path(a.issue_map).read_text())
     actors = json.loads(pathlib.Path(a.actors).read_text())
@@ -556,15 +580,16 @@ def main():
         cfg["jitter"].update(over.pop("jitter", {}))
         cfg.update(over)
     slug = re.sub(r"[^\w.-]", "_", m["meeting"])
-    out_dir = ROOT / "backtest" / "runs" / slug / m["agenda_item"] / a.label
+    out_dir = ROOT / "backtest" / "runs" / slug / m["agenda_item"] / (a.replay or a.label)
     t0 = time.time()
-    outcomes = run(m, actors, out_dir, a.runs, cfg)
+    outcomes = None if a.replay else run(m, actors, out_dir, a.runs, cfg)
     pred_dir = ROOT / "backtest" / "predictions" / slug
     pred_dir.mkdir(parents=True, exist_ok=True)
     for name, res in ablate(m, actors, out_dir, a.runs, cfg).items():
         method = a.label if name == "default" else f"{a.label}.{name}"
         (pred_dir / f"{m['agenda_item']}.{method}.json").write_text(
             json.dumps(predictions(m, res, method), ensure_ascii=False, indent=1) + "\n")
+        outcomes = outcomes or res
     agreed = sum(d["result"] in ("agreed", "agreed_ffs") for r in outcomes for o in r.values() for d in o["decisions"])
     print(f"{a.runs} runs x {len(m['issues'])} issues in {time.time() - t0:.0f} s; {agreed} agreements over all runs; "
           f"predictions -> {pred_dir}/{m['agenda_item']}.{a.label}*.json")
