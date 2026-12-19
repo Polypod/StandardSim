@@ -57,3 +57,12 @@ def test_candidates_list_every_option_like_the_engine(tmp_path, monkeypatch):
     eng = E.predictions(M, [{"I1": {"decisions": []}}], "engine")
     assert out["method"] == "candidates" and [(x["id"], x["text"], x["p"]) for x in out["predictions"]] == \
         [(x["id"], x["text"], 0.0) for x in eng["predictions"]]
+
+
+def test_likelihood_applies_the_exported_model():
+    fx = D.features(M, ACTORS)
+    model = {"features": ["support", "stake_rank"], "mean": [0.0, 0.0], "std": [1.0, 1.0], "weights": [2.0, 0.0],
+             "intercept": 0.0}
+    p = D.likelihood(M, ACTORS, model)
+    s = {o: fx[o][D.FEATURES.index("support")] for o in fx}
+    assert set(p) == set(fx) and all(abs(p[o] - 1 / (1 + np.exp(-2 * s[o]))) < 1e-9 for o in p)

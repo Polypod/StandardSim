@@ -3,6 +3,7 @@
   python -m backend.app.backtest.decision candidates <issue_map.json>...    # the candidate list, no engine runs
   python -m backend.app.backtest.decision fit <engine predictions.json>... [--kinds decision]   # (d) fitted chair model
   python -m backend.app.backtest.decision llm <engine predictions.json>...   # (e) LLM chair judgement
+  python -m backend.app.backtest.decision export <predictions.json>... [--kinds decision]   # the app's likelihood model
 
 Both read a case's issue map and actors (backtest/issue_map, backtest/actors) and write
 backtest/predictions/<meeting>/<ai>.chair-fit.json / .chair-llm.json with the engine's ids and texts (e-<option>,
@@ -18,6 +19,10 @@ fitted on the other meetings only. Coefficients fitted on all meetings are print
 (e) One model call per issue (temperature 0): the issue, its options with backers, heavy-weight objectors and the
 strongest Tdoc pros/cons, and a chair's view of how decisions are recorded; per option the probability that the
 meeting agrees it. Answers cached under backtest/runs/<meeting>/<ai>/chair-llm/ (a rerun costs no call).
+export: the app's likelihood model (backtest/decision_model.json): logistic regression on support + issue stake rank
+(the best ranking on the backtest, AUC 0.64 over 5 meetings on decisions; no feature set beats the base rate on
+calibration), fitted on all given cases, with its leave-one-meeting-out AUC/Brier and the case list. Refit = rerun and
+commit the file.
 """
 import argparse
 import json
@@ -132,6 +137,49 @@ def fit(refs: List[pathlib.Path], kinds=None) -> None:
     print("  " + ", ".join(f"{f} {x:+.2f}" for f, x in zip(FEATURES, w)) + f", intercept {b:+.2f}")
 
 
+MODEL_FEATURES = ("support", "stake_rank")
+MODEL_FILE = ROOT / "backtest" / "decision_model.json"
+
+
+def auc(y: np.ndarray, p: np.ndarray) -> float:
+    pos, neg = p[y == 1], p[y == 0]
+    return float((pos[:, None] > neg).mean() + 0.5 * (pos[:, None] == neg).mean())
+
+
+def export(refs: List[pathlib.Path], kinds=None, out: pathlib.Path = MODEL_FILE) -> dict:
+    idx = [FEATURES.index(f) for f in MODEL_FEATURES]
+    X, Y, mt, cases = [], [], [], []
+    for r in refs:
+        c = _case(r)
+        fx, ys = features(c["m"], c["actors"]), labels(r, kinds)
+        cases.append(f"{c['pred']['meeting']} {c['pred']['agenda_item']}")
+        for o in fx:
+            if o in ys:
+                X.append([fx[o][i] for i in idx]); Y.append(ys[o]); mt.append(c["pred"]["meeting"])
+    X, Y, mt = np.array(X), np.array(Y, float), np.array(mt)
+    lomo, const = np.zeros(len(Y)), np.zeros(len(Y))
+    for meeting in set(mt):
+        tr = mt != meeting
+        lomo[~tr], const[~tr] = predict(logistic(X[tr], Y[tr]), X[~tr]), Y[tr].mean()
+    mu, sd, w, b = logistic(X, Y)
+    model = {"features": list(MODEL_FEATURES), "mean": mu.round(6).tolist(), "std": sd.round(6).tolist(),
+             "weights": w.round(6).tolist(), "intercept": round(float(b), 6), "labels": kinds or "all statements",
+             "options": len(Y), "positive": int(Y.sum()),
+             "lomo": {"auc": round(auc(Y, lomo), 3), "brier": round(float(((lomo - Y) ** 2).mean()), 4),
+                      "brier_base_rate": round(float(((const - Y) ** 2).mean()), 4)},
+             "cases": cases}
+    out.write_text(json.dumps(model, indent=1) + "\n")
+    return model
+
+
+def likelihood(m: dict, actors: dict, model: dict) -> Dict[str, float]:
+    """option id -> the model's probability (a ranking score: not calibrated beyond the base rate)."""
+    idx = [FEATURES.index(f) for f in model["features"]]
+    mu, sd, w = (np.array(model[k]) for k in ("mean", "std", "weights"))
+    return {o: float(1 / (1 + np.exp(-((np.array([x[i] for i in idx]) - mu) / sd @ w + model["intercept"]))))
+            for o, x in features(m, actors).items()}
+
+
 def _issue_text(m: dict, actors: dict, iss: dict) -> str:
     sim = E.IssueSim(m, actors, iss, E.CONFIG)
     lines = [f"ISSUE {iss['id']} {iss['title']}: {iss['question']} "
@@ -182,7 +230,7 @@ def candidates(issue_map: pathlib.Path) -> pathlib.Path:
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("cmd", choices=("candidates", "fit", "llm"))
+    ap.add_argument("cmd", choices=("candidates", "fit", "llm", "export"))
     ap.add_argument("refs", nargs="+", help="issue maps (candidates) or engine/candidates predictions files")
     ap.add_argument("--kinds", help="fit: label options by truth statements of these kinds only, e.g. decision")
     a = ap.parse_args()
@@ -190,6 +238,9 @@ def main():
     if a.cmd == "candidates":
         for r in refs:
             print(f"-> {candidates(r)}")
+    elif a.cmd == "export":
+        mdl = export(refs, a.kinds.split(",") if a.kinds else None)
+        print(f"{mdl['options']} options, {mdl['positive']} positive; LOMO {mdl['lomo']} -> {MODEL_FILE}")
     else:
         fit(refs, a.kinds.split(",") if a.kinds else None) if a.cmd == "fit" else llm_chair(refs)
 

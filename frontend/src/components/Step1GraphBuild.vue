@@ -168,15 +168,13 @@
         </div>
         
         <div class="card-content">
-          <p class="api-note">POST /api/simulation/create</p>
-          <p class="description">Graph construction completed, please proceed to the next step for simulation environment setup</p>
+          <p class="description">The meeting simulation reads the Tdocs directly; it does not wait for the graph.</p>
           <button 
             class="action-btn" 
-            :disabled="currentPhase < 2 || creatingSimulation"
-            @click="handleEnterEnvSetup"
+            :disabled="!projectData?.project_id"
+            @click="emit('next-step')"
           >
-            <span v-if="creatingSimulation" class="spinner-sm"></span>
-            {{ creatingSimulation ? 'Creating...' : 'Enter Environment Setup ➝' }}
+            Meeting setup ➝
           </button>
         </div>
       </div>
@@ -200,10 +198,7 @@
 
 <script setup>
 import { computed, ref, watch, nextTick } from 'vue'
-import { useRouter } from 'vue-router'
-import { createSimulation } from '../api/simulation'
 
-const router = useRouter()
 
 const props = defineProps({
   currentPhase: { type: Number, default: 0 },
@@ -217,46 +212,10 @@ const props = defineProps({
   systemLogs: { type: Array, default: () => [] }
 })
 
-defineEmits(['next-step', 'resume-build', 'pause-build'])
+const emit = defineEmits(['next-step', 'resume-build', 'pause-build'])
 
 const selectedOntologyItem = ref(null)
 const logContent = ref(null)
-const creatingSimulation = ref(false)
-
-// Enter environment setup - create simulation and navigate
-const handleEnterEnvSetup = async () => {
-  if (!props.projectData?.project_id || !props.projectData?.graph_id) {
-    console.error('Missing project or graph information')
-    return
-  }
-  
-  creatingSimulation.value = true
-  
-  try {
-    const res = await createSimulation({
-      project_id: props.projectData.project_id,
-      graph_id: props.projectData.graph_id,
-      enable_twitter: true,
-      enable_reddit: true
-    })
-    
-    if (res.success && res.data?.simulation_id) {
-      // Navigate to simulation page
-      router.push({
-        name: 'Simulation',
-        params: { simulationId: res.data.simulation_id }
-      })
-    } else {
-      console.error('Failed to create simulation:', res.error)
-      alert('Failed to create simulation: ' + (res.error || 'Unknown error'))
-    }
-  } catch (err) {
-    console.error('Simulation creation exception:', err)
-    alert('Simulation creation exception: ' + err.message)
-  } finally {
-    creatingSimulation.value = false
-  }
-}
 
 const selectOntologyItem = (item, type) => {
   selectedOntologyItem.value = { ...item, itemType: type }

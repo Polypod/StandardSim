@@ -42,12 +42,6 @@ def create_app(config_class=Config):
     # Enable CORS
     CORS(app, resources={r"/api/*": {"origins": "*"}})
     
-    # Register simulation process cleanup (ensure all simulation processes stop on server shutdown)
-    from .services.simulation_runner import SimulationRunner
-    SimulationRunner.register_cleanup()
-    if should_log_startup:
-        logger.info("Simulation process cleanup registered")
-    
     # API key authentication
     api_key = app.config.get('API_KEY')
     if not api_key:
@@ -79,10 +73,10 @@ def create_app(config_class=Config):
         return response
     
     # Register blueprints
-    from .api import graph_bp, simulation_bp, report_bp
+    from .api import graph_bp, report_bp, meeting_bp
     app.register_blueprint(graph_bp, url_prefix='/api/graph')
-    app.register_blueprint(simulation_bp, url_prefix='/api/simulation')
     app.register_blueprint(report_bp, url_prefix='/api/report')
+    app.register_blueprint(meeting_bp, url_prefix='/api/meeting')
     
     # Health check
     @app.route('/health')

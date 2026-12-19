@@ -35,7 +35,9 @@ STYLE_PROMPT = """You describe how a company's delegates argue in a 3GPP working
 contributions below. Each delegate's seniority and style are given (style "insist": holds its line and repeats
 evidence; "bridge": seeks compromise text; "concede": yields on details when a strong argument stands; "object":
 raises sustained objections). Write per delegate "how": 1-2 sentences on the way it argues in that style (the kind of
-evidence it relies on, e.g. simulations, deployment experience, specification effort; tone; when it yields).
+evidence it relies on - only kinds its contributions below actually use, e.g. simulation results, analysis,
+specification effort; tone; when it yields). Never attribute field trials, prototypes, deployments, measurements or
+customer data unless the contributions below report them: the delegate would claim them in the meeting.
 Describe MANNER, never content: name no technical position, option, proposal or mechanism (the delegate gets its
 positions separately).
 Answer JSON: {"delegates": [{"how": "..."}]}"""
@@ -160,8 +162,17 @@ def persona_text(d: dict, m: dict) -> str:
             f"Your arguments draw on: {ex}. Style: {d['style']}. {d['how']}")
 
 
+CLAIMED = re.compile(r"field[- ]trial|prototyp|deploy|measurement|customer|commercial|operator data|real[- ]world", re.I)
+
+
+def _claimed(how: str, own: str) -> set:
+    """Evidence words in a style text that the company's own contributions never use."""
+    return {x.group(0).lower() for x in CLAIMED.finditer(how)} - {x.group(0).lower() for x in CLAIMED.finditer(own)}
+
+
 def audit(actors: dict, m: dict) -> List[str]:
-    """Problems found (empty = passes): positions differ from the issue map, the model's text states a position, or a
+    """Problems found (empty = passes): positions differ from the issue map, the model's text states a position, the
+    style text claims evidence (trials, prototypes, deployments ...) the company's contributions never mention, or a
     persona exceeds the budget."""
     problems = []
     labels = [o["label"].lower() for i in m["issues"] for o in i["options"]] + [i["title"].lower() for i in m["issues"]]
@@ -176,6 +187,10 @@ def audit(actors: dict, m: dict) -> List[str]:
         hit = [l for l in labels if len(l) >= 8 and l in d["how"].lower()]
         if hit:
             problems.append(f"{d['name']}: style text states a position ({hit[0]!r})")
+        own = " ".join(it["text"] for it in m["items"] if it["tdoc"] in actors["companies"][d["company"]]["tdocs"])
+        claimed = _claimed(d["how"], own)
+        if claimed:
+            problems.append(f"{d['name']}: style text claims evidence its contributions do not mention ({sorted(claimed)[0]!r})")
         if len(persona_text(d, m)) > budget:
             problems.append(f"{d['name']}: persona {len(persona_text(d, m))} chars > budget {budget}")
     return problems
@@ -206,11 +221,20 @@ def build(m: dict, out_dir: pathlib.Path, llm: Callable = _llm, fresh=False) -> 
         user = f"Company {c} ({companies[c]['class']}), N = {k} delegates: " + \
             "; ".join(f"delegate {i + 1}: {sn}, {st}" for i, (sn, st) in enumerate(roles)) + ". Its contributions' items:\n" + \
             "\n".join(f"[{r}] {text[r][:300]}" for r in own[:40])
-        f = cache / (hashlib.sha256((STYLE_PROMPT + user).encode()).hexdigest()[:16] + ".json")
-        if fresh or not f.exists():
-            f.write_text(json.dumps(llm([{"role": "system", "content": STYLE_PROMPT}, {"role": "user", "content": user}]),
-                                    ensure_ascii=False, indent=1))
-        prof = json.loads(f.read_text()).get("delegates", [])
+        own_text = " ".join(text[r] for r in own)
+        prof = []
+        for attempt in range(2):          # a style that claims evidence the contributions lack is asked for again once
+            f = cache / (hashlib.sha256((STYLE_PROMPT + user).encode()).hexdigest()[:16] + ".json")
+            if fresh or not f.exists():
+                f.write_text(json.dumps(llm([{"role": "system", "content": STYLE_PROMPT}, {"role": "user", "content": user}]),
+                                        ensure_ascii=False, indent=1))
+            prof = json.loads(f.read_text()).get("delegates", [])
+            bad = sorted({w for p in prof for w in _claimed(p.get("how", ""), own_text)})
+            if not bad:
+                break
+            user += (f"\nYour previous answer claimed {', '.join(bad)}; the contributions above report none of that. "
+                     "Describe only evidence they use.")
+        prof = [p if not _claimed(p.get("how", ""), own_text) else {**p, "how": ""} for p in prof]   # still claimed: no style text
         for i in range(k):
             p = prof[i] if i < len(prof) else {}
             delegates.append({"name": f"{c} delegate {i + 1}", "company": c, "class": companies[c]["class"],

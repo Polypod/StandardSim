@@ -89,29 +89,29 @@
               <div class="workflow-item">
                 <span class="step-num">02</span>
                 <div class="step-info">
-                  <div class="step-title">Environment Setup</div>
-                  <div class="step-desc">Entity relation extraction & character generation & environment configuration agent injection simulation parameters</div>
+                  <div class="step-title">Meeting Setup</div>
+                  <div class="step-desc">Agenda items from the Tdocs; issues, options and company positions per item; delegates per company</div>
                 </div>
               </div>
               <div class="workflow-item">
                 <span class="step-num">03</span>
                 <div class="step-info">
-                  <div class="step-title">Start Simulation</div>
-                  <div class="step-desc">Parallel simulation on dual platforms & automatic analysis of prediction requirements & dynamic update of temporal memory</div>
+                  <div class="step-title">Discussion</div>
+                  <div class="step-desc">Delegates argue their companies' positions per issue; feature lead and chair rule; several runs</div>
                 </div>
               </div>
               <div class="workflow-item">
                 <span class="step-num">04</span>
                 <div class="step-info">
-                  <div class="step-title">Report Generation</div>
-                  <div class="step-desc">ReportAgent has a rich toolkit to interact deeply with the post-simulation environment</div>
+                  <div class="step-title">Result</div>
+                  <div class="step-desc">Per proposal: likelihood rank, simulated outcome and why; report with the backtest's limits</div>
                 </div>
               </div>
               <div class="workflow-item">
                 <span class="step-num">05</span>
                 <div class="step-info">
-                  <div class="step-title">Deep Interaction</div>
-                  <div class="step-desc">Have conversations with any individual in the simulation world & have conversations with ReportAgent</div>
+                  <div class="step-title">Delegates</div>
+                  <div class="step-desc">Ask any delegate why it argued as it did, grounded in its company's Tdocs and its acts</div>
                 </div>
               </div>
             </div>
@@ -176,7 +176,7 @@
                 <textarea
                   v-model="formData.simulationRequirement"
                   class="code-input"
-                  placeholder="// Input simulation or prediction requirements in natural language (e.g. What would be the impact on public opinion if an announcement was published)"
+                  placeholder="// What should the simulation answer (e.g. the likely outcome per sub-topic of the agenda items in these Tdocs)"
                   rows="6"
                   :disabled="loading"
                 ></textarea>

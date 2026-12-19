@@ -1,0 +1,15 @@
+import service from './index'
+
+// Meeting simulation (backend/app/api/meeting.py)
+export const getAgendaItems = (projectId) => service.get(`/api/meeting/items/${projectId}`)
+export const createMeeting = (data) => service.post('/api/meeting/create', data)
+export const listMeetings = (projectId) => service.get('/api/meeting/list', { params: projectId ? { project_id: projectId } : {} })
+export const getMeeting = (simId) => service.get(`/api/meeting/${simId}`)
+export const getMeetingSetup = (simId) => service.get(`/api/meeting/${simId}/setup`)
+export const startMeeting = (simId) => service.post(`/api/meeting/${simId}/start`)
+export const stopMeeting = (simId) => service.post(`/api/meeting/${simId}/stop`)
+export const retryMeeting = (simId) => service.post(`/api/meeting/${simId}/retry`)
+export const getThreads = (simId, ai, run) => service.get(`/api/meeting/${simId}/threads`, { params: { ai, run } })
+export const getReadout = (simId) => service.get(`/api/meeting/${simId}/readout`)
+export const getMeetingReport = (simId) => service.get(`/api/meeting/${simId}/report`)
+export const interviewDelegate = (simId, data) => service.post(`/api/meeting/${simId}/interview`, data, { timeout: 180000 })

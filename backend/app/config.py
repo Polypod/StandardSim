@@ -103,28 +103,6 @@ class Config:
     DEFAULT_CHUNK_SIZE = 4000  # Default chunk size
     DEFAULT_CHUNK_OVERLAP = 200  # Default overlap size
     
-    # OASIS simulation config
-    OASIS_DEFAULT_MAX_ROUNDS = int(os.environ.get('OASIS_DEFAULT_MAX_ROUNDS', '10'))
-    # command-wait mode (agents kept for interviews) closes after this long without a command (0: never);
-    # read by scripts/run_parallel_simulation.py from the inherited environment
-    SIMULATION_IDLE_TIMEOUT_HOURS = float(os.environ.get('SIMULATION_IDLE_TIMEOUT_HOURS', '2'))
-    OASIS_SIMULATION_DATA_DIR = os.path.join(os.path.dirname(__file__), '../uploads/simulations')
-    
-    # OASIS platform available actions config
-    OASIS_TWITTER_ACTIONS = [
-        'CREATE_POST', 'LIKE_POST', 'REPOST', 'FOLLOW', 'DO_NOTHING', 'QUOTE_POST'
-    ]
-    OASIS_REDDIT_ACTIONS = [
-        'LIKE_POST', 'DISLIKE_POST', 'CREATE_POST', 'CREATE_COMMENT',
-        'LIKE_COMMENT', 'DISLIKE_COMMENT', 'SEARCH_POSTS', 'SEARCH_USER',
-        'TREND', 'REFRESH', 'DO_NOTHING', 'FOLLOW', 'MUTE'
-    ]
-    
-    # Report Agent config
-    REPORT_AGENT_MAX_TOOL_CALLS = int(os.environ.get('REPORT_AGENT_MAX_TOOL_CALLS', '5'))
-    REPORT_AGENT_MAX_REFLECTION_ROUNDS = int(os.environ.get('REPORT_AGENT_MAX_REFLECTION_ROUNDS', '2'))
-    REPORT_AGENT_TEMPERATURE = float(os.environ.get('REPORT_AGENT_TEMPERATURE', '0.5'))
-    
     @classmethod
     def validate(cls):
         """Validate required configuration, basically check if critical API keys are set or not."""

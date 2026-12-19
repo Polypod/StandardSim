@@ -64,15 +64,11 @@
           @resume-build="resumeBuild"
           @pause-build="pauseBuild"
         />
-        <!-- Step 2: Environment Setup -->
-        <Step2EnvSetup
+        <!-- Step 2: meeting simulation setup (agenda items -> prepare; the simulation opens in its own view) -->
+        <MeetingSetup
           v-else-if="currentStep === 2"
           :projectData="projectData"
-          :graphData="graphData"
-          :systemLogs="systemLogs"
           @go-back="handleGoBack"
-          @next-step="handleNextStep"
-          @add-log="addLog"
         />
       </div>
     </main>
@@ -84,7 +80,7 @@ import { ref, computed, onMounted, onUnmounted, nextTick } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import GraphPanel from '../components/GraphPanel.vue'
 import Step1GraphBuild from '../components/Step1GraphBuild.vue'
-import Step2EnvSetup from '../components/Step2EnvSetup.vue'
+import MeetingSetup from '../components/MeetingSetup.vue'
 import { generateOntology, getProject, buildGraph, pauseGraphBuild, getTaskStatus, getGraphData } from '../api/graph'
 import { getPendingUpload, clearPendingUpload } from '../store/pendingUpload'
 
@@ -96,7 +92,7 @@ const viewMode = ref('split') // graph | split | workbench
 
 // Step State
 const currentStep = ref(1) // 1: Graph Construction, 2: Environment Setup, 3: Start Simulation, 4: Report Generation, 5: Deep Interaction
-const stepNames = ['Graph Construction', 'Environment Setup', 'Start Simulation', 'Report Generation', 'Deep Interaction']
+const stepNames = ['Graph Construction', 'Meeting Setup', 'Discussion', 'Result', 'Delegates']
 
 // Data State
 const currentProjectId = ref(route.params.projectId)

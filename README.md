@@ -1,12 +1,13 @@
 # StandardSim
 
-Simulates 3GPP standardization work: it reads a meeting's contributions (Tdocs), builds a knowledge
-graph of the companies, proposals and technical concepts in them, generates delegates with company
-affiliations and positions, lets them debate in a multi-agent simulation, and reports the likely outcome.
+Simulates a 3GPP working-group meeting: it reads the meeting's contributions (Tdocs), finds per agenda item the
+issues and the options companies propose, lets one delegate per contributing company argue its company's positions
+in a thread per issue, decides by a feature lead and an explicit chair rule, and reports per proposal how likely it is
+to be agreed and why, with the limits the backtest against real chair notes measured.
 
-StandardSim is a fork of [MiroFish](https://github.com/666ghj/MiroFish) (multi-agent prediction engine)
-and runs its agents on [OASIS](https://github.com/camel-ai/oasis) (CAMEL-AI). Its knowledge graph is
-[Graphiti](https://github.com/getzep/graphiti) on Neo4j. It is built for a local inference box (a DGX Spark
+StandardSim began as a fork of [MiroFish](https://github.com/666ghj/MiroFish) (multi-agent prediction engine); the
+social-media simulation it inherited (OASIS) was replaced by the meeting engine (`docs/superpowers/plans/`). Its
+knowledge graph is [Graphiti](https://github.com/getzep/graphiti) on Neo4j. It is built for a local inference box (a DGX Spark
 serving Qwen4 behind a LiteLLM gateway) and works with any OpenAI-compatible provider, cloud included.
 
 ## Workflow
@@ -16,46 +17,30 @@ serving Qwen4 behind a LiteLLM gateway) and works with any OpenAI-compatible pro
 2. **Knowledge graph** — the documents are split into chunks; Graphiti extracts entities and relations from
    each, resolves them against the graph (no duplicates) and stores them with embeddings in Neo4j.
    Builds run in parallel, are checkpointed per chunk, and can be paused and resumed.
-3. **Simulation prep** — agent personas from the graph's actors, plus synthetic 3GPP delegates.
-4. **Simulation** — the agents interact on OASIS (Twitter- or Reddit-style platforms) over several rounds.
-5. **Report** — a report agent queries the graph and the simulation; you can also interview single agents.
+3. **Meeting setup** — agenda items from the Tdocs' front matter (3GPP ingest Markdown); per chosen item an issue
+   map (issues, options, which Tdoc backs what, pros and cons), the companies and their delegates. The meeting
+   simulation needs the Tdocs only, not the graph.
+4. **Discussion** — per issue a thread: delegates raise pros and cons, rebut, concede, support or object; positions
+   move with the arguments each company has heard; the feature lead drafts compromises; the chair rule decides.
+   Several runs (default 5), each in its own systemd scope when supervised.
+5. **Result** — per proposal a likelihood rank (weighted Tdoc support and how much its issue is discussed), how the
+   runs ended for it, and why (Tdoc pros/cons, who moved, compromises); what stays open for the next meeting; a
+   report; interviews with single delegates grounded in their company's Tdocs and their acts.
 
 ## 3GPP extensions
 
-### Synthetic delegates
+### Meeting simulation and backtest
 
-The upstream pipeline only creates agents from entities found in the documents. StandardSim also generates
-**synthetic delegates**: fictive persons with a realistic company, working group, expertise, seniority, role
-and stance, grounded in the uploaded contributions.
-
-1. A model reads the documents, infers which 3GPP companies matter for the debate and divides a configurable
-   number of delegates among them.
-2. A second call generates each delegate's persona: name, bio, detailed persona, MBTI, country, expertise
-   areas and stance.
-3. Synthetic delegates join the graph's entities as OASIS agents (conference hours 08:00–17:00).
-
-Company library (`backend/app/data/3gpp_companies.json`), 25 major participants:
-
-| Region | Companies |
-| ------ | --------- |
-| EU | Ericsson, Nokia, Deutsche Telekom, Orange, Vodafone |
-| US | Qualcomm, Intel, Apple, Google, AT&T, T-Mobile, InterDigital |
-| CN | Huawei, ZTE, OPPO, vivo, China Mobile, CATT |
-| APAC | Samsung, MediaTek, KDDI, NTT DOCOMO, Sharp, Panasonic, LG Electronics |
-
-Working groups: RAN1, RAN2, RAN3, SA1, SA2, SA3, CT1, CT4.
-
-`POST /api/simulation/prepare` takes three optional fields (also in the preparation UI):
-
-```json
-{
-  "enable_synthetic_delegates": true,
-  "synthetic_delegate_count": 30,
-  "synthetic_delegate_config": null
-}
-```
-
-`synthetic_delegate_config` takes a manual company list instead of the inferred distribution.
+- **Engine:** `backend/app/meeting/` (issue map, actors, merit, engine, read-out, report); CLIs for the backtest,
+  `app_run.py` for the app. Social effects (persuasion, anchoring, compromise; information spread, coalitions,
+  bandwagon and the trend channel off) are switchable and were chosen by ablation.
+- **Backtest:** `backend/app/backtest/` against the chair notes of RAN2#133bis-#136 (6G user plane, 21 agenda items);
+  truth statements tagged decision / scope / procedural. What the read-out may claim follows from it: the likelihood
+  ranks agreed options above the others (AUC ~0.64) but is no better calibrated than the base rate, and the
+  discussion simulation adds no predictive information beyond it; it explains. Later meetings are not predicted.
+  Results per phase: `docs/superpowers/plans/2026-12-18-meeting-simulation.md`.
+- **API:** `/api/meeting/*` (`backend/app/api/meeting.py`). Reports of the earlier feed simulations stay readable
+  (`/api/report/<id>`).
 
 ### Knowledge graph for standards documents
 
@@ -75,10 +60,10 @@ Working groups: RAN1, RAN2, RAN3, SA1, SA2, SA3, CT1, CT4.
 | Part | What | Where |
 | ---- | ---- | ----- |
 | Frontend | Vue 3 + Vite, port 3000 | `frontend/` |
-| Backend | Flask API, port 5001; graph build, simulation runner, report agent | `backend/app/` |
+| Backend | Flask API, port 5001; graph build, meeting simulation (prepare/run as subprocesses), read-out, report | `backend/app/` |
 | Knowledge graph | Graphiti 0.32 (concurrent ingestion) on Neo4j 5 | `backend/app/services/_backends/graphiti/` |
 | Embeddings | any OpenAI-compatible `/v1/embeddings`; locally Qwen3-Embedding-0.6B on CPU (llama.cpp) | `docker-compose.deps.yml` |
-| Simulation | OASIS 0.2.6 / camel-ai 0.2.90, run as subprocesses | `backend/scripts/` |
+| Meeting engine | issue map, actors, threads, chair rule, read-out; numpy for the likelihood model | `backend/app/meeting/` |
 | Models | any OpenAI-compatible chat API (local gateway, OpenAI, OpenRouter, DeepSeek …) | `.env` |
 
 Project files, extracted text and build checkpoints live in `backend/uploads/` (not in git); the graph lives
@@ -113,15 +98,16 @@ Frontend `http://localhost:3000`, API `http://localhost:5001`. Docker alternativ
 On the Spark, StandardSim is not started by hand: systemd user units in the `spark-stack` repo
 (`systemd/user/standardsim-*`, installed by `scripts/standardsim-install.sh`) start it when needed.
 
-- **UI:** https://sim.tensho.io (tailnet only, Authentik login). Pages: `/process/<projectId>`,
-  `/simulation/<simulationId>`, `/simulation/<simulationId>/start` (live progress), `/report/<reportId>`.
+- **UI:** https://sim.tensho.io (tailnet only, Authentik login). Pages: `/process/<projectId>` (graph, meeting
+  setup), `/meeting/<simulationId>` (setup, discussion, result, delegates), `/report/<reportId>` (earlier reports).
 - **On demand:** only a socket listens. The first visit starts the UI and the backend (a few seconds); the UI stops
   after 15 minutes without a visitor, the backend once the UI is gone and no simulation runs.
-- **Simulations** run in their own systemd scope (`standardsim-sim-<id>-<start>`, `SIMULATION_SYSTEMD_SCOPE=true`),
-  which keeps the backend up until the simulation finishes or is stopped. Logging out, closing the browser or
-  restarting the backend does not affect them; a restarted backend reattaches (progress rebuilt from the action logs,
-  graph memory updates resumed). A reboot ends a running simulation (marked failed afterwards).
-- **Stop a simulation:** Stop in the UI, or `systemctl --user stop standardsim-sim-<id>-<start>.scope`.
+- **Simulations:** prepare and run each in their own systemd scope (`standardsim-sim-<id>-<phase>-<start>`,
+  `SIMULATION_SYSTEMD_SCOPE=true`), which keeps the backend up until it ends. Logging out, closing the browser or
+  restarting the backend does not affect them; status is read from the process and the files (threads are written
+  after every turn), so nothing needs reattaching. A reboot ends a run (failed); Resume continues at the first
+  unfinished thread. One run at a time (the engine uses 8 parallel model calls on the shared lane).
+- **Stop a simulation:** Stop in the UI, or `systemctl --user stop standardsim-sim-<id>-<phase>-<start>.scope`.
 - **Status and logs:** `systemctl --user list-units 'standardsim-*'`, `journalctl --user -u standardsim-backend -f`.
 - **After a code change:** `systemctl --user restart standardsim-backend` (running simulations keep going); the UI
   is rebuilt the next time it starts (`systemctl --user stop standardsim-frontend` to force that).
@@ -226,13 +212,11 @@ cd backend
 uv run pytest            # unit tests (no model, no Neo4j needed)
 ```
 
-Upgrading Python packages: `uv lock --upgrade && uv sync`. camel-oasis pins an old neo4j driver; the
-override in `backend/pyproject.toml` (`[tool.uv] override-dependencies`) lets Graphiti use 5.26+.
+Upgrading Python packages: `uv lock --upgrade && uv sync`.
 
 Architecture decisions: `docs/adr/`.
 
 ## Acknowledgments
 
-Built on [MiroFish](https://github.com/666ghj/MiroFish) by 666ghj / Shanda Group,
-[OASIS](https://github.com/camel-ai/oasis) by CAMEL-AI and [Graphiti](https://github.com/getzep/graphiti)
-by Zep. License: AGPL-3.0.
+Built on [MiroFish](https://github.com/666ghj/MiroFish) by 666ghj / Shanda Group (its OASIS-based simulation by
+CAMEL-AI was used until phase 6) and [Graphiti](https://github.com/getzep/graphiti) by Zep. License: AGPL-3.0.

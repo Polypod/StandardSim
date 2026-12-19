@@ -61,3 +61,21 @@ def test_style_rules():
     assert A.style_of(st("support", "support", "support"), 0.6, 3) == "bridge"
     assert A.style_of(st("support", None), 0, 1) == "concede"
     assert A.style_of(st("support", "support", "support"), 0, 2) == "insist"
+
+
+def test_style_claiming_unreported_evidence_is_asked_again_then_dropped(tmp_path):
+    asked = []
+
+    def claims(messages, max_tokens=None):
+        asked.append(messages[1]["content"])
+        n = int(messages[1]["content"].split("N = ")[1].split()[0])
+        nokia_retry = "Nokia" in messages[1]["content"] and "previous answer claimed" in messages[1]["content"]
+        how = "Relies on simulation results." if nokia_retry else "Cites field-trial data and prototypes."
+        return {"delegates": [{"how": how}] * n}
+    a = A.build(M, tmp_path, claims)
+    how = {d["name"]: d["how"] for d in a["delegates"]}
+    assert how["Nokia delegate 1"] == "Relies on simulation results."     # fixed on the second ask
+    assert how["Ericsson delegate 1"] == ""                                # still claims: style text dropped
+    assert sum("previous answer claimed field-trial, prototyp" in x for x in asked) == 2 and a["audit"] == []
+    d = dict(a["delegates"][0], how="Leans on deployment experience.")
+    assert any("claims evidence" in p for p in A.audit(dict(a, delegates=[d]), M))
