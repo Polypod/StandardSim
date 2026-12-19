@@ -83,7 +83,7 @@ def test_blocks_items_topics_context():
     assert [s["status"] for s in st][3:] == ["working_assumption", "working_assumption", "agreed"]
     assert st[0]["context_tdocs"] == ["R2-2608534"] and st[2]["context_tdocs"] == ["R2-2608452"]
     assert t["tdoc_dispositions"] == {"R2-2608534": ["Noted"], "R2-2608452": ["Noted"], "R2-2608151": ["Noted"]}
-    assert st[0]["id"] == "RAN2#136/9.3.1.1/A1" and st[0]["confirmed"] is None
+    assert st[0]["id"] == "RAN2#136/9.3.1.1/A1" and st[0]["confirmed"] is True
 
 
 def test_section_stops_at_the_next_agenda_item():
@@ -119,3 +119,10 @@ def test_report_bullets_only_with_flag():
     assert [(s["text"], s["topic"], s["ffs"]) for s in t["statements"]] == [
         ("No concatenation in PDCP", "Concatenation", False), ("FFS whether RLC concatenates", "Concatenation", True)]
     assert t["statements"][0]["context_tdocs"] == ["R2-2605001"] and t["tdoc_dispositions"] == {"R2-2605001": ["Noted"]}
+
+
+def test_restated_decision_counts_once():
+    t = parse(REPORT.replace("- FFS whether RLC concatenates", "- FFS whether RLC concatenates\n\n- No concatenation in PDCP"),
+              "9.3.1.1", "RAN2#135", bullets=True)
+    assert [s["text"] for s in t["statements"]] == ["No concatenation in PDCP", "FFS whether RLC concatenates"]
+    assert [s["id"] for s in t["statements"]] == ["RAN2#135/9.3.1.1/A1", "RAN2#135/9.3.1.1/A2"]

@@ -18,7 +18,7 @@
     "R2-2605502"
    ],
    "line": 9979,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   },
   {
@@ -47,7 +47,7 @@
     "R2-2606029"
    ],
    "line": 10000,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   },
   {
@@ -69,7 +69,7 @@
     "R2-2604920"
    ],
    "line": 10178,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   },
   {
@@ -86,7 +86,7 @@
     "R2-2605224"
    ],
    "line": 10204,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   }
  ],

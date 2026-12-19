@@ -17,7 +17,7 @@
     "R2-2605392"
    ],
    "line": 10552,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   },
   {
@@ -31,7 +31,7 @@
    "header": "report bullet",
    "context_tdocs": [],
    "line": 10556,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   }
  ],

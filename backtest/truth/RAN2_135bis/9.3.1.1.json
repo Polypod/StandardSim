@@ -20,7 +20,7 @@
     "R2-2607326"
    ],
    "line": 8717,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   },
   {
@@ -41,7 +41,7 @@
     "R2-2607326"
    ],
    "line": 8719,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   },
   {
@@ -63,7 +63,7 @@
     "R2-2606995"
    ],
    "line": 8859,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   }
  ],

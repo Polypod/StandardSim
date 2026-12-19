@@ -16,7 +16,7 @@
     "R2-2605135"
    ],
    "line": 9048,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   },
   {
@@ -34,7 +34,7 @@
     "R2-2604666"
    ],
    "line": 9106,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   },
   {
@@ -50,7 +50,7 @@
     "R2-2605471"
    ],
    "line": 9130,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   },
   {
@@ -64,7 +64,7 @@
    "header": "report bullet",
    "context_tdocs": [],
    "line": 9132,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   },
   {
@@ -78,7 +78,7 @@
    "header": "report bullet",
    "context_tdocs": [],
    "line": 9134,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   },
   {
@@ -95,7 +95,7 @@
     "R2-2604888"
    ],
    "line": 9162,
-   "confirmed": null,
+   "confirmed": true,
    "note": ""
   }
  ],
