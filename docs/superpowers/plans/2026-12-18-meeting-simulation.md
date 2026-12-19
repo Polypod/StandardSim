@@ -218,6 +218,15 @@ Further tuning on 91 unconfirmed statements fits noise: next, Henrik confirms th
 
 **Gate:** effect measured on the backtest cases; default on only if it does not worsen F1/Brier.
 
+**Result (2026-12-19): built, off by default (no effect).** Effect `trend`: every heavy-weight company (weight >=
+block_weight) and every operator with a position backs its company-interest option per issue as a market pro everyone
+hears, rated an assertion (no new parameters; positions are the only source, no public requirement documents are
+ingested). Replay over all 11 cases (86 confirmed statements): F1 0.32 -> 0.32, Brier 0.242 -> 0.240; 17 of 526
+option probabilities changed, 6 crossed p 0.5 in both directions. Heavy weights mostly back the side that wins already.
+Not measured: the prompt-level effect in a live run (5 runs per arm cannot resolve an effect this small).
+Next (Henrik 2026-12-19): decision-model baselines (d) fitted chair model and (e) LLM chair judgement, scored against
+the engine; the engine stays the explanation layer if either wins.
+
 ## Phase 6: read-out, report, UI
 
 - Result per proposal: status timeline over meetings, probability, argument trail (who moved it, with which act).
