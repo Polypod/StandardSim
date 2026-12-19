@@ -261,6 +261,21 @@ support + stake LOMO 0.079 / 0.67 (only it beats the constant). Decisions found 
 weakly predictable from the contributions. #133bis/#134 have truth but no cases yet (`run_heldout.sh <folder> candidates
 <items>`: issue map, actors, (c), candidate list, judge verdicts; no engine runs).
 
+**Early study meetings as cases (2026-12-19).** #133bis/#134 built as candidate cases (10 agenda items, 163 issues, 417
+options, no engine runs; (d) refitted on all 21 cases, decision labels). Only 11 of 417 options match a decision
+(2.6 %, vs 8.9 % at #135-#136). Brier / AUC on decisions:
+
+| cases | agreed | base rate | support + stake (LOMO) | (d) | (e) | (c) |
+|---|---|---|---|---|---|---|
+| all 5 meetings | 58 / 943 (6.2 %) | 0.058 | 0.057 / 0.64 | 0.059 / 0.60 | 0.184 / 0.61 | 0.233 / 0.54 |
+| #135-#136 | 47 / 526 | 0.081 | 0.081 / 0.68 | 0.082 / 0.62 | 0.199 / 0.61 | 0.249 / 0.54 |
+| #133bis-#134 | 11 / 417 | 0.026 | 0.028 / 0.73 | 0.029 / 0.72 | 0.165 / 0.61 | 0.212 / 0.57 |
+
+At study meetings "nothing is decided" is as good as any model; support and stake rank the few decisions there about as
+well as later (AUC 0.73 on 11 positives: noisy). No method beats the constant on calibration. Phase 6: support + stake as
+a ranking (most likely outcomes first), not a probability; meeting stage as an input; the engine as the explanation
+layer.
+
 ## Phase 6: read-out, report, UI
 
 - Result per proposal: status timeline over meetings, probability, argument trail (who moved it, with which act).
