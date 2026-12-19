@@ -76,4 +76,13 @@ data the company's Tdocs never mention, and drops the style text if it still doe
 actor files built before had it. Gate case rerun with fixed styles (old runs kept as `runs.persona-v1`); the 11 engine
 backtest cases rerun under label `persona2` (`backtest/rerun_personas.sh`).
 
+Gate rerun with fixed styles (18:26-18:56, 30 min): audit clean; 8 of 41 delegates kept claiming unreported
+evidence after the second ask and argue without a style text. Mentions of field trials / prototypes / deployment
+experience in the threads: 284 -> 46, of which 35 by companies whose own Tdocs mention such evidence; 11 unbacked across
+9 companies (several thousand acts), against the act prompt's "never invent" rule: left as model noise. The likelihood
+ranking is unchanged (it uses no persona); simulated outcomes moved on few issues, e.g. I4 split bearer 5/5 agreed ->
+1/5 agreed + 2/5 FFS (the invented evidence had pushed consensus), I8 per-bearer reliability 2/5 -> 3/5 agreed. Old
+runs and report kept beside the new ones (`runs.persona-v1`, `report.md.persona-v1`). The leftover check matches
+keywords only; it does not verify that a backed claim states what the Tdoc says.
+
 Open: Henrik's review of the gate report against the RAN2#136 chair notes; persona2 backtest comparison.
