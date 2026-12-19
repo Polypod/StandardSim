@@ -47,3 +47,13 @@ def test_llm_chair_validates_and_keeps_engine_candidates(tmp_path, monkeypatch):
     assert "Ericsson" in calls[0][1]["content"] and "major objectors" in calls[0][1]["content"]
     D.llm_chair([ref], llm=llm, workers=1)
     assert len(calls) == 1                                                    # cached answer reused
+
+
+def test_candidates_list_every_option_like_the_engine(tmp_path, monkeypatch):
+    monkeypatch.setattr(D, "ROOT", tmp_path)
+    im = tmp_path / "im.json"
+    im.write_text(json.dumps(M))
+    out = json.loads(D.candidates(im).read_text())
+    eng = E.predictions(M, [{"I1": {"decisions": []}}], "engine")
+    assert out["method"] == "candidates" and [(x["id"], x["text"], x["p"]) for x in out["predictions"]] == \
+        [(x["id"], x["text"], 0.0) for x in eng["predictions"]]

@@ -1,11 +1,14 @@
 """Decision-model baselines: what the chair records per option, without simulating the discussion.
 
-  python -m backend.app.backtest.decision fit <engine predictions.json>...   # (d) fitted chair model
+  python -m backend.app.backtest.decision candidates <issue_map.json>...    # the candidate list, no engine runs
+  python -m backend.app.backtest.decision fit <engine predictions.json>... [--kinds decision]   # (d) fitted chair model
   python -m backend.app.backtest.decision llm <engine predictions.json>...   # (e) LLM chair judgement
 
 Both read a case's issue map and actors (backtest/issue_map, backtest/actors) and write
 backtest/predictions/<meeting>/<ai>.chair-fit.json / .chair-llm.json with the engine's ids and texts (e-<option>,
 from the given engine predictions file): the judge's cached verdicts apply unchanged and the methods differ only in p.
+Cases without engine runs use <ai>.candidates.json instead (every option, p 0, the engine's ids and texts): score it
+once (backend.app.backtest.score) so the judge's verdicts, the labels of (d), are cached.
 
 (d) Per option, features of the meeting's starting state (the engine's initial state, no discussion): weighted support,
 backer share, heavy-weight objectors, operator backers, merit share of the Tdoc ledger, the chair's candidate (best
@@ -74,11 +77,11 @@ def features(m: dict, actors: dict) -> Dict[str, List[float]]:
     return out
 
 
-def labels(ref: pathlib.Path) -> Dict[str, int]:
-    """option id -> 1 if the judge matched its prediction to a truth statement (cached verdicts only)."""
+def labels(ref: pathlib.Path, kinds=None) -> Dict[str, int]:
+    """option id -> 1 if the judge matched its prediction to a truth statement of the given kinds (cached verdicts)."""
     def no_judge(*a):
         raise SystemExit(f"uncached judge verdict needed for {ref}: score it first")
-    hit = {x for v in score(ref, judge=no_judge)["matches"].values() for x in v["matches"]}
+    hit = {x for v in score(ref, judge=no_judge, kinds=kinds)["matches"].values() for x in v["matches"]}
     return {p["option"]: int(p["id"] in hit) for p in json.loads(ref.read_text())["predictions"]}
 
 
@@ -111,11 +114,11 @@ def _write(case: dict, p: Dict[str, float], method: str) -> pathlib.Path:
     return out
 
 
-def fit(refs: List[pathlib.Path]) -> None:
+def fit(refs: List[pathlib.Path], kinds=None) -> None:
     cases = [_case(r) for r in refs]
     rows = []                                    # (meeting, case index, option, x, y)
     for k, c in enumerate(cases):
-        fx, ys = features(c["m"], c["actors"]), labels(c["ref"])
+        fx, ys = features(c["m"], c["actors"]), labels(c["ref"], kinds)
         rows += [(c["pred"]["meeting"], k, o, fx[o], ys[o]) for o in fx if o in ys]
     for meeting in sorted({r[0] for r in rows}):
         train = [r for r in rows if r[0] != meeting]
@@ -169,12 +172,26 @@ def llm_chair(refs: List[pathlib.Path], llm: Callable = E._llm, workers: int = 4
         print(f"{c['pred']['meeting']} {c['pred']['agenda_item']}: -> {_write(c, p, 'chair-llm')}")
 
 
+def candidates(issue_map: pathlib.Path) -> pathlib.Path:
+    m = json.loads(issue_map.read_text())
+    out = ROOT / "backtest" / "predictions" / re.sub(r"[^\w.-]", "_", m["meeting"]) / f"{m['agenda_item']}.candidates.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(E.predictions(m, [], "candidates"), ensure_ascii=False, indent=1) + "\n")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("cmd", choices=("fit", "llm")); ap.add_argument("refs", nargs="+", help="engine predictions files")
+    ap.add_argument("cmd", choices=("candidates", "fit", "llm"))
+    ap.add_argument("refs", nargs="+", help="issue maps (candidates) or engine/candidates predictions files")
+    ap.add_argument("--kinds", help="fit: label options by truth statements of these kinds only, e.g. decision")
     a = ap.parse_args()
     refs = [pathlib.Path(r) for r in a.refs]
-    fit(refs) if a.cmd == "fit" else llm_chair(refs)
+    if a.cmd == "candidates":
+        for r in refs:
+            print(f"-> {candidates(r)}")
+    else:
+        fit(refs, a.kinds.split(",") if a.kinds else None) if a.cmd == "fit" else llm_chair(refs)
 
 
 if __name__ == "__main__":

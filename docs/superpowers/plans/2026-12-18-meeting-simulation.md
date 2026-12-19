@@ -250,6 +250,17 @@ in the Tdocs and whether its issue gets discussed. Consequence for phase 6: pred
 model with a threshold fitted on other meetings; the engine stays the explanation layer (argument trail, who moved
 whom); report AUC/AP and Brier against the base rate, not F1 at 0.5 alone.
 
+**Decisions vs study scope (2026-12-19).** Early study meetings agree study directions, not outcomes (Henrik): every truth
+statement now has a kind (`ground_truth tag`, model-tagged, Henrik spot-checks; a set kind is kept): decision / scope /
+procedural. Decisions per meeting: #133bis 6 of 49, #134 7 of 30, #135 22 of 43, #135bis 11 of 21, #136 21 of 35
+(#131bis-#133 ingested as context only: almost nothing but study direction). Scored on decisions only (`score --kinds
+decision`, `decision fit --kinds decision`; the committed chair-fit files use these labels), 11 cases, 47 of 526 options
+agreed (9 %): base rate Brier 0.081; (c) 0.249 / AUC 0.54; engine 0.217 / 0.61; (d) 0.083 / 0.61; (e) 0.199 / 0.61;
+support + stake LOMO 0.079 / 0.67 (only it beats the constant). Decisions found at p >= 0.5: (c) 24/49, engine 17/49,
+(e) 18/49. Part of the earlier ranking signal came from scope statements; which concrete decision is recorded is only
+weakly predictable from the contributions. #133bis/#134 have truth but no cases yet (`run_heldout.sh <folder> candidates
+<items>`: issue map, actors, (c), candidate list, judge verdicts; no engine runs).
+
 ## Phase 6: read-out, report, UI
 
 - Result per proposal: status timeline over meetings, probability, argument trail (who moved it, with which act).

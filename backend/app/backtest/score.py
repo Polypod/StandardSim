@@ -10,7 +10,8 @@ texts), so a rerun is offline and deterministic. Truth statements a reviewer rej
 
 Metrics (threshold p >= 0.5): recall (truth statements found), precision (predictions that match a truth statement),
 F1, status accuracy (agreed vs working assumption, over found statements), Brier over predictions (y = matched) plus
-one term per truth statement no prediction covers (p = 0, y = 1).
+one term per truth statement no prediction covers (p = 0, y = 1). --kinds decision scores against the truth statements
+of those kinds only (ground_truth tag); verdicts are per statement, so a filter needs no new judge call.
 """
 import argparse
 import hashlib
@@ -96,10 +97,15 @@ def load_truth(meeting: str, ai: str, truth_dir=None) -> dict:
     return json.loads(path.read_text())
 
 
-def score(pred_file, truth_dir=None, judge: Callable = llm_judge, cache_path=None) -> dict:
+def truth_of(t: dict, kinds=None) -> List[dict]:
+    """Statements that count: not rejected by a reviewer, and of the given kinds (all when None)."""
+    return [s for s in t["statements"] if s.get("confirmed") is not False and (not kinds or s.get("kind") in kinds)]
+
+
+def score(pred_file, truth_dir=None, judge: Callable = llm_judge, cache_path=None, kinds=None) -> dict:
     pred = json.loads(pathlib.Path(pred_file).read_text())
     t = load_truth(pred["meeting"], pred["agenda_item"], truth_dir)
-    truth = [s for s in t["statements"] if s.get("confirmed") is not False]
+    truth = truth_of(t, kinds)
     m = match(truth, pred["predictions"], judge, cache_path)
     res = metrics(truth, pred["predictions"], m)
     res.update(method=pred.get("method", ""), meeting=pred["meeting"], agenda_item=pred["agenda_item"],
@@ -129,10 +135,12 @@ def report(res: dict, truth: List[dict], preds: List[dict]) -> str:
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("predictions"); ap.add_argument("--truth"); ap.add_argument("--out")
+    ap.add_argument("--kinds", help="comma list, e.g. decision (ground_truth tag)")
     a = ap.parse_args()
-    res = score(a.predictions, a.truth)
+    kinds = a.kinds.split(",") if a.kinds else None
+    res = score(a.predictions, a.truth, kinds=kinds)
     pred = json.loads(pathlib.Path(a.predictions).read_text())
-    truth = [s for s in load_truth(pred["meeting"], pred["agenda_item"], a.truth)["statements"] if s.get("confirmed") is not False]
+    truth = truth_of(load_truth(pred["meeting"], pred["agenda_item"], a.truth), kinds)
     text = report(res, truth, pred["predictions"])
     out = pathlib.Path(a.out or pathlib.Path(a.predictions).with_suffix(".score.md"))
     out.write_text(text)

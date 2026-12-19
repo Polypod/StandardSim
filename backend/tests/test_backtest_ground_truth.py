@@ -126,3 +126,25 @@ def test_restated_decision_counts_once():
               "9.3.1.1", "RAN2#135", bullets=True)
     assert [s["text"] for s in t["statements"]] == ["No concatenation in PDCP", "FFS whether RLC concatenates"]
     assert [s["id"] for s in t["statements"]] == ["RAN2#135/9.3.1.1/A1", "RAN2#135/9.3.1.1/A2"]
+
+
+def test_tag_kinds_keeps_set_ones_and_drops_junk():
+    from backend.app.backtest.ground_truth import tag, review_sheet
+    t = parse(NOTES, "9.3.1.1", "RAN2#136")
+    t["statements"][0]["kind"] = "scope"                                   # a reviewer's correction
+    seen = []
+    def llm(msgs):
+        seen.append(msgs[1]["content"])
+        return {"kinds": {"1": "decision", "2": "procedural", "3": "maybe"}}
+    assert tag(t, llm) == 2
+    kinds = [s["kind"] for s in t["statements"]]
+    assert kinds[0] == "scope" and kinds[1:3] == ["decision", "procedural"] and kinds[3] is None
+    assert t["statements"][0]["text"] not in seen[0]                       # only untagged statements go to the model
+    assert "(scope" in review_sheet(t, "x")
+
+
+def test_score_kinds_filter():
+    from backend.app.backtest.score import truth_of
+    t = {"statements": [{"id": "a", "kind": "decision"}, {"id": "b", "kind": "scope"},
+                        {"id": "c", "kind": "decision", "confirmed": False}]}
+    assert [s["id"] for s in truth_of(t)] == ["a", "b"] and [s["id"] for s in truth_of(t, ["decision"])] == ["a"]

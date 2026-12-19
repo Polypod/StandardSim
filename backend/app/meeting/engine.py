@@ -547,7 +547,7 @@ def predictions(m: dict, outcomes: List[Dict[str, dict]], method: str) -> dict:
         for o in iss["options"]:
             hits = [d for r in outcomes if r.get(iss["id"]) for d in r[iss["id"]]["decisions"]
                     if d["option"] == o["id"] and d["result"] in ("agreed", "agreed_ffs")]
-            preds.append({"id": f"e-{o['id']}", "text": M.statement(m, iss, o["id"]), "p": round(len(hits) / n, 3),
+            preds.append({"id": f"e-{o['id']}", "text": M.statement(m, iss, o["id"]), "p": round(len(hits) / n, 3) if n else 0.0,
                           "status": "agreed", "issue": iss["id"], "option": o["id"]})
     return {"meeting": m["meeting"], "agenda_item": m["agenda_item"], "method": method, "predictions": preds}
 
