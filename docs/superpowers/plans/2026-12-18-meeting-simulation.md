@@ -199,6 +199,16 @@ Judge noise: a changed candidate list changes verdicts on untouched statements (
 keeps carried options at p 0. Before turning it on: a reviewed mapping (Henrik confirms, like the truth files) or the
 scoring judge per earlier agreement (settled only; partly circular).
 
+**Procedural decisions (2026-12-19), tried and reverted.** RAN2#135 misses many chair decisions that defer (postpone
+until RAN1, leave FFS) or coordinate (send LS, continue offline). A chair rule "blocked candidate + a deferral option on
+the table -> the chair records the deferral" (deferral options marked by one model call) changed nothing on #135
+(F1 0.29) and added 2 false positives on #135bis/#136 (0.33 -> 0.32): the engine rarely ends blocked on those issues.
+Nothing in the state separates the 3 real deferrals from the other 27 deferral options (0-2 heavy backers, 7-20 %
+support vs up to 5 and 88 % for options never deferred); at #135 9.3.1.4 no Tdoc backs waiting, yet the chair postponed
+for RAN1. LS decisions could come from the Tdocs' own LS proposals but gain about 3 of 91 statements, within judge
+noise (+-0.03 F1). The real gap at a study item's first meeting is over-agreement (56 predicted, 15 right at #135).
+Further tuning on 91 unconfirmed statements fits noise: next, Henrik confirms the truth files.
+
 ## Phase 5: trend channel (external influence)
 
 - Broadcast channel where only large companies and operators post (statements derived from their positions and
