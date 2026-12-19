@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I1.a": 0.35
+ },
+ "reason": "Single-company backing (Qualcomm) for a new UE-based DL flow control mechanism in 6G is insufficient for agreement; RAN2 typically requires broader industry support before committing to introduce a new mechanism, and the CPU/ROHC bottleneck argument, while technically valid, has not yet gained traction with other major vendors at this stage of 6G study."
+}

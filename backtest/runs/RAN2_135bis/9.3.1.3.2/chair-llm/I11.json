@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I11.a": 0.05,
+  "I11.b": 0.3,
+  "I11.c": 0.2
+ },
+ "reason": "The issue is deeply contested with no majority support (highest is 45% for I11.b), major objectors present on every option (Ericsson on b, LG/Spreadtrum/UNISOC on c, Ericsson/LG on a), and the technical trade-offs around DCI overhead vs. scheduling flexibility are unresolved; RAN2 is likely to defer or send an LS to RAN1 given the explicit dependency on DCI modifications noted by NERCDTV."
+}

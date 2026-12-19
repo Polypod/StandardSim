@@ -1,0 +1,7 @@
+{
+ "p": {
+  "I1.a": 0.25,
+  "I1.b": 0.3
+ },
+ "reason": "The issue is deeply split (50% vs 41%) with major objectors on both sides (Ericsson/Sony/Qualcomm/Samsung opposing single SN; CATT/CMCC/Nokia opposing separate SNs), making full agreement unlikely; the meeting will likely leave the decision FFS or revisit at a later meeting, though separate SNs has a slight edge given support from more major vendors and stronger technical arguments around aggregation scenarios."
+}

@@ -1,0 +1,7 @@
+{
+ "p": {
+  "I2.a": 0.15,
+  "I2.b": 0.35
+ },
+ "reason": "Despite I2.a having the largest weighted backing (51%), it faces sustained and credible technical objections from six major companies (Apple, Ericsson, vivo, NTT DOCOMO, Qualcomm, Samsung) citing unresolved feasibility under CU-DU split and disproportionate complexity for marginal gain; I2.b has solid support from these majors with a proven deployment track record but lacks majority weight, making full agreement on either option unlikely—most probably RAN2 defers or leaves FFS pending further study of the single-SN feasibility concerns."
+}

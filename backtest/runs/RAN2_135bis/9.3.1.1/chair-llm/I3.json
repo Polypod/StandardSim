@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I3.a": 0.55
+ },
+ "reason": "Strong weighted support (74%) from multiple major companies (CATT, Nokia, HONOR, ETRI) favors placing the SN in the PDCP header with RLC parsing it; while 1Finity raises a valid concern about non-standard inter-layer parsing, the broad industry backing and practical simplicity of avoiding heavy inter-layer interactions (especially over F1-U) make I3.a the most likely outcome, though details may remain FFS given the single objector's sustained position."
+}

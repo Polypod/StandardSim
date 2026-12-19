@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I11.a": 0.02,
+  "I11.b": 0.05,
+  "I11.c": 0.38
+ },
+ "reason": "Option I11.c holds a clear majority (56% weighted) with broad support from major companies (Ericsson, Qualcomm, MediaTek, ZTE, Spreadtrum/UNISOC, LG, Apple), but faces sustained objections from CATT, Futurewei, NEC, and Xiaomi who prefer narrower or token-bucket-focused approaches, making full agreement likely only as a working assumption with details FFS rather than a finalized decision; options I11.a (17%, heavily opposed) and I11.b (27%, opposed by key chip vendors) lack the broad consensus needed."
+}

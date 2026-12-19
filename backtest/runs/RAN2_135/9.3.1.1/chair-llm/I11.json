@@ -1,0 +1,7 @@
+{
+ "p": {
+  "I11.a": 0.35,
+  "I11.b": 0.2
+ },
+ "reason": "The issue is fragmented across three options with no single approach commanding a majority; I11.a has the strongest backing (39%) and faces no major objections but still falls short of broad consensus, while I11.b's per-packet L2 overhead draws technical skepticism from Xiaomi and others; for early-stage 6G study items RAN2 typically defers to further study or FFS rather than locking in a specific mechanism, making 'no agreement / FFS' the most likely outcome."
+}

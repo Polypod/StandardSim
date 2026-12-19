@@ -1,0 +1,9 @@
+{
+ "p": {
+  "I2.a": 0.15,
+  "I2.b": 0.02,
+  "I2.c": 0.03,
+  "I2.d": 0.08
+ },
+ "reason": "Although I2.a has the broadest weighted support (53%), it faces sustained objections from three major companies (Ericsson, TCL, 1Finity) and strong technical counterarguments about fragility and TCP-connection ambiguity; I2.d also has substantial backing (31%) but is opposed by key players; with no option achieving consensus free of major-company objection in a contested exclusive issue, RAN2#135 is most likely to leave the matter FFS or defer further study to the next meeting."
+}

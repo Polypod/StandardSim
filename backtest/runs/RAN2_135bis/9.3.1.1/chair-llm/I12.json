@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I12.a": 0.05,
+  "I12.b": 0.05,
+  "I12.c": 0.35
+ },
+ "reason": "Option I12.c has clear majority support (57%) with no major objectors and addresses the core need for early congestion signalling, making it the most likely outcome; however, detailed mechanisms remain contested between Ericsson/Apple/KDDI (head-of-queue marking, AS control signaling) and Spreadtrum/UNISOC/Qualcomm (who see redundancy with existing L3/IP ECN), so details will likely be left FFS or the option agreed only as a high-level working assumption with implementation specifics deferred."
+}

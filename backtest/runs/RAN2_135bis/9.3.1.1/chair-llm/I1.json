@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I1.a": 0.92
+ },
+ "reason": "Separate PDCP/RLC has overwhelming weighted backing (86%) from virtually all major vendors, aligns with the confirmed RAN3 HLS CU/DU split baseline, and merging faces sustained technical objections from nearly every large company on grounds that it breaks the natural CU-DU boundary; CMCC's lone objection is insufficient to block agreement."
+}

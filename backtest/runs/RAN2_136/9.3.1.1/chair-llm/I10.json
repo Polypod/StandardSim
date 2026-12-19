@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I10.a": 0.85
+ },
+ "reason": "Option I10.a has unanimous backing from all companies with a position (ZTE, Sanechips, OPPO, Pengcheng Laboratory), no major objectors, and strong technical rationale (RLC at DU is closest to MAC/PHY for lowest latency and has segment-level visibility); the issue likely depends on prior agreement that a unified L2 status report will be introduced, but if it reaches this point the path is clear."
+}

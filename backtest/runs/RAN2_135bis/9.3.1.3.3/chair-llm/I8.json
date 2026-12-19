@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I8.a": 0.95
+ },
+ "reason": "All major companies with a position (Ericsson, Huawei, Qualcomm, HiSilicon, Philips) back including the mandatory L field, there are no major objectors, and the technical arguments favoring inclusion (simplified parsing, hardware-friendly fixed-length design, boundary determination before decoding) strongly outweigh the single overhead-saving argument from Samsung; omission of L field for fixed-size MAC CEs has zero backing."
+}

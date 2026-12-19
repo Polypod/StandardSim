@@ -1,0 +1,9 @@
+{
+ "p": {
+  "I10.a": 0.25,
+  "I10.b": 0.1,
+  "I10.c": 0.02,
+  "I10.d": 0.18
+ },
+ "reason": "No option achieves broad consensus: the largest backer group (46%) for I10.a is opposed by three major companies (Ericsson, Samsung, LG), while Ericsson's own preferred I10.d (20%) faces objections from Huawei, Samsung, and HiSilicon; with deep disagreement across all major players on mechanism design at this early 6G stage, RAN2 typically leaves such issues FFS or postpones further study to the next meeting."
+}

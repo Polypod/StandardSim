@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I3.a": 0.65
+ },
+ "reason": "With 85% weighted backing from numerous major companies spanning nearly the entire industry, broad consensus strongly favors standardized mechanisms; Qualcomm's objection is a single-company holdout against overwhelming support, and CATT's complexity concern is outweighed by the sheer breadth of agreement, though the specific mechanism details (sub-queues vs. priority scheduling vs. importance-aware discard) are likely complex enough that some elements will remain FFS, preventing full agreement."
+}

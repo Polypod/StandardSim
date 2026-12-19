@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I11.a": 0.65
+ },
+ "reason": "Option I11.a has majority weighted backing (60%) from Qualcomm and InterDigital with no major objectors, while the single shared format argument (MediaTek) is countered by the well-recognized problem of LCID space exhaustion in NR; RAN2 is likely to agree on separate formats with some details possibly left FFS."
+}

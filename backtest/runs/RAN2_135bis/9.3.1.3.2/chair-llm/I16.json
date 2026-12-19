@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I16.a": 0.45
+ },
+ "reason": "Although the proposal has unanimous backer support and no major objectors, it introduces significant LCP complexity (predictive data arrival, fallback logic) and the noted con about missing per-packet remaining delay budget at the UE makes RAN2 likely to defer or request further study before committing to such an enhancement."
+}

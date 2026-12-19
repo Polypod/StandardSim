@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I4.a": 0.25
+ },
+ "reason": "Although HARQ support has majority weighted backing (66%), the technical arguments against HARQ for CB-PUSCH are strong and widely acknowledged (soft combining impossible on shared resources, complexity concerns), and the con from OPPO/Ericsson notes that HARQ applicability depends on unresolved decisions about other contents/use cases for CB transmissions, suggesting the meeting may lean toward not supporting HARQ or defer; however, with no major objectors to either option and a clear majority favoring support, the most likely outcome is agreement on I4.b with some details FFS, giving I4.a a low probability."
+}

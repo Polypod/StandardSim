@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I1.a": 0.75
+ },
+ "reason": "With 62% weighted support from the majority of major companies (Ericsson, Huawei, Samsung, ZTE, Apple, NTT DOCOMO, etc.) and strong technical arguments around backwards compatibility with NR HLS and CU-DU split simplicity, separate PDCP/RLC is the clear front-runner; merged-layer objections from nine major objectors and unresolved F1 latency issues make I1.b unlikely to gain traction, while I1.c at 10% lacks critical mass — the meeting will likely agree on keeping separate layers as baseline for 6G L2."
+}

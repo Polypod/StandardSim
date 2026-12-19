@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I16.a": 0.35,
+  "I16.b": 0.45,
+  "I16.c": 0.1
+ },
+ "reason": "Remaining-delay-budget based discard (I16.b) has the strongest weighted backing (52%) with no major objectors and aligns with the clear technical consensus that static timers are insufficient for 6G; I16.a may still be agreed as a partial baseline given Rel-18/19 maturity but faces inherent criticism about static timers; I16.c has limited support and is likely FFS or folded into broader discard design discussions."
+}

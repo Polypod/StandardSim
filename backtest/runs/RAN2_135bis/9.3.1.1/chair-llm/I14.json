@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I14.a": 0.25,
+  "I14.b": 0.1,
+  "I14.c": 0.35
+ },
+ "reason": "With three options coexisting and the largest backing (44%) on retaining NR-style segmentation (I14.c), the meeting is likely to lean toward keeping a proven approach with optimizations while leaving detailed header design FFS; I14.a has modest support for fixed-size headers but eliminates useful flexibility, and I14.b's radical concatenation removal has weak support and introduces its own overhead concerns, making broad agreement unlikely for any single option at this early 6G study stage."
+}

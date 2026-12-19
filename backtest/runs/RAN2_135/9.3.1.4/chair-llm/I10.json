@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I10.a": 0.72
+ },
+ "reason": "Option I10.a has the strongest backing (57%), no major objectors, is consistent with legacy behavior preventing premature RLF, and even a con from TCL against I10.b/I10.c implicitly supports not inflating RETX_COUNT for FARQ-triggered retransmissions; the meeting will likely agree on incrementing at most once per RLC SDU."
+}

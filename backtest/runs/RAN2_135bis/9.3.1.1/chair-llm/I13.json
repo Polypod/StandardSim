@@ -1,0 +1,9 @@
+{
+ "p": {
+  "I13.a": 0.45,
+  "I13.b": 0.05,
+  "I13.c": 0.5,
+  "I13.d": 0.0
+ },
+ "reason": "Options a and c have broad backing from major companies with no objectors and address complementary aspects of reordering enhancement (per-SDU selective delivery vs. combined in-order/out-of-order within a single window), making them likely to be agreed as working assumptions for 6G PDCP study; option b has minimal support and faces strong technical/market objections about transport-protocol assumptions, while option d has zero backing and complexity concerns."
+}

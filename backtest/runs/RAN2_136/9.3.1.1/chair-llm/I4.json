@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I4.a": 0.85
+ },
+ "reason": "Separate AM/UM modes have broad weighted support (60%) from major companies including Ericsson, Samsung, Qualcomm, and Apple with strong technical arguments about simplicity, overhead, and latency; the unified-mode alternative (35%) faces sustained objections from key players citing header overhead, implementation complexity, and difficulty of a single window for heterogeneous services, making it unlikely to gain consensus in one meeting."
+}

@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I8.a": 0.25,
+  "I8.b": 0.1,
+  "I8.c": 0.3
+ },
+ "reason": "Support is split roughly three ways with no option achieving broad consensus; I8.c has the strongest architectural argument (MAC-DU alignment) and plurality of backers but faces complexity concerns acknowledged even by its own proponents, while I8.a's NR-style approach carries legacy baggage that many see as inappropriate for 6G, and I8.b is too narrow in scope to command majority support."
+}

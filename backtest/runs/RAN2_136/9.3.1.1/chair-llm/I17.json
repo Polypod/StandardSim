@@ -1,0 +1,9 @@
+{
+ "p": {
+  "I17.a": 0.03,
+  "I17.b": 0.82,
+  "I17.c": 0.15,
+  "I17.d": 0.0
+ },
+ "reason": "I17.b has overwhelming weighted backing (74%) from major companies with no objectors and strong technical arguments for early congestion signalling at L2; I17.c has modest support as a complement but less momentum; I17.a is narrowly backed by only OPPO with acknowledged limitations for non-eMBB traffic; I17.d has zero backers despite supportive comments, likely absorbed into I17.b design details."
+}

@@ -1,0 +1,295 @@
+{
+ "meeting": "RAN2#135bis",
+ "agenda_item": "9.3.1.3.1",
+ "method": "chair-fit",
+ "predictions": [
+  {
+   "id": "e-I1.a",
+   "text": "Unified BSR/DSR procedure for 6G: Single unified BDSR MAC CE and procedure combining buffer status and delay status (e.g. RAN2 should support a single BDSR MAC CE that reports both the buffer status and the delay status of the concerned LCGs.)",
+   "p": 0.288,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "e-I1.b",
+   "text": "Unified BSR/DSR procedure for 6G: Keep separate BSR and DSR procedures as in NR (e.g. BSR and DSR are send in separate MAC CE; BSR carries the data volume of AS buffer, and DSR carries the data volume of packet whose remaining time is below configured threshold.)",
+   "p": 0.058,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "e-I2.a",
+   "text": "BDSR report content and conditional inclusion of delay status: Delay status included conditionally only for configured delay-critical LCGs when triggered by delay event (e.g. Confirm that it is beneficial to include the Remaining Time information for a delay-aware LCG in MAC CE when buffer size is reported.)",
+   "p": 0.148,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "e-I2.b",
+   "text": "BDSR report content and conditional inclusion of delay status: Both buffer status and delay status always present for all LCGs regardless of trigger event",
+   "p": 0.018,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "e-I3.a",
+   "text": "Reporting granularity for scheduling information: Per-LCG as in legacy NR (e.g. RAN2 agrees to report buffer and delay status information per LCG.)",
+   "p": 0.128,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "e-I3.b",
+   "text": "Reporting granularity for scheduling information: Finer granularity such as per-LCH or per-QoS flow (e.g. RAN2 to support scheduling information reporting with finer granularity, e.g. per LCH or per QoS flow.)",
+   "p": 0.199,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "e-I4.a",
+   "text": "Buffer size quantization approach: Report actual buffer size value eliminating quantization tables (e.g. Study enhancement on buffer size reporting to eliminate the buffer size report inaccuracy in 6G, e.g. by reporting the real buffer size instead of the buffer size level, such that BSR table is not nee)",
+   "p": 0.079,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "e-I4.b",
+   "text": "Buffer size quantization approach: Flexible/configurable buffer size table(s) designed for forward compatibility (e.g. To cover the various types of services in 6G, RAN2 to study flexible buffer size table with consideration of forward compatibility.)",
+   "p": 0.38,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "e-I4.c",
+   "text": "Buffer size quantization approach: Single base table with a size-multiplier to extend range (e.g. A single 8-bit buffer size table is defined to minimize the memory requirement and to reduce the complexity for the quantization processing. For refined granularity, this single table covers a size ra)",
+   "p": 0.075,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.c"
+  },
+  {
+   "id": "e-I5.a",
+   "text": "Separation of early/burst reporting from BSR/DSR: Separate dedicated BIR MAC CE and procedure for Type 2/3 data (e.g. Burst information report includes only Type-2 and Type-3 bursts.)",
+   "p": 0.297,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "e-I5.b",
+   "text": "Separation of early/burst reporting from BSR/DSR: Integrated into the unified BDSR framework (e.g. RAN2 considers to support a new MAC CE format for the reporting of AS buffer size, non-AS buffer size, non-generated data size and burst arrival time, covering the functionality of both the legacy BSR)",
+   "p": 0.156,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "e-I6.a",
+   "text": "Type 1 burst reporting mechanism: Via existing BSR/DSR procedure without additional BIR (e.g. Burst information of data already in the AS buffer can be reported by BSR/DSR.)",
+   "p": 0.264,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "e-I6.b",
+   "text": "Type 1 burst reporting mechanism: Via enhanced BSR/DSR with additional burst-specific fields (e.g. For type-3 reporting: Data volume is reported if the data volume is predictable, data volume is not reported if the data volume is unpredictable.)",
+   "p": 0.15,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "e-I7.a",
+   "text": "Triggering conditions for burst information reporting: Data volume threshold and/or arrival time threshold as configurable conditions (e.g. Different types of bursts can be configured with different triggering conditions: - For Type-2 bursts, triggering condition includes a threshold on the burst size; - For Type-3 bursts, triggering cond)",
+   "p": 0.404,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "e-I7.b",
+   "text": "Triggering conditions for burst information reporting: Periodic triggering only",
+   "p": 0.146,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "e-I7.c",
+   "text": "Triggering conditions for burst information reporting: No standardized triggering conditions; left to UE implementation (e.g. There is no need to standardize triggering condition for early reporting.)",
+   "p": 0.254,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.c"
+  },
+  {
+   "id": "e-I8.a",
+   "text": "Network-configured prediction window for early reporting: Yes, network configures a prediction window; UE reports only bursts within it (e.g. For Type-3 bursts, the network may configure the UE with reporting accuracy thresholds for burst size and arrival time as part of the triggering conditions.)",
+   "p": 0.202,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "e-I8.b",
+   "text": "Network-configured prediction window for early reporting: No prediction window; UE freely reports any predicted burst (e.g. For uplink early scheduling information, the predicted data size and timing information shall be reported together in uplink early scheduling signalling, at least for the delay critical /sensitive ser)",
+   "p": 0.043,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "e-I9.a",
+   "text": "Configuration granularity for early/burst reporting: Per logical channel (LCH) (e.g. RAN2 should support the reporting of data burst information, i.e. the size, the remaining time and the priority of the data burst, with the priority indicated by the LCH ID or the QFI.)",
+   "p": 0.124,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "e-I9.b",
+   "text": "Configuration granularity for early/burst reporting: Per QoS flow (e.g. RAN2 should support the reporting of data burst information, i.e. the size, the remaining time and the priority of the data burst, with the priority indicated by the LCH ID or the QFI.)",
+   "p": 0.072,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "e-I9.c",
+   "text": "Configuration granularity for early/burst reporting: FFS / not decided now (e.g. UE can provide Service Characteristic Profile (SCPs) information to aNB for early reporting purpose. The granularity of early reporting (e.g., per LCH, per QoS flow, per traffic type) is FFS.)",
+   "p": 0.065,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.c"
+  },
+  {
+   "id": "e-I10.a",
+   "text": "Update and cancellation of previously reported burst information: Yes, support update/cancellation of previously reported bursts (e.g. UE may cancel a previously reported Type-3 burst that will no longer arrive or update it upon a significant change in the reported burst size or arrival time (e.g. beyond a configured threshold).)",
+   "p": 0.138,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "e-I10.b",
+   "text": "Update and cancellation of previously reported burst information: No, not needed now",
+   "p": 0.045,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "e-I11.a",
+   "text": "Timing information format for burst reporting: Expected arrival time of first PDU only (e.g. The type 3 burst reporting at least contains the data burst size information and/or arrival time of the first PDU in this data burst.)",
+   "p": 0.286,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "e-I11.b",
+   "text": "Timing information format for burst reporting: First PDU arrival time plus last PDU arrival time (or duration) (e.g. RAN2 should support the reporting of data burst information, i.e. the size, the remaining time and the priority of the data burst, with the priority indicated by the LCH ID or the QFI.)",
+   "p": 0.19,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "e-I11.c",
+   "text": "Timing information format for burst reporting: Time interval relative to the transmission time of the report (e.g. In the burst information report, the expected burst arrival time can be referenced to the transmission time of the burst information report.)",
+   "p": 0.147,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.c"
+  },
+  {
+   "id": "e-I12.a",
+   "text": "Additional scheduling information beyond buffer size and remaining time: Yes, study and include additional information such as importance, pending MAC CE size, or DL/UL ratio (e.g. The predicted transmission duration of uplink data may be considered for inclusion in uplink early scheduling information.)",
+   "p": 0.083,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "e-I12.b",
+   "text": "Additional scheduling information beyond buffer size and remaining time: No, limit to buffer size and remaining time as baseline",
+   "p": 0.063,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "e-I13.a",
+   "text": "BSR trigger enhancement for newly available data regardless of priority: Yes, introduce a new trigger for newly available data independent of priority (e.g. BSR triggering in 6G should enable the aNB to learn the buffer size beyond the reported maximum value in time.)",
+   "p": 0.089,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "e-I13.b",
+   "text": "BSR trigger enhancement for newly available data regardless of priority: No, keep existing priority-based triggers (e.g. The unified BSR/DSR reporting can be event-triggered and periodical. The trigger events should at least include data arrival, padding and remaining time. FFS on other new trigger events.)",
+   "p": 0.035,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "e-I14.a",
+   "text": "Adaptation of BSR/DSR parameters based on traffic characteristics: Yes, via NW-configured candidate sets with MAC CE activation and/or UE-side adaptation (e.g. Study adaptive triggering for Type-1 bursts, where the UE determines when to trigger reports within a network-configured reporting limit.)",
+   "p": 0.114,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "e-I14.b",
+   "text": "Adaptation of BSR/DSR parameters based on traffic characteristics: No, keep semi-static RRC configuration only",
+   "p": 0.013,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.b"
+  },
+  {
+   "id": "e-I15.a",
+   "text": "UE capability signalling for early reporting support: Yes, UE indicates supported traffic/QoS flows and accuracy level (e.g. UE to indicate for which traffic/QoS flows it is able to provide early reporting information together with achievable accuracy level using RRC signaling, e.g. similar to UAI.)",
+   "p": 0.092,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.a"
+  },
+  {
+   "id": "e-I15.b",
+   "text": "UE capability signalling for early reporting support: No, not needed now (e.g. RAN2 to study whether the width of the reported arrival time interval can be used by the UE to convey the uncertainty of its own prediction, so that no separate accuracy indication is needed.)",
+   "p": 0.021,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.b"
+  },
+  {
+   "id": "e-I16.a",
+   "text": "Protocol-layer identification in burst information reports: Yes, each report indicates the associated protocol layer(s) (e.g. The early burst information report is defined such that each reported indication explicitly identifies the protocol layer, or layers, of the UE with which the reported data is associated, rather than )",
+   "p": 0.112,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.a"
+  },
+  {
+   "id": "e-I16.b",
+   "text": "Protocol-layer identification in burst information reports: No, layer identity is implicit from the report type",
+   "p": 0.01,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.b"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "p": {
+  "I4.b": 0.82,
+  "I4.c": 0.1
+ },
+ "reason": "Network-controlled resource allocation has overwhelming support (75% weighted) from virtually all major companies with no objectors, while backoff is opposed by multiple majors on latency grounds and the combination option retains only minority backing; RAN2 will agree on network-controlled resource allocation as the primary congestion control mechanism for CB-PUSCH."
+}

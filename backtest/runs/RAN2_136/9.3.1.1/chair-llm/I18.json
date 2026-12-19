@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I18.a": 0.25
+ },
+ "reason": "Although Samsung and NEC back a fixed-size header with no major objectors, RAN2 is extremely reluctant to introduce a new segmentation/header design that would break backward compatibility with the already-specified NR RLC; such proposals are routinely deferred or rejected in favor of maintaining the existing SO-based mechanism, especially at a late-stage meeting like #136 where NR specifications are largely frozen."
+}

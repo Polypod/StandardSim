@@ -1,0 +1,431 @@
+{
+ "meeting": "RAN2#135",
+ "agenda_item": "9.3.1.3.1",
+ "method": "chair-llm",
+ "predictions": [
+  {
+   "id": "e-I1.a",
+   "text": "CB-PUSCH scope and applicability: BSR transmission only (e.g. RAN2 to confirm that CB-PUSCH is beneficial for reducing latency and increasing UL resource efficiency and further study CB-PUSCH procedure in 6G.)",
+   "p": 0.65,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "e-I1.b",
+   "text": "CB-PUSCH scope and applicability: BSR plus small delay-constrained data from logical channels (e.g. For CB-PUSCH procedure: - CB-PUSCH may be used at least in CONNECTED mode. FFS IDLE/INACTIVE mode; - For CONNECTED mode, CB-PUSCH can be used in case regular BSR/DSR/SCell BFR/TAR is triggered but the)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "e-I1.c",
+   "text": "CB-PUSCH scope and applicability: All purposes (BSR, data, other MAC CEs) (e.g. Contention based uplink transmissions should not be restricted to only BSR/SR but data from logical channels should also be allowed – same as RACH baseline)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.c"
+  },
+  {
+   "id": "e-I2.a",
+   "text": "CB-PUSCH RRC configuration vs. dynamic activation: Static RRC configuration only",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "e-I2.b",
+   "text": "CB-PUSCH RRC configuration vs. dynamic activation: RRC configuration with dynamic activation/deactivation based on load (e.g. Network can configure, per LCH, which type of resource (e.g. CB-PUSCH, SR, CG, or RACH) should be used when data in that LCH triggers a BSR.)",
+   "p": 0.85,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "e-I2.c",
+   "text": "CB-PUSCH RRC configuration vs. dynamic activation: DCI-based dynamic indication of CB-PUSCH resources",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.c"
+  },
+  {
+   "id": "e-I3.a",
+   "text": "CB-PUSCH fallback mechanism: Fallback to SR/BSR dedicated procedure (e.g. If the BSR transmission via CB-PUSCH is considered to have failed, the UE should fallback to SR/BSR procedure and try to use dedicated resources to retransmit BSR.)",
+   "p": 0.55,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "e-I3.b",
+   "text": "CB-PUSCH fallback mechanism: Fallback to RACH procedure (e.g. If the BSR transmission via CB-PUSCH is considered to have failed and there is no available SR or dedicated UL-SCH resource, the UE may use the RACH procedure to retransmit BSR.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "e-I3.c",
+   "text": "CB-PUSCH fallback mechanism: Sequential fallback: SR first, then RACH if no SR available (e.g. RAN2 to study fallback mechanisms (e.g., legacy SR or RACH) for UEs experiencing CB-UL contention resolution failure.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.c"
+  },
+  {
+   "id": "e-I4.a",
+   "text": "CB-PUSCH congestion control method: Random backoff timer on UE side (e.g. For CB-PUSCH procedure: - CB-PUSCH may be used at least in CONNECTED mode. FFS IDLE/INACTIVE mode; - For CONNECTED mode, CB-PUSCH can be used in case regular BSR/DSR/SCell BFR/TAR is triggered but the)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "e-I4.b",
+   "text": "CB-PUSCH congestion control method: Network-controlled resource allocation (more resources per occasion) (e.g. Study resource-efficient methods to avoid and mitigate contention: - Differentiated access or separate CB-PUSCH configurations for LCHs with different delay requirements (e.g. delay-sensitive vs delay)",
+   "p": 0.82,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "e-I4.c",
+   "text": "CB-PUSCH congestion control method: Combination of backoff and network resource adaptation (e.g. RAN2 to study the mechanism that can be used to maintain the contention level below a certain threshold. - Method 1: a prohibit timer on UE side to avoid access contention resources, e.g., BSR_prohibi)",
+   "p": 0.1,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.c"
+  },
+  {
+   "id": "e-I5.a",
+   "text": "CB-PUSCH physical layer design baseline: New DMRS-based scheme without preamble (preamble-free) (e.g. 6GR supports contention-based PUSCH resources for transmission of UL scheduling information or small delay-constrained data. FFS: fallback to dedicated resources if available (e.g. SR or RA-SR). FFS: )",
+   "p": 0.62,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "e-I5.b",
+   "text": "CB-PUSCH physical layer design baseline: Reuse/enhance 2-step RACH framework as baseline (e.g. RAN2 should not pursue a new framework for CB-BSR. 2-step RACH resource configured dedicated for BSR can be considered a means to support CB-BSR concept if needed, where preamble can be skipped if the)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "e-I5.c",
+   "text": "CB-PUSCH physical layer design baseline: Two-tier DMRS structure with dedicated sub-pool for critical traffic and shared sub-pool for others (e.g. Study a two-tier DMRS resource structure for CB-PUSCH in which, of the N DMRS resources configured per occasion, M form a dedicated (contention-free) sub-pool allocated to critical-LCG UEs (bound to c)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.c"
+  },
+  {
+   "id": "e-I6.a",
+   "text": "CB-PUSCH evaluation timing and TR capture: Capture results in TR now based on current assumptions (e.g. RAN2 to acknowledge the following observations for the dense packet arrival scenario, and to capture the corresponding simulation assumptions and results into TR:)",
+   "p": 0.82,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "e-I6.b",
+   "text": "CB-PUSCH evaluation timing and TR capture: Postpone TR capture until RAN1 design and link-level results stabilize (e.g. Re-evaluate RAN2 results on next RAN2 meetings according to RAN1 progress on design and link-level results)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "e-I7.a",
+   "text": "CB-PUSCH support in RRC_IDLE/INACTIVE mode: Support CB-PUSCH in IDLE/INACTIVE (e.g., with valid TA) (e.g. The CB-PUSCH scheme is applicable to RACH trigger events where the TA is valid or can be pre-acquired (e.g., handover, small data transmission and initial access). The study should take both TN and NT)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "e-I7.b",
+   "text": "CB-PUSCH support in RRC_IDLE/INACTIVE mode: CONNECTED mode only (e.g. For CB-PUSCH procedure: - CB-PUSCH may be used at least in CONNECTED mode. FFS IDLE/INACTIVE mode; - For CONNECTED mode, CB-PUSCH can be used in case regular BSR/DSR/SCell BFR/TAR is triggered but the)",
+   "p": 0.92,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "e-I8.a",
+   "text": "Multi-bit SR for early buffer status reporting: Yes, study multi-bit SR carrying buffer size and/or delay information (e.g. Support multi-bit SR for reporting AS buffer size.)",
+   "p": 0.15,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "e-I8.b",
+   "text": "Multi-bit SR for early buffer status reporting: No, do not pursue multi-bit SR; rely on BSR-based mechanisms (e.g. SR should be supported regardless of whether CB-PUSCH is introduced or not. And further enhancements on SR, e.g., whether SR can indicate more buffer status information, can wait for more RAN1 progres)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "e-I9.a",
+   "text": "Unified BSR/DSR reporting framework: Yes, adopt a unified BSR/DSR procedure with joint triggers, flexible content, and unified cancellation (e.g. Study techniques that enable timely and accurate buffer information reporting for the unified B/DSR in 6G, e.g. - Enable greater UE autonomy in BSR triggering; - Allow the UE to adapt the BSR table ba)",
+   "p": 0.85,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "e-I9.b",
+   "text": "Unified BSR/DSR reporting framework: No, maintain separate BSR and DSR procedures as in 5G",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "e-I10.a",
+   "text": "Unified report MAC CE content design: Buffer size per LCG with optional remaining-time per LCG (conditional fields) (e.g. Confirm that it is beneficial to include the Remaining Time information for a delay-aware LCG in MAC CE when buffer size is reported.)",
+   "p": 0.85,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "e-I10.b",
+   "text": "Unified report MAC CE content design: Buffer size and delay status always jointly reported for all LCGs",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "e-I10.c",
+   "text": "Unified report MAC CE content design: Network-configured per-service: each service reports either buffer, delay, or both (e.g. The network configures type of information (delay status information and/or buffer status information) reported to the network for each service.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.c"
+  },
+  {
+   "id": "e-I11.a",
+   "text": "Finer granularity for scheduling information reporting: Keep LCG-level granularity as baseline without finer reporting (e.g. RAN2 to reuse the legacy per-LCG scheduling information reporting as the baseline, without introducing finer-granularity (e.g., per-QoS-flow or per-LCH) reporting overhead.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "e-I11.b",
+   "text": "Finer granularity for scheduling information reporting: Study per-LCH or per-QoS-flow granularity reporting (e.g. RAN2 to study more efficient and adaptive way to improve the granularity of buffer size reported per LCG by BSR.)",
+   "p": 0.75,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "e-I11.c",
+   "text": "Finer granularity for scheduling information reporting: Hybrid approach: LCG-level with selective per-LCH refinement (e.g. RAN2 to support adopting a hybrid scheduling granularity scheme with LCG and LCH.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.c"
+  },
+  {
+   "id": "e-I12.a",
+   "text": "PHR separation from unified scheduling report: PHR separate from unified BSR/DSR report (e.g. Study separated UL grant for MAC CE and L2 user data in 6G, e.g. - UL grant dedicated to MAC CE - UL grant dedicated to user data)",
+   "p": 0.93,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "e-I12.b",
+   "text": "PHR separation from unified scheduling report: Combine PHR into the unified scheduling information report",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "e-I13.a",
+   "text": "Predictive/early buffer status reporting: Yes, include predictive reporting in a separate MAC CE from regular BSR/DSR (e.g. The design of BSR table(s) should consider reporting of L2 buffer sizes (i.e. buffered traffic in RLC/PDCP layers) and early reporting of (predicted) data separately)",
+   "p": 0.45,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "e-I13.b",
+   "text": "Predictive/early buffer status reporting: Yes, integrate predictive reporting into the unified BSR/DSR framework (e.g. RAN2 to discuss whether a unified Reporting Framework is adopted to encompass BSR, DSR, and early report.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "e-I13.c",
+   "text": "Predictive/early buffer status reporting: Do not include predictive reporting in 6GR at this time",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.c"
+  },
+  {
+   "id": "e-I14.a",
+   "text": "UL grant granularity for 6G scheduling: Per-UE/MAC-entity UL grant (retain legacy framework) (e.g. The grant-priority based scheduling granularity should be reused for 6G. 4. Reference)",
+   "p": 0.1,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "e-I14.b",
+   "text": "UL grant granularity for 6G scheduling: Per-LCG UL grant (e.g. Study UL grant enhancement with finer granularity, e.g., per-LCG UL grant, per-LCH UL grant. Send an LS to RAN1 to ask feasibility and issues to support the finer granularity UL grant.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.b"
+  },
+  {
+   "id": "e-I14.c",
+   "text": "UL grant granularity for 6G scheduling: Per-LCH UL grant (e.g. Study UL grant enhancement with finer granularity, e.g., per-LCG UL grant, per-LCH UL grant. Send an LS to RAN1 to ask feasibility and issues to support the finer granularity UL grant.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.c"
+  },
+  {
+   "id": "e-I14.d",
+   "text": "UL grant granularity for 6G scheduling: Per-UE grant with single-LCH override indication in DCI (e.g. When the network sends an override indication to UE, the override indication indicates at most one logical channel indication for the grant.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.d"
+  },
+  {
+   "id": "e-I15.a",
+   "text": "LCP starting point and adaptiveness for 6G: NR LCP (including Rel-19 XR enhancements) as baseline with dynamic parameter adaptation studies (e.g. 5G LCP framework (LCH-priority based resource allocation) is adopted as a 6G starting point in 6GR design.)",
+   "p": 0.4,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.a"
+  },
+  {
+   "id": "e-I15.b",
+   "text": "LCP starting point and adaptiveness for 6G: Design entirely new LCP framework for 6G diverse traffic (e.g. Study new LCP designs that can support diverse traffic with distinct performance objectives (e.g. maximize throughput vs guarantee delay) in one unified procedure.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.b"
+  },
+  {
+   "id": "e-I15.c",
+   "text": "LCP starting point and adaptiveness for 6G: NR LCP as baseline with PDU Set/Burst-awareness enhancements (e.g. RAN2 consider the notion of PDU Set/Burst-awareness in 6G LCP.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.c"
+  },
+  {
+   "id": "e-I16.a",
+   "text": "Dynamic LCP parameter adjustment mechanism: UE-autonomous adjustment within network-configured ranges (e.g. Study techniques that enable timely and accurate buffer information reporting for the unified B/DSR in 6G, e.g. - Enable greater UE autonomy in BSR triggering; - Allow the UE to adapt the BSR table ba)",
+   "p": 0.3,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.a"
+  },
+  {
+   "id": "e-I16.b",
+   "text": "Dynamic LCP parameter adjustment mechanism: Network-configured override indications to UE (e.g. RAN2 considers the following BSR/DSR parameters for dynamic adaptation: retxBSR-Timer, periodicBSR-Timer, remainingTimeThreshold.)",
+   "p": 0.25,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.b"
+  },
+  {
+   "id": "e-I16.c",
+   "text": "Dynamic LCP parameter adjustment mechanism: Both UE autonomy and network override supported (e.g. RAN2 study the following enhancements based on LCH-priority based LCP framework:)",
+   "p": 0.4,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.c"
+  },
+  {
+   "id": "e-I17.a",
+   "text": "Data importance/priority reporting in scheduling information: Yes, study importance/priority reporting as additional scheduling information (e.g. RAN2 study the following enhancements based on LCH-priority based LCP framework:)",
+   "p": 0.82,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.a"
+  },
+  {
+   "id": "e-I17.b",
+   "text": "Data importance/priority reporting in scheduling information: No, postpone to work item phase pending further justification (e.g. Including other information, such as PSI, in the unified uplink scheduling information report MAC CE needs to be justified based on the needs and gains.)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.b"
+  },
+  {
+   "id": "e-I18.a",
+   "text": "SR resource efficiency enhancements: Activity-driven switching of SR configurations (temporal pooling across UEs) (e.g. RAN2 to study setting uplink control resources (e.g. PUCCH) with inactivity timer to allow reusing them over time.)",
+   "p": 0.45,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.a"
+  },
+  {
+   "id": "e-I18.b",
+   "text": "SR resource efficiency enhancements: Joint adaptation with PDCCH and dynamic de-/activation of SR resources (e.g. Study methods to achieve more efficient use of SR resources, e.g. joint adaptation with PDCCH, dynamic de-/activation of SR resources, avoid resource partitioning, etc.)",
+   "p": 0.35,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.b"
+  },
+  {
+   "id": "e-I18.c",
+   "text": "SR resource efficiency enhancements: Association of SR configuration with buffer size range and/or delay characteristics (e.g. RAN2 to consider using BSR to indicate the pending MAC CE(s) and their potential size in 6G.)",
+   "p": 0.2,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.c"
+  },
+  {
+   "id": "e-I19.a",
+   "text": "Round-Trip Grants for DL-triggered UL traffic: Yes, study RTG as a candidate solution for avoiding SR/BSR cycles (e.g. Further study Round-Trip Grants, allocating both downlink and uplink resources, as a solution to avoid SR/BSR cycles for uplink traffic generated as a consequence of processing Downlink data (e.g. TCP)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I19",
+   "option": "I19.a"
+  },
+  {
+   "id": "e-I19.b",
+   "text": "Round-Trip Grants for DL-triggered UL traffic: No, do not pursue RTG in 6GR",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I19",
+   "option": "I19.b"
+  },
+  {
+   "id": "e-I20.a",
+   "text": "Configured grants for fast BSR delivery: Yes, support CG for fast BSR delivery with optional usage indication (e.g. Key benefit of fast transmission of BSR may be achieved using CB-PUSCH only at low loads and with frequent PUSCH TOs as in FDD; Otherwise, CG-BSR/SR-BSR are more suitable scheme for fast BSR transmiss)",
+   "p": 0.0,
+   "status": "agreed",
+   "issue": "I20",
+   "option": "I20.a"
+  },
+  {
+   "id": "e-I20.b",
+   "text": "Configured grants for fast BSR delivery: No, CG is not efficient enough; rely on CB-PUSCH and SR (e.g. Legacy DG request procedure (i.e., SR-BSR) should be at least supported in 6G from Day-1.)",
+   "p": 0.55,
+   "status": "agreed",
+   "issue": "I20",
+   "option": "I20.b"
+  }
+ ]
+}

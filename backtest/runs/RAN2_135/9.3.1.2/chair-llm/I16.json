@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I16.a": 0.5
+ },
+ "reason": "Although Futurewei and Transsion back selective PDCP duplication per PDU Set with no listed major objectors, the feature is highly specific to XR/extended-reality services and involves non-trivial design complexity (1 DRB to N LCH mapping, UAI signaling for I-frame intervals); RAN2 typically defers such novel multi-entity mechanisms pending broader industry interest or further study, making a full agreement at this stage uncertain but plausible given the absence of opposition."
+}

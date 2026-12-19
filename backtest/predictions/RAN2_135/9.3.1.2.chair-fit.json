@@ -1,0 +1,407 @@
+{
+ "meeting": "RAN2#135",
+ "agenda_item": "9.3.1.2",
+ "method": "chair-fit",
+ "predictions": [
+  {
+   "id": "e-I1.a",
+   "text": "Intra-QoS-flow packet differentiation mechanism: One DRB mapped to multiple LCHs with per-LCH differentiated LCP treatment (e.g. If PDUs in a DRB require differentiated handling, network can configure the DRB with multiple LCHs. FFS Criteria for mapping PDUs to different LCHs.)",
+   "p": 0.145,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.a"
+  },
+  {
+   "id": "e-I1.b",
+   "text": "Intra-QoS-flow packet differentiation mechanism: RAN-based packet classification function with configurable parameters for intra-flow per-packet classification and dynamic mapping to QoS configurations (e.g. For uplink, RAN2 coordinates with SA2/SA4 to determine which attributes (e.g., PSI) to use for packet identification and differentiation. For downlink, RAN2 relies on RAN3/SA2 to identify different pa)",
+   "p": 0.213,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.b"
+  },
+  {
+   "id": "e-I1.c",
+   "text": "Intra-QoS-flow packet differentiation mechanism: Wait for SA2 to conclude whether sub-QoS-flow granularity is needed before standardizing (e.g. The following is considered in RAN2 QoS discussion: - For RAN packet handling based on intra-QoS-flow RAN packet filtering, wait for SA2 to conclude that such schemes are needed. - DRB configurations )",
+   "p": 0.076,
+   "status": "agreed",
+   "issue": "I1",
+   "option": "I1.c"
+  },
+  {
+   "id": "e-I2.a",
+   "text": "Selective out-of-order delivery at PDCP Rx: Per-PDU delivery indication in PDCP header (e.g., one bit or SDF_ID) enabling bypass of reordering (e.g. For PDCP HOL blocking, the following is considered for both Tx and Rx: - Tx: No additional standardization is necessary to address HOL blocking. - Rx: UE-based selective out-of-order processing is all)",
+   "p": 0.514,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.a"
+  },
+  {
+   "id": "e-I2.b",
+   "text": "Selective out-of-order delivery at PDCP Rx: Parallel logical reordering sets within a single PDCP SN space (e.g. RAN2 is asked to agree that both TX-side and RX-side HOL blocking can be mitigated through the study on dynamic adaptation. The study should investigate TX-side optimizations, including importance/dea)",
+   "p": 0.172,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.b"
+  },
+  {
+   "id": "e-I2.c",
+   "text": "Selective out-of-order delivery at PDCP Rx: DRB-to-multiple-LCH mapping with per-LCH out-of-order configuration, delivering from OoO-configured LCHs without reordering (e.g. RAN2 to study selective out-of-order delivery and t-Reordering adaptation for HOL blocking under the following options: - Option 1: 1:N mapping between QoS flow and DRB - Option 2: sub-DRB configurati)",
+   "p": 0.219,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.c"
+  },
+  {
+   "id": "e-I2.d",
+   "text": "Selective out-of-order delivery at PDCP Rx: No new mechanism; rely on 1:N DRB mapping or existing traffic differentiation to avoid HOL blocking (e.g. For intra-QoS flow HOL Blocking issue, RAN2 considers selectively mapping packets to different DRBs.)",
+   "p": 0.283,
+   "status": "agreed",
+   "issue": "I2",
+   "option": "I2.d"
+  },
+  {
+   "id": "e-I3.a",
+   "text": "Tx-side HOL blocking handling: Study standardized mechanisms (e.g., separate sub-queues per TrafficCategory, priority-based scheduling overriding FIFO, importance-aware retransmission ordering) (e.g. RAN2 to study following mechanisms to resolve the above HOL blocking scenarios: - RAN2 to study a general PDCP SDU discard notification scheme in 6GR. The NR PDCP SN gap report could be reused as a st)",
+   "p": 0.091,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.a"
+  },
+  {
+   "id": "e-I3.b",
+   "text": "Tx-side HOL blocking handling: Leave to UE implementation flexibility without additional standardization (e.g. For PDCP HOL blocking, the following is considered for both Tx and Rx: - Tx: No additional standardization is necessary to address HOL blocking. - Rx: UE-based selective out-of-order processing is all)",
+   "p": 0.007,
+   "status": "agreed",
+   "issue": "I3",
+   "option": "I3.b"
+  },
+  {
+   "id": "e-I4.a",
+   "text": "Burst information reporting signalling format: Separate MAC CE independent from BSR/DSR for burst information reporting (e.g. Study multi-bit SR to carry rough burst information for further latency reduction.)",
+   "p": 0.43,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.a"
+  },
+  {
+   "id": "e-I4.b",
+   "text": "Burst information reporting signalling format: Integrated into a unified status report covering both BSR/DSR and burst/prediction information (e.g. RAN2 considers to support a new MAC CE format for the reporting of AS buffer size, non-AS buffer size, non-generated data size and burst arrival time, covering the functionality of both the legacy BSR)",
+   "p": 0.124,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.b"
+  },
+  {
+   "id": "e-I4.c",
+   "text": "Burst information reporting signalling format: Support both MAC CE and RRC-based reporting depending on scenario (e.g., tethering requires more detail via RRC) (e.g. For burst information reporting, RAN2: - to support both MAC CE and RRC signalling based report; a new MAC CE independent from BSR/DSR is introduced for the burst information report; - to not differen)",
+   "p": 0.093,
+   "status": "agreed",
+   "issue": "I4",
+   "option": "I4.c"
+  },
+  {
+   "id": "e-I5.a",
+   "text": "Burst information reporting granularity: Per-LCG (same as legacy BSR/DSR) (e.g. For UL aperiodic / burst traffic: - One report of burst information can include multiple data bursts; - Burst timing information can include duration of each data burst; - Burst timing information for)",
+   "p": 0.193,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.a"
+  },
+  {
+   "id": "e-I5.b",
+   "text": "Burst information reporting granularity: Per-QoS-flow or per-LCH for finer-grained early scheduling (e.g. RAN2 is asked to study detailed signalling methods for early and current reporting, triggers with overhead control for both early and current reporting, misprediction handling for early reporting to m)",
+   "p": 0.092,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.b"
+  },
+  {
+   "id": "e-I5.c",
+   "text": "Burst information reporting granularity: Both LCG-level and finer granularity supported, configurable by network (e.g. Finest granularity of service awareness in RAN is PDU set level at least for DL, with PDU level awareness as a special case. RAN2 to inform SA2 with LS and asks SA2's feedback.)",
+   "p": 0.103,
+   "status": "agreed",
+   "issue": "I5",
+   "option": "I5.c"
+  },
+  {
+   "id": "e-I6.a",
+   "text": "Early reporting trigger conditions: Event-triggered based on predicted arrival time/volume meeting configured thresholds within a network-configured window (e.g. Study BIR triggering conditions, which include at least - thresholds on expected arrival time and burst size; - Updated estimated on previously reported burst information; - interaction with BSR.)",
+   "p": 0.694,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.a"
+  },
+  {
+   "id": "e-I6.b",
+   "text": "Early reporting trigger conditions: Periodic reporting at configured intervals (e.g. RAN2 is asked to study detailed signalling methods for early and current reporting, triggers with overhead control for both early and current reporting, misprediction handling for early reporting to m)",
+   "p": 0.071,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.b"
+  },
+  {
+   "id": "e-I6.c",
+   "text": "Early reporting trigger conditions: Both event-triggered and periodic options supported, configurable by network (e.g. - NW may independently enable or disable burst information reporting for each burst type. - RAN2 to discuss whether information of different burst types is reported in the same message or in separated)",
+   "p": 0.071,
+   "status": "agreed",
+   "issue": "I6",
+   "option": "I6.c"
+  },
+  {
+   "id": "e-I7.a",
+   "text": "Treatment of non-AS buffer data vs. not-yet-generated data in burst reporting: No distinction; report combined volume and timing regardless of source (e.g. For burst information reporting, RAN2: - to support both MAC CE and RRC signalling based report; a new MAC CE independent from BSR/DSR is introduced for the burst information report; - to not differen)",
+   "p": 0.312,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.a"
+  },
+  {
+   "id": "e-I7.b",
+   "text": "Treatment of non-AS buffer data vs. not-yet-generated data in burst reporting: Report separately with different indicators for each type (e.g. BSR reports bursts already in UE’s AS buffer. BIR is a complement to BSR and reports bursts that have not yet arrived in UE’s AS buffer.)",
+   "p": 0.103,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.b"
+  },
+  {
+   "id": "e-I7.c",
+   "text": "Treatment of non-AS buffer data vs. not-yet-generated data in burst reporting: Network should be able to differentiate the cases (e.g., via indication field) for different scheduling strategies (e.g. RAN2 considers to support a new MAC CE format for the reporting of AS buffer size, non-AS buffer size, non-generated data size and burst arrival time, covering the functionality of both the legacy BSR)",
+   "p": 0.25,
+   "status": "agreed",
+   "issue": "I7",
+   "option": "I7.c"
+  },
+  {
+   "id": "e-I8.a",
+   "text": "Misprediction handling for early reporting: Yes, study modification/cancellation signalling and expiry mechanisms (e.g. Study BIR triggering conditions, which include at least - thresholds on expected arrival time and burst size; - Updated estimated on previously reported burst information; - interaction with BSR.)",
+   "p": 0.1,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.a"
+  },
+  {
+   "id": "e-I8.b",
+   "text": "Misprediction handling for early reporting: Not needed now; leave to WI phase (e.g. RAN2 assumes that the burst information indicated by the higher layer is the latest burst information.)",
+   "p": 0.022,
+   "status": "agreed",
+   "issue": "I8",
+   "option": "I8.b"
+  },
+  {
+   "id": "e-I9.a",
+   "text": "AL-FEC awareness in RAN: Yes, study AL-FEC-aware L2 enhancements for DL and UL and send LS to SA2/SA4 on availability of FEC information (e.g. Confirm the benefits of FEC-based packet discard in UL and DL during congestion. Send an LS to SA2/4 for the agreement.)",
+   "p": 0.272,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.a"
+  },
+  {
+   "id": "e-I9.b",
+   "text": "AL-FEC awareness in RAN: Do not study now; wait for SA2 to conclude AL-FEC framework first",
+   "p": 0.008,
+   "status": "agreed",
+   "issue": "I9",
+   "option": "I9.b"
+  },
+  {
+   "id": "e-I10.a",
+   "text": "Multi-modal synchronization support in RAN: Study packet/PDU-set-level synchronization across QoS flows (finer than MMSID flow-level) (e.g. RAN2 to study the support of multi-modality synchronization requirements among different QoS flows.)",
+   "p": 0.404,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.a"
+  },
+  {
+   "id": "e-I10.b",
+   "text": "Multi-modal synchronization support in RAN: Use MMSID-based QoS flow-level association as sufficient baseline (e.g. Inter-QoS flow synchronization for multi-modal service is supported in 6GR. It may need potential coordination with SA2.)",
+   "p": 0.071,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.b"
+  },
+  {
+   "id": "e-I10.c",
+   "text": "Multi-modal synchronization support in RAN: Study task-level identification (TaskID) and task-level QoS coordination beyond MMSID (e.g. RAN2 studies task-level QoS management, in which multiple QoS flows associated with the same AI task are identified and coordinated at the RAN side based on the task-level QoS objective.)",
+   "p": 0.082,
+   "status": "agreed",
+   "issue": "I10",
+   "option": "I10.c"
+  },
+  {
+   "id": "e-I11.a",
+   "text": "Dynamic L2 parameter adaptation model: UE autonomously selects within NW-configured ranges/sets for parameters not requiring UE-NW alignment; NW-controlled switching for parameters requiring alignment (e.g. For the case without QoS Profile change, RAN2 should support local and silent adaptation of applicable L2 operating parameters within network-configured constraints, without requiring prior interactio)",
+   "p": 0.488,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.a"
+  },
+  {
+   "id": "e-I11.b",
+   "text": "Dynamic L2 parameter adaptation model: UE requests via MAC CE and applies only after explicit NW confirmation (fully network-controlled) (e.g. For UL dynamic L2 parameter adaptation, the UE may request, via a MAC CE, activation of a network-configured L2 parameter set or value, while the selection and activation remain fully under network co)",
+   "p": 0.099,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.b"
+  },
+  {
+   "id": "e-I11.c",
+   "text": "Dynamic L2 parameter adaptation model: Full UE autonomy within NW-configured domains with triggers, without prior NW indication (e.g. RAN2 to study whether and how LCP mapping restrictions can be dynamically adapted as part of the study on dynamic L2 adaptation.)",
+   "p": 0.074,
+   "status": "agreed",
+   "issue": "I11",
+   "option": "I11.c"
+  },
+  {
+   "id": "e-I12.a",
+   "text": "Parameters requiring UE-NW alignment for dynamic adaptation: Only parameters affecting peer protocol state (e.g., t-Reordering, LCP-affecting parameters); all others adapted autonomously by UE (e.g. RAN2 agrees that only parameters not requiring UE-network synchronisation can be adapted by the UE autonomously. RAN2 to decide which parameters do not require UE-network synchronisation, starting fro)",
+   "p": 0.044,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.a"
+  },
+  {
+   "id": "e-I12.b",
+   "text": "Parameters requiring UE-NW alignment for dynamic adaptation: Classify into three categories: local-only (autonomous), peer-alignment required (NW indication), and scheduling-affecting (NW indication + notification) (e.g. Before introducing fully UE-autonomous L2 parameter adaptation, RAN2 should first determine whether such autonomy is needed; if so, identify which L2 parameters require autonomous UE control; and fina)",
+   "p": 0.046,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.b"
+  },
+  {
+   "id": "e-I12.c",
+   "text": "Parameters requiring UE-NW alignment for dynamic adaptation: Defer per-parameter classification until specific functionality design progresses (e.g. RAN2 should first identify the specific parameters whose dynamic adaptation requires UE-NW alignment before further discussing the adaptation granularity, UE behavior, and network control mechanism.)",
+   "p": 0.042,
+   "status": "agreed",
+   "issue": "I12",
+   "option": "I12.c"
+  },
+  {
+   "id": "e-I13.a",
+   "text": "QoS profile change triggering L2 adaptation: Yes, separate the two cases with different signalling and adaptation scope per case (e.g. Inform SA2 that, from RAN2’s perspective, it is useful to support the following: - UE can be preconfigured with multiple QoS profiles for a QoS flow, which can differ in one or more QoS attributes. - )",
+   "p": 0.107,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.a"
+  },
+  {
+   "id": "e-I13.b",
+   "text": "QoS profile change triggering L2 adaptation: No, study generic adaptation procedures independent of triggering condition first (e.g. RAN2 to first study generic procedures enabling dynamic adaptation of settings independent of the specific triggering condition. The evaluation of the different conditions demanding adaptation (e.g., )",
+   "p": 0.008,
+   "status": "agreed",
+   "issue": "I13",
+   "option": "I13.b"
+  },
+  {
+   "id": "e-I14.a",
+   "text": "Tethering delay/reliability compensation for end-to-end QoS: Yes, study RAN-level compensation for dynamic non-3GPP delay and provide non-3GPP link PER to RAN (e.g. - RAN2 should consider other information exposure from UE to RAN as follows: - QoS-related information, such as delay requirement, reliability requirement, importance/priority; - QoE-related informati)",
+   "p": 0.087,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.a"
+  },
+  {
+   "id": "e-I14.b",
+   "text": "Tethering delay/reliability compensation for end-to-end QoS: Relay on Rel-19 PIN baseline with CN-side static compensation; leave dynamic adaptation to UE implementation",
+   "p": 0.017,
+   "status": "agreed",
+   "issue": "I14",
+   "option": "I14.b"
+  },
+  {
+   "id": "e-I15.a",
+   "text": "Cross-direction burst dependency reporting: Yes, study how to represent cross-direction dependency within the existing service-awareness/early-reporting framework (e.g. - For interactive service, for the UL data may trigger a corresponding DL transmission, UE may report the following information to NW: - An indication to indicate the UL data will trigger a DL respons)",
+   "p": 0.067,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.a"
+  },
+  {
+   "id": "e-I15.b",
+   "text": "Cross-direction burst dependency reporting: Not needed; direction-specific burst reporting is sufficient",
+   "p": 0.004,
+   "status": "agreed",
+   "issue": "I15",
+   "option": "I15.b"
+  },
+  {
+   "id": "e-I16.a",
+   "text": "Selective PDCP duplication based on PDU Set criteria: Yes, study selective PDCP duplication per PDU based on PDU Set information with 1 DRB to N LCH mapping (e.g. RAN2 consider supporting selective PDCP duplication in 6GR on a per PDU basis based on PDU Set related information associated with the PDU, e.g., PSI or PDU Set Size of the PDU Set that the PDU belong)",
+   "p": 0.095,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.a"
+  },
+  {
+   "id": "e-I16.b",
+   "text": "Selective PDCP duplication based on PDU Set criteria: No; keep legacy PDCP duplication applying uniformly to all PDUs",
+   "p": 0.005,
+   "status": "agreed",
+   "issue": "I16",
+   "option": "I16.b"
+  },
+  {
+   "id": "e-I17.a",
+   "text": "LS to SA2 on dynamic QoS framework questions: Yes, send consolidated LS covering all identified open questions (e.g. Remaining time information for data burst is important for the latency reduction in the DL for mobile AI service. Send an LS to SA2 for how to determine the remaining time of DL traffic.)",
+   "p": 0.069,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.a"
+  },
+  {
+   "id": "e-I17.b",
+   "text": "LS to SA2 on dynamic QoS framework questions: Wait for individual company LS drafts and send separately",
+   "p": 0.015,
+   "status": "agreed",
+   "issue": "I17",
+   "option": "I17.b"
+  },
+  {
+   "id": "e-I18.a",
+   "text": "XR/Rel-18/19 enhancements as 6G Day 1 baseline: Yes, adopt as 6G Day 1 features/baseline (e.g. RAN2 to focus the study for 6G immersive communications on the following aspects. Send an LS to SA2 asking whether the PDU sets-based QoS handling is still applicable in 6G - Enhanced LCP; - Power sav)",
+   "p": 0.172,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.a"
+  },
+  {
+   "id": "e-I18.b",
+   "text": "XR/Rel-18/19 enhancements as 6G Day 1 baseline: Use as reference but do not commit to Day 1 inclusion",
+   "p": 0.005,
+   "status": "agreed",
+   "issue": "I18",
+   "option": "I18.b"
+  },
+  {
+   "id": "e-I19.a",
+   "text": "Reflective QoS in 6G: Remove reflective QoS and study alternative mechanisms for dynamic QoS flow–DRB remapping (e.g. UE can send UL QoS preference indication (e.g., traffic characteristics update, PER update, PDB update, data rate update, priority update, etc) to aNB for better user experience and the UL QoS prefere)",
+   "p": 0.045,
+   "status": "agreed",
+   "issue": "I19",
+   "option": "I19.a"
+  },
+  {
+   "id": "e-I19.b",
+   "text": "Reflective QoS in 6G: Retain reflective QoS as baseline",
+   "p": 0.017,
+   "status": "agreed",
+   "issue": "I19",
+   "option": "I19.b"
+  },
+  {
+   "id": "e-I20.a",
+   "text": "Shared RLC entity for multiple DRBs: Yes, study shared RLC entity supporting data traffic from multiple DRBs (e.g. study mechanism of shared RLC entity to support data traffic with similar QoS requirement from multiple DRBs.)",
+   "p": 0.066,
+   "status": "agreed",
+   "issue": "I20",
+   "option": "I20.a"
+  },
+  {
+   "id": "e-I20.b",
+   "text": "Shared RLC entity for multiple DRBs: No; maintain one-to-one DRB-to-RLC mapping",
+   "p": 0.006,
+   "status": "agreed",
+   "issue": "I20",
+   "option": "I20.b"
+  }
+ ]
+}

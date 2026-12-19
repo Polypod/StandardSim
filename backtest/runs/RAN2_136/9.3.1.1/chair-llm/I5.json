@@ -1,0 +1,7 @@
+{
+ "p": {
+  "I5.a": 0.62,
+  "I5.b": 0.18
+ },
+ "reason": "Option I5.a has clear majority backing (57%) from major RAN vendors and proponents including Ericsson, Samsung, Qualcomm, Apple, with strong technical arguments about proven bearer-level reliability and HOLB avoidance; while CMCC objects and the I5.b camp (33%) raises valid concerns about per-packet flexibility, the split is too deep for full agreement on either option—CMCC's objection to I5.a prevents broad consensus, but I5.b lacks sufficient support given complexity concerns raised even by sympathetic parties like Sharp, so the most likely outcome is a narrow agreement on I5.a as the baseline approach with some per-PDU or cross-layer aspects left FFS, though postponement remains plausible given the contested nature."
+}

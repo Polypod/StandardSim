@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I5.a": 0.78
+ },
+ "reason": "ARQ in DU has overwhelming weighted support (41%) from major RAN vendors with no major objectors, strong latency and synchronization arguments, while the CU option (8%) is heavily opposed by Qualcomm and others citing F1-RTT latency degradation; the meeting will agree on DU placement as the working assumption for further L2 design."
+}

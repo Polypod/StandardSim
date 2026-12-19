@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I17.a": 0.82
+ },
+ "reason": "Unanimous backer support (100% weighted) with zero major objectors, strong technical arguments from multiple companies that PDCP discard timer coupling is insufficient for non-real-time traffic and dynamic QoS, making agreement on a separate UL delay budget highly likely though details will almost certainly be left FFS."
+}

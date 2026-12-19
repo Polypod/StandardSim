@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I12.a": 0.75
+ },
+ "reason": "The proposal has unanimous backing among contributing companies, no major objections, and addresses a clear technical gap (wasted UL grants from early reporting), but the acknowledged complexity of maintaining per-packet PDB at UE MAC and prediction inaccuracy concerns likely lead to details being left FFS rather than fully specified."
+}

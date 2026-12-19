@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I4.a": 0.65
+ },
+ "reason": "Random backoff has broad support (64% weighted) with no major objectors, strong simulation-backed arguments from multiple companies (OPPO, Ericsson, vivo), and is a well-understood mechanism already used in RACH; the latency concern raised by Qualcomm is not enough to block agreement given the dominant backing, though details (e.g., backoff parameter configuration) may remain FFS."
+}

@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I8.a": 0.65
+ },
+ "reason": "Broad weighted support (61%) with no major objectors, clear technical rationale for faster ARQ response upon HARQ failure, and the opposing side lacks a strong counter-argument against using HARQ feedback as an additional trigger; however, concerns about DCI miss-detection and timer interactions likely lead to details being left FFS."
+}

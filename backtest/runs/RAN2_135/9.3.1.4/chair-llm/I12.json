@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I12.a": 0.45
+ },
+ "reason": "Option I12.a has clear majority backing (59%) with no major objectors, but the Panasonic con about NACK mis-detection risk and LG's own caution about residual errors create enough technical concern that full agreement is uncertain; RAN2 may agree on HARQ buffer clearing only as a limited use case while deferring further details or leaving room for L2 implications FFS."
+}

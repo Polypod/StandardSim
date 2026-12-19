@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I15.a": 0.45
+ },
+ "reason": "The majority (54%) back waiting for RAN1 HARQ feedback error-rate requirements, and the technical arguments from Google and CANON highlight unresolved N2A/D2A reliability concerns that make premature DL FARQ specification risky; however, with no clear supermajority and active opposition from TCL/Lenovo/Sony/vivo who see immediate value, the meeting is likely to lean toward deferring (or partially deferring) DL FARQ until RAN1 clarifies error-rate baselines, though some form of limited progress may still be recorded."
+}

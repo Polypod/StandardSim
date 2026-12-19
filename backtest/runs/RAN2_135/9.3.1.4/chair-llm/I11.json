@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I11.a": 0.55
+ },
+ "reason": "Option I11.a has majority support (66%) with no major objectors and strong technical rationale that without LCP prioritization the latency benefits of Fast ARQ are undermined, but the complexity concerns from MediaTek/ETRI and the fact that this is a relatively new feature (FARQ) being finalized make full agreement uncertain; the meeting likely agrees on the principle of higher LCP priority for retransmitted data with details FFS."
+}

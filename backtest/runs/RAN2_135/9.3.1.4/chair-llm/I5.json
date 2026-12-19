@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I5.b": 0.65
+ },
+ "reason": "Option I5.b has broad support (67% weighted) from major companies across all regions, but ZTE/Sanechips raise a valid concern that detailed specification of per-CE-type handling is premature; the meeting is likely to agree on the selective-handling principle as a working assumption while deferring CE-specific details (FFS), reflecting both the strong pro-farq camp's push for reduced latency and the complexity concerns raised by ZTE."
+}

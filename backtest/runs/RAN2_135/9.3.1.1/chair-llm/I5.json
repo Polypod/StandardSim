@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I5.a": 0.72
+ },
+ "reason": "Separate retransmissions (I5.a) has the strongest weighted backing (62%) with broad support from major companies (Huawei, Samsung, Sony, Sharp, China Telecom, etc.), while I5.b is heavily opposed by nearly all majors and lacks critical mass, and I5.c depends on a single-SN decision that is itself contested; despite Ericsson/Qualcomm objecting to I5.a, their positions are outweighed and the meeting is likely to maintain NR-style separate PDCP/RLC retransmissions."
+}

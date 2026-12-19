@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I9.a": 0.25
+ },
+ "reason": "Although option I9.a has 40% weighted support and no major objectors, the stronger technical arguments against it (unreliable DCI feedback, NACK-to-ACK false ACK causing unrecoverable loss, out-of-window discards in AM) from the majority-backed side (60%) make full agreement on HARQ-based window advancement unlikely; the meeting will likely conclude that the reliability concerns outweigh the throughput benefits, leaving the issue without agreement or deferring further study."
+}

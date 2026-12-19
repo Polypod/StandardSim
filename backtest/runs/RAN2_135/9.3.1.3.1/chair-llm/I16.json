@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I16.a": 0.3,
+  "I16.b": 0.25,
+  "I16.c": 0.4
+ },
+ "reason": "With no major objectors and a clear split between three coexisting options, RAN2#135 is likely to agree I16.c as the overarching working assumption (UE autonomy within network-configured ranges with network override capability), while leaving the detailed triggering conditions, parameter sets, and signalling design FFS; I16.a and I16.b remain viable sub-mechanisms but lack sufficient standalone support to be agreed independently."
+}

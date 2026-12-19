@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I1.a": 0.55
+ },
+ "reason": "Option I1.a has strong majority backing (64%) with major companies across the ecosystem, and Qualcomm's own technical arguments favor single-DRB/multi-LCH over a separate classification function, while I1.b lacks support from both Ericsson and Qualcomm and I1.c is a weak fallback; however, Qualcomm as a persistent objector and the inherent complexity of LCP differentiation make full agreement uncertain, leaving meaningful probability for FFS or no agreement."
+}

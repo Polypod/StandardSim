@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I20.a": 0.0
+ },
+ "reason": "Only a single company (TCL) supports the shared RLC entity concept with no broader industry backing, and the proposal introduces significant architectural complexity without clear consensus benefit, making it highly unlikely to gain agreement at RAN2#135."
+}

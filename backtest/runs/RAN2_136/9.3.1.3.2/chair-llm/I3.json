@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I3.a": 0.1,
+  "I3.b": 0.25,
+  "I3.c": 0.15
+ },
+ "reason": "The three options are nearly evenly split in weighted support (~32-35%), Google objects to both I3.a and I3.b while backing I3.c, and the pro/con arguments for data transmission (efficiency vs. collision risk) remain contested with no clear consensus direction, making it most likely that RAN2#136 defers the decision or agrees only on a narrow scope with details FFS."
+}

@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I11.a": 0.5
+ },
+ "reason": "With 67% weighted backing from major vendors (Ericsson, ZTE, CMCC, Futurewei) and a clear technical rationale for reusing the dual-RLC/MAC model, option I11.a is the leading choice; however, sustained objections from Qualcomm and MediaTek—who argue split bearer fundamentally cannot meet 6G latency KPIs over non-ideal backhaul—prevent full agreement, so the meeting most likely records partial agreement on supporting split bearer over multiple local ARQ entities with specific details (e.g., FARQ handling, SN management) left FFS."
+}

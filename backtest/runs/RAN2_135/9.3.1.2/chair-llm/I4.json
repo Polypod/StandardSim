@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I4.a": 0.5,
+  "I4.b": 0.1,
+  "I4.c": 0.08
+ },
+ "reason": "Option I4.a has clear majority support (63%) with strong technical backing from numerous companies, but sustained objections from Huawei/HiSilicon—who advocate multi-bit SR as a superior alternative—likely prevent full agreement; the meeting may agree on MAC CE-based burst reporting in principle while leaving details FFS or deferring to further study, whereas the unified approach (I4.b) lacks sufficient support and the dual-mode option (I4.c) faces objections from nearly every major player."
+}

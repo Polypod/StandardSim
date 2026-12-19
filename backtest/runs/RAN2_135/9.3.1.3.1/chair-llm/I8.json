@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I8.a": 0.15
+ },
+ "reason": "Although the proposal has no major objectors and strong latency-reduction arguments, the majority (65%) of weighted companies oppose it citing severe uplink capacity cost from orthogonal multi-bit SR resources, and with such a split RAN2 typically avoids committing to study a new physical-layer mechanism that would require significant PUSCH/PUCCH resource investment without clear consensus on feasibility."
+}

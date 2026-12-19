@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I15.a": 0.82
+ },
+ "reason": "With 89% weighted backing from major RAN vendors (Huawei, MediaTek, Nokia, HiSilicon), no major objectors to the option itself, and strong technical arguments that per-flow capability signalling is necessary because prediction ability depends on traffic type rather than being implicitly conveyed by interval width, the meeting will agree I15.a while likely leaving detailed signalling design elements FFS."
+}

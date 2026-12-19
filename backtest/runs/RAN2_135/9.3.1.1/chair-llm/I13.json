@@ -1,0 +1,8 @@
+{
+ "p": {
+  "I13.a": 0.25,
+  "I13.b": 0.35,
+  "I13.c": 0.0
+ },
+ "reason": "No option achieves broad consensus with weighted shares split nearly evenly (47% vs 37%) and both leading options face sustained major-company objections; I13.b has slightly more momentum from Google/Qualcomm/Apple on technical merits of HARQ staleness signalling and adaptive discard, but the meeting is likely to defer detailed design decisions to a later stage or adopt only high-level principles FFS, leaving room for I13.a's simpler approach to remain viable."
+}

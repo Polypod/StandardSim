@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I14.a": 0.72
+ },
+ "reason": "Option I14.a has overwhelming backing (95%) from numerous major and mid-size companies with no objectors, while the alternative (BSR-only) has zero support; the complexity concern about HARQ retransmission is noted but not blocking, so RAN2 is expected to agree on allowing data transmission from allowed LCHs on CB-PUSCH, likely with some details left FFS."
+}

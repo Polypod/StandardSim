@@ -1,0 +1,6 @@
+{
+ "p": {
+  "I5.a": 0.82
+ },
+ "reason": "With 77% weighted backing from a broad coalition including major players (Qualcomm, Samsung, Nokia, ZTE, MediaTek), strong technical arguments that TCP congestion cases are fundamentally different from BSR/DSR triggers, and only Huawei/NEC/HiSilicon objecting without blocking consensus, the meeting is highly likely to agree on a separate dedicated BIR MAC CE procedure for Type 2/3 data, though some details (e.g., interaction with existing BSR cancellation) may be left FFS."
+}
