@@ -2,10 +2,10 @@
   <div class="home-container">
     <!-- Top navigation bar -->
     <nav class="navbar">
-      <div class="nav-brand">MIROFISH</div>
+      <div class="nav-brand">STANDARDSIM</div>
       <div class="nav-links">
-        <a href="https://github.com/666ghj/MiroFish" target="_blank" class="github-link">
-          Visit our Github homepage <span class="arrow">↗</span>
+        <a href="https://github.com/Polypod/StandardSim" target="_blank" class="github-link">
+          GitHub <span class="arrow">↗</span>
         </a>
       </div>
     </nav>
@@ -15,21 +15,21 @@
       <section class="hero-section">
         <div class="hero-left">
           <div class="tag-row">
-            <span class="orange-tag">Concise and universal swarm intelligence engine</span>
-            <span class="version-text">/ v0.1-Preview version</span>
+            <span class="orange-tag">3GPP meeting simulation</span>
+            <span class="version-text">/ LLM delegates, grounded in Tdocs</span>
           </div>
           
           <h1 class="main-title">
-            Upload any report<br>
-            <span class="gradient-text">Instantly infer the future</span>
+            Upload the Tdocs<br>
+            <span class="gradient-text">Rehearse the meeting</span>
           </h1>
           
           <div class="hero-desc">
             <p>
-              Even with just a piece of text, <span class="highlight-bold">MiroFish</span> can automatically generate a parallel world composed of up to <span class="highlight-orange">millions of Agents</span> based on the reality seeds within it. By injecting variables from a god's perspective, we find the <span class="highlight-code">"local optimal solution"</span> in complex collective interactions within dynamic environments.
+              From a meeting's Tdocs, <span class="highlight-bold">StandardSim</span> maps each agenda item into issues and options, gives <span class="highlight-orange">every company a delegate</span> that argues only what its own contributions say, and lets them discuss under a feature lead and the chair. You get a <span class="highlight-code">likelihood rank</span> per option, how the discussion could go, and what stays open.
             </p>
             <p class="slogan-text">
-              Let the future be previewed among the Agent swarm, let decisions prevail after numerous battles<span class="blinking-cursor">_</span>
+              Agreed, FFS, or next meeting? Run it again<span class="blinking-cursor">_</span>
             </p>
           </div>
            
@@ -39,7 +39,7 @@
         <div class="hero-right">
           <!-- Logo area -->
           <div class="logo-container">
-            <img src="../assets/logo/MiroFish_logo_left.jpeg" alt="MiroFish Logo" class="hero-logo" />
+            <img src="../assets/logo/standardsim.svg" alt="StandardSim logo: a pixel delegate with a terminal speech bubble" class="hero-logo" />
           </div>
           
           <button class="scroll-down-btn" @click="scrollToBottom">
@@ -58,18 +58,18 @@
           
           <h2 class="section-title">Ready</h2>
           <p class="section-desc">
-            Prediction engine on standby, can upload multiple unstructured data to initialize simulation sequence
+            Upload a meeting's Tdocs to build its graph, then set up the meeting simulation
           </p>
           
           <!-- Data metric cards -->
           <div class="metrics-row">
             <div class="metric-card">
-              <div class="metric-value">Low Cost</div>
-              <div class="metric-label">Average $5 per regular simulation</div>
+              <div class="metric-value">Local</div>
+              <div class="metric-label">Runs on local models, Tdocs stay in-house</div>
             </div>
             <div class="metric-card">
-              <div class="metric-value">High Availability</div>
-              <div class="metric-label">Simulation with up to millions of Agents</div>
+              <div class="metric-value">Grounded</div>
+              <div class="metric-label">Every position traced to a Tdoc; backtested on past meetings</div>
             </div>
           </div>
 
@@ -83,7 +83,7 @@
                 <span class="step-num">01</span>
                 <div class="step-info">
                   <div class="step-title">Graph Construction</div>
-                  <div class="step-desc">Reality seed extraction & individual and collective memory injection & GraphRAG construction</div>
+                  <div class="step-desc">Companies, proposals and positions from the Tdocs into a knowledge graph</div>
                 </div>
               </div>
               <div class="workflow-item">
@@ -124,7 +124,7 @@
             <!-- Upload area -->
             <div class="console-section">
               <div class="console-header">
-                <span class="console-label">01 / Reality Seed</span>
+                <span class="console-label">01 / Tdocs</span>
                 <span class="console-meta">Supported formats: PDF, MD, TXT</span>
               </div>
               
@@ -180,7 +180,7 @@
                   rows="6"
                   :disabled="loading"
                 ></textarea>
-                <div class="model-badge">Engine: MiroFish-V1.0</div>
+                <div class="model-badge">Engine: StandardSim meeting</div>
               </div>
             </div>
 
