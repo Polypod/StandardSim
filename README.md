@@ -34,11 +34,16 @@ serving Qwen4 behind a LiteLLM gateway) and works with any OpenAI-compatible pro
 - **Engine:** `backend/app/meeting/` (issue map, actors, merit, engine, read-out, report); CLIs for the backtest,
   `app_run.py` for the app. Social effects (persuasion, anchoring, compromise; information spread, coalitions,
   bandwagon and the trend channel off) are switchable and were chosen by ablation.
+- **Delegates:** one per contributing company (more for companies with many lead Tdocs); positions come only from the
+  issue map, a model writes only the manner of arguing. That style text may not claim evidence the company's Tdocs do
+  not report (field trials, prototypes, deployments, measurements, customer data): it is asked again once, else
+  dropped, and the actor audit flags it. Before this check delegates repeated invented trials as evidence.
 - **Backtest:** `backend/app/backtest/` against the chair notes of RAN2#133bis-#136 (6G user plane, 21 agenda items);
   truth statements tagged decision / scope / procedural. What the read-out may claim follows from it: the likelihood
   ranks agreed options above the others (AUC ~0.64) but is no better calibrated than the base rate, and the
-  discussion simulation adds no predictive information beyond it; it explains. Later meetings are not predicted.
-  Results per phase: `docs/superpowers/plans/2026-12-18-meeting-simulation.md`.
+  discussion simulation adds no predictive information beyond it; it explains (confirmed after the style fix:
+  `backtest/persona2-comparison.md`). Later meetings are not predicted. Results per phase:
+  `docs/superpowers/plans/2026-12-18-meeting-simulation.md` and `2026-12-19-phase6-readout.md`.
 - **API:** `/api/meeting/*` (`backend/app/api/meeting.py`). Reports of the earlier feed simulations stay readable
   (`/api/report/<id>`).
 
@@ -99,7 +104,8 @@ On the Spark, StandardSim is not started by hand: systemd user units in the `spa
 (`systemd/user/standardsim-*`, installed by `scripts/standardsim-install.sh`) start it when needed.
 
 - **UI:** https://sim.tensho.io (tailnet only, Authentik login). Pages: `/process/<projectId>` (graph, meeting
-  setup), `/meeting/<simulationId>` (setup, discussion, result, delegates), `/report/<reportId>` (earlier reports).
+  setup), `/meeting/<simulationId>` (setup, discussion, result, delegates; `?tab=result` etc. opens a tab),
+  `/report/<reportId>` (earlier reports).
 - **On demand:** only a socket listens. The first visit starts the UI and the backend (a few seconds); the UI stops
   after 15 minutes without a visitor, the backend once the UI is gone and no simulation runs.
 - **Simulations:** prepare and run each in their own systemd scope (`standardsim-sim-<id>-<phase>-<start>`,
@@ -148,7 +154,7 @@ models (gpt-5, o-series) get `max_completion_tokens` and no temperature automati
   request's mode — thinking: temperature 1.0, top_p 0.95, top_k 20; non-thinking: temperature 0.7,
   top_p 0.8, top_k 20, presence_penalty 1.5 — but only when a request sets none of them.
   `LLM_SAMPLING=app` restores the temperatures written in the code (tuned for GPT-4o-mini).
-- **Thinking, app calls** (ontology, personas, simulation config, report): `LLM_MODEL_NAME=spark-reasoning`
+- **Thinking, app calls** (ontology, issue map, delegates, discussion, judge, report, interviews): `LLM_MODEL_NAME=spark-reasoning`
   thinks at high on whatever lane serves the Spark; `LLM_REASONING_EFFORT` sets a level where the model
   name accepts one. Thinking requests get at least `LLM_REASONING_MAX_TOKENS` (16384) of output room,
   because the reasoning counts against it.
