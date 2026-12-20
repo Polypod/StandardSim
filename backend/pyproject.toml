@@ -1,6 +1,6 @@
 [project]
 name = "standardsim-backend"
-version = "0.2.0b1"
+version = "0.2.0b2"
 description = "StandardSim - 3GPP meeting simulation with LLM delegates grounded in Tdocs (based on MiroFish)"
 requires-python = ">=3.11.5"
 license = { text = "AGPL-3.0" }

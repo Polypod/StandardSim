@@ -1,6 +1,6 @@
 {
   "name": "standardsim",
-  "version": "0.2.0-beta.1",
+  "version": "0.2.0-beta.2",
   "description": "StandardSim - 3GPP meeting simulation with LLM delegates grounded in Tdocs (based on MiroFish)",
   "scripts": {
     "setup": "bun install && cd frontend && bun install",
