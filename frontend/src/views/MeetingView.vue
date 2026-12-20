@@ -131,7 +131,7 @@
 
 <script setup>
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
-import { useRouter } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 import { getMeeting, getMeetingSetup, startMeeting, stopMeeting, retryMeeting, getThreads, getReadout,
   getMeetingReport, interviewDelegate } from '../api/meeting'
 import { renderMarkdown } from '../utils/markdown'
@@ -144,7 +144,8 @@ const threads = ref([])
 const readout = ref({})
 const reportHtml = ref('')
 const error = ref('')
-const tab = ref('setup')
+const route = useRoute()
+const tab = ref(route.query.tab || 'setup')   // ?tab= links straight to a tab
 const ai = ref('')
 const run = ref(0)
 const delegate = ref('')
@@ -177,15 +178,16 @@ const pct = (x) => (x === null || x === undefined ? '-' : `${Math.round(x * 100)
 const simText = (o) => {
   const s = o.simulated
   if (!s.runs) return '-'
-  const parts = [['agreed', 'agreed'], ['agreed_ffs', 'agreed, FFS'], ['ffs', 'FFS']].filter(([k]) => s[k]).map(([k, n]) => `${s[k]}/${s.runs} ${n}`)
+  const parts = [['agreed', 'agreed'], ['agreed_ffs', 'agreed, details FFS'], ['ffs', 'FFS']].filter(([k]) => s[k]).map(([k, n]) => `${s[k]}/${s.runs} ${n}`)
   return parts.join(', ') || `0/${s.runs} agreed`
 }
+const RESULT = { agreed: 'agreed', agreed_ffs: 'agreed, details FFS', ffs: 'FFS' }
 const outcomeText = (t) => {
   if (!t.started) return 'not started'
   if (!t.outcome) return 'in discussion…'
   if (t.outcome.settled) return 'settled earlier'
   if (t.outcome.not_discussed) return 'not discussed'
-  return t.outcome.decisions.map((d) => `${t.options[d.option] || d.option}: ${d.result}`).join('; ') || 'no decision'
+  return t.outcome.decisions.map((d) => `${t.options[d.option] || d.option}: ${RESULT[d.result] || d.result}`).join('; ') || 'no decision'
 }
 const proposals = (ro) => ro.issues.flatMap((iss) => iss.options.map((o) => ({ iss, o }))).sort((a, b) => (a.o.rank || 1e9) - (b.o.rank || 1e9))
 const delegatesOf = (item) => (setup.value.find((x) => x.agenda_item === item) || {}).delegates || []
@@ -235,7 +237,7 @@ const ask = async () => {
 watch([ai, run, tab], loadThreads)
 onMounted(async () => {
   await refresh()
-  if (done.value) tab.value = 'result'
+  if (done.value && !route.query.tab) tab.value = 'result'
   timer = setInterval(() => { if (['preparing', 'running'].includes(st.value.status)) refresh() }, 5000)
 })
 onUnmounted(() => clearInterval(timer))
@@ -274,7 +276,7 @@ table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 6px
 th, td { text-align: left; padding: 4px 8px; border-bottom: 1px solid #F0F0F0; vertical-align: top; }
 th { color: #777; font-weight: 500; font-size: 12px; }
 .thread summary { cursor: pointer; font-size: 14px; }
-.outcome { float: right; font-size: 12px; color: #555; }
+.outcome { display: block; font-size: 12px; color: #555; margin-left: 1.2em; }
 .tally { width: auto; margin: 8px 0; }
 .act { padding: 6px 0; border-top: 1px dashed #EEE; font-size: 13px; }
 .who { font-weight: 600; margin-right: 8px; }
