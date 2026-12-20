@@ -67,3 +67,11 @@ backend/uploads/
 oasis-main/
 markdown_files/
 backend/.venv-next/
+
+# Backtest data: derived from 3GPP documents (chair notes, Tdocs), not redistributable; kept locally only
+backtest/truth/
+backtest/issue_map/
+backtest/actors/
+backtest/runs/
+backtest/predictions/
+backtest/judge_cache.json
