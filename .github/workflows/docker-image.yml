@@ -2,7 +2,8 @@ name: Build and push Docker image
 
 on:
   push:
-    tags: ["*"]
+    # pre-release tags (v0.2.0-beta.1) publish no image
+    tags: ["*", "!*-*"]
   workflow_dispatch:
     inputs:
       publish:
