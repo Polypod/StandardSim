@@ -1,7 +1,7 @@
 services:
-  mirofish:
-    image: mirofish-local:latest
-    container_name: mirofish
+  standardsim:
+    image: standardsim-local:latest
+    container_name: standardsim
     env_file:
       - .env
     ports:

@@ -1,11 +1,12 @@
 [project]
-name = "mirofish-backend"
-version = "0.1.0"
-description = "MiroFish - A concise and general-purpose collective intelligence engine for predicting everything"
+name = "standardsim-backend"
+version = "0.2.0b1"
+description = "StandardSim - 3GPP meeting simulation with LLM delegates grounded in Tdocs (based on MiroFish)"
 requires-python = ">=3.11.5"
 license = { text = "AGPL-3.0" }
 authors = [
-    { name = "MiroFish Team" }
+    { name = "MiroFish Team" },
+    { name = "Polypod" }
 ]
 
 dependencies = [
