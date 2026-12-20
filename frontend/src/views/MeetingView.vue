@@ -14,6 +14,10 @@
     </header>
 
     <main class="content">
+      <p class="notice">Simulated output. Company names only identify the authors of the public Tdocs used as input;
+        delegates, statements, scores and outcomes are model-generated, not statements, positions or views of any
+        company or person, and not predictions of 3GPP decisions.
+        <a href="https://github.com/Polypod/StandardSim/blob/main/DISCLAIMER.md" target="_blank" rel="noopener">Disclaimer</a></p>
       <div v-if="error" class="error box">{{ error }}</div>
 
       <!-- Setup: preparation, issue map and delegates per agenda item -->
@@ -119,7 +123,8 @@
         <div class="box chat">
           <p v-if="!delegate" class="hint">Pick a delegate. Answers come from its company's Tdoc positions and what it
             said in run 1; general knowledge is marked [background].</p>
-          <div v-for="(m, k) in chat" :key="k" class="msg" :class="m.role">{{ m.content }}</div>
+          <div v-for="(m, k) in chat" :key="k" class="msg" :class="m.role"><span v-if="m.role === 'assistant'"
+            class="hint small">Simulated answer, not a statement of {{ delegateCompany }}: </span>{{ m.content }}</div>
           <div v-if="asking" class="hint">…</div>
           <form v-if="delegate" @submit.prevent="ask"><input v-model="question" placeholder="Ask the delegate" />
             <button class="primary" :disabled="asking || !question.trim()">Ask</button></form>
@@ -191,6 +196,7 @@ const outcomeText = (t) => {
 }
 const proposals = (ro) => ro.issues.flatMap((iss) => iss.options.map((o) => ({ iss, o }))).sort((a, b) => (a.o.rank || 1e9) - (b.o.rank || 1e9))
 const delegatesOf = (item) => (setup.value.find((x) => x.agenda_item === item) || {}).delegates || []
+const delegateCompany = computed(() => (delegatesOf(ai.value).find((d) => d.name === delegate.value) || {}).company || 'its company')
 const pick = (name) => { delegate.value = name; chat.value = [] }
 
 const act = async (fn) => {
@@ -253,6 +259,7 @@ onUnmounted(() => clearInterval(timer))
 .tabs button:disabled { color: #CCC; cursor: default; }
 .head-right { display: flex; gap: 12px; align-items: center; font-size: 13px; }
 .content { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.notice { margin: 0; font-size: 12px; color: #666; }
 .box { background: #FFF; border: 1px solid #E5E5E5; padding: 14px 16px; }
 .bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 13px; }
 .actions { display: flex; gap: 8px; }

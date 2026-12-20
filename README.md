@@ -222,6 +222,13 @@ Upgrading Python packages: `uv lock --upgrade && uv sync`.
 
 Architecture decisions: `docs/adr/`.
 
+## Disclaimer
+
+All output is simulated. Company names only identify the authors of the public 3GPP contributions used as
+input; delegates, their statements, scores and outcomes are model-generated and are not statements, positions or
+views of any company or person, nor predictions of 3GPP decisions. Not affiliated with 3GPP or ETSI. Full notice:
+[DISCLAIMER.md](DISCLAIMER.md).
+
 ## Acknowledgments
 
 Built on [MiroFish](https://github.com/666ghj/MiroFish) by 666ghj / Shanda Group (its OASIS-based simulation by

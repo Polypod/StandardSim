@@ -1,5 +1,8 @@
 # Backtest
 
+> The `actors/`, `runs/` and `predictions/` files hold simulated output: statements and positions there are
+> model-generated, not those of the companies named. See [DISCLAIMER.md](../DISCLAIMER.md).
+
 Does a method predict what a 3GPP meeting really decided? Plan: `docs/superpowers/plans/2026-12-18-meeting-simulation.md`
 (phase 1). Code: `backend/app/backtest/`. Run everything from the repo root with `backend/.venv/bin/python -m ...`.
 

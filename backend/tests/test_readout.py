@@ -64,7 +64,7 @@ def test_report_tables_prose_and_cache(tmp_path):
         calls.append(json.loads(msgs[1]["content"].split("DATA:\n", 1)[1]))
         return {"text": "Separate SN is likely: Ericsson backs it."}
     md = REP.build(tmp_path, llm=llm).read_text()
-    assert "## How to read this" in md and "| option | rank |" in md and "Ericsson backs it" in md
+    assert REP.NOTICE in md and "## How to read this" in md and "| option | rank |" in md and "Ericsson backs it" in md
     assert "AUC 0.64" in md and calls[0]["options"][0]["label"] == "Single SN" and calls[0]["acts"]
     REP.build(tmp_path, llm=llm)
     assert len(calls) == 1                                                  # cached per issue and input
