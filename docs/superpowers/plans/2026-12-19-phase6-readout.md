@@ -85,4 +85,11 @@ ranking is unchanged (it uses no persona); simulated outcomes moved on few issue
 runs and report kept beside the new ones (`runs.persona-v1`, `report.md.persona-v1`). The leftover check matches
 keywords only; it does not verify that a backed claim states what the Tdoc says.
 
-Open: Henrik's review of the gate report against the RAN2#136 chair notes; persona2 backtest comparison.
+Backtest rerun with fixed styles (label `persona2`, 11 engine cases, 2026-12-19 18:57 - 00:10; comparison
+`backtest/persona2-comparison.md` by `backtest/compare_personas.py`): invented-evidence mentions 398 -> 64 per 8434
+acts; truth-level F1 0.29 -> 0.31 (decision kinds 0.20 -> 0.21), Brier 0.241 both; option level (526 options, 47
+agreed) engine AUC 0.61 -> 0.60, support+stake 0.67 alone and 0.60 / 0.61 with the old / new engine added (LOMO).
+Only RAN2#136 9.3.1.3.2 moved (F1 0.13 -> 0.25), within 5-run noise. The phase 5 conclusion stands: the discussion
+explains, it adds no prediction; the read-out's wording needs no change.
+
+Open: Henrik's review of the gate report against the RAN2#136 chair notes.
