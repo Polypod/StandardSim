@@ -306,8 +306,8 @@ const startSimulation = () => {
 </script>
 
 <style scoped>
-/* Global variables and reset */
-:root {
+/* Page variables: on the page root, since :root never matches inside <style scoped> */
+.home-container {
   --black: #000000;
   --white: #FFFFFF;
   --orange: #FF4500;
