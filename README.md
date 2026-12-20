@@ -214,11 +214,17 @@ roughly 18 h without, at window 10.
 ## Development
 
 ```bash
-cd backend
-uv run pytest            # unit tests (no model, no Neo4j needed)
+git config core.hooksPath .githooks          # once per clone: pre-commit check, see below
+backend/.venv/bin/python -m pytest -q backend/tests   # unit tests from the repo root (no model, no Neo4j needed)
 ```
 
 Upgrading Python packages: `uv lock --upgrade && uv sync`.
+
+**3GPP text stays out of git.** This repository is public and 3GPP's terms of use forbid redistributing Tdocs and
+chair notes. The pre-commit hook (`.githooks/check_3gpp_text.py`) blocks a commit that stages a private data folder,
+adds more than 20 Tdoc numbers to a file, or adds text found word for word in the local 3GPP corpus
+(`~/data/3gpp/md_files`, or `STANDARDSIM_3GPP_CORPUS`; indexed once into `~/.cache/standardsim`). A reviewed false
+positive: `git commit --no-verify`.
 
 Architecture decisions: `docs/adr/`.
 
